@@ -5,6 +5,7 @@ import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 import Breadcrumbs from "../components/Breadcrumbs";
 import RelatedGuides from "../components/RelatedGuides";
+import KeepExploring from "../components/KeepExploring";
 
 import NewsletterCTA from "../components/NewsletterCTA";
 const c = {
@@ -322,6 +323,7 @@ export default function BestHappyHourMilwaukee() {
               All 31 spots re-verified <time dateTime="2026-11-02">2026-11-02</time> against each venue&apos;s own website and Milwaukee press, in two independent passes.
             </p>
           </section>
+          <KeepExploring links={[{ href: "/milwaukee-date-ideas", label: "Date night ideas" }, { href: "/cheap-eats-milwaukee", label: "Cheap eats under $15" }, { href: "/late-night-food-milwaukee", label: "Food open late" }, { href: "/this-weekend-milwaukee", label: "This weekend in Milwaukee" }]} />
 
           <section id="at-a-glance" style={{ marginBottom: "56px", scrollMarginTop: "80px" }}>
             <h2 style={{ color: c.green1, fontSize: "30px", fontWeight: "900", marginBottom: "8px" }}>Milwaukee Happy Hour at a Glance</h2>

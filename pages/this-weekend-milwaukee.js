@@ -3,6 +3,7 @@ import Link from "next/link";
 import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 import NewsletterCTA from "../components/NewsletterCTA";
+import RelatedGuides from "../components/RelatedGuides";
 import {
   EVENTS, chicagoNow, weekendDays, eventsOnDay, hasEnded, eventPath, formatDay, timeLabel, costLabel, addDays,
 } from "../lib/events";
@@ -222,6 +223,7 @@ export default function ThisWeekendMilwaukee({ range, nextRange, blocks, next, n
         </div>
       </main>
 
+      <RelatedGuides />
       <Footer />
     </div>
   );
