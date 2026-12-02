@@ -5,6 +5,7 @@ import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 import Breadcrumbs from "../components/Breadcrumbs";
 import RelatedGuides from "../components/RelatedGuides";
+import KeepExploring from "../components/KeepExploring";
 
 import NewsletterCTA from "../components/NewsletterCTA";
 // Brand colors matching main site
@@ -283,8 +284,8 @@ export default function BayViewMilwaukee() {
   return (
     <>
       <Head>
-        <title>Bay View, Milwaukee: Where to Eat, Drink & What to Do (2026)</title>
-        <meta name="description" content="A local guide to Bay View (also written Bayview), Milwaukee: the neighborhood's best restaurants, bars and coffee, shopping on KK Avenue, and South Shore Park." />
+        <title>Bay View Milwaukee Guide: Best Restaurants, Bars, KK Avenue &amp; Things to Do (2026)</title>
+        <meta name="description" content="Bay View (also written Bayview), Milwaukee's south-side neighborhood: where locals eat and drink, coffee, shopping on Kinnickinnic (KK) Avenue, South Shore Park, and what to do this weekend." />
         <meta name="keywords" content="bay view milwaukee, bay view neighborhood, kinnickinnic avenue, KK ave milwaukee, bay view restaurants, odd duck milwaukee, sugar maple milwaukee, south shore park, milwaukee neighborhoods, bay view bars, bay view coffee shops" />
         <link rel="canonical" href="https://www.discover-milwaukee.com/bay-view-milwaukee" />
 
@@ -380,6 +381,7 @@ export default function BayViewMilwaukee() {
               Cross-reference verified <time dateTime="2026-06-10">2026-06-10</time> against each venue&apos;s own website and Milwaukee press.
             </p>
           </section>
+          <KeepExploring links={[{ href: "/walkers-point-milwaukee", label: "Walker's Point" }, { href: "/south-side-milwaukee", label: "South Side guide" }, { href: "/best-happy-hour-milwaukee", label: "Best happy hours" }, { href: "/this-weekend-milwaukee", label: "This weekend's events" }]} />
 
 
           <section id="overview" style={{ marginBottom: "48px" }}>

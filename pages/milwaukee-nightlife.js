@@ -20,7 +20,7 @@ const colors = {
 const faqs = [
   {
     question: 'What time do bars close in Milwaukee?',
-    answer: 'Most Milwaukee bars close at 2:00 AM on weekdays and 2:30 AM on weekends. Some after-hours spots and private clubs may stay open later with proper licensing.',
+    answer: 'Bar time in Milwaukee is set by Wisconsin law (Wis. Stat. 125.32(3)): bars close at 2:00 AM Sunday through Thursday nights and 2:30 AM after Friday and Saturday nights. Two exceptions: on New Year\'s Eve into January 1 bars are not required to close at all, and on the night daylight saving time begins closing moves to 3:30 AM. Last call usually comes 15 to 30 minutes before close.',
   },
   {
     question: 'What is the best neighborhood for bar hopping in Milwaukee?',

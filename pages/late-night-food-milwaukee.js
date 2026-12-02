@@ -5,6 +5,7 @@ import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 import Breadcrumbs from "../components/Breadcrumbs";
 import RelatedGuides from "../components/RelatedGuides";
+import KeepExploring from "../components/KeepExploring";
 
 import NewsletterCTA from "../components/NewsletterCTA";
 const c = {
@@ -332,7 +333,7 @@ const structuredData = {
   article: {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Late Night Food in Milwaukee: What's Open After Midnight",
+    "headline": "Food Open Late in Milwaukee Tonight: 24-Hour Spots & After-Midnight Eats",
     "description": "Milwaukee restaurants open late, by neighborhood: 24-hour spots, 4 a.m. pizza and gyros, 3 a.m. delivery, and the best after-bar food.",
     "author": { "@type": "Organization", "name": "Discover Milwaukee" },
     "publisher": { "@type": "Organization", "name": "Discover Milwaukee" },
@@ -410,12 +411,12 @@ export default function LateNightFoodMilwaukee() {
   return (
     <>
       <Head>
-        <title>Late Night Food in Milwaukee: What's Open After Midnight</title>
-        <meta name="description" content="Milwaukee restaurants open late, by neighborhood: 24-hour spots (George Webb, Omega, La Brazita), 4 a.m. pizza and gyros, 3 a.m. delivery, and the best after-bar food." />
+        <title>Food Open Late in Milwaukee Tonight: 24-Hour Spots &amp; After-Midnight Eats</title>
+        <meta name="description" content="Looking for food open near you right now? Milwaukee restaurants open late tonight, by neighborhood and closing time: 24-hour diners (George Webb, Omega, La Brazita), 4 a.m. pizza and gyros, 3 a.m. delivery and the best after-bar food." />
         <meta name="keywords" content="late night food milwaukee, after hours restaurants milwaukee, 24 hour food milwaukee, late night eats milwaukee, best late night pizza milwaukee, milwaukee restaurants open late, after bar food milwaukee, 24 hour diners milwaukee" />
         <link rel="canonical" href="https://www.discover-milwaukee.com/late-night-food-milwaukee" />
 
-        <meta property="og:title" content="Late Night Food in Milwaukee: What's Open After Midnight" />
+        <meta property="og:title" content="Food Open Late in Milwaukee Tonight: 24-Hour Spots & After-Midnight Eats" />
         <meta property="og:description" content="24-hour diners, 4 a.m. pizza and gyros, 3 a.m. delivery and the best after-bar food in Milwaukee, organized by neighborhood and closing time." />
         <meta property="og:url" content="https://www.discover-milwaukee.com/late-night-food-milwaukee" />
         <meta property="og:type" content="article" />
@@ -476,6 +477,7 @@ export default function LateNightFoodMilwaukee() {
               For late-night food in Milwaukee, the true 24-hour spots are George Webb, Omega Restaurant (Paul's Omega), and Taqueria La Brazita. The latest kitchens are Toppers Pizza (until 4am Thursday–Saturday), Oakland Gyros (until 4am Saturdays), and Gyro Palace in Walker's Point (drive-thru until 3:30am weekends). For delivery after midnight, Pizza Shuttle and Zayna's run until 3am. Milwaukee's best after-bar clusters are Walker's Point, Brady Street, and the East Side.
             </p>
           </section>
+          <KeepExploring links={[{ href: "/best-happy-hour-milwaukee", label: "Happy hours tonight" }, { href: "/milwaukee-nightlife", label: "Bars open till bar time" }, { href: "/cheap-eats-milwaukee", label: "Cheap eats under $15" }, { href: "/best-pizza-milwaukee", label: "Best pizza" }]} />
 
           {/* At-a-Glance table — quick reference */}
           <section id="at-a-glance" aria-labelledby="at-a-glance-heading" style={{ marginBottom: "48px", scrollMarginTop: "80px" }}>

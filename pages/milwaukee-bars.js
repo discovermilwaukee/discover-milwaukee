@@ -451,7 +451,7 @@ const faqs = [
   },
   {
     question: "What is bar time in Milwaukee?",
-    answer: "Wisconsin bars can serve until 2:30 AM on weekends (Saturday night into Sunday morning). This 'bar time' is later than many states, making Milwaukee a great late-night city. Some bars are famous for staying open until the very end—earning your 'I Closed Wolski's' bumper sticker is a Milwaukee rite of passage.",
+    answer: "Under Wisconsin law (Wis. Stat. 125.32(3)) bar time is 2:00 AM Sunday through Thursday nights and 2:30 AM after Friday and Saturday nights, and bars are not required to close at all on New Year's Eve into January 1. That is later than many states, making Milwaukee a great late-night city. Some bars are famous for staying open until the very end—earning your 'I Closed Wolski's' bumper sticker is a Milwaukee rite of passage.",
   },
   {
     question: "Are there good LGBTQ+ bars in Milwaukee?",

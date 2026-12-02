@@ -2523,6 +2523,22 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
             </div>
           </section>
 
+          {/* HOLIDAY SEASON STRIP — crawlable links to the seasonal guides */}
+          <section aria-labelledby="holiday-strip-heading" style={{ backgroundColor: c.green1, padding: "22px 16px" }}>
+            <div style={{ maxWidth: "1100px", margin: "0 auto", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: "10px 12px" }}>
+              <h2 id="holiday-strip-heading" style={{ fontFamily: BODY_FONT, color: "#F1AF38", fontSize: "12px", fontWeight: "600", letterSpacing: "3px", textTransform: "uppercase", margin: "0 8px 0 0" }}>Holiday season in Milwaukee</h2>
+              {[
+                { href: "/this-weekend-milwaukee", label: "This Weekend" },
+                { href: "/christmas-milwaukee", label: "Christmas Lights, Markets & Shows" },
+                { href: "/winter-guide-milwaukee", label: "Winter Guide 2026–27" },
+                { href: "/ice-skating-milwaukee", label: "Ice Skating Rinks" },
+                { href: "/new-years-eve-milwaukee", label: "New Year's Eve" }
+              ].map((l) => (
+                <a key={l.href} href={l.href} style={{ color: c.green1, backgroundColor: c.cream, padding: "9px 16px", borderRadius: "999px", fontSize: "14px", fontWeight: "700", textDecoration: "none" }}>{l.label}</a>
+              ))}
+            </div>
+          </section>
+
           {/* PROMOTED EVENTS */}
           <section className="r-padding" style={{ "--r-padding-m": "56px 16px", "--r-padding-t": "84px 16px", "--r-padding-d": "84px 16px", backgroundColor: c.white }}>
             <div style={{ maxWidth: "1100px", margin: "0 auto" }}>

@@ -5,6 +5,7 @@ import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 import Breadcrumbs from "../components/Breadcrumbs";
 import RelatedGuides from "../components/RelatedGuides";
+import KeepExploring from "../components/KeepExploring";
 
 import NewsletterCTA from "../components/NewsletterCTA";
 const c = {
@@ -320,7 +321,7 @@ const structuredData = {
   article: {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "20 Best Cheap Eats in Milwaukee: Budget Restaurants Under $15 [2026]",
+    "headline": "Cheap Food Near You in Milwaukee: 20 Best Cheap Eats Under $15 [2026]",
     "description": "Discover Milwaukee's best budget-friendly restaurants with meals under $15. From $2 tacos to $5 burgers, find affordable dining across the city.",
     "author": { "@type": "Organization", "name": "Discover Milwaukee" },
     "publisher": { "@type": "Organization", "name": "Discover Milwaukee" },
@@ -398,12 +399,12 @@ export default function CheapEatsMilwaukee() {
   return (
     <>
       <Head>
-        <title>20 Best Cheap Eats in Milwaukee: Budget Restaurants Under $15 [2026]</title>
-        <meta name="description" content="Discover Milwaukee's best cheap eats and budget-friendly restaurants with meals under $15. From $2 tacos to $5 burgers, find affordable food across the city." />
+        <title>Cheap Food Near You in Milwaukee: 20 Best Cheap Eats Under $15 [2026]</title>
+        <meta name="description" content="Cheap food in Milwaukee right now: 20 budget restaurants with meals under $15, from $2 tacos and $5 burgers to nothing over $8 at Conejito's, across every neighborhood." />
         <meta name="keywords" content="cheap eats milwaukee, budget restaurants milwaukee, affordable food milwaukee, best cheap food milwaukee, milwaukee cheap restaurants, budget dining milwaukee, cheap tacos milwaukee, cheap pizza milwaukee" />
         <link rel="canonical" href="https://www.discover-milwaukee.com/cheap-eats-milwaukee" />
 
-        <meta property="og:title" content="20 Best Cheap Eats in Milwaukee: Budget Restaurants Under $15 [2026]" />
+        <meta property="og:title" content="Cheap Food Near You in Milwaukee: 20 Best Cheap Eats Under $15 [2026]" />
         <meta property="og:description" content="From $2 tacos to $5 burgers, discover Milwaukee's best budget-friendly restaurants with meals under $15." />
         <meta property="og:url" content="https://www.discover-milwaukee.com/cheap-eats-milwaukee" />
         <meta property="og:type" content="article" />
@@ -464,6 +465,7 @@ export default function CheapEatsMilwaukee() {
               The best cheap eats in Milwaukee for 2026 are Conejito's Place in Walker's Point (nothing over $8), Oscar's Pub &amp; Grill for burgers and $1 tacos, and Transfer Pizzeria's $6.95 weekday lunch. For tacos under $3, head to Taqueria El Cabrito, Taqueria Buenavista, or Mazorca. Recurring deals worth planning around: Camino's $5 burger Mondays and BelAir Cantina's $2 tacos Tuesday through Thursday. Every spot below serves a full meal for $15 or less.
             </p>
           </section>
+          <KeepExploring links={[{ href: "/best-happy-hour-milwaukee", label: "Happy hour deals" }, { href: "/best-tacos-milwaukee", label: "Best tacos" }, { href: "/late-night-food-milwaukee", label: "Food open late" }, { href: "/free-things-milwaukee", label: "Free things to do" }]} />
 
           {/* At-a-Glance table — quick reference */}
           <section id="at-a-glance" aria-labelledby="at-a-glance-heading" style={{ marginBottom: "48px", scrollMarginTop: "80px" }}>

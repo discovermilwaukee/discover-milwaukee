@@ -5,6 +5,7 @@ import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 import Breadcrumbs from "../components/Breadcrumbs";
 import RelatedGuides from "../components/RelatedGuides";
+import KeepExploring from "../components/KeepExploring";
 
 import NewsletterCTA from "../components/NewsletterCTA";
 const c = {
@@ -18,7 +19,7 @@ const c = {
 
 const atAGlance = [
   { label: "Address", value: "700 N Art Museum Dr, Milwaukee, WI 53202 — on the downtown lakefront" },
-  { label: "Hours (verified November 2026)", value: "MON–TUE CLOSED · Wed 10–5 · Thu 10–8 · Fri–Sun 10–5" },
+  { label: "Hours (verified December 2026)", value: "MON–TUE CLOSED · Wed 10–5 · Thu 10–8 · Fri–Sun 10–5 · Holiday hours: closed Dec 25 & Jan 1, Dec 24 until 3 p.m." },
   { label: "Admission start price", value: "Adults $27 · Seniors/Students/Military $20 · Kids 12 & under FREE · Members FREE" },
   { label: "Free / pay-what-you-wish", value: "Every Thursday 4–8 p.m. (pay-what-you-wish) + Bank of America cardholders free the first full weekend of every month" },
   { label: "Brise Soleil flap times", value: "Opens with the Museum (10 a.m.) · Closes and reopens at noon · Closes at 10 p.m. nightly (lights illuminate the wings every night from sundown until 10 p.m.) — weather and wind permitting" },
@@ -308,13 +309,13 @@ export default function MilwaukeeArtMuseum() {
   return (
     <>
       <Head>
-        <title>Milwaukee Art Museum Tickets, Hours & Parking (2026 Guide)</title>
-        <meta name="description" content="Milwaukee Art Museum tickets ($27 adults, kids 12 & under free), hours (closed Mon & Tue), Calatrava wings schedule, parking, café and current exhibitions." />
+        <title>Milwaukee Art Museum Hours (Wed–Sun 10–5, Thu to 8), Tickets $27 &amp; Parking</title>
+        <meta name="description" content="Milwaukee Art Museum hours: closed Mon–Tue, Wed 10–5, Thu 10–8 (pay-what-you-wish 4–8 p.m.), Fri–Sun 10–5; closed Dec 25 and Jan 1, Christmas Eve until 3 p.m. Tickets $27, kids 12 and under free, parking and wing times." />
         <meta name="keywords" content="milwaukee art museum, MAM milwaukee, calatrava wings milwaukee, burke brise soleil, milwaukee art museum hours, milwaukee art museum tickets, milwaukee art museum admission, quadracci pavilion, lakefront festival of art 2026, cafe calatrava, lakeshore cafe, milwaukee museums, things to do milwaukee" />
         <link rel="canonical" href="https://www.discover-milwaukee.com/milwaukee-art-museum" />
 
         <meta property="og:site_name" content="Discover Milwaukee" key="og:site_name" />
-        <meta property="og:title" content="Milwaukee Art Museum Tickets, Hours & Parking (2026 Guide)" key="og:title" />
+        <meta property="og:title" content="Milwaukee Art Museum Hours (Wed–Sun 10–5, Thu to 8), Tickets $27 & Parking" key="og:title" />
         <meta property="og:description" content="Verified visitor guide to the Milwaukee Art Museum — ticket prices, free Thursday evenings, hours, Brise Soleil flap times, parking, café and exhibitions." key="og:description" />
         <meta property="og:url" content="https://www.discover-milwaukee.com/milwaukee-art-museum" key="og:url" />
         <meta property="og:type" content="article" key="og:type" />
@@ -328,7 +329,7 @@ export default function MilwaukeeArtMuseum() {
         <meta property="article:section" content="Museums & Attractions" key="article:section" />
 
         <meta name="twitter:card" content="summary_large_image" key="twitter:card" />
-        <meta name="twitter:title" content="Milwaukee Art Museum Tickets, Hours & Parking (2026 Guide)" key="twitter:title" />
+        <meta name="twitter:title" content="Milwaukee Art Museum Hours (Wed–Sun 10–5, Thu to 8), Tickets $27 & Parking" key="twitter:title" />
         <meta name="twitter:description" content="Ticket prices, free Thursday evenings, hours, Brise Soleil flap times, parking, café and exhibitions — verified against mam.org." key="twitter:description" />
         <meta name="twitter:image" content="https://www.discover-milwaukee.com/images/milwaukee-art-museum-og.svg" key="twitter:image" />
 
@@ -386,6 +387,7 @@ export default function MilwaukeeArtMuseum() {
               Cross-reference verified <time dateTime="2026-11-04">2026-11-04</time> against each venue&apos;s own website and Milwaukee press.
             </p>
           </section>
+          <KeepExploring links={[{ href: "/milwaukee-museums", label: "All Milwaukee museums" }, { href: "/rainy-day-milwaukee", label: "Indoor things to do" }, { href: "/free-things-milwaukee", label: "Free things to do" }, { href: "/milwaukee-date-ideas", label: "Date ideas" }]} />
 
           <NewsletterCTA />
 
