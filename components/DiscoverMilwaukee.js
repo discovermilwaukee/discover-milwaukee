@@ -2468,6 +2468,7 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
               {[
                 { href: "/this-weekend-milwaukee", label: "This Weekend" },
                 { href: "/christmas-milwaukee", label: "Christmas Lights, Markets & Shows" },
+                { href: "/christmas-pop-up-bars-milwaukee", label: "Christmas Pop-Up Bars" },
                 { href: "/winter-guide-milwaukee", label: "Winter Guide 2026–27" },
                 { href: "/ice-skating-milwaukee", label: "Ice Skating Rinks" },
                 { href: "/new-years-eve-milwaukee", label: "New Year's Eve" }
