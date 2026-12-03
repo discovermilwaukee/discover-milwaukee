@@ -195,12 +195,12 @@ export default function MilwaukeeScavengerHunts() {
   return (
     <>
       <Head>
-        <title>Milwaukee Scavenger Hunts 2026: Prices, Start Points &amp; Holiday Hunts</title>
-        <meta name="description" content="Every scavenger hunt in Milwaukee compared: $32.95 to $49.99 self-guided team hunts, free holiday hunts at the Zoo and the downtown Ornament Trail, museum hunts for private groups, start points and how long each takes. Verified Dec 1, 2026." />
+        <title>Milwaukee Scavenger Hunts 2026: Prices &amp; Start Points</title>
+        <meta name="description" content="Milwaukee scavenger hunts compared: $32.95 to $49.99 self-guided team hunts, free holiday hunts at the Zoo and downtown, group museum hunts. Verified Dec 2026." />
         <meta name="keywords" content="milwaukee scavenger hunt, scavenger hunts in milwaukee, scavenger hunt milwaukee wi, milwaukee scavenger hunts, team building scavenger hunt milwaukee, outdoor escape game milwaukee, holiday scavenger hunt milwaukee, things to do in milwaukee with a group" />
         <link rel="canonical" href={`${SITE}${PATH}`} />
 
-        <meta property="og:title" content="Milwaukee Scavenger Hunts 2026: Prices, Start Points & Holiday Hunts" key="og:title" />
+        <meta property="og:title" content="Milwaukee Scavenger Hunts 2026: Prices & Start Points" key="og:title" />
         <meta property="og:description" content="Self-guided team hunts from $32.95, free holiday hunts at the Zoo and downtown, and private museum hunts, all verified against the operators' own sites." key="og:description" />
         <meta property="og:url" content={`${SITE}${PATH}`} key="og:url" />
         <meta property="og:type" content="article" key="og:type" />

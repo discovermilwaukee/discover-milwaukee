@@ -92,69 +92,7 @@ const PAGE_SEO = {
 
 // Structured Data (Schema.org) for rich snippets
 const getStructuredData = (page, events = [], articles = []) => {
-  const baseOrganization = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Discover Milwaukee",
-    "url": "https://www.discover-milwaukee.com",
-    "logo": "https://www.discover-milwaukee.com/logo.png",
-    "description": "Milwaukee's #1 local guide for events, restaurants, and things to do",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Milwaukee",
-      "addressRegion": "WI",
-      "addressCountry": "US"
-    },
-    "sameAs": [
-      "https://instagram.com/discovermilwaukee",
-      "https://tiktok.com/@discovermilwaukee",
-      "https://facebook.com/discovermilwaukee"
-    ]
-  };
-
-  const localBusiness = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Discover Milwaukee",
-    "description": "Milwaukee's premier local guide for events, restaurants, nightlife, and things to do",
-    "url": "https://www.discover-milwaukee.com",
-    "telephone": "",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Milwaukee",
-      "addressRegion": "WI",
-      "postalCode": "53202",
-      "addressCountry": "US"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "43.0389",
-      "longitude": "-87.9065"
-    },
-    "areaServed": {
-      "@type": "City",
-      "name": "Milwaukee",
-      "sameAs": "https://en.wikipedia.org/wiki/Milwaukee"
-    }
-  };
-
-  const website = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Discover Milwaukee",
-    "url": "https://www.discover-milwaukee.com",
-    "description": "Your insider's guide to Milwaukee events, restaurants, and things to do",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Discover Milwaukee"
-    },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://www.discover-milwaukee.com/events?search={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
-  };
-
+  // Organization, WebSite and LocalBusiness schema come from pages/_app.js on every page.
   const breadcrumbs = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -280,7 +218,7 @@ const getStructuredData = (page, events = [], articles = []) => {
     ]
   };
 
-  const schemas = [baseOrganization, localBusiness, website, breadcrumbs];
+  const schemas = [breadcrumbs];
 
   // Add FAQ schema for homepage
   if (page === "home") {

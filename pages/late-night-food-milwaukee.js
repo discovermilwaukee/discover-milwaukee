@@ -411,12 +411,12 @@ export default function LateNightFoodMilwaukee() {
   return (
     <>
       <Head>
-        <title>Food Open Late in Milwaukee Tonight: 24-Hour Spots &amp; After-Midnight Eats</title>
-        <meta name="description" content="Looking for food open near you right now? Milwaukee restaurants open late tonight, by neighborhood and closing time: 24-hour diners (George Webb, Omega, La Brazita), 4 a.m. pizza and gyros, 3 a.m. delivery and the best after-bar food." />
+        <title>Food Open Late in Milwaukee Tonight: 24-Hour Spots &amp; More</title>
+        <meta name="description" content="Milwaukee food open late tonight, by closing time: 24-hour diners (George Webb, Omega, La Brazita), 4 a.m. pizza and gyros, late delivery and after-bar eats." />
         <meta name="keywords" content="late night food milwaukee, after hours restaurants milwaukee, 24 hour food milwaukee, late night eats milwaukee, best late night pizza milwaukee, milwaukee restaurants open late, after bar food milwaukee, 24 hour diners milwaukee" />
         <link rel="canonical" href="https://www.discover-milwaukee.com/late-night-food-milwaukee" />
 
-        <meta property="og:title" content="Food Open Late in Milwaukee Tonight: 24-Hour Spots & After-Midnight Eats" />
+        <meta property="og:title" content="Food Open Late in Milwaukee Tonight: 24-Hour Spots & More" />
         <meta property="og:description" content="24-hour diners, 4 a.m. pizza and gyros, 3 a.m. delivery and the best after-bar food in Milwaukee, organized by neighborhood and closing time." />
         <meta property="og:url" content="https://www.discover-milwaukee.com/late-night-food-milwaukee" />
         <meta property="og:type" content="article" />

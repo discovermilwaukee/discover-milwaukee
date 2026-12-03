@@ -430,6 +430,17 @@ export default function MilwaukeeBreweries() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
         />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.discover-milwaukee.com" },
+              { "@type": "ListItem", "position": 2, "name": "Breweries", "item": "https://www.discover-milwaukee.com/milwaukee-breweries" },
+            ],
+          }) }}
+        />
       </Head>
 
       <Nav />
