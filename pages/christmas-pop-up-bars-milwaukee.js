@@ -35,6 +35,7 @@ const c = {
 
 // One accent color per section, all from the brand palette.
 const SECTION_ACCENT = { downtown: "#0B77BD", "bay-view": "#547F4B", igloos: "#1E52A1", suburbs: "#AB5521" };
+const SECTION_ACCENT_TEXT = { downtown: "#0A71B3", "bay-view": "#4F7746", igloos: "#1E52A1", suburbs: "#AB5521" };
 const SECTION_NUMBER = { downtown: "01", "bay-view": "02", igloos: "03", suburbs: "04" };
 
 // ---------------------------------------------------------------------------
@@ -181,51 +182,52 @@ export default function ChristmasPopUpBarsMilwaukee() {
   const noCover = allItems.filter((i) => /^No cover|^Free admission|^Never a cover|^No cover stated/.test(i.price || "")).length;
   const kidFriendly = allItems.filter((i) => /family|all ages|kids with parents|children/i.test(`${i.dates} ${i.price}`)).length;
 
-  const Tag = ({ bg, color, children }) => (
-    <span style={{ backgroundColor: bg, color, padding: "5px 12px", borderRadius: "999px", fontSize: "12px", fontWeight: "700", fontFamily: BODY, letterSpacing: "0.4px", whiteSpace: "nowrap" }}>{children}</span>
-  );
-
-  const badgeColor = (badge) => {
-    if (!badge) return c.green1;
-    if (/per local press/.test(badge)) return c.tanDark;
-    if (/Ticketed|deposit/i.test(badge)) return c.blue2Dark;
-    return c.green1;
-  };
-
-  const ItemCard = ({ item, accent, index }) => (
-    <article id={slug(item.name)} style={{ backgroundColor: c.white, borderRadius: "18px", marginBottom: "22px", border: `1px solid ${c.beige}`, borderLeft: `6px solid ${accent}`, boxShadow: "0 2px 10px rgba(32,41,31,0.05)", scrollMarginTop: "80px", overflow: "hidden" }}>
-      <div className="r-padding" style={{ "--r-padding-m": "22px 18px 18px", "--r-padding-t": "26px 28px 22px", "--r-padding-d": "26px 28px 22px" }}>
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "12px", marginBottom: "12px" }}>
-          <div style={{ display: "flex", gap: "14px", alignItems: "flex-start" }}>
-            <span aria-hidden="true" style={{ fontFamily: DISPLAY, color: accent, fontSize: "30px", lineHeight: 1, minWidth: "34px", paddingTop: "2px" }}>{String(index + 1).padStart(2, "0")}</span>
-            <h3 style={{ color: c.green1, fontSize: "clamp(22px, 3vw, 27px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", letterSpacing: "0.5px", margin: 0, lineHeight: 1.1 }}>{item.name}</h3>
+  // Each bar is an open editorial entry, not a card: hairline-separated, with
+  // the identity column (number, name, neighborhood, run) on the left and the
+  // detail column (description, facts, tip, address, link) on the right.
+  const ItemCard = ({ item, accent, accentText, index }) => {
+    const badgeTone = item.badge ? (/per local press/.test(item.badge) ? c.tanDark : /Ticketed|deposit/i.test(item.badge) ? c.blue2Dark : accentText) : accentText;
+    const label = { color: c.green1, fontWeight: 700, textTransform: "uppercase", fontSize: "11px", letterSpacing: "1.5px", paddingTop: "3px", fontFamily: BODY };
+    return (
+      <article id={slug(item.name)} className="r-padding" style={{ borderTop: index === 0 ? "none" : `1px solid ${c.beige}`, "--r-padding-m": index === 0 ? "0 0 28px" : "28px 0", "--r-padding-t": index === 0 ? "0 0 36px" : "36px 0", "--r-padding-d": index === 0 ? "0 0 36px" : "36px 0", scrollMarginTop: "80px" }}>
+        <div className="r-gridTemplateColumns" style={{ display: "grid", "--r-gridTemplateColumns-m": "minmax(0, 1fr)", "--r-gridTemplateColumns-t": "220px minmax(0, 1fr)", "--r-gridTemplateColumns-d": "250px minmax(0, 1fr)", gap: "14px 44px", alignItems: "start" }}>
+          <div>
+            <span aria-hidden="true" style={{ display: "block", fontFamily: DISPLAY, color: accent, fontSize: "clamp(40px, 5vw, 56px)", lineHeight: 0.85, marginBottom: "10px" }}>{String(index + 1).padStart(2, "0")}</span>
+            <h3 style={{ color: c.green1, fontSize: "clamp(22px, 3vw, 26px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", letterSpacing: "0.5px", margin: "0 0 10px", lineHeight: 1.08 }}>{item.name}</h3>
+            <p style={{ color: c.tanDark, fontSize: "12px", fontWeight: 700, letterSpacing: "2px", textTransform: "uppercase", margin: "0 0 6px", fontFamily: BODY }}>{item.where}</p>
+            {item.badge && (
+              <p style={{ display: "flex", alignItems: "center", gap: "8px", color: badgeTone, fontSize: "13px", fontWeight: 700, margin: 0, fontFamily: BODY, lineHeight: 1.4 }}>
+                <span aria-hidden="true" style={{ width: "8px", height: "8px", borderRadius: "50%", backgroundColor: badgeTone, flexShrink: 0 }} />
+                {item.badge}
+              </p>
+            )}
           </div>
-          <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
-            {item.badge && <Tag bg={badgeColor(item.badge)} color={c.white}>{item.badge}</Tag>}
-            <Tag bg={c.beige} color={c.green1}>{item.where}</Tag>
+          <div style={{ minWidth: 0 }}>
+            <p style={{ color: "#3f4a3e", fontSize: "16px", lineHeight: 1.75, margin: "0 0 16px", fontFamily: BODY }}>{item.description}</p>
+            {item.dates || item.hours || item.price ? (
+              <dl style={{ display: "grid", gridTemplateColumns: "max-content minmax(0, 1fr)", gap: "8px 18px", margin: 0, padding: "16px 0 0", borderTop: `1px dashed ${c.beige}`, fontSize: "14.5px", lineHeight: 1.6, fontFamily: BODY }}>
+                {item.dates && (<><dt style={label}>When</dt><dd style={{ color: c.ink, margin: 0 }}>{item.dates}</dd></>)}
+                {item.hours && (<><dt style={label}>Hours</dt><dd style={{ color: c.ink, margin: 0 }}>{item.hours}</dd></>)}
+                {item.price && (<><dt style={label}>Cost</dt><dd style={{ color: c.ink, margin: 0 }}>{item.price}</dd></>)}
+              </dl>
+            ) : null}
+            {item.tip && (
+              <p style={{ margin: "18px 0 0", padding: "2px 0 2px 16px", borderLeft: `3px solid ${accent}`, color: "#3f4a3e", fontSize: "15px", lineHeight: 1.65, fontFamily: BODY, fontStyle: "italic" }}>
+                <span aria-hidden="true" style={{ fontFamily: SCRIPT, fontStyle: "normal", color: accentText, fontSize: "23px", lineHeight: 1, marginRight: "10px", verticalAlign: "-3px" }}>Tip</span>
+                {item.tip}
+              </p>
+            )}
+            {(item.address || item.url) && (
+              <p style={{ display: "flex", flexWrap: "wrap", gap: "6px 18px", alignItems: "baseline", margin: "18px 0 0", fontSize: "13.5px", fontFamily: BODY, color: "#5b5b5b" }}>
+                {item.address && <span>{item.address}</span>}
+                {item.url && <a href={item.url} target="_blank" rel="noopener noreferrer" aria-label={`${item.name} official site (opens in a new tab)`} style={{ color: c.green1, fontWeight: 700, textDecoration: "underline", textUnderlineOffset: "3px", textDecorationThickness: "1.5px", whiteSpace: "nowrap" }}>Official site <span aria-hidden="true">↗</span></a>}
+              </p>
+            )}
           </div>
         </div>
-        <p className="r-margin" style={{ color: "#3f4a3e", fontSize: "15.5px", lineHeight: 1.75, "--r-margin-m": "0 0 18px 0", "--r-margin-t": "0 0 18px 48px", "--r-margin-d": "0 0 18px 48px", fontFamily: BODY }}>{item.description}</p>
-        {item.dates || item.hours || item.price ? (
-          <dl className="r-margin" style={{ display: "grid", gridTemplateColumns: "max-content 1fr", gap: "8px 16px", "--r-margin-m": "0", "--r-margin-t": "0 0 0 48px", "--r-margin-d": "0 0 0 48px", padding: "16px 18px", backgroundColor: c.cream, borderRadius: "12px", fontSize: "14px", lineHeight: 1.55, fontFamily: BODY }}>
-            {item.dates && (<><dt style={{ color: c.green1, fontWeight: 700, textTransform: "uppercase", fontSize: "11px", letterSpacing: "1.5px", paddingTop: "3px" }}>When</dt><dd style={{ color: c.ink, margin: 0 }}>{item.dates}</dd></>)}
-            {item.hours && (<><dt style={{ color: c.green1, fontWeight: 700, textTransform: "uppercase", fontSize: "11px", letterSpacing: "1.5px", paddingTop: "3px" }}>Hours</dt><dd style={{ color: c.ink, margin: 0 }}>{item.hours}</dd></>)}
-            {item.price && (<><dt style={{ color: c.green1, fontWeight: 700, textTransform: "uppercase", fontSize: "11px", letterSpacing: "1.5px", paddingTop: "3px" }}>Cost</dt><dd style={{ color: c.ink, margin: 0 }}>{item.price}</dd></>)}
-          </dl>
-        ) : null}
-        {item.tip && (
-          <div className="r-margin" style={{ display: "flex", gap: "12px", alignItems: "flex-start", backgroundColor: c.yellow, padding: "12px 16px", borderRadius: "12px", "--r-margin-m": "14px 0 0 0", "--r-margin-t": "14px 0 0 48px", "--r-margin-d": "14px 0 0 48px" }}>
-            <span aria-hidden="true" style={{ fontFamily: SCRIPT, color: c.ink, fontSize: "22px", lineHeight: 1, paddingTop: "2px" }}>Tip</span>
-            <p style={{ fontSize: "13.5px", color: c.ink, margin: 0, fontFamily: BODY, lineHeight: 1.55 }}>{item.tip}</p>
-          </div>
-        )}
-      </div>
-      <div className="r-padding" style={{ display: "flex", gap: "16px", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", "--r-padding-m": "12px 20px 14px 20px", "--r-padding-t": "12px 28px 14px 76px", "--r-padding-d": "12px 28px 14px 76px", borderTop: `1px solid ${c.beige}`, backgroundColor: "#FBF8F2" }}>
-        {item.address && <span style={{ fontSize: "13px", color: "#5b5b5b", fontFamily: BODY }}>{item.address}</span>}
-        {item.url && <a href={item.url} target="_blank" rel="noopener noreferrer" aria-label={`${item.name} official site (opens in a new tab)`} style={{ color: c.green1, backgroundColor: c.white, border: `1.5px solid ${c.green1}`, padding: "7px 16px", borderRadius: "999px", fontSize: "13px", fontWeight: 700, fontFamily: BODY, textDecoration: "none", whiteSpace: "nowrap" }}>Official site <span aria-hidden="true">↗</span></a>}
-      </div>
-    </article>
-  );
+      </article>
+    );
+  };
 
   const SectionHeader = ({ number, kicker, title, blurb, accent }) => (
     <div style={{ borderBottom: `1px solid ${c.beige}`, paddingBottom: "22px", marginBottom: "30px" }}>
@@ -344,7 +346,7 @@ export default function ChristmasPopUpBarsMilwaukee() {
           {SECTIONS.map((section) => (
             <section key={section.id} id={section.id} style={{ marginBottom: "60px", scrollMarginTop: "90px" }}>
               <SectionHeader number={SECTION_NUMBER[section.id]} kicker={section.kicker} title={section.title} blurb={section.blurb} accent={SECTION_ACCENT[section.id]} />
-              {section.list.map((item, i) => <ItemCard key={i} item={item} accent={SECTION_ACCENT[section.id]} index={i} />)}
+              {section.list.map((item, i) => <ItemCard key={i} item={item} accent={SECTION_ACCENT[section.id]} accentText={SECTION_ACCENT_TEXT[section.id]} index={i} />)}
             </section>
           ))}
 
