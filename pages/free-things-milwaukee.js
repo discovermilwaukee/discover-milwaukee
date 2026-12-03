@@ -414,6 +414,17 @@ export default function FreeThingsMilwaukee() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.discover-milwaukee.com" },
+              { "@type": "ListItem", "position": 2, "name": "Free Things to Do", "item": "https://www.discover-milwaukee.com/free-things-milwaukee" },
+            ],
+          }) }}
+        />
       </Head>
 
       <Nav />

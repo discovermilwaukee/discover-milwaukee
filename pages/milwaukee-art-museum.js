@@ -309,13 +309,13 @@ export default function MilwaukeeArtMuseum() {
   return (
     <>
       <Head>
-        <title>Milwaukee Art Museum Hours (Wed–Sun 10–5, Thu to 8), Tickets $27 &amp; Parking</title>
-        <meta name="description" content="Milwaukee Art Museum hours: closed Mon–Tue, Wed 10–5, Thu 10–8 (pay-what-you-wish 4–8 p.m.), Fri–Sun 10–5; closed Dec 25 and Jan 1, Christmas Eve until 3 p.m. Tickets $27, kids 12 and under free, parking and wing times." />
+        <title>Milwaukee Art Museum Hours (Wed–Sun 10–5, Thu to 8), Tickets</title>
+        <meta name="description" content="Milwaukee Art Museum hours: closed Mon–Tue, Wed 10–5, Thu 10–8 (pay what you wish 4–8), Fri–Sun 10–5, closed Dec 25 and Jan 1. Tickets $27, kids free." />
         <meta name="keywords" content="milwaukee art museum, MAM milwaukee, calatrava wings milwaukee, burke brise soleil, milwaukee art museum hours, milwaukee art museum tickets, milwaukee art museum admission, quadracci pavilion, lakefront festival of art 2026, cafe calatrava, lakeshore cafe, milwaukee museums, things to do milwaukee" />
         <link rel="canonical" href="https://www.discover-milwaukee.com/milwaukee-art-museum" />
 
         <meta property="og:site_name" content="Discover Milwaukee" key="og:site_name" />
-        <meta property="og:title" content="Milwaukee Art Museum Hours (Wed–Sun 10–5, Thu to 8), Tickets $27 & Parking" key="og:title" />
+        <meta property="og:title" content="Milwaukee Art Museum Hours (Wed–Sun 10–5, Thu to 8), Tickets" key="og:title" />
         <meta property="og:description" content="Verified visitor guide to the Milwaukee Art Museum — ticket prices, free Thursday evenings, hours, Brise Soleil flap times, parking, café and exhibitions." key="og:description" />
         <meta property="og:url" content="https://www.discover-milwaukee.com/milwaukee-art-museum" key="og:url" />
         <meta property="og:type" content="article" key="og:type" />
@@ -329,7 +329,7 @@ export default function MilwaukeeArtMuseum() {
         <meta property="article:section" content="Museums & Attractions" key="article:section" />
 
         <meta name="twitter:card" content="summary_large_image" key="twitter:card" />
-        <meta name="twitter:title" content="Milwaukee Art Museum Hours (Wed–Sun 10–5, Thu to 8), Tickets $27 & Parking" key="twitter:title" />
+        <meta name="twitter:title" content="Milwaukee Art Museum Hours (Wed–Sun 10–5, Thu to 8), Tickets" key="twitter:title" />
         <meta name="twitter:description" content="Ticket prices, free Thursday evenings, hours, Brise Soleil flap times, parking, café and exhibitions — verified against mam.org." key="twitter:description" />
         <meta name="twitter:image" content="https://www.discover-milwaukee.com/images/milwaukee-art-museum-og.svg" key="twitter:image" />
 

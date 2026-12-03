@@ -399,12 +399,12 @@ export default function CheapEatsMilwaukee() {
   return (
     <>
       <Head>
-        <title>Cheap Food Near You in Milwaukee: 20 Best Cheap Eats Under $15 [2026]</title>
-        <meta name="description" content="Cheap food in Milwaukee right now: 20 budget restaurants with meals under $15, from $2 tacos and $5 burgers to nothing over $8 at Conejito's, across every neighborhood." />
+        <title>Cheap Food Near You in Milwaukee: 20 Best Eats Under $15</title>
+        <meta name="description" content="Cheap food in Milwaukee right now: 20 budget restaurants with meals under $15, from $2 tacos and $5 burgers to nothing over $8 at Conejito's." />
         <meta name="keywords" content="cheap eats milwaukee, budget restaurants milwaukee, affordable food milwaukee, best cheap food milwaukee, milwaukee cheap restaurants, budget dining milwaukee, cheap tacos milwaukee, cheap pizza milwaukee" />
         <link rel="canonical" href="https://www.discover-milwaukee.com/cheap-eats-milwaukee" />
 
-        <meta property="og:title" content="Cheap Food Near You in Milwaukee: 20 Best Cheap Eats Under $15 [2026]" />
+        <meta property="og:title" content="Cheap Food Near You in Milwaukee: 20 Best Eats Under $15" />
         <meta property="og:description" content="From $2 tacos to $5 burgers, discover Milwaukee's best budget-friendly restaurants with meals under $15." />
         <meta property="og:url" content="https://www.discover-milwaukee.com/cheap-eats-milwaukee" />
         <meta property="og:type" content="article" />

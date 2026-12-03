@@ -284,8 +284,8 @@ export default function BayViewMilwaukee() {
   return (
     <>
       <Head>
-        <title>Bay View Milwaukee Guide: Best Restaurants, Bars, KK Avenue &amp; Things to Do (2026)</title>
-        <meta name="description" content="Bay View (also written Bayview), Milwaukee's south-side neighborhood: where locals eat and drink, coffee, shopping on Kinnickinnic (KK) Avenue, South Shore Park, and what to do this weekend." />
+        <title>Bay View Milwaukee Guide: Best Restaurants, Bars &amp; KK Avenue</title>
+        <meta name="description" content="Bay View (Bayview), Milwaukee's south-side neighborhood: where locals eat and drink, coffee, KK Avenue shopping, South Shore Park and what to do this weekend." />
         <meta name="keywords" content="bay view milwaukee, bay view neighborhood, kinnickinnic avenue, KK ave milwaukee, bay view restaurants, odd duck milwaukee, sugar maple milwaukee, south shore park, milwaukee neighborhoods, bay view bars, bay view coffee shops" />
         <link rel="canonical" href="https://www.discover-milwaukee.com/bay-view-milwaukee" />
 
