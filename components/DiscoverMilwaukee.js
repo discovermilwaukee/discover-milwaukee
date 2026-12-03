@@ -2379,7 +2379,7 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
       {page === "home" && (
         <div style={{ fontFamily: BODY_FONT, backgroundColor: c.cream }}>
           {/* ===== EDITORIAL HERO / MASTHEAD ===== */}
-          <section className="r-padding" style={{ position: "relative", overflow: "hidden", backgroundColor: c.cream, "--r-padding-m": "40px 16px 0", "--r-padding-t": "76px 16px 0", "--r-padding-d": "76px 16px 0" }}>
+          <section className="r-padding" style={{ position: "relative", overflow: "hidden", backgroundColor: c.cream, "--r-padding-m": "40px 16px 40px", "--r-padding-t": "76px 16px 64px", "--r-padding-d": "76px 16px 64px" }}>
             <div style={{ maxWidth: "960px", margin: "0 auto", textAlign: "center" }}>
               {/* Nameplate: real brand mark + kicker */}
               <div className="dm-fade-up r-marginBottom" style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "16px", "--r-marginBottom-m": "22px", "--r-marginBottom-t": "30px", "--r-marginBottom-d": "30px" }}>
