@@ -291,7 +291,9 @@ export default function Nav({ onSearchClick }) {
                         <span aria-hidden="true">{cat.icon}</span>{cat.title}
                       </Link>
                       <div style={{ display: "flex", flexDirection: "column", gap: "3px" }}>
-                        {cat.guides.slice(0, 4).map((g) => (
+                        {/* Neighborhoods is the only category in its column, so list every
+                            neighborhood guide; other categories show their first four. */}
+                        {(cat.id === "neighborhoods" ? cat.guides : cat.guides.slice(0, 4)).map((g) => (
                           <Link
                             key={g.href}
                             href={g.href}
