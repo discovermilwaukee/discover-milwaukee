@@ -120,15 +120,6 @@ const faqs = [
   { question: "Which pop-ups have heated outdoor seating?", answer: "At Random's Magic Forest has heated cocktail huts in Bay View, and the 'Twas the Nite cocoa pop-up at Busby's keeps fire pits going on the patio. Twisted Fisherman rents private heated domes along the Menomonee River through mid-March, and the Tap Yard's three county-park locations rent movie-themed heated igloos by 90-minute session." },
 ];
 
-const keyFacts = [
-  { label: "Longest run", value: "Tap Yard igloos, Nov. 27 to Jan. 30; Blue Bat's Santa's Tipsy Flamingo to Jan. 10; Miracle at the Tin Widow to Jan. 3" },
-  { label: "Cover charges", value: "Only one is posted: Bryant's, $10 on New Year's Eve from 10 p.m. The Social says admission to Santa's Tavern is free. No other bar on this list posts a cover charge either way" },
-  { label: "Ticketed or deposit", value: "Jingle Bar $17.50 at most sessions with a drink; Holey Mackerel village $10 at the gate; At Random huts $8 to $10 per person; Tap Yard igloos $60 deposit" },
-  { label: "Kid-friendly windows", value: "Tin Widow before 3 p.m.; Don's all day; Holey Mackerel's village (kids invited to meet Santa); At Random before 8 p.m." },
-  { label: "Not back in 2026", value: "Sippin' Santa (Milwaukee not on the 2026 list), The Elf Bar at Mo's" },
-  { label: "Weeknight bargains", value: "Don's 99-cent burgers Wednesday and 10-cent martinis Thursday; Blue Bat $5 margaritas Monday" },
-];
-
 const allItems = SECTIONS.flatMap((s) => s.list.map((item) => ({ ...item, schemaType: s.schemaType, anchor: s.id })));
 // Count in the title stays in sync with the list (61 chars at 19 bars).
 const TITLE = `Milwaukee Christmas Pop-Up Bars 2026: ${allItems.length} Holiday Bars & Hours`;
@@ -138,7 +129,7 @@ const structuredData = {
   article: {
     "@context": "https://schema.org",
     "@type": "Article",
-    "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#key-facts", "#faq"] },
+    "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#faq"] },
     "headline": TITLE,
     "description": "Every holiday pop-up bar in Milwaukee for 2026: Miracle at the Tin Widow, the Elf bar, Gremlins, Sithmas, heated igloos and more, with dates, hours and cover.",
     "image": `${SITE}/images/christmas-pop-up-bars-milwaukee-og.png`,
@@ -313,25 +304,9 @@ export default function ChristmasPopUpBarsMilwaukee() {
         </nav>
 
         <div style={{ maxWidth: "860px", margin: "0 auto", padding: "48px 24px" }}>
-          {/* At a glance */}
-          <section id="key-facts" aria-labelledby="key-facts-heading" style={{ marginBottom: "40px", scrollMarginTop: "90px" }}>
-            <div style={{ display: "flex", alignItems: "baseline", gap: "14px", marginBottom: "16px" }}>
-              <h2 id="key-facts-heading" style={{ color: c.green1, fontSize: "clamp(26px, 4vw, 34px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", margin: 0, letterSpacing: "0.5px" }}>At a Glance</h2>
-              <span aria-hidden="true" style={{ fontFamily: SCRIPT, color: c.blue2Dark, fontSize: "26px" }}>the short version</span>
-            </div>
-            {/* Open editorial rows, no boxes: label column + fact, hairline-separated */}
-            <dl style={{ margin: 0, borderTop: `2px solid ${c.green1}` }}>
-              {keyFacts.map((k, i) => (
-                <div key={i} className="r-gridTemplateColumns" style={{ display: "grid", "--r-gridTemplateColumns-m": "minmax(0, 1fr)", "--r-gridTemplateColumns-t": "220px minmax(0, 1fr)", "--r-gridTemplateColumns-d": "240px minmax(0, 1fr)", gap: "4px 32px", padding: "16px 0", borderBottom: `1px solid ${c.beige}`, alignItems: "start" }}>
-                  <dt style={{ color: c.green1, fontFamily: DISPLAY, fontWeight: 400, fontSize: "18px", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.2, margin: 0 }}>{k.label}</dt>
-                  <dd style={{ color: c.ink, fontSize: "15.5px", lineHeight: 1.65, margin: 0, fontFamily: BODY }}>{k.value}</dd>
-                </div>
-              ))}
-            </dl>
-            <p style={{ fontSize: "12px", color: "#5b5b5b", margin: "16px 0 0", fontFamily: BODY, lineHeight: 1.6 }}>
+          <p style={{ fontSize: "12px", color: "#5b5b5b", margin: "0 0 32px", fontFamily: BODY, lineHeight: 1.6 }}>
               Dates, hours, prices and age rules read on each bar&apos;s own website or ticket page on <time dateTime={UPDATED}>{UPDATED_LABEL}</time>, in three passes (two independent researchers, then a line-by-line editor check). Bars marked &ldquo;per local press&rdquo; had not posted 2026 details on their own sites; confirm before you go. Holiday-week hours change late.
-            </p>
-          </section>
+          </p>
 
           <NewsletterCTA />
 
