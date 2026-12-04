@@ -9,14 +9,26 @@ import KeepExploring from "../components/KeepExploring";
 
 import NewsletterCTA from "../components/NewsletterCTA";
 import SeasonalPromo from "../components/SeasonalPromo";
+// Brand palette and type system (DiscoverMKE brand guide), matching the
+// Christmas pop-up bars guide. Dark variants are the WCAG-safe text tones.
+const DISPLAY = "'Anton', system-ui, -apple-system, sans-serif";
+const BODY = "'Jost', system-ui, -apple-system, sans-serif";
+const SCRIPT = "'Damion', 'Brush Script MT', cursive";
 const c = {
-  green1: "#1a3d34",
-  green2: "#2d5a4a",
-  cream: "#faf8f5",
-  beige: "#e8e4dc",
-  orange: "#f4a261", orangeLight: "#f7ba8a", orangeDark: "#ac520c",
-  yellow: "#f4d03f",
+  green1: "#2C5235",
+  green2: "#547F4B", green2Dark: "#4F7746",
+  blue1: "#1E52A1",
+  blue2: "#0B77BD", blue2Dark: "#0A71B3",
+  blue3: "#58ADC3",
+  cream: "#F7F1E7",
+  beige: "#EBDFC1",
+  yellow: "#F0A623", yellowLight: "#F1AF38", yellowDark: "#94620A",
+  orange: "#D06828", orangeDark: "#AB5521",
+  tan: "#9E7F4B", tanDark: "#83693E",
+  ink: "#20291F",
+  white: "#FFFFFF",
 };
+const TONES = [c.green1, c.blue1, c.orangeDark, c.green2Dark, c.blue2Dark, c.tanDark];
 
 const DAYS = [
   { id: "all", label: "All Days" },
@@ -224,7 +236,23 @@ export default function BestHappyHourMilwaukee() {
   const [dayFilter, setDayFilter] = useState("all");
   const [regionFilter, setRegionFilter] = useState("all");
   const [tagFilter, setTagFilter] = useState("all");
-  const [openFaq, setOpenFaq] = useState(null);
+
+  const sundayCount = happyHourSpots.filter((sp) => sp.days.includes("sun")).length;
+  const foodCount = happyHourSpots.filter((sp) => sp.tags.includes("food")).length;
+  const neighborhoodCount = new Set(happyHourSpots.map((sp) => sp.region)).size;
+
+  const FACT_LABEL = { color: c.green1, fontWeight: 700, textTransform: "uppercase", fontSize: "11px", letterSpacing: "1.5px", paddingTop: "3px" };
+
+  // Numbered editorial section header, as on the pop-up bars guide. Heading text is unchanged.
+  const SectionHeader = ({ number, accent, title, blurb }) => (
+    <div style={{ borderBottom: `1px solid ${c.beige}`, paddingBottom: "22px", marginBottom: "30px" }}>
+      <div style={{ display: "flex", alignItems: "flex-end", gap: "18px" }}>
+        <span aria-hidden="true" style={{ fontFamily: DISPLAY, color: accent, fontSize: "clamp(44px, 7vw, 64px)", lineHeight: 0.9 }}>{number}</span>
+        <h2 style={{ color: c.green1, fontSize: "clamp(28px, 4.5vw, 42px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", margin: 0, letterSpacing: "0.5px", lineHeight: 1 }}>{title}</h2>
+      </div>
+      <p style={{ color: "#4f5a4e", fontSize: "16px", lineHeight: 1.7, margin: "14px 0 0", maxWidth: "700px" }}>{blurb}</p>
+    </div>
+  );
 
   const filtered = useMemo(() => happyHourSpots.filter((s) => {
     if (dayFilter !== "all" && !s.days.includes(dayFilter)) return false;
@@ -269,68 +297,85 @@ export default function BestHappyHourMilwaukee() {
       <Nav />
       <Breadcrumbs />
 
-      <div style={{ backgroundColor: c.cream, minHeight: "100vh" }}>
+      <div style={{ backgroundColor: c.cream, minHeight: "100vh", fontFamily: BODY }}>
         <main id="main-content" tabIndex={-1}>
-        <header style={{ background: `linear-gradient(135deg, ${c.green1} 0%, ${c.green2} 100%)`, padding: "60px 24px 48px", textAlign: "center" }}>
-          <div style={{ maxWidth: "820px", margin: "0 auto" }}>
-            <p style={{ color: c.orangeLight, fontSize: "14px", fontWeight: "700", letterSpacing: "3px", marginBottom: "12px" }}>UPDATED NOVEMBER 2, 2026 · 31 VERIFIED SPOTS</p>
-            <h1 style={{ color: c.cream, fontSize: "clamp(34px, 5.5vw, 54px)", fontWeight: "900", marginBottom: "16px", lineHeight: 1.15 }}>Best Happy Hour in Milwaukee</h1>
-            <p style={{ color: c.beige, fontSize: "19px", lineHeight: 1.6, maxWidth: "680px", margin: "0 auto" }}>
+        {/* Masthead: brand green to brand blue, Anton headline with the Damion accent */}
+        <header style={{ background: `linear-gradient(135deg, ${c.green1} 0%, #1F4A72 100%)`, padding: "72px 24px 0", textAlign: "center", position: "relative", overflow: "hidden" }}>
+          <div aria-hidden="true" style={{ position: "absolute", inset: 0, backgroundImage: `radial-gradient(circle at 12% 18%, rgba(240,166,35,0.18) 0 2px, transparent 3px), radial-gradient(circle at 88% 28%, rgba(247,241,231,0.16) 0 2px, transparent 3px), radial-gradient(circle at 70% 78%, rgba(240,166,35,0.14) 0 2px, transparent 3px), radial-gradient(circle at 30% 70%, rgba(88,173,195,0.18) 0 2px, transparent 3px)`, backgroundSize: "260px 260px, 340px 340px, 300px 300px, 380px 380px" }} />
+          <div style={{ maxWidth: "860px", margin: "0 auto", position: "relative" }}>
+            <p style={{ color: c.yellowLight, fontSize: "13px", fontWeight: "700", letterSpacing: "4px", marginBottom: "18px", textTransform: "uppercase" }}>UPDATED NOVEMBER 2, 2026 · 31 VERIFIED SPOTS</p>
+            <h1 style={{ color: c.cream, fontSize: "clamp(40px, 7.5vw, 76px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", margin: "0 0 10px", lineHeight: 1.0, letterSpacing: "1px" }}>
+              Best <span style={{ fontFamily: SCRIPT, color: c.yellow, textTransform: "none", letterSpacing: 0, fontSize: "clamp(44px, 9vw, 96px)", display: "inline-block", transform: "rotate(-2deg)", padding: "0 8px" }}>Happy Hour</span> in Milwaukee
+            </h1>
+            <p style={{ color: c.beige, fontSize: "19px", lineHeight: 1.6, maxWidth: "680px", margin: "14px auto 0" }}>
               <strong>31 verified spots</strong> across every neighborhood — exact days, times, drink and food prices. Filter by day of week, neighborhood, or what you're looking for (cocktails, rooftop, late-night, hotel bar, oysters). Every spot was re-verified against the venue's own website in November 2026 in two independent passes; where a venue doesn't publish a price, we say so instead of guessing.
             </p>
+            {/* Stat strip, computed from the list */}
+            <div style={{ display: "flex", justifyContent: "center", flexWrap: "wrap", gap: "0", margin: "36px auto 0", maxWidth: "720px", borderTop: `2px solid ${c.yellow}`, borderBottom: `2px solid ${c.yellow}` }}>
+              {[
+                { n: String(happyHourSpots.length), l: "verified spots" },
+                { n: String(neighborhoodCount), l: "neighborhoods" },
+                { n: String(sundayCount), l: "with Sunday happy hour" },
+                { n: String(foodCount), l: "with food deals" },
+              ].map((st, i) => (
+                <div key={i} style={{ flex: "1 1 150px", padding: "18px 12px", textAlign: "center", borderLeft: i > 0 ? `1px solid rgba(235,223,193,0.25)` : "none" }}>
+                  <span style={{ display: "block", fontFamily: DISPLAY, color: c.yellow, fontSize: "clamp(30px, 4vw, 44px)", lineHeight: 1 }}>{st.n}</span>
+                  <span style={{ display: "block", color: c.beige, fontSize: "12px", letterSpacing: "2px", textTransform: "uppercase", marginTop: "6px" }}>{st.l}</span>
+                </div>
+              ))}
+            </div>
           </div>
+          <div aria-hidden="true" style={{ height: "40px" }} />
         </header>
 
-        <nav aria-label="On this page" style={{ position: "sticky", top: 0, zIndex: 50, backgroundColor: c.green1, borderBottom: `2px solid ${c.green2}`, padding: "12px 16px", overflowX: "auto", WebkitOverflowScrolling: "touch" }}>
-          <div style={{ display: "flex", gap: "8px", maxWidth: "1000px", margin: "0 auto", whiteSpace: "nowrap" }}>
-            {navLinks.map((link) => (
-              <a key={link.href} href={link.href} style={{ color: c.cream, textDecoration: "none", fontSize: "14px", fontWeight: "600", padding: "8px 14px", borderRadius: "8px", backgroundColor: "rgba(244,162,97,0.15)", border: `1px solid rgba(244,162,97,0.3)`, display: "inline-block", flexShrink: 0 }}>
-                {link.label}
+        <nav aria-label="On this page" style={{ backgroundColor: c.white, borderBottom: `1px solid ${c.beige}`, padding: "18px 24px", position: "sticky", top: 0, zIndex: 5 }}>
+          <div style={{ maxWidth: "860px", margin: "0 auto", display: "flex", flexWrap: "wrap", gap: "8px 10px", alignItems: "center" }}>
+            <span style={{ fontSize: "11px", fontWeight: "700", color: c.yellowDark, letterSpacing: "2px", marginRight: "6px" }}>JUMP TO</span>
+            {navLinks.map((link, i) => (
+              <a key={link.href} href={link.href} style={{ color: c.green1, backgroundColor: c.cream, border: `1px solid ${c.beige}`, padding: "7px 14px", borderRadius: "999px", fontSize: "13px", fontWeight: 600, textDecoration: "none" }}>
+                {i < 4 && <span aria-hidden="true" style={{ color: c.yellowDark, fontWeight: 800, marginRight: "6px" }}>{String(i + 1).padStart(2, "0")}</span>}{i < 4 && " "}{link.label}
               </a>
             ))}
           </div>
         </nav>
 
-        <div style={{ maxWidth: "880px", margin: "0 auto", padding: "40px 24px" }}>
+        <div style={{ maxWidth: "860px", margin: "0 auto", padding: "48px 24px" }}>
           <SeasonalPromo text="Happy hour is the warm-up. 19 holiday pop-up bars across Milwaukee, with dates, hours, cover charges and kid-friendly windows, each checked against the bar's own site." />
           <NewsletterCTA />
 
-
-          <div style={{ backgroundColor: c.yellow, padding: "20px", borderRadius: "12px", marginBottom: "40px" }}>
-            <p style={{ color: c.green1, fontSize: "14px", fontWeight: "600", margin: 0 }}>
+          <div style={{ backgroundColor: c.yellow, padding: "18px 22px", borderRadius: "14px", marginBottom: "40px" }}>
+            <p style={{ color: c.ink, fontSize: "14.5px", lineHeight: 1.6, fontWeight: "500", margin: 0 }}>
               <strong>Heads up:</strong> All 31 spots below were re-verified against each venue's own website in November 2026 — but happy-hour times, prices and food specials shift frequently with seasons, ownership changes, and game-day schedules. Several venues currently say they are "updating" specials. Always call ahead before you go, especially for Sunday/Monday plans (most HH is weekday) and for Deer District spots on Fiserv Forum event nights (some HHs are suspended).
             </p>
           </div>
 
-
-          <section id="key-facts" aria-labelledby="key-facts-heading" style={{ backgroundColor: c.cream, border: `1px solid ${c.beige}`, padding: "20px 24px", borderRadius: "14px", marginBottom: "32px", scrollMarginTop: "80px" }}>
-            <h2 id="key-facts-heading" style={{ color: c.orangeDark, fontSize: "12px", fontWeight: "700", letterSpacing: "2px", textTransform: "uppercase", margin: "0 0 14px" }}>Key Facts</h2>
-            <dl style={{ display: "grid", gridTemplateColumns: "max-content 1fr", gap: "10px 18px", margin: 0, fontSize: "14px", lineHeight: 1.5 }}>
-              <dt style={{ color: c.green1, fontWeight: "700" }}>Topic</dt>
-              <dd style={{ color: "#444", margin: 0 }}>Best happy hours in Milwaukee</dd>
-              <dt style={{ color: c.green1, fontWeight: "700" }}>Total spots verified</dt>
-              <dd style={{ color: "#444", margin: 0 }}>31 across 9 Milwaukee neighborhoods</dd>
-              <dt style={{ color: c.green1, fontWeight: "700" }}>Filters available</dt>
-              <dd style={{ color: "#444", margin: 0 }}>By day of week, neighborhood, type (cocktails / wine / food / patio)</dd>
-              <dt style={{ color: c.green1, fontWeight: "700" }}>Top all-around picks</dt>
-              <dd style={{ color: "#444", margin: 0 }}>Aperitivo (Third Ward), Black Sheep (Walker's Point), Maxie's (Wauwatosa border), Mason Street Grill (Pfister), Movida (Hotel Madrid)</dd>
-              <dt style={{ color: c.green1, fontWeight: "700" }}>Earliest start</dt>
-              <dd style={{ color: "#444", margin: 0 }}>Camino (Mon–Fri 2 p.m.), Story Hill BKC (Tue–Sat 2 p.m.), Tre Rivali Snack Hour (Tue–Sat 2 p.m.)</dd>
-              <dt style={{ color: c.green1, fontWeight: "700" }}>Longest single-day HH</dt>
-              <dd style={{ color: "#444", margin: 0 }}>The Wicked Hop (Tue all day, 11 a.m.–10 p.m.); Mason Street Grill (Mon Industry Night 4–8:30 p.m.)</dd>
-              <dt style={{ color: c.green1, fontWeight: "700" }}>Best late-night</dt>
-              <dd style={{ color: "#444", margin: 0 }}>BelAir Water St (Thu–Sat 9–11 p.m.), Bryant's (11 p.m.–close Sun & Tue–Thu)</dd>
+          <section id="key-facts" aria-labelledby="key-facts-heading" style={{ backgroundColor: c.white, border: `1px solid ${c.beige}`, borderTop: `5px solid ${c.blue2}`, padding: "22px 24px", borderRadius: "14px", marginBottom: "32px", scrollMarginTop: "90px" }}>
+            <h2 id="key-facts-heading" style={{ color: c.green1, fontSize: "22px", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", letterSpacing: "0.5px", margin: "0 0 16px" }}>Key Facts</h2>
+            <dl style={{ display: "grid", gridTemplateColumns: "max-content minmax(0, 1fr)", gap: "10px 18px", margin: 0, fontSize: "14.5px", lineHeight: 1.55 }}>
+              <dt style={FACT_LABEL}>Topic</dt>
+              <dd style={{ color: c.ink, margin: 0 }}>Best happy hours in Milwaukee</dd>
+              <dt style={FACT_LABEL}>Total spots verified</dt>
+              <dd style={{ color: c.ink, margin: 0 }}>31 across 9 Milwaukee neighborhoods</dd>
+              <dt style={FACT_LABEL}>Filters available</dt>
+              <dd style={{ color: c.ink, margin: 0 }}>By day of week, neighborhood, type (cocktails / wine / food / patio)</dd>
+              <dt style={FACT_LABEL}>Top all-around picks</dt>
+              <dd style={{ color: c.ink, margin: 0 }}>Aperitivo (Third Ward), Black Sheep (Walker's Point), Maxie's (Wauwatosa border), Mason Street Grill (Pfister), Movida (Hotel Madrid)</dd>
+              <dt style={FACT_LABEL}>Earliest start</dt>
+              <dd style={{ color: c.ink, margin: 0 }}>Camino (Mon–Fri 2 p.m.), Story Hill BKC (Tue–Sat 2 p.m.), Tre Rivali Snack Hour (Tue–Sat 2 p.m.)</dd>
+              <dt style={FACT_LABEL}>Longest single-day HH</dt>
+              <dd style={{ color: c.ink, margin: 0 }}>The Wicked Hop (Tue all day, 11 a.m.–10 p.m.); Mason Street Grill (Mon Industry Night 4–8:30 p.m.)</dd>
+              <dt style={FACT_LABEL}>Best late-night</dt>
+              <dd style={{ color: c.ink, margin: 0 }}>BelAir Water St (Thu–Sat 9–11 p.m.), Bryant's (11 p.m.–close Sun & Tue–Thu)</dd>
             </dl>
-            <p style={{ fontSize: "11px", color: "#6d6d6d", margin: "14px 0 0" }}>
+            <p style={{ fontSize: "12px", color: "#5b5b5b", margin: "16px 0 0", lineHeight: 1.6 }}>
               All 31 spots re-verified <time dateTime="2026-11-02">2026-11-02</time> against each venue&apos;s own website and Milwaukee press, in two independent passes.
             </p>
           </section>
           <KeepExploring links={[{ href: "/milwaukee-date-ideas", label: "Date night ideas" }, { href: "/cheap-eats-milwaukee", label: "Cheap eats under $15" }, { href: "/late-night-food-milwaukee", label: "Food open late" }, { href: "/this-weekend-milwaukee", label: "This weekend in Milwaukee" }]} />
 
-          <section id="at-a-glance" style={{ marginBottom: "56px", scrollMarginTop: "80px" }}>
-            <h2 style={{ color: c.green1, fontSize: "30px", fontWeight: "900", marginBottom: "8px" }}>Milwaukee Happy Hour at a Glance</h2>
-            <p style={{ color: "#666", fontSize: "16px", lineHeight: 1.7, marginBottom: "24px" }}>Fast picks for common questions.</p>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "12px" }}>
+          <section id="at-a-glance" style={{ marginBottom: "60px", scrollMarginTop: "90px" }}>
+            <SectionHeader number="01" accent={c.blue2} title="Milwaukee Happy Hour at a Glance" blurb="Fast picks for common questions." />
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "14px" }}>
               {[
                 { label: "Earliest HH start", value: "Camino (2 p.m. Mon–Fri), Story Hill BKC & Tre Rivali (2 p.m. Tue–Sat)" },
                 { label: "Longest single-day HH", value: "The Wicked Hop (Tue 11 a.m.–10 p.m.) · Black Sheep (Fri 11–6) · Mason Street Grill (Mon 4–8:30)" },
@@ -341,107 +386,82 @@ export default function BestHappyHourMilwaukee() {
                 { label: "Best rooftop HH", value: "The Outsider at Kimpton Journeyman" },
                 { label: "Best hotel-bar HH", value: "Mason Street Grill (Pfister), Movida (Hotel Madrid)" },
                 { label: "Best pure value", value: "Black Sheep ($3 drafts), Steny's (Mon $1 off everything), Miller Time ($4 taps), Lupi & Iris ($4 beers), Gathering Place ($2 off pours)" },
-              ].map((s) => (
-                <div key={s.label} style={{ backgroundColor: c.cream, border: `1px solid ${c.beige}`, padding: "16px", borderRadius: "12px" }}>
-                  <p style={{ fontSize: "11px", fontWeight: "700", color: c.orangeDark, letterSpacing: "1.5px", marginBottom: "6px", textTransform: "uppercase" }}>{s.label}</p>
-                  <p style={{ fontSize: "14px", color: c.green1, margin: 0, fontWeight: "600", lineHeight: 1.4 }}>{s.value}</p>
+              ].map((g, i) => (
+                <div key={g.label} style={{ backgroundColor: c.white, border: `1px solid ${c.beige}`, borderTop: `5px solid ${TONES[i % TONES.length]}`, borderRadius: "14px", padding: "18px 20px" }}>
+                  <p style={{ color: c.green1, fontSize: "11px", fontWeight: "700", letterSpacing: "2px", textTransform: "uppercase", margin: "0 0 8px" }}>{g.label}</p>
+                  <p style={{ color: c.ink, fontSize: "14px", lineHeight: 1.55, margin: 0 }}>{g.value}</p>
                 </div>
               ))}
             </div>
           </section>
 
-          <section id="filter" style={{ marginBottom: "56px", scrollMarginTop: "80px" }}>
-            <h2 style={{ color: c.green1, fontSize: "30px", fontWeight: "900", marginBottom: "8px" }}>Filter the Full List</h2>
-            <p style={{ color: "#666", fontSize: "16px", lineHeight: 1.7, marginBottom: "20px" }}>Filter by day of week, neighborhood, or type. Tap a pill to filter; tap again or pick "All" to clear.</p>
+          <section id="filter" style={{ marginBottom: "60px", scrollMarginTop: "90px" }}>
+            <SectionHeader number="02" accent={c.green2} title="Filter the Full List" blurb={'Filter by day of week, neighborhood, or type. Tap a pill to filter; tap again or pick "All" to clear.'} />
 
-            <div style={{ marginBottom: "18px" }}>
-              <p style={{ fontSize: "11px", fontWeight: "700", color: c.orangeDark, letterSpacing: "1.5px", marginBottom: "8px", textTransform: "uppercase" }}>Day</p>
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
-                {DAYS.map((d) => {
-                  const active = dayFilter === d.id;
-                  return (
-                    <button key={d.id} onClick={() => setDayFilter(d.id)} style={{ padding: "6px 12px", borderRadius: "20px", border: active ? `2px solid ${c.green1}` : `2px solid ${c.beige}`, backgroundColor: active ? c.green1 : "white", color: active ? c.cream : c.green1, fontWeight: "700", fontSize: "13px", cursor: "pointer" }}>
-                      {d.label}
-                    </button>
-                  );
-                })}
+            {[
+              { label: "Day", items: DAYS, value: dayFilter, set: setDayFilter },
+              { label: "Neighborhood", items: REGIONS, value: regionFilter, set: setRegionFilter },
+              { label: "Type", items: TAGS, value: tagFilter, set: setTagFilter },
+            ].map((group) => (
+              <div key={group.label} style={{ marginBottom: "18px" }}>
+                <p style={{ fontSize: "11px", fontWeight: "700", color: c.green1, letterSpacing: "2px", marginBottom: "8px", textTransform: "uppercase" }}>{group.label}</p>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
+                  {group.items.map((opt) => {
+                    const active = group.value === opt.id;
+                    return (
+                      <button key={opt.id} onClick={() => group.set(opt.id)} aria-pressed={active} style={{ padding: "7px 14px", borderRadius: "999px", border: `1.5px solid ${active ? c.green1 : c.beige}`, backgroundColor: active ? c.green1 : c.white, color: active ? c.cream : c.green1, fontWeight: "600", fontSize: "13px", cursor: "pointer", fontFamily: BODY }}>
+                        {opt.label}
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
-            </div>
+            ))}
 
-            <div style={{ marginBottom: "18px" }}>
-              <p style={{ fontSize: "11px", fontWeight: "700", color: c.orangeDark, letterSpacing: "1.5px", marginBottom: "8px", textTransform: "uppercase" }}>Neighborhood</p>
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
-                {REGIONS.map((r) => {
-                  const active = regionFilter === r.id;
-                  return (
-                    <button key={r.id} onClick={() => setRegionFilter(r.id)} style={{ padding: "6px 12px", borderRadius: "20px", border: active ? `2px solid ${c.green1}` : `2px solid ${c.beige}`, backgroundColor: active ? c.green1 : "white", color: active ? c.cream : c.green1, fontWeight: "700", fontSize: "13px", cursor: "pointer" }}>
-                      {r.label}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
-            <div style={{ marginBottom: "24px" }}>
-              <p style={{ fontSize: "11px", fontWeight: "700", color: c.orangeDark, letterSpacing: "1.5px", marginBottom: "8px", textTransform: "uppercase" }}>Type</p>
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
-                {TAGS.map((t) => {
-                  const active = tagFilter === t.id;
-                  return (
-                    <button key={t.id} onClick={() => setTagFilter(t.id)} style={{ padding: "6px 12px", borderRadius: "20px", border: active ? `2px solid ${c.green1}` : `2px solid ${c.beige}`, backgroundColor: active ? c.green1 : "white", color: active ? c.cream : c.green1, fontWeight: "700", fontSize: "13px", cursor: "pointer" }}>
-                      {t.label}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
-            <p style={{ color: c.green2, fontSize: "13px", fontWeight: "700", marginBottom: "20px" }}>Showing {filtered.length} of {happyHourSpots.length} spots</p>
+            <p style={{ color: c.green2Dark, fontSize: "13px", fontWeight: "700", margin: "6px 0 10px", letterSpacing: "0.5px" }}>Showing {filtered.length} of {happyHourSpots.length} spots</p>
 
             {filtered.length === 0 ? (
-              <div style={{ backgroundColor: c.cream, border: `1px solid ${c.beige}`, padding: "24px", borderRadius: "12px", textAlign: "center" }}>
-                <p style={{ color: "#666", margin: 0 }}>No spots match all three filters. Try clearing one.</p>
+              <div style={{ backgroundColor: c.white, border: `1px solid ${c.beige}`, padding: "24px", borderRadius: "14px", textAlign: "center" }}>
+                <p style={{ color: "#3f4a3e", margin: 0 }}>No spots match all three filters. Try clearing one.</p>
               </div>
             ) : (
-              filtered.map((spot) => (
-                <div key={spot.name} style={{ backgroundColor: c.cream, border: `1px solid ${c.beige}`, borderRadius: "16px", padding: "20px 22px", marginBottom: "16px" }}>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "8px", marginBottom: "10px" }}>
-                    <h3 style={{ color: c.green1, fontSize: "20px", fontWeight: "800", margin: 0 }}>{spot.name}</h3>
-                    <div style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
-                      <span style={{ backgroundColor: c.orange, color: "#1a3d34", padding: "3px 10px", borderRadius: "20px", fontSize: "11px", fontWeight: "700" }}>{spot.priceRange}</span>
-                      <span style={{ backgroundColor: c.green2, color: "white", padding: "3px 10px", borderRadius: "20px", fontSize: "11px", fontWeight: "700" }}>{spot.neighborhood}</span>
+              filtered.map((spot, index) => (
+                <article key={spot.name} className="r-padding" style={{ borderTop: `1px solid ${c.beige}`, "--r-padding-m": "28px 0", "--r-padding-t": "36px 0", "--r-padding-d": "36px 0" }}>
+                  <div className="r-gridTemplateColumns" style={{ display: "grid", "--r-gridTemplateColumns-m": "minmax(0, 1fr)", "--r-gridTemplateColumns-t": "220px minmax(0, 1fr)", "--r-gridTemplateColumns-d": "250px minmax(0, 1fr)", gap: "14px 44px", alignItems: "start" }}>
+                    <div>
+                      <span aria-hidden="true" style={{ display: "block", fontFamily: DISPLAY, color: c.blue2, fontSize: "clamp(40px, 5vw, 56px)", lineHeight: 0.85, marginBottom: "10px" }}>{String(index + 1).padStart(2, "0")}</span>
+                      <h3 style={{ color: c.green1, fontSize: "clamp(22px, 3vw, 26px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", letterSpacing: "0.5px", margin: "0 0 10px", lineHeight: 1.08 }}>{spot.name}</h3>
+                      <p style={{ color: c.tanDark, fontSize: "12px", fontWeight: 700, letterSpacing: "2px", textTransform: "uppercase", margin: "0 0 6px" }}>{spot.neighborhood} · {spot.priceRange}</p>
+                      <p style={{ display: "flex", alignItems: "flex-start", gap: "8px", color: c.blue2Dark, fontSize: "13px", fontWeight: 700, margin: 0, lineHeight: 1.4 }}>
+                        <span aria-hidden="true" style={{ width: "8px", height: "8px", borderRadius: "50%", backgroundColor: c.blue2Dark, flexShrink: 0, marginTop: "5px" }} />
+                        {spot.daysLabel}
+                      </p>
+                    </div>
+                    <div style={{ minWidth: 0 }}>
+                      <p style={{ color: "#3f4a3e", fontSize: "16px", lineHeight: 1.75, margin: "0 0 16px" }}>{spot.description}</p>
+                      <dl style={{ display: "grid", gridTemplateColumns: "max-content minmax(0, 1fr)", gap: "8px 18px", margin: 0, padding: "16px 0 0", borderTop: `1px dashed ${c.beige}`, fontSize: "14.5px", lineHeight: 1.6 }}>
+                        <dt style={FACT_LABEL}>Drink Specials</dt><dd style={{ color: c.ink, margin: 0 }}>{spot.drinkSpecials}</dd>
+                        <dt style={FACT_LABEL}>Food Specials</dt><dd style={{ color: c.ink, margin: 0 }}>{spot.foodSpecials}</dd>
+                      </dl>
+                      <p style={{ margin: "18px 0 0", padding: "2px 0 2px 16px", borderLeft: `3px solid ${c.blue2}`, color: "#3f4a3e", fontSize: "15px", lineHeight: 1.65, fontStyle: "italic" }}>
+                        <span style={{ fontFamily: SCRIPT, fontStyle: "normal", color: c.blue2Dark, fontSize: "23px", lineHeight: 1, marginRight: "10px", verticalAlign: "-3px" }}>Insider Tip</span>{" "}
+                        {spot.insiderTip}
+                      </p>
+                      <p style={{ margin: "18px 0 0", fontSize: "13.5px", color: "#5b5b5b" }}>{spot.address}</p>
                     </div>
                   </div>
-                  <p style={{ color: c.yellow, backgroundColor: c.green1, display: "inline-block", padding: "4px 12px", borderRadius: "6px", fontSize: "12px", fontWeight: "700", marginBottom: "10px" }}>{spot.daysLabel}</p>
-                  <p style={{ color: "#555", fontSize: "14px", lineHeight: 1.6, marginBottom: "12px" }}>{spot.description}</p>
-                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "10px", marginBottom: "10px" }}>
-                    <div style={{ backgroundColor: "rgba(244,162,97,0.1)", padding: "10px", borderRadius: "8px" }}>
-                      <p style={{ fontSize: "11px", fontWeight: "700", color: c.orangeDark, marginBottom: "4px", textTransform: "uppercase" }}>Drink Specials</p>
-                      <p style={{ fontSize: "13px", color: c.green1, margin: 0, lineHeight: 1.5 }}>{spot.drinkSpecials}</p>
-                    </div>
-                    <div style={{ backgroundColor: "rgba(45,90,74,0.08)", padding: "10px", borderRadius: "8px" }}>
-                      <p style={{ fontSize: "11px", fontWeight: "700", color: c.green2, marginBottom: "4px", textTransform: "uppercase" }}>Food Specials</p>
-                      <p style={{ fontSize: "13px", color: c.green1, margin: 0, lineHeight: 1.5 }}>{spot.foodSpecials}</p>
-                    </div>
-                  </div>
-                  <div style={{ backgroundColor: "rgba(244,208,63,0.1)", padding: "10px", borderRadius: "8px", marginBottom: "10px" }}>
-                    <p style={{ fontSize: "11px", fontWeight: "700", color: "#886208", marginBottom: "4px", textTransform: "uppercase" }}>Insider Tip</p>
-                    <p style={{ fontSize: "13px", color: c.green1, margin: 0, lineHeight: 1.5 }}>{spot.insiderTip}</p>
-                  </div>
-                  <p style={{ fontSize: "12px", color: "#6d6d6d", margin: 0 }}><span aria-hidden="true">📍 </span>{spot.address}</p>
-                </div>
+                </article>
               ))
             )}
           </section>
 
-          <section id="by-day" style={{ marginBottom: "56px", scrollMarginTop: "80px" }}>
-            <h2 style={{ color: c.green1, fontSize: "30px", fontWeight: "900", marginBottom: "8px" }}>Best Happy Hour by Day of Week</h2>
-            <p style={{ color: "#666", fontSize: "16px", lineHeight: 1.7, marginBottom: "24px" }}>Top picks for each day, based on verified specials and standout deals.</p>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "14px" }}>
-              {Object.keys(BY_DAY_BEST).map((day) => (
-                <div key={day} style={{ backgroundColor: "white", border: `1px solid ${c.beige}`, borderRadius: "14px", padding: "16px" }}>
-                  <h3 style={{ color: c.green1, fontSize: "18px", fontWeight: "800", margin: "0 0 10px" }}>{DAY_LABELS[day]}</h3>
-                  <ol style={{ margin: 0, paddingLeft: "20px", color: "#444", fontSize: "13px", lineHeight: 1.7 }}>
+          <section id="by-day" style={{ marginBottom: "60px", scrollMarginTop: "90px" }}>
+            <SectionHeader number="03" accent={c.orangeDark} title="Best Happy Hour by Day of Week" blurb="Top picks for each day, based on verified specials and standout deals." />
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "14px" }}>
+              {Object.keys(BY_DAY_BEST).map((day, i) => (
+                <div key={day} style={{ backgroundColor: c.white, border: `1px solid ${c.beige}`, borderTop: `5px solid ${TONES[i % TONES.length]}`, borderRadius: "14px", padding: "18px 20px" }}>
+                  <h3 style={{ color: c.green1, fontSize: "22px", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", letterSpacing: "0.5px", margin: "0 0 10px" }}>{DAY_LABELS[day]}</h3>
+                  <ol style={{ margin: 0, paddingLeft: "20px", color: c.ink, fontSize: "14px", lineHeight: 1.8 }}>
                     {BY_DAY_BEST[day].map((name) => <li key={name}>{name}</li>)}
                   </ol>
                 </div>
@@ -449,19 +469,18 @@ export default function BestHappyHourMilwaukee() {
             </div>
           </section>
 
-          <section id="by-neighborhood" style={{ marginBottom: "56px", scrollMarginTop: "80px" }}>
-            <h2 style={{ color: c.green1, fontSize: "30px", fontWeight: "900", marginBottom: "8px" }}>Happy Hour by Milwaukee Neighborhood</h2>
-            <p style={{ color: "#666", fontSize: "16px", lineHeight: 1.7, marginBottom: "24px" }}>Where to drink by part of town — Downtown, Third Ward, East Side, Walker's Point, Bay View, Riverwest and beyond.</p>
-            {REGIONS.filter((r) => r.id !== "all").map((r) => {
-              const spots = happyHourSpots.filter((s) => s.region === r.id);
+          <section id="by-neighborhood" style={{ marginBottom: "60px", scrollMarginTop: "90px" }}>
+            <SectionHeader number="04" accent={c.blue1} title="Happy Hour by Milwaukee Neighborhood" blurb="Where to drink by part of town — Downtown, Third Ward, East Side, Walker's Point, Bay View, Riverwest and beyond." />
+            {REGIONS.filter((r) => r.id !== "all").map((r, i) => {
+              const spots = happyHourSpots.filter((sp) => sp.region === r.id);
               if (spots.length === 0) return null;
               return (
-                <div key={r.id} style={{ backgroundColor: "white", border: `1px solid ${c.beige}`, borderRadius: "14px", padding: "18px 20px", marginBottom: "14px" }}>
-                  <h3 style={{ color: c.green1, fontSize: "20px", fontWeight: "800", margin: "0 0 6px" }}>Happy Hour in {r.label}</h3>
-                  <p style={{ color: "#555", fontSize: "14px", lineHeight: 1.6, margin: "0 0 12px" }}>{REGION_BLURBS[r.id]}</p>
-                  <ul style={{ margin: 0, paddingLeft: "18px", color: "#444", fontSize: "14px", lineHeight: 1.8 }}>
-                    {spots.map((s) => (
-                      <li key={s.name}><strong style={{ color: c.green1 }}>{s.name}</strong> — {s.daysLabel}</li>
+                <div key={r.id} className="r-padding" style={{ borderTop: i > 0 ? `1px solid ${c.beige}` : "none", "--r-padding-m": i > 0 ? "24px 0" : "0 0 24px", "--r-padding-t": i > 0 ? "28px 0" : "0 0 28px", "--r-padding-d": i > 0 ? "28px 0" : "0 0 28px" }}>
+                  <h3 style={{ color: c.green1, fontSize: "clamp(22px, 3vw, 26px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", letterSpacing: "0.5px", margin: "0 0 8px", lineHeight: 1.1 }}>Happy Hour in {r.label}</h3>
+                  <p style={{ color: "#3f4a3e", fontSize: "15.5px", lineHeight: 1.7, margin: "0 0 12px" }}>{REGION_BLURBS[r.id]}</p>
+                  <ul style={{ margin: 0, paddingLeft: "18px", color: c.ink, fontSize: "14.5px", lineHeight: 1.8 }}>
+                    {spots.map((sp) => (
+                      <li key={sp.name}><strong style={{ color: c.green1 }}>{sp.name}</strong> — {sp.daysLabel}</li>
                     ))}
                   </ul>
                 </div>
@@ -469,25 +488,29 @@ export default function BestHappyHourMilwaukee() {
             })}
           </section>
 
-          <section style={{ marginBottom: "48px" }}>
-            <h2 style={{ color: c.green1, fontSize: "22px", fontWeight: "900", marginBottom: "16px" }}>More Milwaukee Bar Guides</h2>
+          <section style={{ marginBottom: "60px" }}>
+            <h2 style={{ color: c.green1, fontSize: "clamp(24px, 3.5vw, 30px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", letterSpacing: "0.5px", margin: "0 0 16px" }}>More Milwaukee Bar Guides</h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "12px" }}>
-              <Link href="/rooftop-bars-milwaukee" style={{ display: "block", backgroundColor: c.green1, color: c.cream, padding: "16px", borderRadius: "10px", textDecoration: "none", fontWeight: "600", textAlign: "center" }}>Rooftop Bars</Link>
-              <Link href="/best-cocktail-bars-milwaukee" style={{ display: "block", backgroundColor: c.green2, color: c.cream, padding: "16px", borderRadius: "10px", textDecoration: "none", fontWeight: "600", textAlign: "center" }}>Cocktail Bars</Link>
-              <Link href="/milwaukee-breweries" style={{ display: "block", backgroundColor: c.orange, color: "#1a3d34", padding: "16px", borderRadius: "10px", textDecoration: "none", fontWeight: "600", textAlign: "center" }}>Breweries</Link>
-              <Link href="/best-dive-bars-milwaukee" style={{ display: "block", backgroundColor: c.green1, color: c.cream, padding: "16px", borderRadius: "10px", textDecoration: "none", fontWeight: "600", textAlign: "center" }}>Dive Bars</Link>
-              <Link href="/milwaukee-bars" style={{ display: "block", backgroundColor: c.green2, color: c.cream, padding: "16px", borderRadius: "10px", textDecoration: "none", fontWeight: "600", textAlign: "center" }}>All Bars</Link>
-              <Link href="/best-brewery-tours-milwaukee" style={{ display: "block", backgroundColor: c.orange, color: "#1a3d34", padding: "16px", borderRadius: "10px", textDecoration: "none", fontWeight: "600", textAlign: "center" }}>Brewery Tours</Link>
-              <Link href="/best-patios-milwaukee" style={{ display: "block", backgroundColor: c.green1, color: c.cream, padding: "16px", borderRadius: "10px", textDecoration: "none", fontWeight: "600", textAlign: "center" }}>Patios & Outdoor</Link>
-              <Link href="/milwaukee-nightlife" style={{ display: "block", backgroundColor: c.green2, color: c.cream, padding: "16px", borderRadius: "10px", textDecoration: "none", fontWeight: "600", textAlign: "center" }}>Nightlife</Link>
-              <Link href="/milwaukee-date-ideas" style={{ display: "block", backgroundColor: c.orange, color: "#1a3d34", padding: "16px", borderRadius: "10px", textDecoration: "none", fontWeight: "600", textAlign: "center" }}>Date Ideas</Link>
+              {[
+                { href: "/rooftop-bars-milwaukee", label: "Rooftop Bars" },
+                { href: "/best-cocktail-bars-milwaukee", label: "Cocktail Bars" },
+                { href: "/milwaukee-breweries", label: "Breweries" },
+                { href: "/best-dive-bars-milwaukee", label: "Dive Bars" },
+                { href: "/milwaukee-bars", label: "All Bars" },
+                { href: "/best-brewery-tours-milwaukee", label: "Brewery Tours" },
+                { href: "/best-patios-milwaukee", label: "Patios & Outdoor" },
+                { href: "/milwaukee-nightlife", label: "Nightlife" },
+                { href: "/milwaukee-date-ideas", label: "Date Ideas" },
+              ].map((g, i) => (
+                <Link key={g.href} href={g.href} style={{ display: "block", backgroundColor: TONES[i % TONES.length], color: c.cream, padding: "16px", borderRadius: "12px", textDecoration: "none", fontWeight: "600", textAlign: "center" }}>{g.label}</Link>
+              ))}
             </div>
           </section>
 
-          <section id="removed" aria-labelledby="removed-heading" style={{ marginBottom: "56px", scrollMarginTop: "80px" }}>
-            <h2 id="removed-heading" style={{ color: c.green1, fontSize: "24px", fontWeight: "900", marginBottom: "8px" }}>Removed in the November 2026 update</h2>
-            <p style={{ color: "#666", fontSize: "15px", lineHeight: 1.7, marginBottom: "14px" }}>We only list a happy hour we can verify against the venue itself. These six came off the list this round — not because they're bad bars, but because we couldn't confirm a current deal.</p>
-            <ul style={{ color: "#444", fontSize: "14px", lineHeight: 1.7, paddingLeft: "20px", margin: 0 }}>
+          <section id="removed" aria-labelledby="removed-heading" style={{ marginBottom: "60px", scrollMarginTop: "90px", backgroundColor: c.white, border: `1px solid ${c.beige}`, borderRadius: "14px", padding: "24px 26px" }}>
+            <h2 id="removed-heading" style={{ color: c.green1, fontSize: "clamp(22px, 3vw, 26px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", letterSpacing: "0.5px", margin: "0 0 8px" }}>Removed in the November 2026 update</h2>
+            <p style={{ color: "#3f4a3e", fontSize: "15px", lineHeight: 1.7, margin: "0 0 14px" }}>We only list a happy hour we can verify against the venue itself. These six came off the list this round — not because they're bad bars, but because we couldn't confirm a current deal.</p>
+            <ul style={{ color: c.ink, fontSize: "14.5px", lineHeight: 1.7, paddingLeft: "20px", margin: 0 }}>
               <li><strong>Café Corazón — Bay View</strong> closed permanently on Oct. 2, 2026. The Riverwest and Brown Deer locations remain open and advertise a 3–6 p.m. happy hour ($7 house margarita or paloma, $6 sangria, $1 off Mexican lagers); call for days.</li>
               <li><strong>The Diplomat</strong> (Brady Street) publishes no happy hour schedule or pricing; third-party listings cite Mon 4–10 and Tue–Fri 4–6, unconfirmed. (414) 800-5816.</li>
               <li><strong>The Vanguard</strong> (Bay View) runs unpriced daily bourbon specials rather than a happy hour; the $2–$4 bourbon deals in older guides date to 2015.</li>
@@ -497,31 +520,20 @@ export default function BestHappyHourMilwaukee() {
             </ul>
           </section>
 
-          <section id="faq" style={{ marginBottom: "56px", scrollMarginTop: "80px" }}>
-            <h2 style={{ color: c.green1, fontSize: "30px", fontWeight: "900", marginBottom: "8px" }}>Frequently Asked Questions</h2>
-            <p style={{ color: "#666", fontSize: "16px", lineHeight: 1.7, marginBottom: "24px" }}>Tap a question to expand.</p>
-            {faqs.map((f, i) => {
-              const isOpen = openFaq === i;
-              return (
-                <div key={i} style={{ backgroundColor: "white", border: `1px solid ${c.beige}`, borderRadius: "12px", marginBottom: "10px", overflow: "hidden" }}>
-                  <button onClick={() => setOpenFaq(isOpen ? null : i)} aria-expanded={isOpen} style={{ width: "100%", textAlign: "left", backgroundColor: isOpen ? c.cream : "white", border: "none", padding: "16px 18px", cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center", gap: "12px", fontSize: "16px", fontWeight: "700", color: c.green1 }}>
-                    <span>{f.question}</span>
-                    <span aria-hidden="true" style={{ fontSize: "20px", color: c.orangeDark, flexShrink: 0, transform: isOpen ? "rotate(45deg)" : "rotate(0)", transition: "transform 0.15s", fontWeight: "300" }}>+</span>
-                  </button>
-                  {isOpen && (
-                    <div style={{ padding: "0 18px 18px", color: "#444", fontSize: "14px", lineHeight: 1.7, borderTop: `1px solid ${c.beige}` }}>
-                      <p style={{ margin: "12px 0 0" }}>{f.answer}</p>
-                    </div>
-                  )}
-                </div>
-              );
-            })}
+          <section id="faq" style={{ marginBottom: "60px", scrollMarginTop: "90px" }}>
+            <h2 style={{ color: c.green1, fontSize: "clamp(28px, 4.5vw, 42px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", margin: "0 0 22px", letterSpacing: "0.5px" }}>Frequently Asked Questions</h2>
+            {faqs.map((f, i) => (
+              <div key={i} style={{ marginBottom: "14px", backgroundColor: c.white, padding: "22px 24px", borderRadius: "14px", border: `1px solid ${c.beige}`, borderLeft: `5px solid ${[c.blue2, c.green2, c.orangeDark, c.blue1, c.tanDark, c.green1, c.blue3][i % 7]}` }}>
+                <h3 style={{ color: c.green1, fontSize: "18px", fontWeight: "700", margin: "0 0 8px" }}>{f.question}</h3>
+                <p style={{ color: "#555", fontSize: "15px", lineHeight: 1.7, margin: 0 }}>{f.answer}</p>
+              </div>
+            ))}
           </section>
 
-          <section style={{ backgroundColor: c.green1, padding: "32px", borderRadius: "16px", textAlign: "center" }}>
-            <h2 style={{ color: c.yellow, fontSize: "24px", fontWeight: "900", marginBottom: "12px" }}>Get Weekly Milwaukee Updates</h2>
-            <p style={{ color: c.cream, fontSize: "16px", marginBottom: "20px" }}>Happy hour updates, new restaurants, events, and insider tips every Wednesday.</p>
-            <Link href="/newsletter" style={{ display: "inline-block", backgroundColor: c.yellow, color: c.green1, padding: "14px 32px", borderRadius: "30px", fontWeight: "700", textDecoration: "none" }}>Subscribe Free</Link>
+          <section style={{ background: `linear-gradient(135deg, ${c.green1} 0%, #1F4A72 100%)`, padding: "36px 28px", borderRadius: "16px", textAlign: "center" }}>
+            <h2 style={{ color: c.yellow, fontSize: "clamp(24px, 3.5vw, 32px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", letterSpacing: "0.5px", margin: "0 0 12px" }}>Get Weekly Milwaukee Updates</h2>
+            <p style={{ color: c.cream, fontSize: "16px", marginBottom: "22px" }}>Happy hour updates, new restaurants, events, and insider tips every Wednesday.</p>
+            <Link href="/newsletter" style={{ display: "inline-block", backgroundColor: c.yellow, color: c.ink, padding: "14px 32px", borderRadius: "999px", fontWeight: "700", textDecoration: "none" }}>Subscribe Free</Link>
           </section>
         </div>
         </main>
