@@ -136,6 +136,8 @@ const keyFacts = [
 ];
 
 const allItems = SECTIONS.flatMap((s) => s.list.map((item) => ({ ...item, schemaType: s.schemaType, anchor: s.id })));
+// Count in the title stays in sync with the list (61 chars at 19 bars).
+const TITLE = `Milwaukee Christmas Pop-Up Bars 2026: ${allItems.length} Holiday Bars & Hours`;
 const slug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 const structuredData = {
@@ -143,9 +145,9 @@ const structuredData = {
     "@context": "https://schema.org",
     "@type": "Article",
     "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#key-facts", "#faq"] },
-    "headline": "Milwaukee Christmas Pop-Up Bars 2026: Dates, Hours & Tickets",
+    "headline": TITLE,
     "description": "Every holiday pop-up bar in Milwaukee for 2026: Miracle at the Tin Widow, the Elf bar, Gremlins, Sithmas, heated igloos and more, with dates, hours and cover.",
-    "image": `${SITE}/images/christmas-pop-up-bars-milwaukee-og.svg`,
+    "image": `${SITE}/images/christmas-pop-up-bars-milwaukee-og.png`,
     "author": { "@type": "Organization", "name": "Discover Milwaukee" },
     "publisher": { "@type": "Organization", "name": "Discover Milwaukee", "logo": { "@type": "ImageObject", "url": `${SITE}/images/discover-milwaukee-logo.png` } },
     "datePublished": "2026-12-03",
@@ -245,23 +247,23 @@ export default function ChristmasPopUpBarsMilwaukee() {
   return (
     <>
       <Head>
-        <title>Milwaukee Christmas Pop-Up Bars 2026: Dates, Hours &amp; Tickets</title>
+        <title>{TITLE}</title>
         <meta name="description" content="Every holiday pop-up bar in Milwaukee for 2026: Miracle at the Tin Widow, the Elf bar, Gremlins, Sithmas, heated igloos and more, with dates, hours and cover." />
         <meta name="keywords" content="milwaukee christmas pop up bar, holiday pop up bars milwaukee 2026, miracle pop up milwaukee, tin widow miracle, sippin santa milwaukee, christmas bars milwaukee, holiday bars milwaukee, elf bar milwaukee, lost whale elf pop up, at random magic forest, tap yard igloos" />
         <link rel="canonical" href={`${SITE}${PATH}`} />
 
-        <meta property="og:title" content="Milwaukee Christmas Pop-Up Bars 2026: Dates, Hours & Tickets" key="og:title" />
+        <meta property="og:title" content={TITLE} key="og:title" />
         <meta property="og:description" content="Miracle at the Tin Widow, the Elf bar, Gremlins, Sithmas, heated igloos and every other holiday pop-up bar in Milwaukee, verified against each bar's own site." key="og:description" />
         <meta property="og:url" content={`${SITE}${PATH}`} key="og:url" />
         <meta property="og:type" content="article" key="og:type" />
-        <meta property="og:image" content={`${SITE}/images/christmas-pop-up-bars-milwaukee-og.svg`} key="og:image" />
+        <meta property="og:image" content={`${SITE}/images/christmas-pop-up-bars-milwaukee-og.png`} key="og:image" />
         <meta property="og:image:width" content="1200" key="og:image:width" />
         <meta property="og:image:height" content="630" key="og:image:height" />
         <meta property="og:image:alt" content="Milwaukee Christmas Pop-Up Bars 2026" key="og:image:alt" />
         <meta name="twitter:card" content="summary_large_image" key="twitter:card" />
         <meta name="twitter:title" content="Milwaukee Christmas Pop-Up Bars 2026" key="twitter:title" />
         <meta name="twitter:description" content="Miracle at the Tin Widow, the Elf bar, Gremlins, Sithmas, heated igloos and every other holiday pop-up bar in Milwaukee, verified against each bar's own site." key="twitter:description" />
-        <meta name="twitter:image" content={`${SITE}/images/christmas-pop-up-bars-milwaukee-og.svg`} key="twitter:image" />
+        <meta name="twitter:image" content={`${SITE}/images/christmas-pop-up-bars-milwaukee-og.png`} key="twitter:image" />
         <meta property="article:published_time" content="2026-12-03T00:00:00-06:00" key="article:published_time" />
         <meta property="article:modified_time" content={`${UPDATED}T00:00:00-06:00`} key="article:modified_time" />
         <meta property="article:author" content="Discover Milwaukee" key="article:author" />
