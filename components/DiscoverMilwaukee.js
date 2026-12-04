@@ -2701,53 +2701,68 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
       {/* EXPLORE */}
       {page === "explore" && !selectedPost && (
         <div style={{ fontFamily: BODY_FONT }}>
-          <section className="r-padding" style={{ backgroundColor: c.cream, "--r-padding-m": "48px 16px 36px", "--r-padding-t": "76px 16px 52px", "--r-padding-d": "76px 16px 52px", borderBottom: `1px solid ${c.beige}` }}>
-            <div style={{ maxWidth: "820px", margin: "0 auto", textAlign: "center" }}>
-              <p className="r-fontSize" style={{ color: c.orangeDark, "--r-fontSize-m": "11px", "--r-fontSize-t": "12px", "--r-fontSize-d": "12px", fontWeight: "600", letterSpacing: "4px", marginBottom: "16px", textTransform: "uppercase" }}>YOUR MILWAUKEE ENCYCLOPEDIA</p>
-              <h1 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "40px", "--r-fontSize-t": "68px", "--r-fontSize-d": "68px", fontWeight: "400", color: c.green1, marginBottom: "14px", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.02 }}>Explore Milwaukee</h1>
-              <p className="r-fontSize" style={{ "--r-fontSize-m": "16px", "--r-fontSize-t": "19px", "--r-fontSize-d": "19px", color: c.blue2Dark, fontWeight: "600", marginBottom: "18px", letterSpacing: "0.3px" }}>Guides, Lists & Local Knowledge</p>
-              <p className="r-fontSize" style={{ color: c.green2Dark, "--r-fontSize-m": "16px", "--r-fontSize-t": "18px", "--r-fontSize-d": "18px", lineHeight: 1.6, maxWidth: "580px", margin: "0 auto" }}>The definitive resource for things to do, places to eat, and neighborhoods to explore in Milwaukee. Written by locals, updated regularly.</p>
+          {/* Masthead: brand green to brand blue, Anton headline with the Damion accent */}
+          <section className="r-padding" style={{ background: "linear-gradient(135deg, #2C5235 0%, #1F4A72 100%)", "--r-padding-m": "48px 16px 0", "--r-padding-t": "76px 16px 0", "--r-padding-d": "76px 16px 0", position: "relative", overflow: "hidden" }}>
+            <div aria-hidden="true" style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(circle at 12% 18%, rgba(240,166,35,0.18) 0 2px, transparent 3px), radial-gradient(circle at 88% 28%, rgba(247,241,231,0.16) 0 2px, transparent 3px), radial-gradient(circle at 70% 78%, rgba(240,166,35,0.14) 0 2px, transparent 3px), radial-gradient(circle at 30% 70%, rgba(88,173,195,0.18) 0 2px, transparent 3px)", backgroundSize: "260px 260px, 340px 340px, 300px 300px, 380px 380px" }} />
+            <div style={{ maxWidth: "860px", margin: "0 auto", textAlign: "center", position: "relative" }}>
+              <p className="r-fontSize" style={{ color: "#F1AF38", "--r-fontSize-m": "11px", "--r-fontSize-t": "13px", "--r-fontSize-d": "13px", fontWeight: "700", letterSpacing: "4px", marginBottom: "16px", textTransform: "uppercase" }}>YOUR MILWAUKEE ENCYCLOPEDIA</p>
+              <h1 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "40px", "--r-fontSize-t": "72px", "--r-fontSize-d": "72px", fontWeight: "400", color: "#F7F1E7", marginBottom: "10px", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.02 }}>Explore <span style={{ fontFamily: SCRIPT_FONT, color: "#F0A623", textTransform: "none", letterSpacing: 0, fontSize: "1.15em", display: "inline-block", transform: "rotate(-2deg)", margin: "0 0.06em 0 -0.04em" }}>Milwaukee</span></h1>
+              <p className="r-fontSize" style={{ "--r-fontSize-m": "16px", "--r-fontSize-t": "19px", "--r-fontSize-d": "19px", color: "#EBDFC1", fontWeight: "600", marginBottom: "14px", letterSpacing: "0.3px" }}>Guides, Lists & Local Knowledge</p>
+              <p className="r-fontSize" style={{ color: "#EBDFC1", "--r-fontSize-m": "16px", "--r-fontSize-t": "18px", "--r-fontSize-d": "18px", lineHeight: 1.6, maxWidth: "600px", margin: "0 auto" }}>The definitive resource for things to do, places to eat, and neighborhoods to explore in Milwaukee. Written by locals, updated regularly.</p>
+              {/* Stat strip, computed from the guide catalog */}
+              {(() => {
+                const total = GUIDE_CATEGORIES.reduce((sum, cat) => sum + cat.guides.length, 0);
+                const groups = new Set(GUIDE_CATEGORIES.map(cat => cat.group)).size;
+                const hoods = (GUIDE_CATEGORIES.find(cat => cat.id === "neighborhoods") || { guides: [] }).guides.length;
+                return (
+                  <div style={{ display: "flex", justifyContent: "center", flexWrap: "wrap", margin: "32px auto 0", maxWidth: "640px", borderTop: "2px solid #F0A623", borderBottom: "2px solid #F0A623" }}>
+                    {[{ n: total, l: "local guides" }, { n: GUIDE_CATEGORIES.length, l: "categories" }, { n: groups, l: "ways in" }, { n: hoods, l: "neighborhoods" }].map((st, i) => (
+                      <div key={st.l} style={{ flex: "1 1 130px", padding: "16px 10px", textAlign: "center", borderLeft: i > 0 ? "1px solid rgba(235,223,193,0.25)" : "none" }}>
+                        <span style={{ display: "block", fontFamily: DISPLAY_FONT, color: "#F0A623", fontSize: "clamp(28px, 4vw, 40px)", lineHeight: 1 }}>{st.n}</span>
+                        <span style={{ display: "block", color: "#EBDFC1", fontSize: "11px", letterSpacing: "2px", textTransform: "uppercase", marginTop: "6px" }}>{st.l}</span>
+                      </div>
+                    ))}
+                  </div>
+                );
+              })()}
             </div>
+            <div aria-hidden="true" style={{ height: "40px" }} />
           </section>
-          
-          {/* Pillar Pages Section */}
-          <section className="r-padding" style={{ "--r-padding-m": "32px 16px", "--r-padding-t": "48px 16px", "--r-padding-d": "48px 16px", backgroundColor: c.cream }}>
-            <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-              <div style={{ textAlign: "center", marginBottom: "28px" }}>
-                <p style={{ color: c.orangeDark, fontSize: "12px", fontWeight: "600", letterSpacing: "3px", textTransform: "uppercase", marginBottom: "10px" }}>Start Here</p>
-                <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "28px", "--r-fontSize-t": "40px", "--r-fontSize-d": "40px", fontWeight: "400", color: c.green1, textTransform: "uppercase", letterSpacing: "0.5px", margin: 0 }}>Essential Milwaukee Guides</h2>
+
+          {/* Sticky pill nav across the four groups */}
+          <nav aria-label="On this page" style={{ backgroundColor: "#FFFFFF", borderBottom: `1px solid ${c.beige}`, padding: "16px 24px", position: "sticky", top: 0, zIndex: 5 }}>
+            <div style={{ maxWidth: "900px", margin: "0 auto", display: "flex", flexWrap: "wrap", gap: "8px 10px", alignItems: "center" }}>
+              <span style={{ fontSize: "11px", fontWeight: "700", color: c.yellowDark, letterSpacing: "2px", marginRight: "6px" }}>JUMP TO</span>
+              <a href="#essential-guides" style={{ color: c.green1, backgroundColor: c.cream, border: `1px solid ${c.beige}`, padding: "7px 14px", borderRadius: "999px", fontSize: "13px", fontWeight: 600, textDecoration: "none" }}>Start here</a>
+              {GUIDE_CATEGORIES.filter((cat, i) => i === 0 || GUIDE_CATEGORIES[i - 1].group !== cat.group).map((cat, i) => (
+                <a key={cat.group} href={`#${cat.id}`} style={{ color: c.green1, backgroundColor: c.cream, border: `1px solid ${c.beige}`, padding: "7px 14px", borderRadius: "999px", fontSize: "13px", fontWeight: 600, textDecoration: "none" }}><span aria-hidden="true" style={{ color: c.yellowDark, fontWeight: 800, marginRight: "6px" }}>{String(i + 1).padStart(2, "0")}</span>{" "}{cat.group}</a>
+              ))}
+            </div>
+          </nav>
+
+          {/* Pillar guides: numbered editorial rows, no cards */}
+          <section id="essential-guides" className="r-padding" style={{ "--r-padding-m": "40px 16px 8px", "--r-padding-t": "56px 16px 16px", "--r-padding-d": "56px 16px 16px", backgroundColor: c.cream, scrollMarginTop: "90px" }}>
+            <div style={{ maxWidth: "900px", margin: "0 auto" }}>
+              <div style={{ display: "flex", alignItems: "baseline", gap: "14px", flexWrap: "wrap", borderBottom: `1px solid ${c.beige}`, paddingBottom: "18px", marginBottom: "6px" }}>
+                <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "28px", "--r-fontSize-t": "40px", "--r-fontSize-d": "40px", fontWeight: "400", color: c.green1, textTransform: "uppercase", letterSpacing: "0.5px", margin: 0, lineHeight: 1 }}>Essential Milwaukee Guides</h2>
+                <span aria-hidden="true" style={{ fontFamily: SCRIPT_FONT, color: c.blue2Dark, fontSize: "26px" }}>start here</span>
               </div>
-              <div className="r-gridTemplateColumns" style={{ display: "grid", "--r-gridTemplateColumns-m": "1fr", "--r-gridTemplateColumns-t": "repeat(2, 1fr)", "--r-gridTemplateColumns-d": "repeat(2, 1fr)", gap: "20px", marginBottom: "20px" }}>
-                {exploreArticles.filter(p => p.isPillar).slice(0, 4).map((p, i) => {
-                  const bg = [c.green1, c.blue1, c.orangeDark, c.green2Dark][i % 4];
-                  return (
-                  <div key={p.id} onClick={() => setSelectedPost(p)} className="r-padding r-minHeight" style={{ backgroundColor: bg, borderRadius: "16px", "--r-padding-m": "24px", "--r-padding-t": "32px", "--r-padding-d": "32px", cursor: "pointer", display: "flex", flexDirection: "column", "--r-minHeight-m": "auto", "--r-minHeight-t": "200px", "--r-minHeight-d": "200px" }}>
-                    <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "14px" }}>
-                      <span style={{ color: c.cream }}><LineIcons.BookOpen size={28} /></span>
-                      <span style={{ border: "1px solid rgba(247,241,231,0.4)", color: c.cream, padding: "4px 12px", borderRadius: "50px", fontSize: "11px", fontWeight: "600", textTransform: "uppercase", letterSpacing: "1px" }}>Pillar Guide</span>
+              {exploreArticles.filter(p => p.isPillar).slice(0, 5).map((p, i) => {
+                const tone = [c.green1, c.blue1, c.orangeDark, c.green2Dark, c.blue2Dark][i % 5];
+                return (
+                  <article key={p.id} onClick={() => setSelectedPost(p)} className="r-gridTemplateColumns" style={{ display: "grid", "--r-gridTemplateColumns-m": "minmax(0, 1fr)", "--r-gridTemplateColumns-t": "200px minmax(0, 1fr)", "--r-gridTemplateColumns-d": "220px minmax(0, 1fr)", gap: "6px 36px", alignItems: "start", padding: "22px 0", borderBottom: `1px solid ${c.beige}`, cursor: "pointer" }}>
+                    <div>
+                      <span aria-hidden="true" style={{ display: "block", fontFamily: DISPLAY_FONT, color: tone, fontSize: "clamp(36px, 5vw, 52px)", lineHeight: 0.85, marginBottom: "8px" }}>{String(i + 1).padStart(2, "0")}</span>
+                      <p style={{ color: c.tanDark, fontSize: "11px", fontWeight: "700", letterSpacing: "2px", textTransform: "uppercase", margin: 0 }}>Pillar Guide<span aria-hidden="true"> · </span>{p.readTimeMinutes} min read</p>
                     </div>
-                    <h3 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, color: c.cream, "--r-fontSize-m": "20px", "--r-fontSize-t": "26px", "--r-fontSize-d": "26px", fontWeight: "400", marginBottom: "10px", lineHeight: 1.1, textTransform: "uppercase", letterSpacing: "0.3px" }}><button type="button" className="card-title-btn" onClick={(ev) => { ev.stopPropagation(); setSelectedPost(p); }}>{p.title}</button></h3>
-                    <p style={{ color: c.cream, fontSize: "14px", lineHeight: 1.5, flex: 1 }}>{p.excerpt}</p>
-                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "16px" }}>
-                      <span style={{ color: c.cream, fontSize: "12px" }}>{p.readTimeMinutes} min read</span>
-                      <span style={{ color: c.cream, fontSize: "14px", fontWeight: "700" }}>Read Full Guide →</span>
+                    <div style={{ minWidth: 0 }}>
+                      <h3 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, color: c.green1, "--r-fontSize-m": "20px", "--r-fontSize-t": "26px", "--r-fontSize-d": "26px", fontWeight: "400", margin: "0 0 8px", lineHeight: 1.1, textTransform: "uppercase", letterSpacing: "0.3px" }}><button type="button" className="card-title-btn" onClick={(ev) => { ev.stopPropagation(); setSelectedPost(p); }}>{p.title}</button></h3>
+                      <p style={{ color: "#3f4a3e", fontSize: "15.5px", lineHeight: 1.65, margin: "0 0 10px" }}>{p.excerpt}</p>
+                      <span style={{ color: c.green1, fontSize: "14px", fontWeight: "700", textDecoration: "underline", textUnderlineOffset: "3px" }}>Read Full Guide <span aria-hidden="true">→</span></span>
                     </div>
-                  </div>
-                  );
-                })}
-              </div>
-              {/* Fifth pillar as full width */}
-              {exploreArticles.filter(p => p.isPillar)[4] && (
-                <div onClick={() => setSelectedPost(exploreArticles.filter(p => p.isPillar)[4])} className="r-padding" style={{ backgroundColor: c.blue2Dark, borderRadius: "16px", "--r-padding-m": "24px", "--r-padding-t": "32px", "--r-padding-d": "32px", cursor: "pointer", display: "flex", alignItems: "center", gap: "24px" }}>
-                  <span style={{ color: c.cream, flexShrink: 0 }}><LineIcons.BookOpen size={isMobile ? 32 : 44} /></span>
-                  <div style={{ flex: 1 }}>
-                    <span style={{ border: "1px solid rgba(247,241,231,0.4)", color: "#FFFFFF", padding: "4px 12px", borderRadius: "50px", fontSize: "11px", fontWeight: "600", textTransform: "uppercase", letterSpacing: "1px" }}>Pillar Guide</span>
-                    <h3 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, color: "#FFFFFF", "--r-fontSize-m": "20px", "--r-fontSize-t": "26px", "--r-fontSize-d": "26px", fontWeight: "400", margin: "10px 0", lineHeight: 1.1, textTransform: "uppercase", letterSpacing: "0.3px" }}><button type="button" className="card-title-btn" onClick={(ev) => { ev.stopPropagation(); setSelectedPost(exploreArticles.filter(p => p.isPillar)[4]); }}>{exploreArticles.filter(p => p.isPillar)[4].title}</button></h3>
-                    <p style={{ color: c.cream, fontSize: "14px", lineHeight: 1.5 }}>{exploreArticles.filter(p => p.isPillar)[4].excerpt}</p>
-                  </div>
-                  <span style={{ color: c.cream, fontSize: "14px", fontWeight: "700", whiteSpace: "nowrap" }}>Read Guide →</span>
-                </div>
-              )}
+                  </article>
+                );
+              })}
             </div>
           </section>
 
@@ -2757,6 +2772,7 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
             const visibleGuides = isExpanded ? category.guides : category.guides.slice(0, isMobile ? 4 : 6);
             const hasMore = category.guides.length > (isMobile ? 4 : 6);
             const isFirstOfGroup = catIndex === 0 || GUIDE_CATEGORIES[catIndex - 1].group !== category.group;
+            const groupNumber = String(GUIDE_CATEGORIES.slice(0, catIndex + 1).filter((cat, i) => i === 0 || GUIDE_CATEGORIES[i - 1].group !== cat.group).length).padStart(2, "0");
             const meta = catMeta(category.id);
             const accent = c[meta.ck];
             // Same hue, darkened: used wherever text sits on, or is drawn in, the accent color.
@@ -2765,46 +2781,26 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
             return (
               <React.Fragment key={category.id}>
               {isFirstOfGroup && (
-                <div className="r-padding" style={{
-                  "--r-padding-m": "28px 16px 0", "--r-padding-t": "44px 16px 0", "--r-padding-d": "44px 16px 0",
-                  backgroundColor: catIndex % 2 === 0 ? c.white : c.cream
-                }}>
-                  <div style={{ maxWidth: "1100px", margin: "0 auto", display: "flex", alignItems: "center", gap: "12px" }}>
-                    <span style={{ height: "3px", width: "32px", flex: "0 0 32px", backgroundColor: c.yellow, borderRadius: "2px" }} />
-                    <h2 className="r-fontSize" style={{ "--r-fontSize-m": "13px", "--r-fontSize-t": "15px", "--r-fontSize-d": "15px", fontWeight: "900", color: c.green2Dark, letterSpacing: "2px", textTransform: "uppercase", margin: 0, whiteSpace: "nowrap" }}>
+                <div className="r-padding" style={{ "--r-padding-m": "40px 16px 0", "--r-padding-t": "56px 16px 0", "--r-padding-d": "56px 16px 0", backgroundColor: c.cream }}>
+                  <div style={{ maxWidth: "900px", margin: "0 auto", display: "flex", alignItems: "flex-end", gap: "18px", borderBottom: `2px solid ${c.green1}`, paddingBottom: "12px" }}>
+                    <span aria-hidden="true" style={{ fontFamily: DISPLAY_FONT, color: accentAA, fontSize: "clamp(40px, 6vw, 60px)", lineHeight: 0.9 }}>{groupNumber}</span>
+                    <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "26px", "--r-fontSize-t": "38px", "--r-fontSize-d": "38px", fontWeight: "400", color: c.green1, letterSpacing: "0.5px", textTransform: "uppercase", margin: 0, lineHeight: 1 }}>
                       {category.group}
                     </h2>
-                    <span style={{ height: "3px", flex: 1, backgroundColor: c.beige, borderRadius: "2px" }} />
                   </div>
                 </div>
               )}
               <section
                 id={category.id}
-                className="r-padding" style={{
-                  "--r-padding-m": "32px 16px", "--r-padding-t": "48px 16px", "--r-padding-d": "48px 16px",
-                  backgroundColor: catIndex % 2 === 0 ? c.white : c.cream,
-                  scrollMarginTop: "90px"
-                }}
+                className="r-padding" style={{ "--r-padding-m": "28px 16px 8px", "--r-padding-t": "36px 16px 12px", "--r-padding-d": "36px 16px 12px", backgroundColor: c.cream, scrollMarginTop: "90px" }}
               >
-                <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
+                <div style={{ maxWidth: "900px", margin: "0 auto" }}>
                   {/* Category Header */}
-                  <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "24px", flexWrap: "wrap", gap: "16px" }}>
-                    <div style={{ display: "flex", alignItems: "center", gap: "14px" }}>
-                      <span style={{
-                        width: "52px",
-                        height: "52px",
-                        backgroundColor: accent,
-                        color: c.cream,
-                        borderRadius: "14px",
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                        flexShrink: 0
-                      }}>
-                        <meta.Icon size={26} />
-                      </span>
+                  <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", marginBottom: "6px", flexWrap: "wrap", gap: "10px 16px" }}>
+                    <div style={{ display: "flex", alignItems: "flex-start", gap: "12px" }}>
+                      <span style={{ color: accentAA, display: "inline-flex", paddingTop: "4px", flexShrink: 0 }}><meta.Icon size={24} /></span>
                       <div>
-                        <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "22px", "--r-fontSize-t": "30px", "--r-fontSize-d": "30px", fontWeight: "400", color: c.green1, marginBottom: "4px", textTransform: "uppercase", letterSpacing: "0.4px", lineHeight: 1.05 }}>
+                        <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "22px", "--r-fontSize-t": "28px", "--r-fontSize-d": "28px", fontWeight: "400", color: c.green1, marginBottom: "4px", textTransform: "uppercase", letterSpacing: "0.4px", lineHeight: 1.05 }}>
                           {category.title}
                         </h2>
                         <p style={{ color: c.tanDark, fontSize: "14px", margin: 0 }}>
@@ -2812,86 +2808,30 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
                         </p>
                       </div>
                     </div>
-                    <span style={{
-                      backgroundColor: accentAA,
-                      color: c.cream,
-                      padding: "6px 14px",
-                      borderRadius: "50px",
-                      fontSize: "12px",
-                      fontWeight: "600",
-                      textTransform: "uppercase",
-                      letterSpacing: "0.5px"
-                    }}>
-                      {category.guides.length} guides
-                    </span>
+                    <span style={{ color: c.tanDark, fontSize: "11px", fontWeight: "700", letterSpacing: "2px", textTransform: "uppercase", paddingTop: "8px" }}>{category.guides.length} guides</span>
                   </div>
 
-                  {/* Guide Cards Grid */}
-                  <div className="r-gridTemplateColumns" style={{
-                    display: "grid",
-                    "--r-gridTemplateColumns-m": "repeat(2, 1fr)", "--r-gridTemplateColumns-t": "repeat(3, 1fr)", "--r-gridTemplateColumns-d": "repeat(6, 1fr)",
-                    gap: "12px",
-                    marginBottom: hasMore ? "20px" : "0"
-                  }}>
-                    {visibleGuides.map((guide, idx) => (
-                      <a
-                        key={guide.href}
-                        href={guide.href}
-                        style={{
-                          backgroundColor: catIndex % 2 === 0 ? c.cream : c.white,
-                          borderRadius: "12px",
-                          padding: "16px",
-                          textDecoration: "none",
-                          display: "block",
-                          transition: "all 0.2s",
-                          border: `2px solid transparent`
-                        }}
-                        onMouseOver={e => {
-                          e.currentTarget.style.transform = "translateY(-3px)";
-                          e.currentTarget.style.boxShadow = "0 6px 20px rgba(0,0,0,0.1)";
-                          e.currentTarget.style.borderColor = accent;
-                        }}
-                        onMouseOut={e => {
-                          e.currentTarget.style.transform = "translateY(0)";
-                          e.currentTarget.style.boxShadow = "none";
-                          e.currentTarget.style.borderColor = "transparent";
-                        }}
-                      >
-                        <span style={{ display: "block", width: "22px", height: "3px", borderRadius: "2px", backgroundColor: accent, marginBottom: "12px" }} />
-                        <h3 style={{ color: c.green1, fontSize: "14px", fontWeight: "700", marginBottom: "4px", lineHeight: 1.3 }}>
-                          {guide.title}
-                        </h3>
-                        <p style={{ color: c.tanDark, fontSize: "12px", margin: 0 }}>{guide.desc}</p>
+                  {/* Guide rows: open two- or three-column hairline list, no cards */}
+                  <div className="r-gridTemplateColumns" style={{ display: "grid", "--r-gridTemplateColumns-m": "minmax(0, 1fr)", "--r-gridTemplateColumns-t": "repeat(2, minmax(0, 1fr))", "--r-gridTemplateColumns-d": "repeat(3, minmax(0, 1fr))", columnGap: "32px", marginBottom: hasMore ? "16px" : "0" }}>
+                    {visibleGuides.map((guide) => (
+                      <a key={guide.href} href={guide.href} style={{ display: "flex", alignItems: "flex-start", gap: "10px", padding: "13px 0", borderBottom: `1px solid ${c.beige}`, textDecoration: "none" }}>
+                        <span aria-hidden="true" style={{ width: "8px", height: "8px", borderRadius: "50%", backgroundColor: accentAA, flexShrink: 0, marginTop: "7px" }} />
+                        <span style={{ minWidth: 0 }}>
+                          <h3 style={{ color: c.green1, fontSize: "15px", fontWeight: "700", margin: "0 0 2px", lineHeight: 1.3 }}>{guide.title}</h3>
+                          <p style={{ color: c.tanDark, fontSize: "12.5px", margin: 0, lineHeight: 1.4 }}>{guide.desc}</p>
+                        </span>
                       </a>
                     ))}
                   </div>
 
                   {/* See All / Show Less Button */}
                   {hasMore && (
-                    <div style={{ textAlign: "center" }}>
+                    <div style={{ textAlign: "left", paddingTop: "4px" }}>
                       <button
                         type="button"
                         aria-expanded={!!isExpanded}
                         onClick={() => toggleCategory(category.id)}
-                        style={{
-                          padding: "10px 24px",
-                          backgroundColor: "transparent",
-                          color: accentAA,
-                          borderRadius: "50px",
-                          border: `2px solid ${accentAA}`,
-                          cursor: "pointer",
-                          fontWeight: "700",
-                          fontSize: "13px",
-                          transition: "all 0.2s"
-                        }}
-                        onMouseOver={e => {
-                          e.currentTarget.style.backgroundColor = accentAA;
-                          e.currentTarget.style.color = c.cream;
-                        }}
-                        onMouseOut={e => {
-                          e.currentTarget.style.backgroundColor = "transparent";
-                          e.currentTarget.style.color = accentAA;
-                        }}
+                        style={{ padding: "8px 18px", backgroundColor: c.cream, color: c.green1, borderRadius: "999px", border: `1px solid ${c.green1}`, cursor: "pointer", fontWeight: "600", fontSize: "13px", fontFamily: BODY_FONT }}
                       >
                         {isExpanded ? "Show Less" : `See All ${category.guides.length} Guides`} <span aria-hidden="true">{isExpanded ? "↑" : "↓"}</span>
                       </button>
@@ -2904,16 +2844,16 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
           })}
 
           {/* Search Section */}
-          <section style={{ padding: "48px 16px", backgroundColor: c.green1 }}>
+          <section style={{ padding: "56px 16px", background: "linear-gradient(135deg, #2C5235 0%, #1F4A72 100%)", marginTop: "40px" }}>
             <div style={{ maxWidth: "700px", margin: "0 auto", textAlign: "center" }}>
-              <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "26px", "--r-fontSize-t": "38px", "--r-fontSize-d": "38px", fontWeight: "400", color: c.cream, marginBottom: "12px", textTransform: "uppercase", letterSpacing: "0.5px" }}>
+              <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "26px", "--r-fontSize-t": "38px", "--r-fontSize-d": "38px", fontWeight: "400", color: "#F7F1E7", marginBottom: "12px", textTransform: "uppercase", letterSpacing: "0.5px" }}>
                 Looking for Something Specific?
               </h2>
-              <p style={{ color: c.beige, fontSize: "16px", marginBottom: "24px" }}>
+              <p style={{ color: "#EBDFC1", fontSize: "16px", marginBottom: "24px" }}>
                 Search all {GUIDE_CATEGORIES.reduce((sum, cat) => sum + cat.guides.length, 0)}+ guides
               </p>
               <div style={{ position: "relative", maxWidth: "500px", margin: "0 auto" }}>
-                <span style={{ position: "absolute", left: "20px", top: "50%", transform: "translateY(-50%)", color: c.tan, fontSize: "18px" }}>
+                <span style={{ position: "absolute", left: "20px", top: "50%", transform: "translateY(-50%)", color: c.tanDark, fontSize: "18px" }}>
                   <Icons.Search />
                 </span>
                 <input
@@ -2922,15 +2862,7 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
                   placeholder="Search guides (e.g., tacos, dive bars, Third Ward...)"
                   value={exploreSearch}
                   onChange={e => setExploreSearch(e.target.value)}
-                  style={{
-                    width: "100%",
-                    padding: "16px 20px 16px 52px",
-                    borderRadius: "50px",
-                    border: "none",
-                    fontSize: "16px",
-                    backgroundColor: c.cream,
-                    boxShadow: "0 4px 20px rgba(0,0,0,0.15)"
-                  }}
+                  style={{ width: "100%", padding: "15px 20px 15px 52px", borderRadius: "999px", border: "none", fontSize: "16px", backgroundColor: "#F7F1E7", color: "#2C5235", fontFamily: BODY_FONT }}
                 />
               </div>
 
@@ -2949,56 +2881,27 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
 
                     if (matchingGuides.length === 0) {
                       return (
-                        <p style={{ color: c.beige, textAlign: "center", padding: "20px" }}>
+                        <p style={{ color: "#EBDFC1", textAlign: "center", padding: "20px" }}>
                           No guides found for "{exploreSearch}". Try another search term.
                         </p>
                       );
                     }
 
                     return (
-                      <div style={{
-                        backgroundColor: c.cream,
-                        borderRadius: "16px",
-                        padding: "16px",
-                        maxHeight: "300px",
-                        overflowY: "auto"
-                      }}>
-                        <p style={{ color: c.tanDark, fontSize: "13px", marginBottom: "12px" }}>
+                      <div style={{ backgroundColor: "#F7F1E7", borderRadius: "16px", padding: "8px 20px", maxHeight: "320px", overflowY: "auto" }}>
+                        <p style={{ color: c.tanDark, fontSize: "11px", fontWeight: "700", letterSpacing: "2px", textTransform: "uppercase", margin: "12px 0 4px" }}>
                           {matchingGuides.length} result{matchingGuides.length !== 1 ? "s" : ""} found
                         </p>
                         {matchingGuides.map(guide => (
-                          <a
-                            key={guide.href}
-                            href={guide.href}
-                            style={{
-                              display: "flex",
-                              alignItems: "center",
-                              gap: "12px",
-                              padding: "12px",
-                              backgroundColor: c.white,
-                              borderRadius: "10px",
-                              marginBottom: "8px",
-                              textDecoration: "none",
-                              transition: "transform 0.2s"
-                            }}
-                            onMouseOver={e => e.currentTarget.style.transform = "translateX(4px)"}
-                            onMouseOut={e => e.currentTarget.style.transform = "translateX(0)"}
-                          >
-                            <span style={{ width: "8px", height: "8px", borderRadius: "50%", backgroundColor: guide.categoryColor, flexShrink: 0 }} />
-                            <div style={{ flex: 1 }}>
+                          <a key={guide.href} href={guide.href} style={{ display: "flex", alignItems: "flex-start", gap: "12px", padding: "12px 0", borderTop: `1px solid ${c.beige}`, textDecoration: "none" }}>
+                            <span aria-hidden="true" style={{ width: "8px", height: "8px", borderRadius: "50%", backgroundColor: guide.categoryColor, flexShrink: 0, marginTop: "7px" }} />
+                            <div style={{ flex: 1, minWidth: 0 }}>
                               <h3 style={{ color: c.green1, fontSize: "15px", fontWeight: "700", marginBottom: "2px" }}>
                                 {guide.title}
                               </h3>
                               <p style={{ color: c.tanDark, fontSize: "12px", margin: 0 }}>{guide.desc}</p>
                             </div>
-                            <span style={{
-                              backgroundColor: guide.categoryColor,
-                              color: c.cream,
-                              padding: "4px 10px",
-                              borderRadius: "50px",
-                              fontSize: "10px",
-                              fontWeight: "600"
-                            }}>
+                            <span style={{ color: guide.categoryColor, fontSize: "10px", fontWeight: "700", letterSpacing: "1.5px", textTransform: "uppercase", whiteSpace: "nowrap", paddingTop: "4px" }}>
                               {guide.category}
                             </span>
                           </a>
@@ -3012,33 +2915,20 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
             </div>
           </section>
 
-          {/* Quick Stats */}
-          <section style={{ padding: "40px 16px", backgroundColor: c.cream }}>
+          {/* Quick Stats: one open strip of counts, no boxes */}
+          <section style={{ padding: "40px 16px 56px", backgroundColor: c.cream }}>
             <div style={{ maxWidth: "900px", margin: "0 auto" }}>
-              <div className="r-gridTemplateColumns" style={{
-                display: "grid",
-                "--r-gridTemplateColumns-m": "repeat(2, 1fr)", "--r-gridTemplateColumns-t": "repeat(auto-fit, minmax(150px, 1fr))", "--r-gridTemplateColumns-d": "repeat(auto-fit, minmax(150px, 1fr))",
-                gap: "16px",
-                textAlign: "center"
-              }}>
+              <div style={{ display: "flex", flexWrap: "wrap", borderTop: `2px solid ${c.green1}`, borderBottom: `1px solid ${c.beige}` }}>
                 {GUIDE_CATEGORIES.map(cat => {
                   const m = catMeta(cat.id);
-                  const a = c[m.ck];
+                  const a = c[m.ck + "Dark"] || c[m.ck];
                   return (
-                  <div
-                    key={cat.id}
-                    style={{
-                      backgroundColor: c.white,
-                      borderRadius: "12px",
-                      padding: "22px 16px",
-                      borderLeft: `4px solid ${a}`
-                    }}
-                  >
-                    <span style={{ color: a, display: "inline-flex", marginBottom: "10px" }}><m.Icon size={26} /></span>
+                  <div key={cat.id} style={{ flex: "1 1 150px", padding: "18px 12px", textAlign: "center" }}>
+                    <span style={{ color: a, display: "inline-flex", marginBottom: "8px" }}><m.Icon size={22} /></span>
                     <p style={{ fontFamily: DISPLAY_FONT, color: c.green1, fontSize: "34px", fontWeight: "400", marginBottom: "4px", lineHeight: 1 }}>
                       {cat.guides.length}
                     </p>
-                    <p style={{ color: c.tanDark, fontSize: "12px", margin: 0 }}>{cat.title}</p>
+                    <p style={{ color: c.tanDark, fontSize: "11px", letterSpacing: "1.5px", textTransform: "uppercase", margin: 0 }}>{cat.title}</p>
                   </div>
                   );
                 })}
