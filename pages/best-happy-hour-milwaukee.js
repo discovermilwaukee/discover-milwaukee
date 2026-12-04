@@ -8,6 +8,7 @@ import RelatedGuides from "../components/RelatedGuides";
 import KeepExploring from "../components/KeepExploring";
 
 import NewsletterCTA from "../components/NewsletterCTA";
+import SeasonalPromo from "../components/SeasonalPromo";
 const c = {
   green1: "#1a3d34",
   green2: "#2d5a4a",
@@ -291,6 +292,7 @@ export default function BestHappyHourMilwaukee() {
         </nav>
 
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "40px 24px" }}>
+          <SeasonalPromo text="Happy hour is the warm-up. 19 holiday pop-up bars across Milwaukee, with dates, hours, cover charges and kid-friendly windows, each checked against the bar's own site." />
           <NewsletterCTA />
 
 
