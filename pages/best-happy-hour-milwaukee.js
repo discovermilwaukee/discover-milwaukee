@@ -305,7 +305,7 @@ export default function BestHappyHourMilwaukee() {
           <div style={{ maxWidth: "860px", margin: "0 auto", position: "relative" }}>
             <p style={{ color: c.yellowLight, fontSize: "13px", fontWeight: "700", letterSpacing: "4px", marginBottom: "18px", textTransform: "uppercase" }}>UPDATED NOVEMBER 2, 2026 · 31 VERIFIED SPOTS</p>
             <h1 style={{ color: c.cream, fontSize: "clamp(40px, 7.5vw, 76px)", fontFamily: DISPLAY, fontWeight: 400, textTransform: "uppercase", margin: "0 0 10px", lineHeight: 1.0, letterSpacing: "1px" }}>
-              Best <span style={{ fontFamily: SCRIPT, color: c.yellow, textTransform: "none", letterSpacing: 0, fontSize: "clamp(44px, 9vw, 96px)", display: "inline-block", transform: "rotate(-2deg)", padding: "0 8px" }}>Happy Hour</span> in Milwaukee
+              Best <span style={{ fontFamily: SCRIPT, color: c.yellow, textTransform: "none", letterSpacing: 0, fontSize: "clamp(42px, 7.5vw, 80px)", lineHeight: 1, display: "inline-block", transform: "rotate(-2deg)", padding: "0 2px 0 6px", verticalAlign: "baseline" }}>Happy Hour</span>{" "}<br />in Milwaukee
             </h1>
             <p style={{ color: c.beige, fontSize: "19px", lineHeight: 1.6, maxWidth: "680px", margin: "14px auto 0" }}>
               <strong>31 verified spots</strong> across every neighborhood — exact days, times, drink and food prices. Filter by day of week, neighborhood, or what you're looking for (cocktails, rooftop, late-night, hotel bar, oysters). Every spot was re-verified against the venue's own website in November 2026 in two independent passes; where a venue doesn't publish a price, we say so instead of guessing.
