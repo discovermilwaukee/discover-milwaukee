@@ -3207,104 +3207,118 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
       {/* EVENTS */}
       {page === "events" && !selectedEvent && !showEventForm && (
         <div style={{ fontFamily: BODY_FONT }}>
-          {/* Sizes that differ by screen width live in CSS (pg-hero-* in globals.css), not in
-              isMobile, so the server-rendered page is already the right size on phones. */}
-          <section className="pg-hero" style={{ backgroundColor: c.cream, borderBottom: `1px solid ${c.beige}` }}>
-            <div style={{ maxWidth: "820px", margin: "0 auto", textAlign: "center" }}>
-              <p className="pg-hero-kicker" style={{ color: c.orangeDark, fontWeight: "600", letterSpacing: "4px", marginBottom: "16px", textTransform: "uppercase" }}>WHAT'S HAPPENING</p>
-              <h1 className="pg-hero-title" style={{ fontFamily: DISPLAY_FONT, fontWeight: "400", color: c.green1, marginBottom: "14px", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.02 }}>Milwaukee Events</h1>
-              <p className="pg-hero-sub" style={{ color: c.blue2Dark, fontWeight: "600", marginBottom: "18px", letterSpacing: "0.3px" }}>Your Social Calendar, Handled.</p>
-              <p className="pg-hero-lede" style={{ color: c.green2Dark, lineHeight: 1.6, maxWidth: "580px", margin: "0 auto 24px" }}>Stop scrolling through Facebook events. We curate the stuff actually worth leaving your couch for.</p>
+          {/* Masthead: brand green to brand blue, Anton headline with the Damion accent,
+              the same system as the guide pages. Sizes live in the pg-hero-* classes. */}
+          <section className="pg-hero" style={{ background: "linear-gradient(135deg, #2C5235 0%, #1F4A72 100%)", position: "relative", overflow: "hidden" }}>
+            <div aria-hidden="true" style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(circle at 12% 18%, rgba(240,166,35,0.18) 0 2px, transparent 3px), radial-gradient(circle at 88% 28%, rgba(247,241,231,0.16) 0 2px, transparent 3px), radial-gradient(circle at 70% 78%, rgba(240,166,35,0.14) 0 2px, transparent 3px), radial-gradient(circle at 30% 70%, rgba(88,173,195,0.18) 0 2px, transparent 3px)", backgroundSize: "260px 260px, 340px 340px, 300px 300px, 380px 380px" }} />
+            <div style={{ maxWidth: "860px", margin: "0 auto", textAlign: "center", position: "relative" }}>
+              <p className="pg-hero-kicker" style={{ color: "#F1AF38", fontWeight: "700", letterSpacing: "4px", marginBottom: "16px", textTransform: "uppercase" }}>WHAT'S HAPPENING</p>
+              <h1 className="pg-hero-title" style={{ fontFamily: DISPLAY_FONT, fontWeight: "400", color: "#F7F1E7", marginBottom: "10px", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.02 }}>Milwaukee <span style={{ fontFamily: SCRIPT_FONT, color: "#F0A623", textTransform: "none", letterSpacing: 0, fontSize: "1.15em", display: "inline-block", transform: "rotate(-2deg)", margin: "0 0.06em 0 -0.04em" }}>Events</span></h1>
+              <p className="pg-hero-sub" style={{ color: "#EBDFC1", fontWeight: "600", marginBottom: "14px", letterSpacing: "0.3px" }}>Your Social Calendar, Handled.</p>
+              <p className="pg-hero-lede" style={{ color: "#EBDFC1", lineHeight: 1.6, maxWidth: "580px", margin: "0 auto 26px" }}>Stop scrolling through Facebook events. We curate the stuff actually worth leaving your couch for.</p>
               {/* Sponsor */}
-              <div style={{ display: "inline-flex", alignItems: "center", gap: "12px", backgroundColor: c.white, padding: "12px 24px", borderRadius: "50px", border: `1px solid ${c.beige}` }}>
-                <span style={{ color: c.tanDark, fontSize: "11px", fontWeight: "600", textTransform: "uppercase", letterSpacing: "1.5px" }}>Presented by</span>
+              <div style={{ display: "inline-flex", alignItems: "center", gap: "12px", backgroundColor: "#FFFFFF", padding: "12px 24px", borderRadius: "50px" }}>
+                <span style={{ color: "#83693E", fontSize: "11px", fontWeight: "600", textTransform: "uppercase", letterSpacing: "1.5px" }}>Presented by</span>
                 <a href="https://nicoletlaw.com" target="_blank" rel="noopener noreferrer sponsored" style={{ display: "flex", alignItems: "center" }}>
                   <img src="/images/nicolet-law-logo.png" alt="Nicolet Law - Accident & Injury Lawyers" style={{ height: "32px", width: "auto" }} />
                 </a>
               </div>
+              {/* Stat strip, computed from the week on screen */}
+              {(() => {
+                const weekEvents = Object.values(eventsByDay).flatMap(d => d.events);
+                const freeCount = weekEvents.filter(e => e.costType === "free").length;
+                const venueCount = new Set(weekEvents.map(e => e.venueName)).size;
+                const dayCount = Object.values(eventsByDay).filter(d => d.events.length > 0).length;
+                return (
+                  <div style={{ display: "flex", justifyContent: "center", flexWrap: "wrap", margin: "32px auto 0", maxWidth: "640px", borderTop: "2px solid #F0A623", borderBottom: "2px solid #F0A623" }}>
+                    {[{ n: weekEvents.length, l: "events this week" }, { n: freeCount, l: "free to attend" }, { n: venueCount, l: "venues" }, { n: dayCount, l: "days with plans" }].map((st, i) => (
+                      <div key={st.l} style={{ flex: "1 1 130px", padding: "16px 10px", textAlign: "center", borderLeft: i > 0 ? "1px solid rgba(235,223,193,0.25)" : "none" }}>
+                        <span style={{ display: "block", fontFamily: DISPLAY_FONT, color: "#F0A623", fontSize: "clamp(28px, 4vw, 40px)", lineHeight: 1 }}>{st.n}</span>
+                        <span style={{ display: "block", color: "#EBDFC1", fontSize: "11px", letterSpacing: "2px", textTransform: "uppercase", marginTop: "6px" }}>{st.l}</span>
+                      </div>
+                    ))}
+                  </div>
+                );
+              })()}
             </div>
           </section>
-          <section style={{ padding: "24px 16px", backgroundColor: c.cream, borderBottom: `1px solid ${c.beige}` }}>
-            <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-              <div style={{ display: "flex", gap: "12px", alignItems: "center", flexWrap: "wrap", marginBottom: "16px" }}>
-                <button type="button" aria-label="Previous week" onClick={goToPrevWeek} style={{ width: "36px", height: "36px", borderRadius: "50%", backgroundColor: c.white, border: "none", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center" }}><Icons.ChevronLeft /></button>
-                <span aria-live="polite" style={{ color: c.green1, fontWeight: "700", fontSize: "15px", minWidth: "200px", textAlign: "center" }}>Week of {formatDate(selectedWeek, "short")} – {formatDate(getSunday(selectedWeek), "short")}</span>
-                <button type="button" aria-label="Next week" onClick={goToNextWeek} style={{ width: "36px", height: "36px", borderRadius: "50%", backgroundColor: c.white, border: "none", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center" }}><Icons.ChevronRight /></button>
-                <button onClick={goToThisWeek} style={{ padding: "8px 16px", borderRadius: "50px", backgroundColor: c.yellow, color: "#294D32", border: "none", fontWeight: "600", fontSize: "13px", cursor: "pointer" }}>This Week</button>
+
+          {/* Week, search and category controls: one sticky white bar of pills */}
+          <section style={{ backgroundColor: "#FFFFFF", borderBottom: `1px solid ${c.beige}`, padding: "16px 24px", position: "sticky", top: 0, zIndex: 5 }}>
+            <div style={{ maxWidth: "900px", margin: "0 auto", display: "flex", flexWrap: "wrap", gap: "10px 12px", alignItems: "center" }}>
+              <button type="button" aria-label="Previous week" onClick={goToPrevWeek} style={{ width: "36px", height: "36px", borderRadius: "50%", backgroundColor: c.cream, border: `1px solid ${c.beige}`, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", color: c.green1 }}><Icons.ChevronLeft /></button>
+              <span aria-live="polite" style={{ color: c.green1, fontFamily: DISPLAY_FONT, fontSize: "18px", textTransform: "uppercase", letterSpacing: "0.5px", minWidth: "200px", textAlign: "center" }}>Week of {formatDate(selectedWeek, "short")} – {formatDate(getSunday(selectedWeek), "short")}</span>
+              <button type="button" aria-label="Next week" onClick={goToNextWeek} style={{ width: "36px", height: "36px", borderRadius: "50%", backgroundColor: c.cream, border: `1px solid ${c.beige}`, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", color: c.green1 }}><Icons.ChevronRight /></button>
+              <button onClick={goToThisWeek} style={{ padding: "8px 16px", borderRadius: "999px", backgroundColor: c.yellow, color: "#20291F", border: "none", fontWeight: "700", fontSize: "13px", cursor: "pointer", fontFamily: BODY_FONT }}>This Week</button>
+              <div style={{ flex: "1 1 220px", maxWidth: "320px", position: "relative", marginLeft: "auto" }}>
+                <span style={{ position: "absolute", left: "14px", top: "50%", transform: "translateY(-50%)", color: c.tanDark }}><Icons.Search /></span>
+                <input type="search" aria-label="Search events" placeholder="Search events..." value={eventsSearch} onChange={e => setEventsSearch(e.target.value)} style={{ width: "100%", padding: "9px 14px 9px 40px", borderRadius: "999px", border: `1px solid ${c.beige}`, backgroundColor: c.cream, fontSize: "14px", fontFamily: BODY_FONT, color: c.green1 }} />
               </div>
-              <div style={{ display: "flex", gap: "12px", marginBottom: "16px" }}>
-                <div style={{ flex: 1, maxWidth: "320px", position: "relative" }}>
-                  <span style={{ position: "absolute", left: "16px", top: "50%", transform: "translateY(-50%)", color: c.tan }}><Icons.Search /></span>
-                  <input type="search" aria-label="Search events" placeholder="Search events..." value={eventsSearch} onChange={e => setEventsSearch(e.target.value)} style={{ width: "100%", padding: "12px 16px 12px 44px", borderRadius: "50px", border: `2px solid ${c.beige}`, fontSize: "14px" }} />
-                </div>
-              </div>
-              <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
+              <div style={{ flexBasis: "100%", display: "flex", flexWrap: "wrap", gap: "8px", alignItems: "center" }}>
+                <span style={{ fontSize: "11px", fontWeight: "700", color: c.yellowDark, letterSpacing: "2px", marginRight: "4px" }}>FILTER</span>
                 {categories.map(cat => (
-                  <button key={cat} type="button" aria-pressed={eventsCategory === cat} onClick={() => setEventsCategory(cat)} style={{ padding: "8px 14px", borderRadius: "50px", border: "none", backgroundColor: eventsCategory === cat ? c.green1 : c.white, color: eventsCategory === cat ? c.cream : c.green1, fontWeight: "600", fontSize: "12px", cursor: "pointer" }}>{cat}</button>
+                  <button key={cat} type="button" aria-pressed={eventsCategory === cat} onClick={() => setEventsCategory(cat)} style={{ padding: "7px 14px", borderRadius: "999px", border: `1px solid ${eventsCategory === cat ? c.green1 : c.beige}`, backgroundColor: eventsCategory === cat ? c.green1 : c.cream, color: eventsCategory === cat ? c.cream : c.green1, fontWeight: "600", fontSize: "13px", cursor: "pointer", fontFamily: BODY_FONT }}>{cat}</button>
                 ))}
               </div>
             </div>
           </section>
-          <section style={{ padding: "40px 16px 80px", backgroundColor: c.cream }}>
-            <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
+
+          {/* The week, day by day: editorial day headers and open hairline rows, no cards */}
+          <section style={{ padding: "48px 24px 72px", backgroundColor: c.cream }}>
+            <div style={{ maxWidth: "900px", margin: "0 auto" }}>
               {(() => {
                 const eventCategoryIcons = {
                   "Arts": LineIcons.Palette, "Sports": LineIcons.Basketball, "Food & Drink": LineIcons.Cocktail, "Comedy": LineIcons.Mic,
                   "Live Music": LineIcons.Music, "Family": LineIcons.Users, "Nightlife": LineIcons.Moon, "Outdoors": LineIcons.Tree,
                   "Fitness": LineIcons.Dumbbell, "Shopping": LineIcons.Bag
                 };
+                // Text-safe brand tones per category (used for the time numeral, icon and rule)
                 const eventCategoryColors = {
-                  "Arts": c.tan, "Sports": c.orange, "Food & Drink": c.orange, "Comedy": c.blue3,
-                  "Live Music": c.blue2, "Family": c.green2, "Nightlife": c.blue1, "Outdoors": c.green2,
-                  "Fitness": c.green1, "Shopping": c.blue3
+                  "Arts": "#83693E", "Sports": "#AB5521", "Food & Drink": "#AB5521", "Comedy": "#317587",
+                  "Live Music": "#0A71B3", "Family": "#4F7746", "Nightlife": "#1E52A1", "Outdoors": "#4F7746",
+                  "Fitness": "#2C5235", "Shopping": "#317587"
                 };
-                return Object.values(eventsByDay).map(({ date, events }) => (
-                  <div key={date.toDateString()} style={{ marginBottom: "32px" }}>
-                    <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "16px" }}>
-                      <h2 style={{ backgroundColor: isSameDay(date, new Date()) ? c.orangeDark : c.green1, color: c.cream, padding: "6px 14px", borderRadius: "50px", fontSize: "12px", fontWeight: "700", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.5, margin: 0 }}>{formatDate(date, "day")}</h2>
-                      {isSameDay(date, new Date()) && <span style={{ color: c.orangeDark, fontSize: "12px", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px" }}>Today</span>}
-                      <span style={{ color: c.tanDark, fontSize: "12px", fontWeight: "600" }}>{events.length} {events.length === 1 ? "event" : "events"}</span>
-                      <span style={{ flex: 1, height: "1px", backgroundColor: c.beige }} />
-                    </div>
-                    {events.length > 0 ? (
-                      <div className="ev-grid">
-                        {events.map(e => {
-                          const EventIcon = eventCategoryIcons[e.category] || LineIcons.Calendar;
-                          const accent = eventCategoryColors[e.category] || c.green1;
-                          return (
-                            <div key={e.id} onClick={() => openEvent(e, false)} className="dm-card" style={{ backgroundColor: c.white, borderRadius: "12px", padding: "22px", cursor: "pointer", border: `1px solid ${c.beige}`, borderLeft: `3px solid ${accent}` }}>
-                              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "14px" }}>
-                                <span style={{ color: accent }}><EventIcon size={28} /></span>
-                                <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                                  {e.featured && <span style={{ color: c.orangeDark, fontSize: "9px", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px" }}>Featured</span>}
-                                  <span style={{ color: c.tanDark, fontSize: "10px", fontWeight: "600", textTransform: "uppercase", letterSpacing: "1.5px" }}>{e.category}</span>
-                                </div>
-                              </div>
-                              <h3 style={{ color: c.green1, fontSize: "16px", fontWeight: "700", marginBottom: "8px", lineHeight: 1.3, fontFamily: BODY_FONT }}><EventTitle event={e} /></h3>
-                              <p style={{ color: c.tanDark, fontSize: "13px", lineHeight: 1.45, marginBottom: "14px" }}>{e.shortDescription}</p>
-                              <div style={{ display: "flex", flexDirection: "column", gap: "5px", borderTop: `1px solid ${c.beige}`, paddingTop: "12px" }}>
-                                <p style={{ color: c.green2, fontSize: "13px", fontWeight: "600", display: "flex", alignItems: "center", gap: "6px" }}><Icons.Clock />{e.allDay ? "All Day" : formatDate(e.startDateTime, "time")}<span style={{ color: c.tanDark, fontWeight: "500" }}>· {e.costType === "free" ? "Free" : "Ticketed"}</span></p>
-                                <p style={{ color: c.tanDark, fontSize: "12px", display: "flex", alignItems: "center", gap: "6px" }}><Icons.MapPin />{e.venueName}</p>
-                              </div>
+                return Object.values(eventsByDay).map(({ date, events }) => {
+                  const today = isSameDay(date, new Date());
+                  return (
+                    <div key={date.toDateString()} style={{ marginBottom: "44px" }}>
+                      <div style={{ display: "flex", alignItems: "flex-end", flexWrap: "wrap", gap: "8px 16px", borderBottom: `2px solid ${today ? c.orangeDark : c.green1}`, paddingBottom: "10px", marginBottom: "4px" }}>
+                        <h2 style={{ color: today ? c.orangeDark : c.green1, fontFamily: DISPLAY_FONT, fontWeight: "400", fontSize: "clamp(26px, 4vw, 36px)", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1, margin: 0 }}>{formatDate(date, "day")}</h2>
+                        {today && <span style={{ fontFamily: SCRIPT_FONT, color: c.orangeDark, fontSize: "24px", lineHeight: 1 }}>today</span>}
+                        <span style={{ color: c.tanDark, fontSize: "12px", fontWeight: "700", letterSpacing: "2px", textTransform: "uppercase", marginLeft: "auto" }}>{events.length} {events.length === 1 ? "event" : "events"}</span>
+                      </div>
+                      {events.length > 0 ? events.map((e, idx) => {
+                        const EventIcon = eventCategoryIcons[e.category] || LineIcons.Calendar;
+                        const accent = eventCategoryColors[e.category] || c.green1;
+                        return (
+                          <article key={e.id} onClick={() => openEvent(e, false)} className="r-gridTemplateColumns" style={{ display: "grid", "--r-gridTemplateColumns-m": "minmax(0, 1fr)", "--r-gridTemplateColumns-t": "200px minmax(0, 1fr)", "--r-gridTemplateColumns-d": "220px minmax(0, 1fr)", gap: "6px 36px", alignItems: "start", padding: "20px 0", borderTop: idx > 0 ? `1px solid ${c.beige}` : "none", cursor: "pointer" }}>
+                            <div>
+                              <p style={{ fontFamily: DISPLAY_FONT, color: accent, fontSize: "26px", lineHeight: 1, margin: "0 0 6px", textTransform: "uppercase" }}>{e.allDay ? "All Day" : formatDate(e.startDateTime, "time")}</p>
+                              <p style={{ display: "flex", alignItems: "center", gap: "6px", color: c.tanDark, fontSize: "11px", fontWeight: "700", letterSpacing: "1.5px", textTransform: "uppercase", margin: "0 0 4px" }}><span style={{ color: accent, display: "inline-flex" }}><EventIcon size={16} /></span>{e.category}<span aria-hidden="true">·</span>{e.costType === "free" ? "Free" : "Ticketed"}{e.featured && <><span aria-hidden="true">·</span><span style={{ color: c.yellowDark }}>Featured</span></>}</p>
+                              <p style={{ color: c.green2Dark, fontSize: "13.5px", fontWeight: "600", display: "flex", alignItems: "center", gap: "6px", margin: 0 }}><Icons.MapPin />{e.venueName}</p>
                             </div>
-                          );
-                        })}
-                      </div>
-                    ) : (
-                      <div style={{ backgroundColor: c.white, borderRadius: "12px", padding: "24px", textAlign: "center", border: `1px solid ${c.beige}` }}>
-                        <p style={{ color: c.tanDark, fontSize: "14px" }}>No events added yet for this day.</p>
-                      </div>
-                    )}
-                  </div>
-                ));
+                            <div style={{ minWidth: 0 }}>
+                              <h3 style={{ color: c.green1, fontSize: "clamp(20px, 2.6vw, 24px)", fontFamily: DISPLAY_FONT, fontWeight: "400", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.1, margin: "0 0 8px" }}><EventTitle event={e} /></h3>
+                              <p style={{ color: "#3f4a3e", fontSize: "15.5px", lineHeight: 1.65, margin: 0 }}>{e.shortDescription}</p>
+                            </div>
+                          </article>
+                        );
+                      }) : (
+                        <p style={{ color: c.tanDark, fontSize: "14.5px", fontStyle: "italic", margin: "16px 0 0" }}>No events added yet for this day.</p>
+                      )}
+                    </div>
+                  );
+                });
               })()}
             </div>
           </section>
-          <section className="r-padding" style={{ "--r-padding-m": "48px 16px", "--r-padding-t": "72px 16px", "--r-padding-d": "72px 16px", backgroundColor: c.green1 }}>
+
+          {/* Submit-an-event panel, brand gradient like the guide pages' newsletter panels */}
+          <section className="r-padding" style={{ "--r-padding-m": "48px 16px", "--r-padding-t": "72px 16px", "--r-padding-d": "72px 16px", background: "linear-gradient(135deg, #2C5235 0%, #1F4A72 100%)" }}>
             <div style={{ maxWidth: "600px", margin: "0 auto", textAlign: "center" }}>
-              <p className="r-fontSize" style={{ color: "#F1AF38", "--r-fontSize-m": "11px", "--r-fontSize-t": "12px", "--r-fontSize-d": "12px", fontWeight: "600", letterSpacing: "3px", marginBottom: "14px", textTransform: "uppercase" }}>Get On The Calendar</p>
-              <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "30px", "--r-fontSize-t": "44px", "--r-fontSize-d": "44px", fontWeight: "400", color: c.cream, marginBottom: "14px", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.05 }}>Have an Event to Share?</h2>
-              <p className="r-fontSize" style={{ color: c.beige, "--r-fontSize-m": "15px", "--r-fontSize-t": "17px", "--r-fontSize-d": "17px", lineHeight: 1.6, marginBottom: "28px" }}>Hosting something the city should know about? Get it in front of 37.1M+ views.</p>
+              <p className="r-fontSize" style={{ color: "#F1AF38", "--r-fontSize-m": "11px", "--r-fontSize-t": "12px", "--r-fontSize-d": "12px", fontWeight: "700", letterSpacing: "3px", marginBottom: "14px", textTransform: "uppercase" }}>Get On The Calendar</p>
+              <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "30px", "--r-fontSize-t": "44px", "--r-fontSize-d": "44px", fontWeight: "400", color: "#F7F1E7", marginBottom: "14px", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.05 }}>Have an Event to Share?</h2>
+              <p className="r-fontSize" style={{ color: "#EBDFC1", "--r-fontSize-m": "15px", "--r-fontSize-t": "17px", "--r-fontSize-d": "17px", lineHeight: 1.6, marginBottom: "28px" }}>Hosting something the city should know about? Get it in front of 37.1M+ views.</p>
               <button onClick={() => { setShowEventForm(true); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="dm-cta r-padding r-fontSize" style={{ display: "inline-block", "--r-padding-m": "16px 32px", "--r-padding-t": "18px 40px", "--r-padding-d": "18px 40px", color: "#20291F", fontWeight: "700", borderRadius: "50px", border: "none", cursor: "pointer", "--r-fontSize-m": "15px", "--r-fontSize-t": "16px", "--r-fontSize-d": "16px" }}>Submit Your Event →</button>
             </div>
           </section>
