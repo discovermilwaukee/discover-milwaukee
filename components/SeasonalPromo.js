@@ -14,7 +14,7 @@ export default function SeasonalPromo({
   lead = "Milwaukee's Christmas",
   accent = "pop-up",
   tail = "bars",
-  text = "23 holiday pop-up bars with dates, hours, cover charges and kid-friendly windows, each checked against the bar's own site.",
+  text = "23 holiday pop-up bars with dates, hours, tickets and kid-friendly windows.",
   cta = "See the pop-up bar guide",
 }) {
   return (
