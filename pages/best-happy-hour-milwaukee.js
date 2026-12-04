@@ -338,7 +338,7 @@ export default function BestHappyHourMilwaukee() {
         </nav>
 
         <div style={{ maxWidth: "860px", margin: "0 auto", padding: "48px 24px" }}>
-          <SeasonalPromo text="Happy hour is the warm-up. 23 holiday pop-up bars across Milwaukee, with dates, hours, cover charges and kid-friendly windows, each checked against the bar's own site." />
+          <SeasonalPromo text="Happy hour is the warm-up. 23 holiday pop-up bars across Milwaukee, with dates, hours, tickets and kid-friendly windows." />
           <NewsletterCTA />
 
           <div style={{ backgroundColor: c.yellow, padding: "18px 22px", borderRadius: "14px", marginBottom: "40px" }}>
