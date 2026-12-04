@@ -338,7 +338,7 @@ export default function BestHappyHourMilwaukee() {
         </nav>
 
         <div style={{ maxWidth: "860px", margin: "0 auto", padding: "48px 24px" }}>
-          <SeasonalPromo text="Happy hour is the warm-up. 20 holiday pop-up bars across Milwaukee, with dates, hours, cover charges and kid-friendly windows, each checked against the bar's own site." />
+          <SeasonalPromo text="Happy hour is the warm-up. 23 holiday pop-up bars across Milwaukee, with dates, hours, cover charges and kid-friendly windows, each checked against the bar's own site." />
           <NewsletterCTA />
 
           <div style={{ backgroundColor: c.yellow, padding: "18px 22px", borderRadius: "14px", marginBottom: "40px" }}>
@@ -373,7 +373,7 @@ export default function BestHappyHourMilwaukee() {
 
           <section id="at-a-glance" style={{ marginBottom: "60px", scrollMarginTop: "90px" }}>
             <SectionHeader number="01" accent={c.blue2} title="Milwaukee Happy Hour at a Glance" blurb="Fast picks for common questions." />
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "14px" }}>
+            <dl style={{ margin: 0, borderTop: `2px solid ${c.green1}` }}>
               {[
                 { label: "Earliest HH start", value: "Lupi & Iris (2 p.m. Mon–Fri), Story Hill BKC & Tre Rivali (2 p.m. Tue–Sat)" },
                 { label: "Longest single-day HH", value: "The Wicked Hop (Tue 11 a.m.–10 p.m.) · Mason Street Grill (Mon 4–8:30)" },
@@ -384,13 +384,13 @@ export default function BestHappyHourMilwaukee() {
                 { label: "Best rooftop HH", value: "The Outsider at Kimpton Journeyman" },
                 { label: "Best hotel-bar HH", value: "Mason Street Grill (Pfister), Movida (Hotel Madrid)" },
                 { label: "Best pure value", value: "Steny's (Mon $1 off everything), Miller Time ($4 taps), Lupi & Iris ($4 beers Mon–Fri 2–6), Gathering Place ($2 off pours)" },
-              ].map((g, i) => (
-                <div key={g.label} style={{ backgroundColor: c.white, border: `1px solid ${c.beige}`, borderTop: `5px solid ${TONES[i % TONES.length]}`, borderRadius: "14px", padding: "18px 20px" }}>
-                  <p style={{ color: c.green1, fontSize: "11px", fontWeight: "700", letterSpacing: "2px", textTransform: "uppercase", margin: "0 0 8px" }}>{g.label}</p>
-                  <p style={{ color: c.ink, fontSize: "14px", lineHeight: 1.55, margin: 0 }}>{g.value}</p>
+              ].map((g) => (
+                <div key={g.label} className="r-gridTemplateColumns" style={{ display: "grid", "--r-gridTemplateColumns-m": "minmax(0, 1fr)", "--r-gridTemplateColumns-t": "220px minmax(0, 1fr)", "--r-gridTemplateColumns-d": "240px minmax(0, 1fr)", gap: "4px 32px", padding: "16px 0", borderBottom: `1px solid ${c.beige}`, alignItems: "start" }}>
+                  <dt style={{ color: c.green1, fontFamily: DISPLAY, fontWeight: 400, fontSize: "18px", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.2, margin: 0 }}>{g.label}</dt>
+                  <dd style={{ color: c.ink, fontSize: "15.5px", lineHeight: 1.65, margin: 0 }}>{g.value}</dd>
                 </div>
               ))}
-            </div>
+            </dl>
           </section>
 
           <section id="filter" style={{ marginBottom: "60px", scrollMarginTop: "90px" }}>
