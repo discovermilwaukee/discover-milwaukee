@@ -29,8 +29,9 @@ else echo "  ✓ source present for every live (200) page"; fi
 # 2. content markers
 comp="$CAND/components/DiscoverMilwaukee.js"
 if [ -f "$comp" ]; then
-  grep -qF "37.1 MILLION" "$comp" || { echo "  ✗ component lacks '37.1 MILLION'"; fail=1; }
+  grep -qF "48.8 MILLION" "$comp" || { echo "  ✗ component lacks '48.8 MILLION'"; fail=1; }
   grep -qF "22.1 MILLION" "$comp" && { echo "  ✗ component has STALE '22.1 MILLION'"; fail=1; }
+  grep -qF "37.1 MILLION" "$comp" && { echo "  ✗ component has STALE '37.1 MILLION'"; fail=1; }
 else
   echo "  ✗ no components/DiscoverMilwaukee.js"; fail=1
 fi

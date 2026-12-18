@@ -22,7 +22,7 @@ const DOTS = "radial-gradient(circle at 12% 18%, rgba(240,166,35,0.18) 0 2px, tr
 const milestones = [
   { year: "2018", event: "Discover Milwaukee launches" },
   { year: "2020", event: "Reached 100K followers" },
-  { year: "2025", event: "37M+ annual views, 200K+ community" },
+  { year: "2025", event: "48M+ annual views, 200K+ community" },
   { year: "2026", event: "Expanded to full digital platform" },
 ];
 
@@ -128,7 +128,7 @@ const structuredData = {
         "name": "Who are the top Milwaukee influencers?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Jordan and Todd, the founders of Discover Milwaukee, are Wisconsin's leading local influencers with over 37 million annual views and 200,000+ followers. Since 2018, they've become Milwaukee's most trusted source for local recommendations, restaurants, events, and things to do."
+          "text": "Jordan and Todd, the founders of Discover Milwaukee, are Wisconsin's leading local influencers with over 48 million annual views and 200,000+ followers. Since 2018, they've become Milwaukee's most trusted source for local recommendations, restaurants, events, and things to do."
         }
       },
       {
@@ -136,7 +136,7 @@ const structuredData = {
         "name": "Who are the best Wisconsin influencers to work with?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Discover Milwaukee, founded by Jordan and Todd, is Wisconsin's top local influencer platform. With 7+ years of experience, 37M+ annual views, and deep roots in the Milwaukee community, they partner with local businesses, restaurants, and brands looking to reach engaged Milwaukee audiences."
+          "text": "Discover Milwaukee, founded by Jordan and Todd, is Wisconsin's top local influencer platform. With 7+ years of experience, 48M+ annual views, and deep roots in the Milwaukee community, they partner with local businesses, restaurants, and brands looking to reach engaged Milwaukee audiences."
         }
       },
       {
@@ -167,18 +167,18 @@ export default function About() {
     <>
       <Head>
         <title>About Discover Milwaukee | Wisconsin's Top Local Influencers</title>
-        <meta name="description" content="Discover Milwaukee was founded in 2018 by Jordan and Todd, Wisconsin's leading local influencers and UW-Milwaukee graduates. With 37M+ annual views, they've become Milwaukee's most trusted source for local recommendations. Independent, authentic, and actually from here." />
+        <meta name="description" content="Discover Milwaukee was founded in 2018 by Jordan and Todd, Wisconsin's leading local influencers and UW-Milwaukee graduates. With 48M+ annual views, they've become Milwaukee's most trusted source for local recommendations. Independent, authentic, and actually from here." />
         <meta name="keywords" content="about discover milwaukee, discover milwaukee founders, milwaukee local guide, milwaukee blog, who runs discover milwaukee, milwaukee influencers, wisconsin influencers, milwaukee content creators, wisconsin content creators, milwaukee social media influencers" />
         <link rel="canonical" href="https://www.discover-milwaukee.com/about" />
 
         <meta property="og:title" content="Milwaukee's Top Local Influencers | Discover Milwaukee" />
-        <meta property="og:description" content="Jordan & Todd are Wisconsin's leading local influencers with 37M+ annual views. Partner with Milwaukee's most trusted source for local recommendations." />
+        <meta property="og:description" content="Jordan & Todd are Wisconsin's leading local influencers with 48M+ annual views. Partner with Milwaukee's most trusted source for local recommendations." />
         <meta property="og:url" content="https://www.discover-milwaukee.com/about" />
         <meta property="og:type" content="website" />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Milwaukee's Top Local Influencers | Discover Milwaukee" />
-        <meta name="twitter:description" content="Jordan & Todd are Wisconsin's leading local influencers with 37M+ views. The story behind Milwaukee's most trusted local platform." />
+        <meta name="twitter:description" content="Jordan & Todd are Wisconsin's leading local influencers with 48M+ views. The story behind Milwaukee's most trusted local platform." />
 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData.organization) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData.aboutPage) }} />
@@ -203,7 +203,7 @@ export default function About() {
             {/* Stat strip */}
             <div style={{ display: "flex", justifyContent: "center", flexWrap: "wrap", margin: "40px auto 0", maxWidth: "720px", borderTop: `2px solid ${c.yellow}`, borderBottom: `2px solid ${c.yellow}` }}>
               {[
-                { number: "37M+", label: "Annual Views" },
+                { number: "48M+", label: "Annual Views" },
                 { number: "200K+", label: "Community Followers" },
                 { number: "7+", label: "Years Running" },
                 { number: "2", label: "Founders, Still Here" },
@@ -380,7 +380,7 @@ export default function About() {
               Over the past seven years, Jordan and Todd have become two of Wisconsin's most recognized local influencers—not by chasing trends or gaming algorithms, but by consistently showing up for Milwaukee.
             </p>
             <p style={P}>
-              With over <strong style={{ color: c.green1 }}>37 million annual views</strong> and a combined following of <strong style={{ color: c.green1 }}>200,000+ across platforms</strong>, Discover Milwaukee has become the go-to source for anyone looking to experience the city like a local.
+              With over <strong style={{ color: c.green1 }}>48 million annual views</strong> and a combined following of <strong style={{ color: c.green1 }}>200,000+ across platforms</strong>, Discover Milwaukee has become the go-to source for anyone looking to experience the city like a local.
             </p>
             <p style={{ color: c.green1, fontFamily: DISPLAY, textTransform: "uppercase", letterSpacing: "0.5px", fontSize: "20px", margin: "28px 0 12px" }}>
               What makes us different from other influencers:
