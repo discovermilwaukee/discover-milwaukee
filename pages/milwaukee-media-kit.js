@@ -41,6 +41,13 @@ const VIEWS = [
   { n: "TikTok", v: "2.6M" },
 ];
 
+// Total views by year; 2026 is through mid-December.
+const YOY = [
+  { v: "37.1M", l: "Views in 2025" },
+  { v: "48.8M", l: "Views in 2026" },
+  { v: "+32%", l: "Growth", hi: true },
+];
+
 const PACKAGES = [
   { t: "One-Time Feature", d: "A single, native post or story built for your launch, opening, or event — written and shot to blend into the feed, not interrupt it." },
   { t: "Ongoing Partnership", d: "A steady drumbeat of content across the season so Milwaukee sees your brand more than once. Consistency is what turns awareness into foot traffic." },
@@ -150,7 +157,7 @@ const faqSchema = {
       name: "What is in the Discover Milwaukee media kit?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Audience reach and demographics, per-platform following (Instagram, TikTok, Facebook), partnership package types, content formats, and the brands we have worked with. Discover Milwaukee reached 48.8 million views in 2026 with 254,000+ followers, 79.2% aged 18–44.",
+        text: "Audience reach and demographics, per-platform following (Instagram, TikTok, Facebook), partnership package types, content formats, and the brands we have worked with. Discover Milwaukee reached 48.8 million views in 2026, up 32% from 37.1 million in 2025, with 254,000+ followers, 79.2% aged 18–44.",
       },
     },
     {
@@ -449,6 +456,28 @@ export default function MediaKitPage() {
         <p style={{ color: "#F1AF38", textAlign: "center", fontSize: "13px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "2px", margin: "28px auto 0" }}>
           100% Organic — No Boosted Posts, No Paid Reach
         </p>
+      </section>
+
+      {/* YEAR OVER YEAR */}
+      <section aria-labelledby="yoy-heading" style={{ backgroundColor: c.cream, borderBottom: `1px solid ${c.beige}`, padding: "40px 16px" }}>
+        <div style={{ maxWidth: "1000px", margin: "0 auto", textAlign: "center" }}>
+          <Kicker>Year Over Year</Kicker>
+          <h2 id="yoy-heading" style={{ fontFamily: DISPLAY, fontWeight: 400, fontSize: "clamp(24px, 3.6vw, 34px)", textTransform: "uppercase", color: c.green1, margin: "0 0 24px" }}>
+            Growing Every Year
+          </h2>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(100px, 1fr))", gap: "12px", maxWidth: "720px", margin: "0 auto" }}>
+            {YOY.map((y) => (
+              <div key={y.l} style={{ backgroundColor: y.hi ? c.yellow : "#fff", border: `1px solid ${y.hi ? c.yellow : c.beige}`, borderRadius: "16px", padding: "22px 16px" }}>
+                <div style={{ fontFamily: DISPLAY, fontWeight: 400, fontSize: "clamp(32px, 4.5vw, 44px)", color: c.green1, lineHeight: 1 }}>{y.v}</div>
+                <div style={{ color: y.hi ? "#294D32" : c.tanDark, fontSize: "13px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "1px", marginTop: "8px" }}>{y.l}</div>
+              </div>
+            ))}
+          </div>
+          <p style={{ color: c.ink, fontSize: "clamp(16px, 2vw, 19px)", fontWeight: 600, maxWidth: "720px", margin: "28px auto 0", lineHeight: 1.5 }}>
+            Instagram views more than doubled, from 13.4M in 2025 to 28.9M in 2026.
+          </p>
+          <p style={{ color: c.tanDark, fontSize: "12px", margin: "10px auto 0" }}>2026 figures through mid-December.</p>
+        </div>
       </section>
 
       {/* AUDIENCE + PLATFORMS */}
