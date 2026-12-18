@@ -63,7 +63,7 @@ the repo: only ~9 pages (no SEO landing pages), say "22.1 MILLION", old partner 
 - Sitemap: 81 `<loc>` URLs
 - All 61 pages carry JSON-LD structured data
 - Canonical on every page except `/privacy` and `/terms`
-- Reach stat reads **"48.8 MILLION"** (37.1M or 22.1M ⇒ you are on a stale copy — STOP)
+- Reach stat reads **"34.9 MILLION"** (48.8M, 37.1M or 22.1M ⇒ you are on a stale copy — STOP)
 - Per-page titles/descriptions exactly as in `seo-inventory.tsv`
 
 ---
@@ -139,7 +139,7 @@ consolidation/deploy. It is presumed to be on the machine that ran the
 **What you're looking for** — a project folder that has ALL of:
 - `pages/best-bbq-milwaukee.js` (and the other 18 names listed in §1) — i.e. ~80
   page files, not ~60
-- `components/DiscoverMilwaukee.js` containing `48.8 MILLION` (not 37.1M or 22.1M)
+- `components/DiscoverMilwaukee.js` containing `34.9 MILLION` (not 48.8M, 37.1M or 22.1M)
 - a `.vercel/` folder linked to project `prj_F8777My55Y0YJVpAfsxQZbDioDry`, and/or
   shell history showing `vercel deploy --prod` around 2026-05-02
 - `public/sitemap.xml` with **81** `<loc>` entries (the live count), not 60

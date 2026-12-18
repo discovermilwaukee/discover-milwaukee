@@ -41,13 +41,13 @@ else
 fi
 
 # 4. Reach stat: must be the live value, never the stale-copy value.
-if grep -qF "22.1 MILLION" components/DiscoverMilwaukee.js || grep -qF "37.1 MILLION" components/DiscoverMilwaukee.js; then
-  say "  ✗ STALE COPY MARKER ('22.1 MILLION' or '37.1 MILLION') present"; fail=1
+if grep -qE "(22\.1|37\.1|48\.8) MILLION" components/DiscoverMilwaukee.js; then
+  say "  ✗ STALE COPY MARKER (22.1 / 37.1 / 48.8 MILLION) present"; fail=1
 fi
-if grep -qF "48.8 MILLION" components/DiscoverMilwaukee.js; then
-  say "  ✓ reach stat '48.8 MILLION' present"
+if grep -qF "34.9 MILLION" components/DiscoverMilwaukee.js; then
+  say "  ✓ reach stat '34.9 MILLION' present"
 else
-  say "  ✗ reach stat '48.8 MILLION' missing"; fail=1
+  say "  ✗ reach stat '34.9 MILLION' missing"; fail=1
 fi
 
 # 5. Nav.js must exist (was absent from the old incomplete source).
