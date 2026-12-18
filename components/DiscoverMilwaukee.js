@@ -84,7 +84,7 @@ const PAGE_SEO = {
   },
   partner: {
     title: "Advertise in Milwaukee | Partner With Discover Milwaukee",
-    description: "Advertise in Milwaukee with Discover Milwaukee: 37M+ yearly views on Instagram, TikTok & Facebook. Sponsored content, influencer marketing & brand partnerships.",
+    description: "Advertise in Milwaukee with Discover Milwaukee: 48M+ yearly views on Instagram, TikTok & Facebook. Sponsored content, influencer marketing & brand partnerships.",
     canonical: "/partner",
     ogType: "website",
   }
@@ -2418,7 +2418,7 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
               {/* Trust strip — canonical stats, hairline dividers */}
               <div className="dm-fade-up dm-delay-4 r-gap r-margin r-padding" style={{ display: "inline-flex", flexWrap: "wrap", justifyContent: "center", alignItems: "center", "--r-gap-m": "22px", "--r-gap-t": "44px", "--r-gap-d": "44px", "--r-margin-m": "30px auto 0", "--r-margin-t": "40px auto 0", "--r-margin-d": "40px auto 0", "--r-padding-m": "24px 22px", "--r-padding-t": "28px 44px", "--r-padding-d": "28px 44px", borderTop: `2px solid ${c.yellow}`, borderBottom: `2px solid ${c.yellow}` }}>
                 {[
-                  { n: "37.1M+", l: "views a year" },
+                  { n: "48.8M+", l: "views a year" },
                   { n: "99", l: "local guides" },
                   { n: "8 yrs", l: "covering MKE" }
                 ].map((s, i) => (
@@ -2452,7 +2452,7 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
               {/* Brands & partners CTA — prominent inquiry panel */}
               <div className="r-margin r-padding" style={{ "--r-margin-m": "40px auto 0", "--r-margin-t": "56px auto 0", "--r-margin-d": "56px auto 0", maxWidth: "640px", backgroundColor: c.green1, borderRadius: "16px", "--r-padding-m": "30px 22px", "--r-padding-t": "40px 44px", "--r-padding-d": "40px 44px", textAlign: "center" }}>
                 <p className="r-fontSize" style={{ color: "#F1AF38", "--r-fontSize-m": "11px", "--r-fontSize-t": "12px", "--r-fontSize-d": "12px", fontWeight: "600", letterSpacing: "3px", textTransform: "uppercase", margin: "0 0 12px" }}>For Brands &amp; Partners</p>
-                <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, color: c.cream, "--r-fontSize-m": "26px", "--r-fontSize-t": "36px", "--r-fontSize-d": "36px", fontWeight: "400", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.05, margin: "0 0 14px" }}>Reach 37.1M+ views a year</h2>
+                <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, color: c.cream, "--r-fontSize-m": "26px", "--r-fontSize-t": "36px", "--r-fontSize-d": "36px", fontWeight: "400", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.05, margin: "0 0 14px" }}>Reach 48.8M+ views a year</h2>
                 <p className="r-fontSize" style={{ color: c.beige, "--r-fontSize-m": "14px", "--r-fontSize-t": "16px", "--r-fontSize-d": "16px", lineHeight: 1.6, margin: "0 auto 26px", maxWidth: "460px" }}>Put your brand in front of Milwaukee's most engaged local audience. Let's talk about working together.</p>
                 <button onClick={() => { window.location.href = "/milwaukee-media-kit"; }} className="dm-cta r-padding r-fontSize" style={{ "--r-padding-m": "16px 30px", "--r-padding-t": "18px 40px", "--r-padding-d": "18px 40px", color: "#20291F", fontWeight: "700", border: "none", borderRadius: "50px", "--r-fontSize-m": "16px", "--r-fontSize-t": "17px", "--r-fontSize-d": "17px", cursor: "pointer", fontFamily: BODY_FONT }}>
                   Inquire About Partnering →
@@ -2633,16 +2633,16 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
               <div style={{ textAlign: "center", marginBottom: "40px" }}>
                 <p style={{ color: "#F1AF38", fontSize: "12px", fontWeight: "700", letterSpacing: "3px", marginBottom: "12px", textTransform: "uppercase" }}>Trusted Across Milwaukee</p>
                 <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, color: c.cream, "--r-fontSize-m": "30px", "--r-fontSize-t": "44px", "--r-fontSize-d": "44px", fontWeight: "400", textAlign: "center", textTransform: "uppercase", letterSpacing: "0.5px", marginBottom: "10px" }}>The City Is Already Watching</h2>
-                <p className="r-fontSize" style={{ color: c.beige, "--r-fontSize-m": "15px", "--r-fontSize-t": "17px", "--r-fontSize-d": "17px", maxWidth: "560px", margin: "0 auto", lineHeight: 1.6 }}>37.1 million views a year from locals who use us to decide where to actually go.</p>
+                <p className="r-fontSize" style={{ color: c.beige, "--r-fontSize-m": "15px", "--r-fontSize-t": "17px", "--r-fontSize-d": "17px", maxWidth: "560px", margin: "0 auto", lineHeight: 1.6 }}>48.8 million views a year from locals who use us to decide where to actually go.</p>
               </div>
 
               {/* Reach breakdown — canonical numbers */}
               <div className="r-gridTemplateColumns r-gap" style={{ display: "grid", "--r-gridTemplateColumns-m": "repeat(2, 1fr)", "--r-gridTemplateColumns-t": "repeat(4, 1fr)", "--r-gridTemplateColumns-d": "repeat(4, 1fr)", "--r-gap-m": "12px", "--r-gap-t": "18px", "--r-gap-d": "18px", marginBottom: "16px" }}>
                 {[
-                  { n: "Instagram", v: "13.4M" },
-                  { n: "Facebook", v: "19.5M*" },
-                  { n: "TikTok", v: "4.2M" },
-                  { n: "Total Reach", v: "37.1M" }
+                  { n: "Instagram", v: "28.9M" },
+                  { n: "Facebook", v: "17.3M" },
+                  { n: "TikTok", v: "2.6M" },
+                  { n: "Total Reach", v: "48.8M" }
                 ].map((p, i) => (
                   <div key={p.n} className={`dm-fade-up dm-delay-${i + 1} r-padding`} style={{ backgroundColor: p.n === "Total Reach" ? "rgba(240,166,35,0.12)" : "rgba(255,255,255,0.06)", borderRadius: "16px", "--r-padding-m": "18px", "--r-padding-t": "26px", "--r-padding-d": "26px", textAlign: "center", border: p.n === "Total Reach" ? `2px solid ${c.yellow}` : "1px solid rgba(255,255,255,0.1)" }}>
                     <div className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, color: p.n === "Total Reach" ? c.yellow : c.cream, "--r-fontSize-m": "26px", "--r-fontSize-t": "36px", "--r-fontSize-d": "36px", lineHeight: 1 }}>{p.v}</div>
@@ -2650,7 +2650,7 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
                   </div>
                 ))}
               </div>
-              <p style={{ color: c.beige, fontSize: "11px", textAlign: "center", opacity: 0.9, marginBottom: "44px" }}>Views per year across our channels. *Facebook projected from 11/25 onward.</p>
+              <p style={{ color: c.beige, fontSize: "11px", textAlign: "center", opacity: 0.9, marginBottom: "44px" }}>Views per year across our channels.</p>
 
               {/* Secondary conversion — lock in a subscriber */}
               <div className="r-padding" style={{ backgroundColor: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.14)", borderRadius: "16px", "--r-padding-m": "28px 22px", "--r-padding-t": "44px", "--r-padding-d": "44px", textAlign: "center", maxWidth: "680px", margin: "0 auto" }}>
@@ -3208,7 +3208,7 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
             <div style={{ maxWidth: "600px", margin: "0 auto", textAlign: "center" }}>
               <p className="r-fontSize" style={{ color: "#F1AF38", "--r-fontSize-m": "11px", "--r-fontSize-t": "12px", "--r-fontSize-d": "12px", fontWeight: "700", letterSpacing: "3px", marginBottom: "14px", textTransform: "uppercase" }}>Get On The Calendar</p>
               <h2 className="r-fontSize" style={{ fontFamily: DISPLAY_FONT, "--r-fontSize-m": "30px", "--r-fontSize-t": "44px", "--r-fontSize-d": "44px", fontWeight: "400", color: "#F7F1E7", marginBottom: "14px", textTransform: "uppercase", letterSpacing: "0.5px", lineHeight: 1.05 }}>Have an Event to Share?</h2>
-              <p className="r-fontSize" style={{ color: "#EBDFC1", "--r-fontSize-m": "15px", "--r-fontSize-t": "17px", "--r-fontSize-d": "17px", lineHeight: 1.6, marginBottom: "28px" }}>Hosting something the city should know about? Get it in front of 37.1M+ views.</p>
+              <p className="r-fontSize" style={{ color: "#EBDFC1", "--r-fontSize-m": "15px", "--r-fontSize-t": "17px", "--r-fontSize-d": "17px", lineHeight: 1.6, marginBottom: "28px" }}>Hosting something the city should know about? Get it in front of 48.8M+ views.</p>
               <button onClick={() => { setShowEventForm(true); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="dm-cta r-padding r-fontSize" style={{ display: "inline-block", "--r-padding-m": "16px 32px", "--r-padding-t": "18px 40px", "--r-padding-d": "18px 40px", color: "#20291F", fontWeight: "700", borderRadius: "50px", border: "none", cursor: "pointer", "--r-fontSize-m": "15px", "--r-fontSize-t": "16px", "--r-fontSize-d": "16px" }}>Submit Your Event →</button>
             </div>
           </section>
@@ -3683,18 +3683,17 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
                 <h2 className="r-fontSize" style={{ color: c.cream, "--r-fontSize-m": "20px", "--r-fontSize-t": "24px", "--r-fontSize-d": "24px", fontWeight: "900", textTransform: "uppercase" }}>The Reach</h2>
               </div>
               <div className="r-padding" style={{ textAlign: "center", "--r-padding-m": "24px", "--r-padding-t": "36px", "--r-padding-d": "36px", background: `linear-gradient(135deg, ${c.yellow} 0%, #D87437 100%)`, borderRadius: "20px", marginBottom: "24px" }}>
-                <div className="r-fontSize" style={{ "--r-fontSize-m": "36px", "--r-fontSize-t": "56px", "--r-fontSize-d": "56px", fontWeight: "900", color: "#20291F" }}>37.1 MILLION</div>
-                <div className="r-fontSize" style={{ "--r-fontSize-m": "14px", "--r-fontSize-t": "18px", "--r-fontSize-d": "18px", color: "#20291F", fontWeight: "700", letterSpacing: "2px" }}>VIEWS IN 2025</div>
+                <div className="r-fontSize" style={{ "--r-fontSize-m": "36px", "--r-fontSize-t": "56px", "--r-fontSize-d": "56px", fontWeight: "900", color: "#20291F" }}>48.8 MILLION</div>
+                <div className="r-fontSize" style={{ "--r-fontSize-m": "14px", "--r-fontSize-t": "18px", "--r-fontSize-d": "18px", color: "#20291F", fontWeight: "700", letterSpacing: "2px" }}>VIEWS IN 2026</div>
               </div>
               <div className="r-gridTemplateColumns r-gap" style={{ display: "grid", "--r-gridTemplateColumns-m": "repeat(2, 1fr)", "--r-gridTemplateColumns-t": "repeat(4, 1fr)", "--r-gridTemplateColumns-d": "repeat(4, 1fr)", "--r-gap-m": "10px", "--r-gap-t": "14px", "--r-gap-d": "14px" }}>
-                {[{ n: "Instagram", v: "13.4M" }, { n: "Facebook", v: "19.5M*" }, { n: "TikTok", v: "4.2M" }, { n: "TOTAL", v: "37.1M" }].map(p => (
+                {[{ n: "Instagram", v: "28.9M" }, { n: "Facebook", v: "17.3M" }, { n: "TikTok", v: "2.6M" }, { n: "TOTAL", v: "48.8M" }].map(p => (
                   <div key={p.n} className="r-padding" style={{ backgroundColor: "rgba(255,255,255,0.05)", borderRadius: "14px", "--r-padding-m": "14px", "--r-padding-t": "20px", "--r-padding-d": "20px", textAlign: "center", border: p.n === "TOTAL" ? `2px solid ${c.yellow}` : "none" }}>
                     <div className="r-fontSize" style={{ color: p.n === "TOTAL" ? c.yellow : c.cream, "--r-fontSize-m": "20px", "--r-fontSize-t": "26px", "--r-fontSize-d": "26px", fontWeight: "900" }}>{p.v}</div>
                     <div style={{ color: c.beige, fontSize: "12px", fontWeight: "600", textTransform: "uppercase" }}>{p.n}</div>
                   </div>
                 ))}
               </div>
-              <p style={{ color: c.beige, fontSize: "11px", textAlign: "center", marginTop: "12px", opacity: 0.9 }}>*Projected based on numbers from 11/25 onward</p>
               
               {/* Quick CTA Box */}
               <div 
@@ -3735,7 +3734,7 @@ export function DiscoverMilwaukee({ initialPage = "home" }) {
               </div>
               <div className="r-gridTemplateColumns r-gap" style={{ display: "grid", "--r-gridTemplateColumns-m": "1fr", "--r-gridTemplateColumns-t": "repeat(3, 1fr)", "--r-gridTemplateColumns-d": "repeat(3, 1fr)", "--r-gap-m": "16px", "--r-gap-t": "24px", "--r-gap-d": "24px" }}>
                 {[
-                  { icon: "📈", title: "37 million views that go somewhere", body: "Reach only counts if it acts. Ours does — 37.1M views a year from locals who use us to decide where to actually go." },
+                  { icon: "📈", title: "48.8 million views that go somewhere", body: "Reach only counts if it acts. Ours does — 48.8M views a year from locals who use us to decide where to actually go." },
                   { icon: "🤝", title: "You inherit the trust we've earned", body: "Milwaukee already takes our word for it. Feature with us and that credibility points at you from day one — no warming up a cold audience." },
                   { icon: "💸", title: "They show up ready to spend", body: "Our audience is 79% ages 18–44 — locals who try new places, go out midweek, and spend money here. You're reaching the people who fill rooms and tabs." }
                 ].map((b, i) => (

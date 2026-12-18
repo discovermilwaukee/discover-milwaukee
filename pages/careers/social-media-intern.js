@@ -128,7 +128,7 @@ const faqs = [
 ];
 
 const jobDescriptionHTML = `
-<p>Discover Milwaukee is the city's go-to guide for what to eat, drink, and do in MKE. In 2025 our content reached 37.1 million views, and we have built an audience of 235,000+ followers (79.2% aged 18–44) across Instagram, TikTok, and Facebook. We're hiring a part-time Social Media Intern for fall and winter 2026 to help create the content Milwaukee actually watches, and to help find and activate the brand partnerships that fund it.</p>
+<p>Discover Milwaukee is the city's go-to guide for what to eat, drink, and do in MKE. In 2026 our content reached 48.8 million views, and we have built an audience of 235,000+ followers (79.2% aged 18–44) across Instagram, TikTok, and Facebook. We're hiring a part-time Social Media Intern for fall and winter 2026 to help create the content Milwaukee actually watches, and to help find and activate the brand partnerships that fund it.</p>
 <p><strong>Pay:</strong> $17+/hour. <strong>Hours:</strong> ~10–15/week, with potential to increase based on needs. <strong>Location:</strong> Milwaukee, WI (hybrid). <strong>Term:</strong> Fall–Winter 2026 with possible extension into the new year.</p>
 <h3>Responsibilities</h3>
 <p>This is a dynamic role: expect your responsibilities to shift based on what we need week to week.</p>
@@ -295,7 +295,7 @@ export default function SocialMediaIntern() {
               Milwaukee&apos;s Front Row Seat
             </h2>
             <p style={{ color: "#4a4a4a", fontSize: "16px", lineHeight: 1.8, marginBottom: "16px", fontFamily: BODY }}>
-              Discover Milwaukee is the city&apos;s go-to guide for what to eat, drink, and do in MKE. When something&apos;s happening (a new restaurant, a festival, a patio worth the wait), we&apos;re the ones telling Milwaukee about it. In 2025 our content reached <strong>37.1 million views</strong>, and we&apos;ve built an audience of <strong>235,000+ followers</strong> across Instagram, TikTok, and Facebook, most of them locals aged 18–44 who actually go do the things we post.
+              Discover Milwaukee is the city&apos;s go-to guide for what to eat, drink, and do in MKE. When something&apos;s happening (a new restaurant, a festival, a patio worth the wait), we&apos;re the ones telling Milwaukee about it. In 2026 our content reached <strong>48.8 million views</strong>, and we&apos;ve built an audience of <strong>235,000+ followers</strong> across Instagram, TikTok, and Facebook, most of them locals aged 18–44 who actually go do the things we post.
             </p>
             <p style={{ color: "#4a4a4a", fontSize: "16px", lineHeight: 1.8, margin: 0, fontFamily: BODY }}>
               We&apos;re growing, and this internship sits at the center of two things that make us go: creating content people love, and building the brand partnerships that let us keep doing it. You&apos;ll get real reps in both.

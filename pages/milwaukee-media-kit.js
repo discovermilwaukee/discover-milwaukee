@@ -23,7 +23,7 @@ const c = {
 };
 
 const HEADLINE_STATS = [
-  { v: "37.1M", l: "Views in 2025" },
+  { v: "48.8M", l: "Views in 2026" },
   { v: "254K+", l: "Followers" },
   { v: "79.2%", l: "Aged 18–44" },
   { v: "#38", l: "U.S. media market" },
@@ -36,9 +36,9 @@ const FOLLOWERS = [
 ];
 
 const VIEWS = [
-  { n: "Instagram", v: "13.4M" },
-  { n: "Facebook", v: "19.5M*" },
-  { n: "TikTok", v: "4.2M" },
+  { n: "Instagram", v: "28.9M" },
+  { n: "Facebook", v: "17.3M" },
+  { n: "TikTok", v: "2.6M" },
 ];
 
 const PACKAGES = [
@@ -59,7 +59,7 @@ const FORMATS = [
 ];
 
 const MOVES = [
-  { title: "37 Million Views That Go Somewhere", body: "Reach only counts if it acts. Ours does — 37.1M views a year from locals who use us to decide where to actually go." },
+  { title: "48.8 Million Views That Go Somewhere", body: "Reach only counts if it acts. Ours does — 48.8M views a year from locals who use us to decide where to actually go." },
   { title: "You Inherit the Trust We've Earned", body: "Milwaukee already takes our word for it. Feature with us and that credibility points at you from day one — no warming up a cold audience." },
   { title: "They Show Up Ready to Spend", body: "Our audience is 79% ages 18–44 — locals who try new places, go out midweek, and spend money here. You're reaching the people who fill rooms and tabs." },
 ];
@@ -150,7 +150,7 @@ const faqSchema = {
       name: "What is in the Discover Milwaukee media kit?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Audience reach and demographics, per-platform following (Instagram, TikTok, Facebook), partnership package types, content formats, and the brands we have worked with. Discover Milwaukee reached 37.1 million views in 2025 with 254,000+ followers, 79.2% aged 18–44.",
+        text: "Audience reach and demographics, per-platform following (Instagram, TikTok, Facebook), partnership package types, content formats, and the brands we have worked with. Discover Milwaukee reached 48.8 million views in 2026 with 254,000+ followers, 79.2% aged 18–44.",
       },
     },
     {
@@ -158,7 +158,7 @@ const faqSchema = {
       name: "How big is Discover Milwaukee's following?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "254,000+ followers across Instagram (157K), Facebook (50K), and TikTok (47K), reaching 37.1 million views in 2025.",
+        text: "254,000+ followers across Instagram (157K), Facebook (50K), and TikTok (47K), reaching 48.8 million views in 2026.",
       },
     },
     {
@@ -182,7 +182,7 @@ const faqSchema = {
       name: "How do I advertise or market my business in Milwaukee?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The most efficient way to advertise in Milwaukee is through a trusted local platform whose audience already acts on its recommendations. Discover Milwaukee reaches 37.1 million views a year across Instagram, TikTok and Facebook. Submit the partner intake form to get a tailored plan.",
+        text: "The most efficient way to advertise in Milwaukee is through a trusted local platform whose audience already acts on its recommendations. Discover Milwaukee reaches 48.8 million views a year across Instagram, TikTok and Facebook. Submit the partner intake form to get a tailored plan.",
       },
     },
     {
@@ -203,7 +203,7 @@ const serviceSchema = {
   serviceType: "Influencer marketing, sponsored content and advertising",
   url: `${SITE}/milwaukee-media-kit`,
   description:
-    "Media kit for brands and agencies: 37.1M annual views, 254K+ followers across Instagram, TikTok and Facebook, 79.2% aged 18–44. Sponsored content, influencer marketing and event partnerships in the Milwaukee market.",
+    "Media kit for brands and agencies: 48.8M annual views, 254K+ followers across Instagram, TikTok and Facebook, 79.2% aged 18–44. Sponsored content, influencer marketing and event partnerships in the Milwaukee market.",
   provider: {
     "@type": "Organization",
     name: "Discover Milwaukee",
@@ -393,7 +393,7 @@ export default function MediaKitPage() {
         <title>Milwaukee Media Kit | Advertising & Marketing in Milwaukee, WI</title>
         <meta
           name="description"
-          content="Discover Milwaukee's media kit for brands & agencies: 37.1M annual views, 254K+ followers across Instagram, TikTok & Facebook, 79% aged 18–44. Advertising, influencer marketing, sponsored content & event partnerships across Milwaukee and Wisconsin."
+          content="Discover Milwaukee's media kit for brands & agencies: 48.8M annual views, 254K+ followers across Instagram, TikTok & Facebook, 79% aged 18–44. Advertising, influencer marketing, sponsored content & event partnerships across Milwaukee and Wisconsin."
         />
         <meta name="keywords" content="advertising in Milwaukee, marketing in Milwaukee, Milwaukee media kit, Milwaukee influencer marketing, Wisconsin advertising, Milwaukee advertising, how to advertise in Milwaukee" />
         <link rel="canonical" href={`${SITE}/milwaukee-media-kit`} />
@@ -401,7 +401,7 @@ export default function MediaKitPage() {
         <meta property="og:title" content="Milwaukee Media Kit | Advertise With Discover Milwaukee" />
         <meta
           property="og:description"
-          content="37.1M annual views. 254K+ followers. 79% aged 18–44. Reach the Milwaukee market through the city's most trusted local platform."
+          content="48.8M annual views. 254K+ followers. 79% aged 18–44. Reach the Milwaukee market through the city's most trusted local platform."
         />
         <meta property="og:url" content={`${SITE}/milwaukee-media-kit`} />
         <meta property="og:image" content={`${SITE}/logo.png`} />
@@ -476,7 +476,7 @@ export default function MediaKitPage() {
           </div>
 
           <div style={{ backgroundColor: "#fff", border: `1px solid ${c.beige}`, borderRadius: "16px", padding: "28px" }}>
-            <h3 style={{ fontFamily: DISPLAY, fontWeight: 400, fontSize: "22px", textTransform: "uppercase", color: c.green1, margin: "0 0 18px" }}>Views by Platform (2025)</h3>
+            <h3 style={{ fontFamily: DISPLAY, fontWeight: 400, fontSize: "22px", textTransform: "uppercase", color: c.green1, margin: "0 0 18px" }}>Views by Platform (2026)</h3>
             {VIEWS.map((p) => (
               <div key={p.n} style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", padding: "12px 0", borderBottom: `1px solid ${c.beige}` }}>
                 <span style={{ fontSize: "15px", fontWeight: 600, color: c.ink }}>{p.n}</span>
@@ -485,9 +485,8 @@ export default function MediaKitPage() {
             ))}
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", padding: "14px 0 0" }}>
               <span style={{ fontSize: "15px", fontWeight: 700, color: c.green1 }}>Total</span>
-              <span style={{ fontFamily: DISPLAY, fontWeight: 400, fontSize: "30px", color: c.green1 }}>37.1M</span>
+              <span style={{ fontFamily: DISPLAY, fontWeight: 400, fontSize: "30px", color: c.green1 }}>48.8M</span>
             </div>
-            <p style={{ color: c.tanDark, fontSize: "11px", marginTop: "12px", marginBottom: 0 }}>*Facebook projected from 11/25 onward.</p>
           </div>
 
           <div style={{ backgroundColor: c.yellow, borderRadius: "16px", padding: "28px", display: "flex", flexDirection: "column", justifyContent: "center", textAlign: "center" }}>
