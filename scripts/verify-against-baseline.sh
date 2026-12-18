@@ -45,9 +45,9 @@ chunk=$(grep -oE '/_next/static/chunks/[^"]+\.js' "$TMP/partner.html" | sort -u 
   | while read -r c; do curl -s "$BASE_URL$c" -o "$TMP/c.js"; \
       grep -qF "Request Partnership Options" "$TMP/c.js" && { cp "$TMP/c.js" "$TMP/comp.js"; echo "$c"; }; done | head -1)
 if [ -f "$TMP/comp.js" ]; then
-  grep -qF "48.8 MILLION" "$TMP/comp.js" || { echo "  ✗ reach stat != '48.8 MILLION'"; fail=1; }
+  grep -qF "34.9 MILLION" "$TMP/comp.js" || { echo "  ✗ reach stat != '34.9 MILLION'"; fail=1; }
   grep -qF "22.1 MILLION" "$TMP/comp.js" && { echo "  ✗ STALE COPY DETECTED ('22.1 MILLION')"; fail=1; }
-  grep -qF "37.1 MILLION" "$TMP/comp.js" && { echo "  ✗ STALE COPY DETECTED ('37.1 MILLION')"; fail=1; }
+  grep -qE "(37\.1|48\.8) MILLION" "$TMP/comp.js" && { echo "  ✗ STALE COPY DETECTED (37.1 / 48.8 MILLION)"; fail=1; }
 else
   echo "  ✗ could not locate partner component chunk"; fail=1
 fi

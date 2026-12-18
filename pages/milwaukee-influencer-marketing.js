@@ -45,7 +45,7 @@ const faqSchema = {
       name: "How do brands reach the Milwaukee market on social media?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The most efficient route is partnering with established local creators and platforms whose audiences already trust their recommendations. Discover Milwaukee, for example, reaches 48.8 million views a year across Instagram, TikTok, and Facebook with 235,000+ followers, 79.2% aged 18–44.",
+        text: "The most efficient route is partnering with established local creators and platforms whose audiences already trust their recommendations. Discover Milwaukee, for example, reaches 34.9 million views a year across Instagram, TikTok, and Facebook with 235,000+ followers, 79.2% aged 18–44.",
       },
     },
     {
@@ -205,7 +205,7 @@ export default function MilwaukeeInfluencerMarketing() {
 
         <H2>Working with Discover Milwaukee</H2>
         <P>
-          Discover Milwaukee is the city&apos;s most-followed independent local platform, built by two Milwaukee natives since 2018. It reaches 48.8 million views a year across Instagram, TikTok, and Facebook, with 235,000+ followers and an audience that is 79.2% aged 18–44 — the young professionals, couples, and friend groups who fill rooms and tabs across the city. You can read more{" "}
+          Discover Milwaukee is the city&apos;s most-followed independent local platform, built by two Milwaukee natives since 2018. It reaches 34.9 million views a year across Instagram, TikTok, and Facebook, with 235,000+ followers and an audience that is 79.2% aged 18–44 — the young professionals, couples, and friend groups who fill rooms and tabs across the city. You can read more{" "}
           <Link href="/about" style={{ color: c.blue2Dark, fontWeight: 600 }}>about who we are</Link>.
         </P>
 

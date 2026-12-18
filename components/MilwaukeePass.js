@@ -664,7 +664,7 @@ function CompareCell({ v }) {
 // / AUDIENCE) so nothing here invents an Annual-Pass performance claim.
 const PROMO_SCENES = [
   { id: "spend", type: "stat", overline: "Milwaukee · 2025", stat: "$2.5B", cap: "spent by visitors across the county — in a single year.", dur: 3800 },
-  { id: "aud", type: "duo", overline: "And they look to us", statA: "235K+", labA: "engaged local followers", statB: "48.8M", labB: "views in 2026", cap: "Discover Milwaukee is where the city decides where to go.", dur: 4000 },
+  { id: "aud", type: "duo", overline: "And they look to us", statA: "235K+", labA: "engaged local followers", statB: "34.9M", labB: "views in 2026", cap: "Discover Milwaukee is where the city decides where to go.", dur: 4000 },
   { id: "loyal", type: "stat", overline: "What the data shows", stat: "72%", cap: "are more likely to spend with the brands they're loyal to.", note: "Deloitte, 2025", dur: 3800 },
   { id: "offer", type: "lines", overline: "Your move", l1: "List one perk.", l2: "It's free.", cap: "No fee. No POS. Live all year.", dur: 3600 },
   { id: "flow", type: "flow", overline: "And one visit compounds", cap: "The platform tracks every redemption.", dur: 4600 },

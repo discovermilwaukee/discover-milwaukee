@@ -51,7 +51,7 @@ const faqSchema = {
       "name": "How can I advertise my business in Milwaukee?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Partner with Discover Milwaukee. We offer sponsored content, event promotion, giveaways, and brand partnerships that reach over 48 million annual views across Instagram, TikTok, and Facebook. Submit the partner intake form to get tailored options."
+        "text": "Partner with Discover Milwaukee. We offer sponsored content, event promotion, giveaways, and brand partnerships that reach over 34 million annual views across Instagram, TikTok, and Facebook. Submit the partner intake form to get tailored options."
       }
     },
     {
@@ -59,7 +59,7 @@ const faqSchema = {
       "name": "What is Discover Milwaukee's audience reach?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Discover Milwaukee reached 48.8 million views in 2026 across Instagram, Facebook, and TikTok, with 79.2% of the audience aged 18-44 - local people deciding where to eat, drink, and spend money in Milwaukee."
+        "text": "Discover Milwaukee reached 34.9 million views in 2026 across Instagram, Facebook, and TikTok, with 79.2% of the audience aged 18-44 - local people deciding where to eat, drink, and spend money in Milwaukee."
       }
     },
     {

@@ -23,7 +23,7 @@ const c = {
 };
 
 const HEADLINE_STATS = [
-  { v: "48.8M", l: "Views in 2026" },
+  { v: "34.9M", l: "Views in 2026" },
   { v: "254K+", l: "Followers" },
   { v: "79.2%", l: "Aged 18–44" },
   { v: "#38", l: "U.S. media market" },
@@ -36,16 +36,9 @@ const FOLLOWERS = [
 ];
 
 const VIEWS = [
-  { n: "Instagram", v: "28.9M" },
+  { n: "Instagram", v: "15.0M" },
   { n: "Facebook", v: "17.3M" },
   { n: "TikTok", v: "2.6M" },
-];
-
-// Total views by year; 2026 is through mid-December.
-const YOY = [
-  { v: "37.1M", l: "Views in 2025" },
-  { v: "48.8M", l: "Views in 2026" },
-  { v: "+32%", l: "Growth", hi: true },
 ];
 
 const PACKAGES = [
@@ -66,7 +59,7 @@ const FORMATS = [
 ];
 
 const MOVES = [
-  { title: "48.8 Million Views That Go Somewhere", body: "Reach only counts if it acts. Ours does — 48.8M views a year from locals who use us to decide where to actually go." },
+  { title: "34.9 Million Views That Go Somewhere", body: "Reach only counts if it acts. Ours does — 34.9M views a year from locals who use us to decide where to actually go." },
   { title: "You Inherit the Trust We've Earned", body: "Milwaukee already takes our word for it. Feature with us and that credibility points at you from day one — no warming up a cold audience." },
   { title: "They Show Up Ready to Spend", body: "Our audience is 79% ages 18–44 — locals who try new places, go out midweek, and spend money here. You're reaching the people who fill rooms and tabs." },
 ];
@@ -157,7 +150,7 @@ const faqSchema = {
       name: "What is in the Discover Milwaukee media kit?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Audience reach and demographics, per-platform following (Instagram, TikTok, Facebook), partnership package types, content formats, and the brands we have worked with. Discover Milwaukee reached 48.8 million views in 2026, up 32% from 37.1 million in 2025, with 254,000+ followers, 79.2% aged 18–44.",
+        text: "Audience reach and demographics, per-platform following (Instagram, TikTok, Facebook), partnership package types, content formats, and the brands we have worked with. Discover Milwaukee reached 34.9 million views in 2026 with 254,000+ followers, 79.2% aged 18–44.",
       },
     },
     {
@@ -165,7 +158,7 @@ const faqSchema = {
       name: "How big is Discover Milwaukee's following?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "254,000+ followers across Instagram (157K), Facebook (50K), and TikTok (47K), reaching 48.8 million views in 2026.",
+        text: "254,000+ followers across Instagram (157K), Facebook (50K), and TikTok (47K), reaching 34.9 million views in 2026.",
       },
     },
     {
@@ -189,7 +182,7 @@ const faqSchema = {
       name: "How do I advertise or market my business in Milwaukee?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The most efficient way to advertise in Milwaukee is through a trusted local platform whose audience already acts on its recommendations. Discover Milwaukee reaches 48.8 million views a year across Instagram, TikTok and Facebook. Submit the partner intake form to get a tailored plan.",
+        text: "The most efficient way to advertise in Milwaukee is through a trusted local platform whose audience already acts on its recommendations. Discover Milwaukee reaches 34.9 million views a year across Instagram, TikTok and Facebook. Submit the partner intake form to get a tailored plan.",
       },
     },
     {
@@ -210,7 +203,7 @@ const serviceSchema = {
   serviceType: "Influencer marketing, sponsored content and advertising",
   url: `${SITE}/milwaukee-media-kit`,
   description:
-    "Media kit for brands and agencies: 48.8M annual views, 254K+ followers across Instagram, TikTok and Facebook, 79.2% aged 18–44. Sponsored content, influencer marketing and event partnerships in the Milwaukee market.",
+    "Media kit for brands and agencies: 34.9M annual views, 254K+ followers across Instagram, TikTok and Facebook, 79.2% aged 18–44. Sponsored content, influencer marketing and event partnerships in the Milwaukee market.",
   provider: {
     "@type": "Organization",
     name: "Discover Milwaukee",
@@ -400,7 +393,7 @@ export default function MediaKitPage() {
         <title>Milwaukee Media Kit | Advertising & Marketing in Milwaukee, WI</title>
         <meta
           name="description"
-          content="Discover Milwaukee's media kit for brands & agencies: 48.8M annual views, 254K+ followers across Instagram, TikTok & Facebook, 79% aged 18–44. Advertising, influencer marketing, sponsored content & event partnerships across Milwaukee and Wisconsin."
+          content="Discover Milwaukee's media kit for brands & agencies: 34.9M annual views, 254K+ followers across Instagram, TikTok & Facebook, 79% aged 18–44. Advertising, influencer marketing, sponsored content & event partnerships across Milwaukee and Wisconsin."
         />
         <meta name="keywords" content="advertising in Milwaukee, marketing in Milwaukee, Milwaukee media kit, Milwaukee influencer marketing, Wisconsin advertising, Milwaukee advertising, how to advertise in Milwaukee" />
         <link rel="canonical" href={`${SITE}/milwaukee-media-kit`} />
@@ -408,7 +401,7 @@ export default function MediaKitPage() {
         <meta property="og:title" content="Milwaukee Media Kit | Advertise With Discover Milwaukee" />
         <meta
           property="og:description"
-          content="48.8M annual views. 254K+ followers. 79% aged 18–44. Reach the Milwaukee market through the city's most trusted local platform."
+          content="34.9M annual views. 254K+ followers. 79% aged 18–44. Reach the Milwaukee market through the city's most trusted local platform."
         />
         <meta property="og:url" content={`${SITE}/milwaukee-media-kit`} />
         <meta property="og:image" content={`${SITE}/logo.png`} />
@@ -458,28 +451,6 @@ export default function MediaKitPage() {
         </p>
       </section>
 
-      {/* YEAR OVER YEAR */}
-      <section aria-labelledby="yoy-heading" style={{ backgroundColor: c.cream, borderBottom: `1px solid ${c.beige}`, padding: "40px 16px" }}>
-        <div style={{ maxWidth: "1000px", margin: "0 auto", textAlign: "center" }}>
-          <Kicker>Year Over Year</Kicker>
-          <h2 id="yoy-heading" style={{ fontFamily: DISPLAY, fontWeight: 400, fontSize: "clamp(24px, 3.6vw, 34px)", textTransform: "uppercase", color: c.green1, margin: "0 0 24px" }}>
-            Growing Every Year
-          </h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(100px, 1fr))", gap: "12px", maxWidth: "720px", margin: "0 auto" }}>
-            {YOY.map((y) => (
-              <div key={y.l} style={{ backgroundColor: y.hi ? c.yellow : "#fff", border: `1px solid ${y.hi ? c.yellow : c.beige}`, borderRadius: "16px", padding: "22px 16px" }}>
-                <div style={{ fontFamily: DISPLAY, fontWeight: 400, fontSize: "clamp(32px, 4.5vw, 44px)", color: c.green1, lineHeight: 1 }}>{y.v}</div>
-                <div style={{ color: y.hi ? "#294D32" : c.tanDark, fontSize: "13px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "1px", marginTop: "8px" }}>{y.l}</div>
-              </div>
-            ))}
-          </div>
-          <p style={{ color: c.ink, fontSize: "clamp(16px, 2vw, 19px)", fontWeight: 600, maxWidth: "720px", margin: "28px auto 0", lineHeight: 1.5 }}>
-            Instagram views more than doubled, from 13.4M in 2025 to 28.9M in 2026.
-          </p>
-          <p style={{ color: c.tanDark, fontSize: "12px", margin: "10px auto 0" }}>2026 figures through mid-December.</p>
-        </div>
-      </section>
-
       {/* AUDIENCE + PLATFORMS */}
       <section style={{ maxWidth: "1000px", margin: "0 auto", padding: "64px 16px" }}>
         <div style={{ textAlign: "center", marginBottom: "40px" }}>
@@ -514,7 +485,7 @@ export default function MediaKitPage() {
             ))}
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", padding: "14px 0 0" }}>
               <span style={{ fontSize: "15px", fontWeight: 700, color: c.green1 }}>Total</span>
-              <span style={{ fontFamily: DISPLAY, fontWeight: 400, fontSize: "30px", color: c.green1 }}>48.8M</span>
+              <span style={{ fontFamily: DISPLAY, fontWeight: 400, fontSize: "30px", color: c.green1 }}>34.9M</span>
             </div>
           </div>
 
