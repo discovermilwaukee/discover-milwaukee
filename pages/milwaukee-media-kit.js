@@ -96,6 +96,31 @@ const REELS = [
     items: [
       { src: "/reels/this-weekend-in-milwaukee.mp4", title: "This Weekend in Milwaukee", views: 160000 },
       { src: "/reels/may-date-night.mp4", title: "Date Night in Milwaukee", views: 258000 },
+      {
+        title: "Festival Guide",
+        views: 67000,
+        images: [
+          { src: "/reels/festival-guide/1.jpg", alt: "Festivals and main events in July, presented by Nicolet Law" },
+          { src: "/reels/festival-guide/2.jpg", alt: "July 2 to 11: Summerfest, Bastille Days, Festa Italiana and more" },
+          { src: "/reels/festival-guide/3.jpg", alt: "July 11 to 16: Milwaukee's Best Sauce, Lincoln Village Fest, Waukesha County Fair and more" },
+          { src: "/reels/festival-guide/4.jpg", alt: "July 16 to 19: Riverwest Blueberry Festival, Taco Fest, Mi Gente Latin Beach Festival and more" },
+          { src: "/reels/festival-guide/5.jpg", alt: "July 19 to 30: German Fest, Brady Street Festival, Art Blaze Beach Party and more" },
+        ],
+      },
+      {
+        title: "Monthly Date Night Ideas",
+        views: 70000,
+        images: [
+          { src: "/reels/monthly-date-night/1.jpg", alt: "Discover Milwaukee's Monthly Date Ideas, July" },
+          { src: "/reels/monthly-date-night/2.jpg", alt: "Bastille Days, July 9 to 12 at Cathedral Square" },
+          { src: "/reels/monthly-date-night/3.jpg", alt: "Time Travelers Vintage Expo, Saturday July 11 at Baird Center" },
+          { src: "/reels/monthly-date-night/4.jpg", alt: "Rainbow Summer, July 14 to 19" },
+          { src: "/reels/monthly-date-night/5.jpg", alt: "Riverwalk Commons Concert Series, July 14 and 28" },
+          { src: "/reels/monthly-date-night/6.jpg", alt: "Milwaukee Night Market, July 22" },
+          { src: "/reels/monthly-date-night/7.jpg", alt: "Jazz in the Park, July 23 and 30" },
+          { src: "/reels/monthly-date-night/8.jpg", alt: "Art Blaze, July 30" },
+        ],
+      },
     ],
   },
   {
@@ -103,12 +128,15 @@ const REELS = [
     items: [
       { src: "/reels/winter-dining.mp4", title: "Winter Dining Experiences", views: 185000 },
       { src: "/reels/hidden-gem.mp4", title: "Hidden Gem Feature", views: 344000 },
+      { src: "/reels/il-ponte-new-restaurant-preview.mp4", title: "Il Ponte · New Restaurant Preview", views: 230000 },
+      { src: "/reels/dino-rib-food-preview.mp4", title: "Dino Rib Food Preview", views: 102000 },
     ],
   },
   {
     group: "Professional Sports Teams",
     items: [
       { src: "/reels/april-date-night.mp4", title: "Date Night in Milwaukee", views: 361000 },
+      { src: "/reels/brewers-postseason-watch-party.mp4", title: "Brewers Postseason Watch Party", views: 174000 },
     ],
   },
   {
@@ -116,12 +144,14 @@ const REELS = [
     items: [
       { src: "/reels/strawberry-festival.mp4", title: "Strawberry Festival · Cedarburg", views: 431000 },
       { src: "/reels/german-fest.mp4", title: "German Fest", views: 513000 },
+      { src: "/reels/state-fair-food-preview.mp4", title: "State Fair Food Preview", views: 336000 },
     ],
   },
   {
     group: "Local Markets",
     items: [
       { src: "/reels/sauced-night-market.mp4", title: "SAUCED Night Market", views: 196000 },
+      { src: "/reels/tosa-holiday-market.mp4", title: "Tosa Holiday Market", views: 244000 },
     ],
   },
   {
@@ -378,6 +408,131 @@ function ReelCard({ src, title, views, captions }) {
   );
 }
 
+// A multi-photo post in the same 9:16 card as the clips. Slides are 4:5 photos shown whole over a
+// blurred copy of themselves, swiped natively (scroll snap) or stepped with real Previous/Next buttons
+// and dots, so it works with touch, mouse, keyboard and screen readers.
+function ReelCarousel({ title, views, images }) {
+  const track = useRef(null);
+  const [index, setIndex] = useState(0);
+  const count = images.length;
+
+  const onScroll = () => {
+    const el = track.current;
+    if (!el || !el.clientWidth) return;
+    const i = Math.round(el.scrollLeft / el.clientWidth);
+    if (i !== index) setIndex(Math.max(0, Math.min(count - 1, i)));
+  };
+
+  const goTo = (i) => {
+    const el = track.current;
+    if (!el) return;
+    const next = Math.max(0, Math.min(count - 1, i));
+    const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollTo({ left: next * el.clientWidth, behavior: reduce ? "auto" : "smooth" });
+    setIndex(next);
+  };
+
+  const arrow = { ...reelControl, position: "absolute", top: "50%", transform: "translateY(-50%)", padding: "0", width: "34px", height: "34px", justifyContent: "center", zIndex: 2 };
+
+  return (
+    <div
+      role="region"
+      aria-roledescription="carousel"
+      aria-label={`${title}, ${count} photos`}
+      style={{ position: "relative", borderRadius: "16px", overflow: "hidden", aspectRatio: "9 / 16", backgroundColor: "#000", border: "1px solid rgba(255,255,255,0.14)", boxShadow: "0 10px 26px rgba(0,0,0,0.28)" }}
+    >
+      <div
+        ref={track}
+        onScroll={onScroll}
+        className="reel-track"
+        style={{ display: "flex", width: "100%", height: "100%", overflowX: "auto", overflowY: "hidden", scrollSnapType: "x mandatory", scrollbarWidth: "none", WebkitOverflowScrolling: "touch", overscrollBehaviorX: "contain" }}
+      >
+        {images.map((img, i) => (
+          <div
+            key={img.src}
+            role="group"
+            aria-roledescription="slide"
+            aria-label={`${i + 1} of ${count}`}
+            style={{ position: "relative", flex: "0 0 100%", width: "100%", height: "100%", scrollSnapAlign: "start", scrollSnapStop: "always", overflow: "hidden" }}
+          >
+            <img
+              src={img.src}
+              alt=""
+              aria-hidden="true"
+              draggable="false"
+              loading={i === 0 ? "eager" : "lazy"}
+              decoding="async"
+              style={{ position: "absolute", inset: "-10%", width: "120%", height: "120%", objectFit: "cover", filter: "blur(18px) brightness(0.55)", pointerEvents: "none" }}
+            />
+            <img
+              src={img.src}
+              alt={img.alt}
+              draggable="false"
+              loading={i === 0 ? "eager" : "lazy"}
+              decoding="async"
+              style={{ position: "relative", width: "100%", height: "100%", objectFit: "contain", display: "block" }}
+            />
+          </div>
+        ))}
+      </div>
+
+      {views != null && (
+        <div style={{ position: "absolute", top: "12px", right: "12px", backgroundColor: c.yellow, color: "#294D32", fontSize: "12px", fontWeight: 800, padding: "5px 10px", borderRadius: "50px" }}>
+          {formatViews(views)} views
+        </div>
+      )}
+      <div style={{ position: "absolute", top: "12px", left: "12px", ...reelControl, cursor: "default" }} aria-hidden="true">
+        <CarouselIcon />
+        {index + 1} / {count}
+      </div>
+
+      <button type="button" onClick={() => goTo(index - 1)} disabled={index === 0} aria-label={`Previous photo: ${title}`} style={{ ...arrow, left: "8px", opacity: index === 0 ? 0.35 : 1, cursor: index === 0 ? "default" : "pointer" }}>
+        <ChevronIcon dir="left" />
+      </button>
+      <button type="button" onClick={() => goTo(index + 1)} disabled={index === count - 1} aria-label={`Next photo: ${title}`} style={{ ...arrow, right: "8px", opacity: index === count - 1 ? 0.35 : 1, cursor: index === count - 1 ? "default" : "pointer" }}>
+        <ChevronIcon dir="right" />
+      </button>
+
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "30px 14px 12px", background: "linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.62) 60%, rgba(0,0,0,0) 100%)" }}>
+        <p style={{ color: "#fff", fontSize: "14px", fontWeight: 700, margin: "0 0 8px", lineHeight: 1.3 }}>{title}</p>
+        <div style={{ display: "flex", justifyContent: "center", gap: "6px" }}>
+          {images.map((img, i) => (
+            <button
+              key={img.src}
+              type="button"
+              onClick={() => goTo(i)}
+              aria-label={`Photo ${i + 1} of ${count}: ${title}`}
+              aria-current={i === index ? "true" : undefined}
+              style={{ width: "22px", height: "22px", padding: 0, border: "none", background: "transparent", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center" }}
+            >
+              <span aria-hidden="true" style={{ display: "block", width: i === index ? "18px" : "7px", height: "7px", borderRadius: "7px", backgroundColor: i === index ? c.yellow : "rgba(255,255,255,0.55)", transition: "width 160ms ease" }} />
+            </button>
+          ))}
+        </div>
+      </div>
+      <p className="sr-only" aria-live="polite">{`${title}: photo ${index + 1} of ${count}`}</p>
+    </div>
+  );
+}
+
+function CarouselIcon() {
+  return (
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="3" y="5" width="13" height="14" rx="2" />
+      <path d="M19 8v10" />
+      <path d="M22 10v6" />
+    </svg>
+  );
+}
+
+function ChevronIcon({ dir }) {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {dir === "left" ? <path d="M15 5l-7 7 7 7" /> : <path d="M9 5l7 7-7 7" />}
+    </svg>
+  );
+}
+
 export default function MediaKitPage() {
   const [partners, setPartners] = useState([]);
 
@@ -606,9 +761,13 @@ export default function MediaKitPage() {
                 <span style={{ flex: 1, height: "2px", backgroundColor: "rgba(255,255,255,0.15)" }} />
               </div>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(210px, 1fr))", gap: "18px" }}>
-                {cat.items.map((r) => (
-                  <ReelCard key={r.src} src={r.src} title={r.title} views={r.views} captions={r.captions} />
-                ))}
+                {cat.items.map((r) =>
+                  r.images ? (
+                    <ReelCarousel key={r.title} title={r.title} views={r.views} images={r.images} />
+                  ) : (
+                    <ReelCard key={r.src} src={r.src} title={r.title} views={r.views} captions={r.captions} />
+                  )
+                )}
               </div>
             </div>
           ))}

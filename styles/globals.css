@@ -509,3 +509,6 @@ video, iframe {
   background-color: #2C5235;
   color: #F7F1E7;
 }
+
+/* Media-kit photo carousels: native swipe with the scrollbar hidden (buttons and dots step it too). */
+.reel-track::-webkit-scrollbar { display: none; }
