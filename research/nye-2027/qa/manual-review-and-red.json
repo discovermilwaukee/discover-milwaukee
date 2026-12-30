@@ -1,0 +1,512 @@
+{
+ "yellow": [
+  {
+   "id": "new-year-s-eve-at-the-vig-2026-12-31",
+   "name": "New Year's Eve at The VIG",
+   "venue": "The VIG Milwaukee",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "the-seafood-shack-southside-new-year-eve-event-2026-12-31",
+   "name": "The Seafood Shack Southside New Year Eve Event",
+   "venue": "The Seafood Shack Restaurant Southside",
+   "why": [
+    "fewer than two agents fully confirmed",
+    "min prices differ: [5, 220]"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "roll-in-the-new-year-at-mana-tap-2026-12-31",
+   "name": "Roll in the New Year at Mana Tap",
+   "venue": "Mana Tap",
+   "why": [
+    "fewer than two agents fully confirmed",
+    "Listed end time 11:30 PM but page promises a midnight champagne toast and 'open extra late'"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-gala-at-american-legion-post-449-2026-12-31",
+   "name": "New Year's Eve Gala at American Legion Post 449",
+   "venue": "American Legion Post 449",
+   "why": [
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "nye-at-high-dive-w-3manydjs-asher-gray-greyhound-richard-galling-2026-12-31",
+   "name": "NYE at High Dive w/ 3ManyDJs (Asher Gray, Greyhound, Richard Galling)",
+   "venue": "High Dive MKE",
+   "why": [
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-at-bryant-s-2026-12-31",
+   "name": "New Year's Eve at Bryant's",
+   "venue": "Bryant's Cocktail Lounge",
+   "why": [
+    "fewer than two agents fully confirmed",
+    "/nye draft has conflicting versions (open 5 PM vs 7 PM; cover from 8 PM vs 10 PM; $100 package details) - cannot tell which is current",
+    "Cover start time 10pm (events page) vs 8pm (/nye page)"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "upper-bar-new-year-s-eve-party-2026-12-31",
+   "name": "Upper Bar New Year's Eve Party",
+   "venue": "Upper Bar",
+   "why": [
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "nye-karaoke-at-mo-s-irish-pub-downtown-2026-12-31",
+   "name": "NYE Karaoke at Mo's Irish Pub Downtown",
+   "venue": "Mo's Irish Pub Downtown",
+   "why": [
+    "fewer than two agents fully confirmed",
+    "Eventbrite shows no concrete date; Mo's own Milwaukee calendar shows no Dec 31 event (earliest Jan 2, 2027; calendar loads dynamically). AllEvents FAQ listed it as 'Dec 31 through Aug 6'. Date unconfirmed.",
+    "start times differ: ['18:00', '18:00 (irish new year toast); karaoke 22:00']"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "milwaukee-new-year-s-eve-bar-crawl-2027-pubcrawls-com-2026-12-31",
+   "name": "Milwaukee New Year's Eve Bar Crawl 2027 (PubCrawls.com)",
+   "venue": "Mo's Irish Pub Downtown (check-in) + participating bars",
+   "why": [
+    "Organizer page contains leftover 'Madison' template text",
+    "Only Mo's named as participating bar; others 'may be added'",
+    "Only Mo's is named as a participating bar; site claims '4+ Bars Participating'; site copy includes stray 'Madison' references"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-years-eve-milwaukee-nye-bar-crawl-all-access-party-pass-10-venues-nasstive-2",
+   "name": "New Years Eve Milwaukee NYE Bar Crawl - All Access Party Pass 10+ Venues (Nasstive)",
+   "venue": "Uncle Buck's (check-in) + Water Street-area bars",
+   "why": [
+    "Item name says '10+ Venues' but listing says '6+ venues'",
+    "Item name '10+ Venues' vs listing overview '6+ venues'",
+    "Packet title advertises '10+ Venues' but the Eventbrite listing says '6+ venues' with 'NYE 2027 lineup coming soon / MORE TO BE ANNOUNCED'."
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-six-course-tasting-menu-at-birch-2026-12-31",
+   "name": "New Year's Eve Six-Course Tasting Menu at Birch",
+   "venue": "Birch",
+   "why": [
+    "2026-27 date not established by the reports",
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "holiday-five-course-prix-fixe-at-esterev-dec-30-jan-2-2026-12-31",
+   "name": "Holiday Five-Course Prix Fixe at EsterEv (Dec 30 - Jan 2)",
+   "venue": "EsterEv",
+   "why": [
+    "2026-27 date not established by the reports",
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-three-course-prix-fixe-at-saffron-2026-12-31",
+   "name": "New Year's Eve Three-Course Prix Fixe at Saffron",
+   "venue": "Saffron Modern Indian Dining",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "No reachable source mentions a NYE three-course prix fixe at Saffron for 2026; website and reservations page silent."
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-portugal-inspired-a-la-carte-menu-at-amilinda-2026-12-31",
+   "name": "New Year's Eve Portugal-Inspired a la Carte Menu at Amilinda",
+   "venue": "Amilinda",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "The Portugal-inspired a la carte NYE menu is documented by Urban Milwaukee on Dec 26, 2025 and Milwaukee Magazine on Dec 22, 2025 for Dec 31, 2025. The undated embed on amilinda.com matches that 2025 post; no 2026-dated source repeats it. High risk this item is last year's menu."
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-four-course-prix-fixe-at-braise-2026-12-31",
+   "name": "New Year's Eve Four-Course Prix Fixe at Braise",
+   "venue": "Braise",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-four-course-dinner-at-moxie-food-drink-2026-12-31",
+   "name": "New Year's Eve Four-Course Dinner at MOXIE Food + Drink",
+   "venue": "MOXIE Food + Drink",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "No starting URLs supplied; candidate domains moxiefoodanddrink.com / moxiewfb.com do not resolve (DNS); Facebook/Instagram unreadable. Nothing reachable supports a four-course NYE dinner."
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-specials-at-the-bridgewater-modern-grill-2026-12-31",
+   "name": "New Year's Eve Specials at The Bridgewater Modern Grill",
+   "venue": "The Bridgewater Modern Grill",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "Venue website lists other upcoming events (January 2027) but nothing for Dec 31; the only source describing NYE specials at this Hospitality Democracy venue is Urban Milwaukee's Dec 28, 2023 guide."
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-specials-at-the-edison-2026-12-31",
+   "name": "New Year's Eve Specials at The Edison",
+   "venue": "The Edison",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "Venue website lists other upcoming events (January 2027) but nothing for Dec 31; the only source describing NYE specials at this Hospitality Democracy venue is Urban Milwaukee's Dec 28, 2023 guide."
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-specials-at-onesto-2026-12-31",
+   "name": "New Year's Eve Specials at Onesto",
+   "venue": "Onesto",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "Venue website lists other upcoming events (January 2027) but nothing for Dec 31; the only source describing NYE specials at this Hospitality Democracy venue is Urban Milwaukee's Dec 28, 2023 guide."
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-25-smoked-turkey-dinner-at-the-smoke-shack-2026-12-31",
+   "name": "New Year's Eve $25 Smoked Turkey Dinner at The Smoke Shack",
+   "venue": "The Smoke Shack",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "Given event ($25 smoked turkey dinner on Dec 31) not found on official site"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-dinner-at-nadi-plates-2026-12-31",
+   "name": "New Year's Eve Dinner at Nadi Plates",
+   "venue": "Nadi Plates",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "Venue calendar page shows no NYE dinner; no official text supports the event."
+   ],
+   "resolution": null
+  },
+  {
+   "id": "miramar-nye-ft-artifakts-okayjake-shanghai-doom-more-ab-baby-drew-birch-koobz-fo",
+   "name": "Miramar NYE ft. Artifakts, OkayJake, Shanghai Doom + more (AB Baby, Drew Birch, KOOBZ, Fossils)",
+   "venue": "The Miramar Theatre",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "Eventbrite ticket link returns 404 (listing removed or never published) and themiramartheatre.com returned HTTP 503 on four attempts over ~1 hour. No reachable source confirms the event."
+   ],
+   "resolution": null
+  },
+  {
+   "id": "rightwards-mural-hall-tiny-vamp-chapped-lips-hi-score-nye-five-band-bill-2026-12",
+   "name": "Rightwards, Mural Hall, Tiny Vamp, Chapped Lips, Hi Score (NYE five-band bill)",
+   "venue": "Back Alley Warehouse and Gallery",
+   "why": [
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-party-at-club-timbuktu-new-year-s-day-night-2027-01-01",
+   "name": "New Year's party at Club Timbuktu (New Year's Day night)",
+   "venue": "Club Timbuktu",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "allevents listing text ZIP 53212 vs JSON-LD ZIP 53224"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "marquette-women-s-basketball-vs-seton-hall-2027-01-03",
+   "name": "Marquette Women's Basketball vs. Seton Hall",
+   "venue": "Al McGuire Center",
+   "why": [
+    "fewer than two agents fully confirmed",
+    "start times differ: ['14:00 ct (espn shows 3:00 pm, interpreted as eastern)', '15:00 (espn; time zone not stated)']"
+   ],
+   "resolution": "Editor opened gomarquette.com: Jan 3 vs Seton Hall at the Al McGuire Center is listed but the tip time did not render. Manual."
+  },
+  {
+   "id": "kid-boogie-down-noon-year-s-eve-dance-party-2026-12-31",
+   "name": "Kid Boogie Down Noon Year's Eve Dance Party",
+   "venue": "The Bavarian Bierhaus",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "Betty Brinn Children's Museum's official page says Kid Boogie Down runs its noon ball drop at BBCM on Dec 31 2026 (9 AM-2 PM); a same-day Bierhaus party is unverified"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-pajama-party-noon-balloon-drop-2026-12-31",
+   "name": "New Year's Eve Pajama Party (noon balloon drop)",
+   "venue": "Milwaukee Yard (The Yard)",
+   "why": [
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": "Venue page has no date, hours or price; registration system unreadable. Manual."
+  },
+  {
+   "id": "british-new-year-countdown-at-6-p-m-2026-12-31",
+   "name": "British New Year Countdown at 6 p.m.",
+   "venue": "Three Lions Pub",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "WRONG-YEAR TRAP: the only Three Lions NYE listing found (Shepherd Express 'NYE Dance Party w/Mixtape', 8 PM dinner, 10 PM band, no cover, $50 VIP open bar) was posted Dec 7 2018 and does not mention a 6 pm British countdown"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "winter-walk-at-wehr-2026-12-31",
+   "name": "Winter Walk at Wehr",
+   "venue": "Wehr Nature Center (Whitnall Park)",
+   "why": [
+    "$5 non-member parking fee vs linked 'Free Parking Thursday' event on the same date"
+   ],
+   "resolution": "Registration had to be completed two days ahead (by Dec 29); not publishable as bookable."
+  },
+  {
+   "id": "paint-a-fairy-door-enchanted-woodland-free-drop-in-dec-30-2026-12-30",
+   "name": "Paint a Fairy Door: Enchanted Woodland (free drop-in, Dec 30)",
+   "venue": "Urban Ecology Center - Washington Park",
+   "why": [
+    "fewer than two agents fully confirmed",
+    "Calendar: free drop-in Dec 30; event page: 'Sold out' and 'This date has passed' labels (slug 2026-12-28)",
+    "Event page displays 'Sold out' and 'This date has passed' although Dec 30 is tomorrow and calendar says free drop-in, 'Just show up'"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "noon-year-s-eve-eve-dec-30-2026-12-30",
+   "name": "Noon Year's Eve Eve (Dec 30)",
+   "venue": "North Shore Library - Community Room",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "Packet city 'Glendale' vs library website address 711 Grace Street Suite 112, Bayside, WI 53217"
+   ],
+   "resolution": "Library site promotes it but no time could be read; address is Bayside, not Glendale. Manual: (414) 351-3461."
+  },
+  {
+   "id": "noon-year-s-eve-eve-dec-30-ages-5-and-under-2026-12-30",
+   "name": "Noon Year's Eve Eve (Dec 30; ages 5 and under)",
+   "venue": "Brown Deer Public Library",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "cool-fool-kite-snow-carving-festival-new-year-s-day-2027-01-01",
+   "name": "Cool Fool Kite & Snow Carving Festival (New Year's Day)",
+   "venue": "Veterans Park (lakefront)",
+   "why": [
+    "fewer than two agents fully confirmed",
+    "Address 1010 vs 1300 N Lincoln Memorial Dr between sources",
+    "start times differ: ['11:00', '11:00 (travel wisconsin)']"
+   ],
+   "resolution": "Single listing (Travel Wisconsin); organizer site stale. Manual: Gift of Wings (414) 273-5483."
+  },
+  {
+   "id": "kenosha-polar-bear-swim-diver-dan-s-2027-01-01",
+   "name": "Kenosha Polar Bear Swim (Diver Dan's)",
+   "venue": "Simmons Island Beach",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "Event has a documented cancellation history (canceled 4 of 5 years through 2022 for frigid temps/currents, per Kenosha.com Jan 1 2023); go/no-go is weather-dependent. Also, diverdans.com is an unrelated California shop - not the organizer."
+   ],
+   "resolution": "Third-party listings only; cancelled 4 of 5 recent years. Manual."
+  },
+  {
+   "id": "racine-dash-and-splash-5k-north-beach-polar-plunge-2027-01-01",
+   "name": "Racine Dash and Splash 5K + North Beach Polar Plunge",
+   "venue": "North Beach (Oasis) / Racine Yacht Club",
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed",
+    "Page content is for Jan 1, 2022, not 2027"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "riveredge-nature-center-new-year-s-day-excursion-luncheon-ozaukee-washington-bir",
+   "name": "Riveredge Nature Center - New Year's Day Excursion & Luncheon (Ozaukee Washington Birding Coalition)",
+   "venue": "Riveredge Nature Center",
+   "why": [
+    "fewer than two agents fully confirmed",
+    "Calendar lists end 1:00 pm; description says trip will 'end at noon' with lunch at noon.",
+    "Event page copy says the trip is to 'launch your 2026 list' while the listing date is January 1, 2027 (stale copy); calendar listing says '2027 list'"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-day-brunch-2027-01-01",
+   "name": "New Year's Day Brunch",
+   "venue": "LuLu Cafe & Bar",
+   "why": [
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": "Undated banner; manual call (414) 294-5858."
+  },
+  {
+   "id": "new-year-s-day-brunch-with-bottomless-mimosas-bloody-marys-walker-s-point-pub-cr",
+   "name": "New Year's Day Brunch with Bottomless Mimosas & Bloody Marys / Walker's Point Pub Crawl",
+   "venue": "LaCage Niteclub / The Den",
+   "why": [
+    "fewer than two agents fully confirmed",
+    "NYD lineup card shows 10:00 AM-10:00 PM while the Jan 1 calendar entry shows venue hours 4 PM-2:30 AM"
+   ],
+   "resolution": "No times or price posted; mentioned inside the LaCage NYE listing only."
+  },
+  {
+   "id": "one-more-spin-a-new-year-s-eve-experience-2026-12-31",
+   "name": "One More Spin | A New Year's Eve Experience",
+   "venue": "Waxed Vinyl Music Lounge",
+   "why": [
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "rustbucket-new-year-s-eve-at-maddy-s-2026-12-31",
+   "name": "Rustbucket - New Year's Eve at Maddy's",
+   "venue": "Maddy's Bar & Music Lounge",
+   "why": [
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "casino-royale-new-year-s-eve-gala-2026-12-31",
+   "name": "Casino Royale New Year's Eve Gala",
+   "venue": "3 Acres",
+   "why": [
+    "fewer than two agents fully confirmed",
+    "Listed $99/$195/$750 vs JSON-LD $113.39 / $846.27",
+    "Page text prices ($99/$195/$750/$50) differ from structured-data prices ($113.39/$221.48/$846.27/$58.24), likely fee-inclusive"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "new-year-s-eve-masquerade-party-2026-12-31",
+   "name": "New Year's Eve Masquerade Party",
+   "venue": "The Marianne Wedding & Event Venue",
+   "why": [
+    "fewer than two agents fully confirmed",
+    "allevents copy shows conflicting tier status: Enchanted Admission ($70) listed both InStock and SoldOut; Couples Deluxe ($110) SoldOut; Couples Deluxe for 2 ($120) InStock"
+   ],
+   "resolution": null
+  },
+  {
+   "id": "rideshare-taxi-designated-pickup-zones-deer-district-and-water-street-nye-2026",
+   "name": "Rideshare / taxi designated pickup zones, Deer District and Water Street, NYE 2026",
+   "venue": null,
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": "Only Fiserv Forum's standing Juneau Avenue rideshare zone is published; no NYE-specific zones exist."
+  },
+  {
+   "id": "milwaukee-county-sheriff-mpd-new-year-s-eve-owi-task-force-and-safety-advisories",
+   "name": "Milwaukee County Sheriff / MPD New Year's Eve OWI task force and safety advisories (Dec 2026)",
+   "venue": null,
+   "why": [
+    "an agent could not confirm",
+    "fewer than two agents fully confirmed"
+   ],
+   "resolution": "Nothing posted as of Dec 29; not published."
+  },
+  {
+   "id": "milwaukee-downtown-bid-21-where-to-celebrate-new-year-s-eve-2026-in-downtown-mil",
+   "name": "Milwaukee Downtown BID 21 'Where to Celebrate New Year's Eve 2026 in Downtown Milwaukee'",
+   "venue": null,
+   "why": [
+    "an agent could not confirm",
+    "Guide (Dec 16) lists 'New Year's Eve in Blu' without noting it is now sold out (Pfister page says sold out)"
+   ],
+   "resolution": null
+  }
+ ],
+ "red": [
+  {
+   "id": "annual-new-year-s-gala-2026-2026-12-31",
+   "name": "Annual New Year's Gala 2026",
+   "venue": "Four Points by Sheraton Milwaukee North Shore",
+   "why": [
+    "material contradiction reported",
+    "Description says 'ring in 2026' while title says 'Gala 2026' and date is Dec 31 (Thursday = 2026); possible copy carried over from last year",
+    "Ends 11:30 PM - before midnight"
+   ]
+  },
+  {
+   "id": "new-year-s-eve-at-five-o-clock-steakhouse-confirmed-hours-live-jazz-no-special-m",
+   "name": "New Year's Eve at Five O'Clock Steakhouse (confirmed hours + live jazz; no special menu posted)",
+   "venue": "Five O'Clock Steakhouse",
+   "why": [
+    "material contradiction reported",
+    "Posted NYE hours are 3:00-8:00 PM, yet the events page lists live music 8:30-10:30 pm on Dec 31, 2026 (after posted closing). One of the two is stale or the dining room closes before the bar/lounge.",
+    "Given name claims 'live jazz'; not stated on the page read"
+   ]
+  },
+  {
+   "id": "comedysportz-new-year-s-eve-match-early-bird-8-pm-sold-out-10-30-pm-match-availa",
+   "name": "ComedySportz New Year's Eve Match (Early Bird 8 PM - SOLD OUT; 10:30 PM match available)",
+   "venue": "ComedySportz Milwaukee",
+   "why": [
+    "material contradiction reported",
+    "Tempo listing page marks only the Early Bird show 'Sold out'; a direct fetch of the 10:30 PM event page (idjnVD) also displayed 'Sold out' next to its ticket option. 10:30 PM availability should be re-checked by the ticketing agent.",
+    "Given name says 10:30 PM match available; the 10:30pm event page itself showed the $50 package as 'Sold out' at retrieval (listing index page did not mark it sold out)"
+   ]
+  },
+  {
+   "id": "new-year-s-eve-masquerade-ball-2026-12-31",
+   "name": "New Year's Eve Masquerade Ball",
+   "venue": "Waukesha Elks Lodge Hall / Jolly Cork Pub",
+   "why": [
+    "material contradiction reported",
+    "Elks official site describes Dec 31, 2026 as a 'Thursday Night Social and Fundraiser Dinner 4-9 pm, Members & Guests', not a public Masquerade Ball; waukeshaevents.com (CVB calendar) lists a $25 Masquerade Ball with cocktails 5 PM, dinner 6 PM",
+    "Lodge's own site lists a 'Thursday Night Social and Fundraiser Dinner 4-9 pm - Members & Guests' on Dec 31, not a public $25 Masquerade Ball starting 5 pm"
+   ]
+  }
+ ]
+}

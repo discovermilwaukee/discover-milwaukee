@@ -1,0 +1,333 @@
+[
+ {
+  "id": "jan-01-milwaukee-bucks-vs-philadelphia-76ers",
+  "title": "Milwaukee Bucks vs. Philadelphia 76ers",
+  "startDateTime": "2027-01-01T19:00:00",
+  "venueName": "Fiserv Forum",
+  "category": "Sports",
+  "shortDescription": "Bucks home game vs. the Philadelphia 76ers at Fiserv Forum; tip-off 7:00 PM.",
+  "costType": "paid",
+  "sourceUrl": "https://www.fiservforum.com/events/detail/milwaukee-bucks-26-27"
+ },
+ {
+  "id": "dec-31-marquette-mens-basketball-vs-providence",
+  "title": "Marquette Men's Basketball vs. Providence",
+  "startDateTime": "2026-12-31T16:00:00",
+  "venueName": "Fiserv Forum",
+  "category": "Sports",
+  "shortDescription": "Marquette men's basketball hosts Providence at Fiserv Forum on New Year's Eve; 4 p.m. CT.",
+  "costType": "paid",
+  "sourceUrl": "https://gomarquette.com/sports/mens-basketball/schedule"
+ },
+ {
+  "id": "dec-31-marquette-womens-basketball-vs-seton-hall",
+  "title": "Marquette Women's Basketball vs. Seton Hall",
+  "startDateTime": "2026-12-31T12:00:00",
+  "venueName": "Al McGuire Center",
+  "category": "Sports",
+  "shortDescription": "New Year's Eve noon tip vs. Seton Hall at the Al McGuire Center.",
+  "costType": "paid",
+  "sourceUrl": "https://gomarquette.com/sports/womens-basketball/schedule"
+ },
+ {
+  "id": "dec-31-milwaukee-panthers-womens-basketball-vs-purdue-fort-wayne",
+  "title": "Milwaukee Panthers Women's Basketball vs. Purdue Fort Wayne",
+  "startDateTime": "2026-12-31T12:00:00",
+  "venueName": "Klotsche Center (UW-Milwaukee)",
+  "category": "Sports",
+  "shortDescription": "Horizon League game; UWM women host Purdue Fort Wayne at the Klotsche Center; 12:00 p.m.",
+  "costType": "paid",
+  "sourceUrl": "https://mkepanthers.com/sports/womens-basketball/schedule"
+ },
+ {
+  "id": "dec-30-milwaukee-admirals-vs-chicago",
+  "title": "Milwaukee Admirals vs. Chicago",
+  "startDateTime": "2026-12-30T18:30:00",
+  "venueName": "UW-Milwaukee Panther Arena",
+  "category": "Sports",
+  "shortDescription": "AHL home game vs. Chicago at UW-Milwaukee Panther Arena.",
+  "costType": "paid",
+  "sourceUrl": "https://www.milwaukeeadmirals.com/schedule"
+ },
+ {
+  "id": "dec-30-kwik-trip-holiday-face-off-presented-by-toyota-day-2-of-2",
+  "title": "Kwik Trip Holiday Face-Off presented by Toyota (Day 2 of 2)",
+  "startDateTime": "2026-12-30T16:00:00",
+  "venueName": "Fiserv Forum",
+  "category": "Sports",
+  "shortDescription": "College hockey tournament at Fiserv Forum. Dec 29 semifinals: UMass vs Arizona State 4:00 PM, Wisconsin vs Northern Michigan 7:30 PM; Dec 30 third-place game 4:00 PM followed by championship.",
+  "costType": "paid",
+  "sourceUrl": "https://www.fiservforum.com/events/detail/hfo26"
+ },
+ {
+  "id": "dec-31-harlem-globetrotters-rivalry-tour-presented-by-sprite",
+  "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
+  "startDateTime": "2026-12-31T12:00:00",
+  "venueName": "Fiserv Forum",
+  "category": "Family",
+  "shortDescription": "Harlem Globetrotters play two New Year's Eve games at Fiserv Forum, 12:00 PM and 5:00 PM.",
+  "costType": "paid",
+  "sourceUrl": "https://www.fiservforum.com/events/detail/harlem-globetrotters-26"
+ },
+ {
+  "id": "dec-30-spafford-new-years-at-the-vivarium",
+  "title": "Spafford - New Year's at the Vivarium",
+  "startDateTime": "2026-12-30T19:00:00",
+  "venueName": "Vivarium",
+  "category": "Live Music",
+  "shortDescription": "Three-night New Year's run: Dec 29 with Tall Tall Trees (7 PM), Dec 30 with Hot Like Mars (7 PM), Dec 31 three sets of Spafford (9 PM, doors 8 PM).",
+  "costType": "paid",
+  "sourceUrl": "https://www.pabsttheatergroup.com/events/detail/spafford-2026"
+ },
+ {
+  "id": "dec-31-spafford-new-years-at-the-vivarium",
+  "title": "Spafford - New Year's at the Vivarium",
+  "startDateTime": "2026-12-31T21:00:00",
+  "venueName": "Vivarium",
+  "category": "Live Music",
+  "shortDescription": "Three-night New Year's run: Dec 29 with Tall Tall Trees (7 PM), Dec 30 with Hot Like Mars (7 PM), Dec 31 three sets of Spafford (9 PM, doors 8 PM).",
+  "costType": "paid",
+  "sourceUrl": "https://www.pabsttheatergroup.com/events/detail/spafford-2026"
+ },
+ {
+  "id": "dec-31-seven-lions-stellar-spark-new-years-eve",
+  "title": "Seven Lions @ Stellar Spark New Year's Eve",
+  "startDateTime": "2026-12-31T19:00:00",
+  "venueName": "The Rave / Eagles Club",
+  "category": "Nightlife",
+  "shortDescription": "Stellar Spark Events' NYE show with Seven Lions, Andrew Bayer, Rad Cat and Nate Derus; 7pm.",
+  "costType": "paid",
+  "sourceUrl": "https://www.therave.com/concert_details.asp?id=8459"
+ },
+ {
+  "id": "dec-31-heated-rivalrave-new-years-eve",
+  "title": "Heated RivalRave New Year's Eve",
+  "startDateTime": "2026-12-31T22:00:00",
+  "venueName": "The Rave / Eagles Club",
+  "category": "Nightlife",
+  "shortDescription": "Club 90's presents the Heated RivalRave NYE dance party; 10pm, 18+.",
+  "costType": "paid",
+  "sourceUrl": "https://www.therave.com/concert_details.asp?id=8508"
+ },
+ {
+  "id": "dec-31-greg-warren-impulse-buy-comedy-tour",
+  "title": "Greg Warren: Impulse Buy Comedy Tour",
+  "startDateTime": "2026-12-31T17:00:00",
+  "venueName": "Milwaukee Improv (Brookfield)",
+  "category": "Comedy",
+  "shortDescription": "Greg Warren's New Year's shows: Thu Dec 31 5:00 PM & 7:30 PM (from $44.94); Fri Jan 1 7:00 PM (from $32.39).",
+  "costType": "paid",
+  "sourceUrl": "https://improv.com/milwaukee/comic/greg+warren/"
+ },
+ {
+  "id": "jan-01-greg-warren-impulse-buy-comedy-tour",
+  "title": "Greg Warren: Impulse Buy Comedy Tour",
+  "startDateTime": "2027-01-01T19:00:00",
+  "venueName": "Milwaukee Improv (Brookfield)",
+  "category": "Comedy",
+  "shortDescription": "Greg Warren's New Year's shows: Thu Dec 31 5:00 PM & 7:30 PM (from $44.94); Fri Jan 1 7:00 PM (from $32.39).",
+  "costType": "paid",
+  "sourceUrl": "https://improv.com/milwaukee/comic/greg+warren/"
+ },
+ {
+  "id": "dec-31-wild-lights-zoo-years-eve",
+  "title": "Wild Lights Zoo Year's Eve",
+  "startDateTime": "2026-12-31T17:30:00",
+  "endDateTime": "2026-12-31T21:00:00",
+  "venueName": "Milwaukee County Zoo",
+  "category": "Family",
+  "shortDescription": "New Year's Eve edition of Wild Lights, 5:30\u20139 p.m. (admission closes 8:15 p.m.); date night packages available.",
+  "costType": "paid",
+  "sourceUrl": "https://milwaukeezoo.org/visit/upcoming-events/wild-lights-zye/"
+ },
+ {
+  "id": "dec-30-frosty-free-week-at-the-zoo-day-5-of-5",
+  "title": "Frosty Free Week at the Zoo (Day 5 of 5)",
+  "startDateTime": "2026-12-30T09:30:00",
+  "endDateTime": "2026-12-30T14:30:00",
+  "venueName": "Milwaukee County Zoo",
+  "category": "Family",
+  "shortDescription": "Free daytime Zoo admission Dec 26-30 (regular parking and attraction rates apply). Dec 26-27 9:30 a.m.-4:30 p.m.; Dec 28-30 9:30 a.m.-2:30 p.m.",
+  "costType": "free",
+  "sourceUrl": "https://milwaukeezoo.org/visit/upcoming-events/frosty-free-week/"
+ },
+ {
+  "id": "dec-31-milwaukee-holiday-lights-festival",
+  "title": "Milwaukee Holiday Lights Festival",
+  "startDateTime": "2026-12-31T00:00:00",
+  "venueName": "Downtown Milwaukee",
+  "category": "Family",
+  "shortDescription": "Downtown's free holiday light displays Nov 19, 2026\u2013Jan 1, 2027: Community Spirit Park at Cathedral Square, Santa's Celebration Square at Zeidler Union Square, \u00a1Felices Fiestas! at Pere Marquette Park, Slice of Ice Lights at Red Arrow Park and chandeliers along Wisconsin Ave.",
+  "costType": "free",
+  "sourceUrl": "https://www.milwaukeedowntown.com/signature-events/milwaukee-holiday-lights-festival/"
+ },
+ {
+  "id": "jan-01-milwaukee-holiday-lights-festival",
+  "title": "Milwaukee Holiday Lights Festival",
+  "startDateTime": "2027-01-01T00:00:00",
+  "venueName": "Downtown Milwaukee",
+  "category": "Family",
+  "shortDescription": "Downtown's free holiday light displays Nov 19, 2026\u2013Jan 1, 2027: Community Spirit Park at Cathedral Square, Santa's Celebration Square at Zeidler Union Square, \u00a1Felices Fiestas! at Pere Marquette Park, Slice of Ice Lights at Red Arrow Park and chandeliers along Wisconsin Ave.",
+  "costType": "free",
+  "sourceUrl": "https://www.milwaukeedowntown.com/signature-events/milwaukee-holiday-lights-festival/"
+ },
+ {
+  "id": "dec-31-holiday-show-at-the-domes",
+  "title": "Holiday Show at the Domes",
+  "startDateTime": "2026-12-31T09:00:00",
+  "endDateTime": "2026-12-31T16:00:00",
+  "venueName": "Mitchell Park Domes",
+  "category": "Family",
+  "shortDescription": "The Domes' annual Holiday Show runs Nov 21, 2026\u2013Jan 3, 2027. Hours Mon\u2013Fri 9 am\u20135 pm (last admission 4 pm); Sat, Sun & holidays 9 am\u20134 pm; Christmas Eve 9 am\u20132 pm; closed Christmas Day; open until 8 pm Dec 19 and 26.",
+  "costType": "paid",
+  "sourceUrl": "https://milwaukeedomes.org/events/all-events/"
+ },
+ {
+  "id": "jan-01-holiday-show-at-the-domes",
+  "title": "Holiday Show at the Domes",
+  "startDateTime": "2027-01-01T09:00:00",
+  "endDateTime": "2027-01-01T16:00:00",
+  "venueName": "Mitchell Park Domes",
+  "category": "Family",
+  "shortDescription": "The Domes' annual Holiday Show runs Nov 21, 2026\u2013Jan 3, 2027. Hours Mon\u2013Fri 9 am\u20135 pm (last admission 4 pm); Sat, Sun & holidays 9 am\u20134 pm; Christmas Eve 9 am\u20132 pm; closed Christmas Day; open until 8 pm Dec 19 and 26.",
+  "costType": "paid",
+  "sourceUrl": "https://milwaukeedomes.org/events/all-events/"
+ },
+ {
+  "id": "dec-31-new-years-eve-at-noon",
+  "title": "New Year's Eve at Noon",
+  "startDateTime": "2026-12-31T09:00:00",
+  "endDateTime": "2026-12-31T14:00:00",
+  "venueName": "Betty Brinn Children's Museum",
+  "category": "Family",
+  "shortDescription": "Betty Brinn's annual kids' NYE party with a Beach Ball Dance Bash and noon ball drop with DJ Shawna, 9 a.m.\u20132 p.m. Members $15, non-members $20; event ticket required for entry; museum closes at 2 p.m.",
+  "costType": "paid",
+  "sourceUrl": "https://bbcmkids.org/events/"
+ },
+ {
+  "id": "dec-30-the-greatest-hits-of-greatest-hits-day-3-of-5",
+  "title": "The Greatest Hits of Greatest Hits (Day 3 of 5)",
+  "startDateTime": "2026-12-30T00:00:00",
+  "venueName": "Milwaukee Public Museum",
+  "category": "Family",
+  "shortDescription": "MPM's final-weeks encore of favorite Greatest Hits activities (dioramas, dinos, butterflies and more), Dec 27, 2026\u2013Jan 3, 2027 (closed Dec 29); free with admission.",
+  "costType": "paid",
+  "sourceUrl": "https://www.mpm.edu/events-programs"
+ },
+ {
+  "id": "dec-31-the-greatest-hits-of-greatest-hits-day-4-of-5",
+  "title": "The Greatest Hits of Greatest Hits (Day 4 of 5)",
+  "startDateTime": "2026-12-31T00:00:00",
+  "venueName": "Milwaukee Public Museum",
+  "category": "Family",
+  "shortDescription": "MPM's final-weeks encore of favorite Greatest Hits activities (dioramas, dinos, butterflies and more), Dec 27, 2026\u2013Jan 3, 2027 (closed Dec 29); free with admission.",
+  "costType": "paid",
+  "sourceUrl": "https://www.mpm.edu/events-programs"
+ },
+ {
+  "id": "jan-01-the-greatest-hits-of-greatest-hits-day-5-of-5",
+  "title": "The Greatest Hits of Greatest Hits (Day 5 of 5)",
+  "startDateTime": "2027-01-01T00:00:00",
+  "venueName": "Milwaukee Public Museum",
+  "category": "Family",
+  "shortDescription": "MPM's final-weeks encore of favorite Greatest Hits activities (dioramas, dinos, butterflies and more), Dec 27, 2026\u2013Jan 3, 2027 (closed Dec 29); free with admission.",
+  "costType": "paid",
+  "sourceUrl": "https://www.mpm.edu/events-programs"
+ },
+ {
+  "id": "dec-31-friends-and-families-game-night",
+  "title": "Friends & Families Game Night",
+  "startDateTime": "2026-12-31T16:00:00",
+  "endDateTime": "2026-12-31T18:00:00",
+  "venueName": "Urban Ecology Center - Washington Park",
+  "category": "Family",
+  "shortDescription": "Free all-ages New Year's Eve game night at the Urban Ecology Center's Washington Park branch, 4\u20136pm. Registration shows SOLD OUT.",
+  "costType": "free",
+  "sourceUrl": "https://www.urbanecologycenter.org/events/friends-and-families-game-night-2026-12-31"
+ },
+ {
+  "id": "dec-31-when-harry-met-sally-1989",
+  "title": "When Harry Met Sally... (1989)",
+  "startDateTime": "2026-12-31T19:00:00",
+  "venueName": "Oriental Theatre",
+  "category": "Arts",
+  "shortDescription": "New Year's Eve screening of When Harry Met Sally... at the Oriental, 7:00 PM.",
+  "costType": "paid",
+  "sourceUrl": "https://mkefilm.org/films/6ad27d5a3a033e02d3607183"
+ },
+ {
+  "id": "dec-31-new-years-eve-at-mason-street-grill",
+  "title": "New Year's Eve at Mason Street Grill",
+  "startDateTime": "2026-12-31T16:00:00",
+  "endDateTime": "2026-12-31T22:00:00",
+  "venueName": "Mason Street Grill",
+  "category": "Food & Drink",
+  "shortDescription": "NYE dinner 4\u201310 PM with a special prix fixe menu option; bar open until 1 AM.",
+  "costType": "paid",
+  "sourceUrl": "https://www.masonstreetgrill.com/happenings/specials-events/"
+ },
+ {
+  "id": "dec-31-new-years-eve-in-blu",
+  "title": "New Year's Eve in Blu",
+  "startDateTime": "2026-12-31T19:00:00",
+  "venueName": "Blu, The Pfister Hotel (23rd floor)",
+  "category": "Nightlife",
+  "shortDescription": "NYE on the 23rd floor with skyline views, live music, party favors, a bottle of Veuve Clicquot and petite desserts; seatings start at 7 PM. Table packages $350\u2013$500 (2\u20134 guests).",
+  "costType": "paid",
+  "sourceUrl": "https://www.thepfisterhotel.com/happenings/new-years-eve-in-blu/"
+ },
+ {
+  "id": "dec-31-new-years-eve-at-the-bar-saint-kate",
+  "title": "New Year's Eve at the Bar (Saint Kate)",
+  "startDateTime": "2026-12-31T15:00:00",
+  "endDateTime": "2026-12-31T02:00:00",
+  "venueName": "The Bar at Saint Kate",
+  "category": "Nightlife",
+  "shortDescription": "New Year's Eve at Saint Kate's Bar: live music from 3 p.m. with Evan Christian, then Joe Jordan at 6 p.m., party favors, a midnight balloon drop with prizes and a champagne toast to welcome 2027. No ticket or cover is listed on the hotel's page.",
+  "costType": "free",
+  "sourceUrl": "https://www.saintkatearts.com/events/new-years-eve-at-the-bar"
+ },
+ {
+  "id": "dec-31-new-years-eve-dinner-and-omakase-in-the-studio",
+  "title": "New Year's Eve Dinner and Omakase in The Studio",
+  "startDateTime": "2026-12-31T17:00:00",
+  "endDateTime": "2026-12-31T22:00:00",
+  "venueName": "The Studio Kitchen + Cocktails at Saint Kate",
+  "category": "Food & Drink",
+  "shortDescription": "Prix fixe NYE dinner at The Studio Kitchen & Cocktails 5:00\u201310:00 PM, plus a 7:00 PM NYE Omakase in The Studio.",
+  "costType": "paid",
+  "sourceUrl": "https://www.saintkatearts.com/holidays"
+ },
+ {
+  "id": "jan-01-saint-kates-nye-encore",
+  "title": "Saint Kate's NYE Encore",
+  "startDateTime": "2027-01-01T15:00:00",
+  "venueName": "The Bar at Saint Kate",
+  "category": "Nightlife",
+  "shortDescription": "Saint Kate's Jan. 1 NYE Encore at the Bar for anyone who worked or missed New Year's Eve: entertainment from 3 p.m., balloon drops at midnight and champagne toasts. No ticket or cover is listed on the hotel's page.",
+  "costType": "free",
+  "sourceUrl": "https://www.saintkatearts.com/holidays"
+ },
+ {
+  "id": "dec-31-swedish-new-year-at-lakefront-brewery",
+  "title": "Swedish New Year at Lakefront Brewery",
+  "startDateTime": "2026-12-31T15:00:00",
+  "endDateTime": "2026-12-31T19:00:00",
+  "venueName": "Lakefront Brewery Beer Hall",
+  "category": "Food & Drink",
+  "shortDescription": "Lakefront's early New Year's countdown in the Beer Hall: Sweden's midnight lands at 5 p.m. Milwaukee time. Tickets $60 in advance or $75 at the door if any remain; $25 for ages 12 and under.",
+  "costType": "paid",
+  "sourceUrl": "https://lakefrontbrewery.com/events/swedish-new-year-3"
+ },
+ {
+  "id": "dec-31-new-years-at-potawatomi-casino-hotel",
+  "title": "New Year's at Potawatomi Casino Hotel",
+  "startDateTime": "2026-12-31T21:00:00",
+  "endDateTime": "2026-12-31T01:00:00",
+  "venueName": "Potawatomi Casino Hotel",
+  "category": "Nightlife",
+  "shortDescription": "Casino-wide NYE celebration: live shows 9 p.m.\u20131 a.m. with Heaven & Hell, DJ Whyte Nite, DJ Bizzon and DJ Goose; Glow Party in the bingo hall (doors 6 p.m., session 9 p.m.); bars open until 2:30 a.m. Dream Dance NYE menu $125/$150.",
+  "costType": "free",
+  "sourceUrl": "https://www.potawatomi.com/events/new-years-potawatomi-casino-hotel"
+ }
+]

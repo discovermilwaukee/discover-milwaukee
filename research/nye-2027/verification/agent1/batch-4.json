@@ -1,0 +1,3522 @@
+[
+ {
+  "id": "riveredge-nature-center-new-year-s-day-excursion-luncheon-ozaukee-washington-bir",
+  "result": "CONFIRMED",
+  "year_confirmation": "Riveredge events calendar lists 'January 1, 2027 @ 7:30 am - 1:00 pm' for the OWBC New Year's Day Excursion & Luncheon; event page describes searching for birds 'for a 2027 list'.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "07:30",
+  "end_time": "13:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Meet at Coal Dock Park (Port Washington); lunch at Riveredge Nature Center barn",
+  "address": "Coal Dock Park, 146 S Wisconsin St, Port Washington, WI 53074 (meet); Riveredge Nature Center, 4458 County Hwy Y, Saukville, WI 53080 (lunch)",
+  "city": "Port Washington / Saukville",
+  "zip": "53074 / 53080",
+  "price_text": "Free",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "Free lunch at Riveredge at noon: sub sandwiches, chips, cookies and beverages"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "Birding field trip led by Carl Schwartz and Joan Sommer (Noel J. Cutright Bird Club / OWBC)",
+  "dress_code": null,
+  "age_restriction": "Ages 12+; children must be accompanied by an adult",
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "outdoor (field trip) + indoor (lunch in barn)",
+  "weather_dependent": null,
+  "official_url": "https://riveredgenaturecenter.org/event/owbc-new-years-day-excursion-luncheon/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [
+   "Calendar lists end 1:00 pm; description says trip will 'end at noon' with lunch at noon."
+  ],
+  "confirmed_facts": [
+   "Jan 1, 2027, 7:30 am start",
+   "Free; RSVP required to Carl Schwartz (cschwartz3@wi.rr.com, 414-416-3272), asked by Dec 28 'or sooner so that we have enough food'",
+   "Riveredge Visitor Center closed Jan 1-3, 2027; trails open dawn to dusk"
+  ],
+  "assumptions_or_gaps": [
+   "RSVP deadline (Dec 28) has passed as of Dec 29; late RSVP acceptance unknown",
+   "No weather policy stated"
+  ],
+  "sources": [
+   {
+    "url": "https://www.riveredgenaturecenter.org/events/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "year_confirmation"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://riveredgenaturecenter.org/event/owbc-new-years-day-excursion-luncheon/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address",
+     "price_text",
+     "reservation_required",
+     "inclusions",
+     "age_restriction"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "wilson-ice-arena-holiday-public-skate-2027-01-01",
+  "result": "PARTIAL",
+  "year_confirmation": "Parks page 'Upcoming Extended Open Skate Hours' lists 'Thursday, December 31st' and 'Friday, January 1st' and closures 'Friday, December 25th', 'Sunday, January 3rd' with no year printed; weekdays match 2026-27 exactly.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "12:00",
+  "end_time": "18:30",
+  "end_date_if_past_midnight": null,
+  "venue": "Wilson Recreation Center / Wilson Ice Arena (Milwaukee County Parks)",
+  "address": "4001 S. 20th St.",
+  "city": "Milwaukee",
+  "zip": "53211 (as printed on page; see contradictions)",
+  "price_text": "Adult (18-59) $6.75; Junior (17 & under) $5.00; Senior (60+) $5.00; skate rental $3.75",
+  "min_price_usd": 5.0,
+  "max_price_usd": 6.75,
+  "ticket_tiers": [
+   {
+    "name": "Adult 18-59 single visit",
+    "price": "$6.75",
+    "status": "n/a (walk-up)"
+   },
+   {
+    "name": "Junior 17 & under",
+    "price": "$5.00",
+    "status": "n/a"
+   },
+   {
+    "name": "Senior 60+",
+    "price": "$5.00",
+    "status": "n/a"
+   },
+   {
+    "name": "Skate rental per pair",
+    "price": "$3.75",
+    "status": "n/a"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": false,
+  "official_url": "https://county.milwaukee.gov/EN/Parks/Explore/CommunityCenters/Wilson-Ice-Arena",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [
+   "Page prints ZIP 53211 for 4001 S. 20th St.; 53211 is an East Side ZIP and the Wilson Park area is normally 53221. Flag for correction; not independently verified by an official source."
+  ],
+  "confirmed_facts": [
+   "Jan 1 extended open skate: 'Noon to 3 p.m. and 3:30 to 6:30 p.m.' (two sessions)",
+   "Dec 31 same two sessions",
+   "Closed Sunday Jan 3"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed on page (inferred from weekday match only)",
+   "Page is not labeled 'holiday public skate'; it is 'Upcoming Extended Open Skate Hours'"
+  ],
+  "sources": [
+   {
+    "url": "https://county.milwaukee.gov/EN/Parks/Explore/CommunityCenters/Wilson-Ice-Arena",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "address"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "crystal-ridge-formerly-the-rock-snowpark-ski-snowboard-snow-tubing-2027-01-01",
+  "result": "PARTIAL",
+  "year_confirmation": "Site banner: 'On holiday hours this week. 10AM - 9PM all week long!' and 'Holiday Hours 10AM-9PM everyday!'; footer © 2026; 'Now available for the 26/27 season'. No Dec 31 / Jan 1 dates printed.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "10:00",
+  "end_time": "21:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Crystal Ridge",
+  "address": "7011 S Ballpark Dr",
+  "city": "Franklin",
+  "zip": "53132",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "outdoor",
+  "weather_dependent": null,
+  "official_url": "https://www.crystalridge.com/",
+  "ticket_url": "https://www.crystalridge.com/ski-board/tickets",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Open daily 10AM-9PM, holiday hours in effect 'this week' (as of Dec 29, 2026)",
+   "Address 7011 S Ballpark Dr, Franklin, WI 53132"
+  ],
+  "assumptions_or_gaps": [
+   "No lift ticket or tubing prices rendered on tickets/hours pages (likely embedded ticketing widget)",
+   "No explicit Jan 1, 2027 hours; 'holiday hours this week' banner is undated",
+   "Tubing session lengths/age-height rules not shown"
+  ],
+  "sources": [
+   {
+    "url": "https://www.crystalridge.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "start_time",
+     "end_time",
+     "address"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.crystalridge.com/tubing/tickets-hours",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "start_time",
+     "end_time"
+    ],
+    "note": "Prices not rendered"
+   },
+   {
+    "url": "https://www.crystalridge.com/ski-board/tickets",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "ticket_url"
+    ],
+    "note": "Prices not rendered"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "low",
+  "notes": null
+ },
+ {
+  "id": "little-switzerland-ski-area-holiday-week-hours-2027-01-01",
+  "result": "CONFIRMED",
+  "year_confirmation": "Hours page: 'HOLIDAY HOURS Saturday, December 19th-Saturday, January 2nd' 9AM-9:30PM, with 'CLOSED 12/24/26' and '12/25/26'; events calendar lists 'New Year's Eve Party DECEMBER 31, 2026'.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "09:00",
+  "end_time": "21:30",
+  "end_date_if_past_midnight": null,
+  "venue": "Little Switzerland Ski Area",
+  "address": "105 Cedar Creek Rd",
+  "city": "Slinger",
+  "zip": "53086",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "NYE Party Dec 31, 2026: live music The Tinker Boys 7PM-12:30AM; torchlight parade and fireworks 10:30 PM",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "outdoor",
+  "weather_dependent": null,
+  "official_url": "https://www.littleswitz.com/mountain-info/hours",
+  "ticket_url": "https://shop.littleswitz.com",
+  "social_url": null,
+  "contradictions": [
+   "allevents.in JSON-LD gives 103 Cedar Creek Rd; official site says 105 Cedar Creek Rd"
+  ],
+  "confirmed_facts": [
+   "Holiday hours 9AM-9:30PM daily Dec 19, 2026 - Jan 2, 2027 (covers Dec 31 and Jan 1)",
+   "NYE Party Dec 31, 2026 on official events calendar with Tinker Boys, torchlight parade, fireworks 10:30 PM",
+   "Jan 3 reverts to regular Sunday hours (9AM-8:30PM per hours page)"
+  ],
+  "assumptions_or_gaps": [
+   "Lift ticket prices not rendered on site (ticket shop)",
+   "NYE party price/ticket requirement not stated"
+  ],
+  "sources": [
+   {
+    "url": "https://www.littleswitz.com/mountain-info/hours",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "year_confirmation"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.littleswitz.com/mountain-info/events-calendar-0",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "entertainment",
+     "year_confirmation"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.littleswitz.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://allevents.in/slinger/new-years-party/200031342222609",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "entertainment"
+    ],
+    "note": "secondary aggregator; address conflict"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "alpine-valley-resort-holiday-hours-2027-01-01",
+  "result": "CONFIRMED",
+  "year_confirmation": "Hours page: 'Holiday Hours an Rates from 12/23/26 to 01/04/27' with line 'Jan 1st-Friday (New Years) 9:00 am- 10:00 pm'; lift ticket page: 'Holiday rates in effect: Wednesday, December 23, 2026 - Monday, January 4, 2027'.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "09:00",
+  "end_time": "22:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Alpine Valley Resort",
+  "address": "W2501 County Road D",
+  "city": "Elkhorn",
+  "zip": "53121",
+  "price_text": "Holiday rates: 9am-5:30pm or 2pm-10pm session $82 All Area / $56 Beginner Area; Full Day $96 All Area / $70 Beginner; children 5 and under half price; seniors 65+/active military $5 off with ID",
+  "min_price_usd": 56,
+  "max_price_usd": 96,
+  "ticket_tiers": [
+   {
+    "name": "Holiday session (9am-5:30pm or 2pm-10pm) All Area",
+    "price": "$82",
+    "status": "unknown"
+   },
+   {
+    "name": "Holiday session Beginner Area (carpets only)",
+    "price": "$56",
+    "status": "unknown"
+   },
+   {
+    "name": "Holiday Full Day All Area",
+    "price": "$96",
+    "status": "unknown"
+   },
+   {
+    "name": "Holiday Full Day Beginner Area",
+    "price": "$70",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "outdoor",
+  "weather_dependent": null,
+  "official_url": "https://www.alpinevalleyresort.com/the-mountain/hours",
+  "ticket_url": "https://www.alpinevalleyresort.com/the-mountain/lift-tickets",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 (NYE) 9:00am-10:00pm",
+   "Jan 1, 2027 9:00am-10:00pm",
+   "Holiday/weekend days have ~30 min hill shutdown at 5:30 pm for grooming",
+   "Last chair loads 9:50pm"
+  ],
+  "assumptions_or_gaps": [
+   "No NYE-specific event listed",
+   "Rental prices not on hours/ticket pages"
+  ],
+  "sources": [
+   {
+    "url": "https://www.alpinevalleyresort.com/the-mountain/hours",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "year_confirmation"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.alpinevalleyresort.com/the-mountain/lift-tickets",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "price_text",
+     "ticket_tiers",
+     "year_confirmation"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "schlitz-audubon-nature-center-closed-jan-1-open-jan-2-3-winter-sound-waves-conce",
+  "result": "CONFIRMED",
+  "year_confirmation": "Event page: 'Winter Sound Waves: Michael Tinker Tierney' 'Sunday, January 3, 2027' 3:00-4:00 pm; hours block: 'Closed Thanksgiving, Christmas Eve, Christmas, and New Year's Day' (undated policy).",
+  "date": "2027-01-03",
+  "day_of_week": "Sunday",
+  "doors_time": null,
+  "start_time": "15:00",
+  "end_time": "16:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Schlitz Audubon Nature Center (Great Hall)",
+  "address": "1111 E. Brown Deer Road",
+  "city": "Milwaukee",
+  "zip": "53217",
+  "price_text": "Free with membership or admission; admission Adult & Teen $12, Seniors 65+ & Military $10, Children 3-12 $8, 2 and under free",
+  "min_price_usd": 0,
+  "max_price_usd": 12,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "Michael Tinker Tierney (The Tinker Boys) acoustic Celtic/American folk",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.schlitzaudubon.org/event/winter-soundwaves-6/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Closed New Year's Day (policy text; year not printed)",
+   "Open daily 8:30am-5:00pm otherwise (so Jan 2-3 open by regular schedule; not separately stated)",
+   "Jan 3, 2027 concert, no registration required, drinks/snacks for purchase"
+  ],
+  "assumptions_or_gaps": [
+   "No Dec 31 closure or early-close stated",
+   "Jan 2 opening is inferred from regular hours, not an explicit statement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.schlitzaudubon.org/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address",
+     "price_text",
+     "year_confirmation"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.schlitzaudubon.org/event/winter-soundwaves-6/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "entertainment",
+     "reservation_required"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "milwaukee-county-zoo-closed-jan-1-family-free-day-sat-jan-2-wild-lights-ended-de",
+  "result": "CONFIRMED",
+  "year_confirmation": "Zoo FAQ page: 'We are closed on Thanksgiving Day, Christmas Day, and New Year's Day'; Family Free Days 2027 'are January 2, February 6, March 6, October 2, November 6, and December 4'; Wild Lights 'Select nights through Dec. 31, 2026'; hours 'Now through Feb. 28, 2027'.",
+  "date": "2027-01-02",
+  "day_of_week": "Saturday",
+  "doors_time": null,
+  "start_time": "09:30",
+  "end_time": "16:30",
+  "end_date_if_past_midnight": null,
+  "venue": "Milwaukee County Zoo",
+  "address": "10001 W Bluemound Rd",
+  "city": "Milwaukee",
+  "zip": "53226",
+  "price_text": "Family Free Day: free admission (parking fee not stated as waived)",
+  "min_price_usd": 0,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "both",
+  "weather_dependent": null,
+  "official_url": "https://milwaukeezoo.org/?p=4229",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Closed New Year's Day",
+   "Family Free Day Sat Jan 2, 2027",
+   "Wild Lights ends Dec 31, 2026",
+   "Winter hours 9:30am-2:30pm weekdays, 9:30am-4:30pm weekends through Feb 28, 2027",
+   "Frosty Free Week Dec 26-30, 2026 (free daytime admission)"
+  ],
+  "assumptions_or_gaps": [
+   "Regular admission prices not rendered (ticketing widget)",
+   "Parking fee amount not stated; whether parking is charged on Family Free Day not stated on official page",
+   "Dedicated Family Free Day page returned 404"
+  ],
+  "sources": [
+   {
+    "url": "https://milwaukeezoo.org/?p=4229",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "year_confirmation",
+     "address",
+     "start_time",
+     "end_time"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://milwaukeezoo.org/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address",
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://milwaukeezoo.org/visit/tickets",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "prices not rendered"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "country-christmas-drive-through-light-display-final-nights-fri-jan-1-and-sat-jan",
+  "result": "CONFIRMED",
+  "year_confirmation": "Ingleside page: 'November 27, 2026 - January 2, 2027'.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "17:00",
+  "end_time": "22:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Country Christmas at The Ingleside Hotel",
+  "address": "2810 Golf Road",
+  "city": "Pewaukee",
+  "zip": "53072",
+  "price_text": "$30 carload/minivan Sun-Thu; $35 carload/minivan Fri-Sat; $50 large passenger van/limo; $60 minibus; $40 senior home minibus",
+  "min_price_usd": 30,
+  "max_price_usd": 60,
+  "ticket_tiers": [
+   {
+    "name": "Carload/minivan Sun-Thu",
+    "price": "$30",
+    "status": "unknown"
+   },
+   {
+    "name": "Carload/minivan Fri-Sat",
+    "price": "$35",
+    "status": "unknown"
+   },
+   {
+    "name": "Large passenger van/limo",
+    "price": "$50",
+    "status": "unknown"
+   },
+   {
+    "name": "Minibus",
+    "price": "$60",
+    "status": "unknown"
+   },
+   {
+    "name": "Senior home minibus",
+    "price": "$40",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "unknown",
+  "indoor_outdoor": "outdoor (drive-through)",
+  "weather_dependent": null,
+  "official_url": "https://www.theinglesidehotel.com/specials-events/country-christmas",
+  "ticket_url": "https://tickets.springswaterpark.com/mainstore?categoryId=1419&/#_cat1419",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Final night Sat Jan 2, 2027",
+   "Fri & Sat 5:00-10:00pm; Sun-Thu 5:00-9:00pm",
+   "Tickets online or at booth (cash/credit)",
+   "Vehicle wheelbase 22 ft max, height 12 ft max"
+  ],
+  "assumptions_or_gaps": [
+   "Weather policy not stated",
+   "thecountrychristmas.com returned no body text / 404 on subpages"
+  ],
+  "sources": [
+   {
+    "url": "https://www.theinglesidehotel.com/specials-events/country-christmas",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "ticket_url",
+     "year_confirmation"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.theinglesidehotel.com/contact-directions",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "east-troy-new-year-s-eve-ball-drop-kid-drop-8-pm-midnight-party-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Travel Wisconsin listing: 'Dec 31, 2026 - Jan 1, 2027', 'Ring in 2027'. East Troy Chamber site lists a 'New Year's Eve Ball Drop' event slug /events/2027/jan/01/ but the event page returns 'Event not found'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "20:00",
+  "end_time": "00:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "East Troy Village Square Park",
+  "address": "Village Square Park, East Troy (Travel Wisconsin lists 2096 Church St, East Troy, WI 53120, which is the Chamber's address)",
+  "city": "East Troy",
+  "zip": "53120",
+  "price_text": "Free",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": true,
+  "entertainment": "Kid-friendly ball drop 8 p.m.; midnight party with DJ JJJ; beverage bar and s'mores station 7-8:30 p.m. and 11 p.m.-midnight; final East Troy Lights presentation",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": true,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "outdoor",
+  "weather_dependent": null,
+  "official_url": "https://www.easttroy.org/events/2027/jan/01/new-years-eve-ball-drop",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Travel Wisconsin: Dec 31, 2026, free, 8 PM kid drop, midnight party, presented by Allan Integrated Control Systems"
+  ],
+  "assumptions_or_gaps": [
+   "Organizer's (East Troy Area Chamber) event page not reachable ('Event not found'); details rest on Travel Wisconsin listing only",
+   "Park street address not stated by an official source",
+   "WebSearch budget exhausted before I could search for a Village of East Troy page"
+  ],
+  "sources": [
+   {
+    "url": "https://www.travelwisconsin.com/events/east-troy-s-new-year-s-eve-ball-drop",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "entertainment",
+     "year_confirmation"
+    ],
+    "note": "tourism listing, not organizer"
+   },
+   {
+    "url": "https://www.easttroy.org/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "official_url"
+    ],
+    "note": "event link present"
+   },
+   {
+    "url": "https://www.easttroy.org/events/2027/jan/01/new-years-eve-ball-drop",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "Event not found"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-years-brunch-manhattan-meets-milwaukee-the-morning-after-2027-01-01",
+  "result": "PARTIAL",
+  "year_confirmation": "Eventbrite: 'Friday, January 1, 2027', 8 AM - 2 PM. Oak Barrel's own site (oakbarrelmke.com) returned 403 / JS challenge, so no first-party confirmation.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "08:00",
+  "end_time": "14:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Oak Barrel Public House",
+  "address": "1033 N Doctor Martin Luther King Jr Drive",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "price_text": "$34.99 all-you-can-eat brunch buffet; bottomless mimosa bar add-on (price not shown)",
+  "min_price_usd": 34.99,
+  "max_price_usd": 34.99,
+  "ticket_tiers": [
+   {
+    "name": "All-you-can-eat brunch buffet",
+    "price": "$34.99",
+    "status": "unknown"
+   },
+   {
+    "name": "Bottomless mimosa bar add-on",
+    "price": "not shown",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "Buffet: quiche, frittata, bacon, biscuits and gravy, potatoes, French toast bake, salads, pastries, 'Good Luck Table' glazed ham and cornbread"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": null,
+  "ticket_url": "https://www.eventbrite.com/e/new-years-brunch-manhattan-meets-milwaukee-the-morning-after-oak-barrel-tickets-2005478996665",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Organizer CreamCity Concepts; no refunds"
+  ],
+  "assumptions_or_gaps": [
+   "Venue website blocked (403); ticketing page is the only source",
+   "Fees, age restriction, availability not shown"
+  ],
+  "sources": [
+   {
+    "url": "https://www.eventbrite.com/e/new-years-brunch-manhattan-meets-milwaukee-the-morning-after-oak-barrel-tickets-2005478996665",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "inclusions"
+    ],
+    "note": "ticketing page (secondary for this agent)"
+   },
+   {
+    "url": "https://www.oakbarrelmke.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "HTTP 403 / 'Just a moment' JS challenge"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-day-brunch-at-the-studio-kitchen-cocktails-2027-01-01",
+  "result": "PARTIAL",
+  "year_confirmation": "Specials page lists 'Friday, January 1' Brunch 8:00 AM - 1:00 PM and 'Thursday, December 31' breakfast/dinner; no year printed. Weekdays match 2026-27.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "08:00",
+  "end_time": "13:00",
+  "end_date_if_past_midnight": null,
+  "venue": "The Studio Kitchen & Cocktails, Saint Kate - The Arts Hotel (2nd floor)",
+  "address": "139 E. Kilbourn Avenue",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://thestudiomke.com/specials",
+  "ticket_url": "https://www.opentable.com/r/the-studio-kitchen-cocktails-milwaukee",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "NYD brunch 8:00 AM-1:00 PM; NYD dinner 5-9 PM; NYE prix fixe dinner 5-10 PM (price not shown); NYE breakfast 6:30-10:30 AM"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed",
+   "No price for brunch; 'Reserve Your Seat' buttons present but requirement not stated",
+   "NYE dinner OpenTable link malformed per page"
+  ],
+  "sources": [
+   {
+    "url": "https://thestudiomke.com/specials",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "nye-encore-2027-01-01",
+  "result": "CONFIRMED",
+  "year_confirmation": "Saint Kate event page: 'Friday, January 1, 2027', 3:00pm-2:00am; 'Join Saint Kate on Friday, January 1, for NYE Encore, a second chance to celebrate'.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "15:00",
+  "end_time": "02:00",
+  "end_date_if_past_midnight": "2027-01-02",
+  "venue": "The Bar at Saint Kate - The Arts Hotel",
+  "address": "139 East Kilbourn Avenue",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "live music",
+   "midnight balloon drop",
+   "prizes",
+   "champagne toast"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": true,
+  "entertainment": "Live music (performers not named)",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.saintkatearts.com/events/saint-kates-nye-encore/?date=2027-01-01",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "'Everyone's welcome!'"
+  ],
+  "assumptions_or_gaps": [
+   "No price stated (do not assert free)",
+   "No age restriction stated",
+   "Reservation requirement not stated"
+  ],
+  "sources": [
+   {
+    "url": "https://www.saintkatearts.com/events/saint-kates-nye-encore/?date=2027-01-01",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "inclusions",
+     "address"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-day-brunch-buffet-2027-01-01",
+  "result": "CONFIRMED",
+  "year_confirmation": "Potawatomi New Year's page covers 'December 30, 2026-January 2, 2027'; New Year's Day Jan 1, 2027 section lists Canal Street Cafe 'Brunch Buffet' '$32 ea.'",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Canal Street Cafe, Potawatomi Casino Hotel",
+  "address": "1721 West Canal Street",
+  "city": "Milwaukee",
+  "zip": "53233",
+  "price_text": "$32 ea. (brunch buffet); regular menu also available",
+  "min_price_usd": 32,
+  "max_price_usd": 32,
+  "ticket_tiers": [
+   {
+    "name": "Brunch buffet",
+    "price": "$32 ea.",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.potawatomi.com/events/new-years-potawatomi-casino-hotel",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "'Reservations recommended. Regular menu also available.'",
+   "Chandon Mimosa $11 casino-wide Jan 1, 2027",
+   "NYE: Dream Dance Steakhouse $125 / $150 with Champagne pairing; DJs 9pm-1am; bars close 2:30 am"
+  ],
+  "assumptions_or_gaps": [
+   "Brunch buffet hours not stated on page",
+   "Child price not stated"
+  ],
+  "sources": [
+   {
+    "url": "https://www.potawatomi.com/events/new-years-potawatomi-casino-hotel",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "price_text",
+     "address",
+     "reservation_required",
+     "year_confirmation"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-day-brunch-regular-greek-brunch-menu-2027-01-01",
+  "result": "CONFIRMED",
+  "year_confirmation": "Avli page: 'New Year's Day (Fri, Jan 1, 2027, 10AM)' 'Start 2027 with a little Greek comfort food at a special Friday brunch on January 1'.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "10:00",
+  "end_time": "22:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Avli Milwaukee",
+  "address": "1818 N Hubbard St",
+  "city": "Milwaukee",
+  "zip": "53212",
+  "price_text": "Regular brunch menu (a la carte; prices not stated)",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://avli.us/avli-milwaukee",
+  "ticket_url": "https://www.opentable.com/booking/experiences-availability?rid=1349542&restref=1349542&experienceId=855024",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Open 10am-10pm Jan 1, 2027; regular brunch menu until 4pm then regular dinner menu",
+   "NYE Dec 31, 2026 buffet from 4PM (seafood, charcuterie, grouper, prime rib carving); price not shown on page"
+  ],
+  "assumptions_or_gaps": [
+   "Reservation not stated as required; OpenTable 'Book Now' offered"
+  ],
+  "sources": [
+   {
+    "url": "https://avli.us/avli-milwaukee",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "year_confirmation",
+     "ticket_url"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-day-extended-brunch-2027-01-01",
+  "result": "CONFIRMED",
+  "year_confirmation": "Lowlands '2026 Holiday Hours' page: Cafe Benelux 'December 31-January 1 | New Year's Eve & New Year's Day | Extended Brunch' 'Brunch ends at 2pm instead of 11am!'",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "08:00",
+  "end_time": "14:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Cafe Benelux",
+  "address": "346 N Broadway",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "Regular brunch menu (prices not stated)",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://lowlandsgroup.com/holiday-hours",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Extended brunch both Dec 31 and Jan 1 (ends 2pm instead of 11am)",
+   "Cafe Hollander (all), Centraal: Jan 1 extended brunch to 2pm; Buckatabon Jan 1 opens 10am"
+  ],
+  "assumptions_or_gaps": [
+   "Opening time 8am taken from Benelux regular weekday hours, not the holiday page",
+   "Page labels Jan 1 rows 'New Year's Eve' for Hollander/Centraal (typo on their side)"
+  ],
+  "sources": [
+   {
+    "url": "https://lowlandsgroup.com/holiday-hours",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "end_time",
+     "year_confirmation"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://cafebenelux.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address",
+     "start_time"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-day-brunch-2027-01-01",
+  "result": "PARTIAL",
+  "year_confirmation": "LuLu homepage banner: 'OPEN FOR NEW YEAR'S DAY BRUNCH! 10AM - 3PM MAKE YOUR RESERVATIONS TODAY!' No date or year printed.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "10:00",
+  "end_time": "15:00",
+  "end_date_if_past_midnight": null,
+  "venue": "LuLu Cafe & Bar",
+  "address": "2265 S Howell Ave",
+  "city": "Milwaukee",
+  "zip": "53207",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.lulubayview.com/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Banner announces NYD brunch 10AM-3PM and asks for reservations (phone 414-294-5858)"
+  ],
+  "assumptions_or_gaps": [
+   "Undated banner; could be stale, though it is live on Dec 29, 2026",
+   "No prices, no reservation link"
+  ],
+  "sources": [
+   {
+    "url": "https://www.lulubayview.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "start_time",
+     "end_time",
+     "address"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-day-all-day-brunch-2027-01-01",
+  "result": "CONFIRMED",
+  "year_confirmation": "Don's site: NYE event text 'Saying goodbye to 2026 shouldn't cost $75 a head' (10 cent martinis Dec 31); 'Pull up on Jan 1 for all-day brunch (11 AM - 9 PM) uninterrupted.' Listed as Jan 1, Friday.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "11:00",
+  "end_time": "21:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Don's TV & Repair",
+  "address": "1100 S. 1st St",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://donsmke.com/",
+  "ticket_url": "https://www.donsmke.com/reservations",
+  "social_url": null,
+  "contradictions": [
+   "NYE event time listed 4:00-9:00 PM vs body text '4-8 PM'"
+  ],
+  "confirmed_facts": [
+   "All-day brunch Jan 1, 11 AM-9 PM",
+   "Dec 31: 10-cent martini send-off (listed 4-9 PM; body text says 4-8 PM)"
+  ],
+  "assumptions_or_gaps": [
+   "Brunch prices not stated",
+   "Reservation requirement not stated (link exists)"
+  ],
+  "sources": [
+   {
+    "url": "https://donsmke.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "year_confirmation"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-day-pajama-brunch-2027-01-01",
+  "result": "CONFIRMED",
+  "year_confirmation": "Art*Bar/Wonderland site: 'Friday 01.01: Pajama Brunch 9am-3pm!' and 'New Year's Day (Friday, 01/01/27)' 'NYD PAJAMA BRUNCH AT WONDERLAND 9am - 3pm!'",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "09:00",
+  "end_time": "15:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Wonderland Diner (Art*Bar / Wonderland)",
+  "address": "718-732 E Burleigh St",
+  "city": "Milwaukee",
+  "zip": "53212",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.artbarwonderland.com/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "NYE Dance Party Thu 12/31 at Art*Bar 9pm: no cover before 9pm, $5 9-11pm, $10 after 11pm, 21+ with ID",
+   "Wonderland reservations only for groups of 6-15 via online form, 24h notice"
+  ],
+  "assumptions_or_gaps": [
+   "Brunch is a la carte; no price stated (site says events free unless noted, but brunch food is not 'free')"
+  ],
+  "sources": [
+   {
+    "url": "https://www.artbarwonderland.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "year_confirmation"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "open-new-year-s-eve-and-new-year-s-day-2027-01-01",
+  "result": "PARTIAL",
+  "year_confirmation": "Comet Cafe: 'Comet will be closed Christmas Eve and Christmas Day. We are OPEN New Year's Eve and New Year's Day 9am-9pm.' No year printed; footer © 2026.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "09:00",
+  "end_time": "21:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Comet Cafe",
+  "address": "1947 N Farwell Ave",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.thecometcafe.com/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Open NYE and NYD 9am-9pm (undated notice, live Dec 29, 2026)",
+   "Weekend brunch menu 9am-3pm (regular)"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed",
+   "Whether brunch menu is served on Jan 1 (a Friday) is not stated"
+  ],
+  "sources": [
+   {
+    "url": "https://www.thecometcafe.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "start_time",
+     "end_time",
+     "address"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.thecometcafe.com/hoursdirections",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "start_time",
+     "end_time",
+     "address"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-day-hours-2027-01-01",
+  "result": "PARTIAL",
+  "year_confirmation": "Plaza eat page: 'New Years Eve: 7am-2pm', 'New Years Day: 8am-3pm' in an undated holiday list.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "08:00",
+  "end_time": "15:00",
+  "end_date_if_past_midnight": null,
+  "venue": "The Cafe at the Plaza (Plaza Hotel)",
+  "address": "1007 North Cass Street",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://plazahotelmilwaukee.com/eat/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "NYD 8am-3pm (extended from regular 7am-2pm); NYE 7am-2pm",
+   "No table reservations taken (first come, first served)"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed"
+  ],
+  "sources": [
+   {
+    "url": "https://plazahotelmilwaukee.com/eat/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "start_time",
+     "end_time"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://plazahotelmilwaukee.com/contact/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address",
+     "zip",
+     "reservation_required"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-day-hours-2027-01-01-2",
+  "result": "PARTIAL",
+  "year_confirmation": "OPH Brookfield site lists 'New Year's Eve 7:00 am - 1:30 pm' and 'New Year's Day 7:00 am - 2:30 pm' without a year.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "07:00",
+  "end_time": "14:30",
+  "end_date_if_past_midnight": null,
+  "venue": "The Original Pancake House - Brookfield",
+  "address": "16460 West Bluemound Road",
+  "city": "Brookfield",
+  "zip": null,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.ophbrookfield.com/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "NYD 7:00 am-2:30 pm; NYE 7:00 am-1:30 pm"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed",
+   "ZIP not shown on site"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ophbrookfield.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "start_time",
+     "end_time",
+     "address"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "open-new-year-s-day-2027-01-01",
+  "result": "PARTIAL",
+  "year_confirmation": "The Breakfast Place site: 'We are Open New Years Day!' No year, no hours for that day.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "The Breakfast Place",
+  "address": "18895 Capitol Drive",
+  "city": "Brookfield",
+  "zip": "53045",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://thebfplace.com/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "States open New Year's Day",
+   "Regular hours 7AM-3PM every day"
+  ],
+  "assumptions_or_gaps": [
+   "NYD hours not stated (regular 7-3 not asserted for the holiday)",
+   "Year not printed"
+  ],
+  "sources": [
+   {
+    "url": "https://thebfplace.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address",
+     "confirmed_facts"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-day-brunch-with-bottomless-mimosas-bloody-marys-walker-s-point-pub-cr",
+  "result": "PARTIAL",
+  "year_confirmation": "LaCage events calendar lists Thu Dec 31, 2026 '34 HOURS OF NONSTOP FUN!' including New Year's Day 'Brunch & bottomless Mimosas and Bloody Marys' and 'Walker's Point Pub Crawl'; holiday-hours entry for NYD: 'Brunch, Pub Crawl, and DJs all day'.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "LaCage Niteclub / The Den",
+  "address": "801 S 2nd St",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "price_text": "Not stated for brunch; Fri Jan 1 Nite Club cover '$10 STANDARD / $5 VIP' after 10P; The Den no cover; NYE 'Advance Ultra VIP tickets available' (price not shown)",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": true,
+  "midnight_countdown": true,
+  "entertainment": "NYE: DJs, balloon drop, Martini & Rossi toast at midnight, 3A pasta bar; NYD: brunch, pub crawl, DJs all day",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://lacage.club/events",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Address 801 S 2nd St, Milwaukee 53204",
+   "NYE doors 4P at LaCage The Nite Club"
+  ],
+  "assumptions_or_gaps": [
+   "No brunch start time, price, or pub-crawl time stated",
+   "No ticket URL rendered",
+   "Age restriction not stated (nightclub; do not assume)"
+  ],
+  "sources": [
+   {
+    "url": "https://lacage.club/events",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "entertainment",
+     "price_text",
+     "year_confirmation"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://lacage.club/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address",
+     "zip"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-party-regular-nyd-hours-2027-01-01",
+  "result": "PARTIAL",
+  "year_confirmation": "Blue Hour happenings: 'Thursday, December 31' NYE party 8pm-1am, 'Free, RSVP', 'Dress code: semi-formal'; no year printed (© 2026). No New Year's Day hours statement anywhere on site.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "20:00",
+  "end_time": "01:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Blue Hour Coffee",
+  "address": "2410 N Murray Ave",
+  "city": "Milwaukee",
+  "zip": "53211",
+  "price_text": "Free, RSVP",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": "semi-formal",
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://bluehourcoffee.com/happenings/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "NYE party 8pm-1am, free with RSVP, semi-formal",
+   "Regular hours Mon-Fri 7am-8pm, Sat-Sun 8am-8pm"
+  ],
+  "assumptions_or_gaps": [
+   "No statement of NYD (Jan 1) hours; do not assert 'regular hours'",
+   "Year not printed"
+  ],
+  "sources": [
+   {
+    "url": "https://bluehourcoffee.com/happenings/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "dress_code"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://bluehourcoffee.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-masquerade-ball-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "waukeshaevents.com: 'Thu, Dec 31, 2026', $25. Waukesha Elks official site lists only 'December 31, 2026 - Thursday Night Social and Fundraiser Dinner - 4:00 pm - 9:00 pm: - Members & Guests' and never mentions a Masquerade Ball.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "17:00",
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Waukesha Elks Lodge Hall / Jolly Cork Pub",
+  "address": "2301 Springdale Rd",
+  "city": "Waukesha",
+  "zip": "53186",
+  "price_text": "$25 per person",
+  "min_price_usd": 25,
+  "max_price_usd": 25,
+  "ticket_tiers": [
+   {
+    "name": "Per person",
+    "price": "$25",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "Dinner: chicken, pork loin, mashed potatoes, garlic parmesan green beans, rolls, NYE parfait",
+   "midnight champagne toast",
+   "masks provided",
+   "dancing with JD"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": true,
+  "entertainment": null,
+  "dress_code": "Semi-formal requested",
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.waukeshaelks.org/",
+  "ticket_url": null,
+  "social_url": "https://www.facebook.com/events/1460426232709129/",
+  "contradictions": [
+   "Elks official site describes Dec 31, 2026 as a 'Thursday Night Social and Fundraiser Dinner 4-9 pm, Members & Guests', not a public Masquerade Ball; waukeshaevents.com (CVB calendar) lists a $25 Masquerade Ball with cocktails 5 PM, dinner 6 PM"
+  ],
+  "confirmed_facts": [
+   "Address 2301 Springdale Rd, Waukesha 53186 (official)"
+  ],
+  "assumptions_or_gaps": [
+   "Reservations 'by phone' but no number given",
+   "Possible members-and-guests restriction per official site"
+  ],
+  "sources": [
+   {
+    "url": "https://www.waukeshaevents.com/events/new-years-eve-masquerade-ball-404218",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "price_text",
+     "inclusions",
+     "dress_code"
+    ],
+    "note": "CVB calendar; Facebook is 'event website'"
+   },
+   {
+    "url": "https://www.waukeshaelks.org/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address",
+     "contradictions"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "low",
+  "notes": null
+ },
+ {
+  "id": "a-rock-n-roll-tribute-from-elvis-to-the-beatles-featuring-the-neverly-brothers-2",
+  "result": "CONFIRMED",
+  "year_confirmation": "Waukesha Civic Theatre production page: 'Thursday, December 31, 2026', 7:30 pm; Arts People: 'Thu, Dec 31st, 2026 at 7:30 pm'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "19:30",
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Waukesha Civic Theatre",
+  "address": "264 W Main St",
+  "city": "Waukesha",
+  "zip": "53186",
+  "price_text": "Adult $36; Senior (60+)/Military $33; Subscriber/Group (10+) $30; Under 18 $27; Educational Group (10+) $21",
+  "min_price_usd": 21,
+  "max_price_usd": 36,
+  "ticket_tiers": [
+   {
+    "name": "Adult",
+    "price": "$36",
+    "status": "unknown"
+   },
+   {
+    "name": "Senior 60+ / Military",
+    "price": "$33",
+    "status": "unknown"
+   },
+   {
+    "name": "Subscriber / Group 10+",
+    "price": "$30",
+    "status": "unknown"
+   },
+   {
+    "name": "Under 18",
+    "price": "$27",
+    "status": "unknown"
+   },
+   {
+    "name": "Educational Group 10+",
+    "price": "$21",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "The Neverly Brothers: chronological rock tribute 1955-1965",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.waukeshacivictheatre.org/production/arocknrolltributeneverlybrothers",
+  "ticket_url": "https://app.arts-people.com/index.php?performance=878882",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Single performance Dec 31, 2026 7:30 pm"
+  ],
+  "assumptions_or_gaps": [
+   "Availability not shown; fees not shown; no NYE toast/party element stated"
+  ],
+  "sources": [
+   {
+    "url": "https://www.waukeshacivictheatre.org/production/arocknrolltributeneverlybrothers",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "address"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://app.arts-people.com/?show=317918",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.waukeshaevents.com/events/a-rock-n-roll-tribute-from-elvis-to-the-beatles-featuring-the-neverly-brothers-227406",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "price_text"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-at-house-of-guinness-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "waukeshaevents.com 'New Years 2027' 'Thu, Dec 31, 2026' 3:00 PM; House of Guinness official site holiday hours: 'New Year's Eve - 3pm to Close (Toast with Ireland at 6pm)' (no year); official events page has no NYE listing.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "15:00",
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "House of Guinness",
+  "address": "354 W. Main Street",
+  "city": "Waukesha",
+  "zip": "53186",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "complimentary champagne at 6 PM Irish New Year toast",
+   "complimentary shot of Tullamore Dew at midnight (per CVB listing)"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": "Live music by Hearthfire from 5 PM; Irish New Year toast 6 PM",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.houseofguinness.com/",
+  "ticket_url": null,
+  "social_url": "https://www.facebook.com/events/2169038754499394/",
+  "contradictions": [],
+  "confirmed_facts": [
+   "Official site: open NYE 3pm to close with 6pm 'Toast with Ireland'"
+  ],
+  "assumptions_or_gaps": [
+   "No cover/price stated anywhere",
+   "Hearthfire and Tullamore Dew shot come only from CVB listing/Facebook, not the venue's own site",
+   "Official holiday-hours list undated"
+  ],
+  "sources": [
+   {
+    "url": "https://www.waukeshaevents.com/events/new-years-2027-538477",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "address",
+     "inclusions",
+     "entertainment"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.houseofguinness.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "start_time",
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://houseofguinness.com/events-2/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "no NYE listing"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "one-more-spin-a-new-year-s-eve-experience-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "waukeshaevents.com: 'Thu, Dec 31, 2026 11:00 AM -> Fri, Jan 1, 2027 2:00 AM'; 'countdown to 2027'. Venue website (waxedvinyl.com) does not resolve (DNS ENOTFOUND).",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "11:00",
+  "end_time": "02:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Waxed Vinyl Music Lounge",
+  "address": "122 W. Broadway",
+  "city": "Waukesha",
+  "zip": "53186",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "complimentary toast at midnight"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": true,
+  "entertainment": "Continuous music from guest DJs; signature cocktails",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": null,
+  "ticket_url": null,
+  "social_url": "https://www.facebook.com/events/1146684094884011/",
+  "contradictions": [],
+  "confirmed_facts": [
+   "Open to drop-ins and full-night guests per listing"
+  ],
+  "assumptions_or_gaps": [
+   "No venue website reachable; only CVB calendar + Facebook",
+   "No price/cover stated",
+   "Toast beverage not specified (not stated as champagne)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.waukeshaevents.com/events/one-more-spin-a-new-year-s-eve-experience-466883",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "inclusions",
+     "entertainment"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.waxedvinyl.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "DNS not found"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "rustbucket-new-year-s-eve-at-maddy-s-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "waukeshaevents.com: 'Thu, Dec 31, 2026' 8:00-11:30 PM, 'ring in 2027 with champagne and good vibes'. Venue site maddysbar.com does not resolve.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "20:00",
+  "end_time": "23:30",
+  "end_date_if_past_midnight": null,
+  "venue": "Maddy's Bar & Music Lounge",
+  "address": "200 Madison St",
+  "city": "Waukesha",
+  "zip": "53188",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "Rustbucket ('90s grunge and alt-rock)",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": null,
+  "ticket_url": null,
+  "social_url": "https://www.facebook.com/events/1648364149973363/",
+  "contradictions": [],
+  "confirmed_facts": [
+   "Listing says champagne; does not say complimentary or toast"
+  ],
+  "assumptions_or_gaps": [
+   "No cover stated",
+   "Listed end 11:30 PM is before midnight; whether bar stays open past midnight not stated",
+   "No venue website reachable"
+  ],
+  "sources": [
+   {
+    "url": "https://www.waukeshaevents.com/events/rustbucket-maddy-s-bar-music-lounge-new-year-s-eve-123166",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "entertainment"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.maddysbar.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "DNS not found"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "casino-royale-new-year-s-eve-gala-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "allevents.in: Thursday, December 31, 2026 to Friday, January 1, 2027, 6:00 PM-1:00 AM. No venue website found (3acresracine.com does not resolve); WebSearch budget exhausted.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "18:00",
+  "end_time": "01:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "3 Acres",
+  "address": "5844 Douglas Avenue",
+  "city": "Racine",
+  "zip": "53402",
+  "price_text": "Individual $99; Couples $195; Reserved Table of 8 $750; VIP Unlimited Beverage add-on $50 (listing text); JSON-LD shows fee-inclusive figures e.g. $113.39 / $846.27",
+  "min_price_usd": 99,
+  "max_price_usd": 750,
+  "ticket_tiers": [
+   {
+    "name": "Individual Ticket",
+    "price": "$99",
+    "status": "unknown"
+   },
+   {
+    "name": "Couples Package",
+    "price": "$195",
+    "status": "unknown"
+   },
+   {
+    "name": "Reserved Table of 8",
+    "price": "$750",
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Unlimited Beverage Package (add-on)",
+    "price": "$50",
+    "status": "unknown"
+   }
+  ],
+  "fees": "Structured data prices (~$113.39 individual) exceed listed $99, implying fees added at checkout; not explicitly disclosed",
+  "early_bird_note": null,
+  "inclusions": [
+   "dinner buffet",
+   "$1,000 casino play money per guest (prize casino, entertainment only)",
+   "DJ and dancing",
+   "photo wall / resolution wall",
+   "two bottles of champagne per table of eight",
+   "midnight countdown"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": true,
+  "entertainment": null,
+  "dress_code": "Cocktail attire & formalwear encouraged",
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": null,
+  "ticket_url": "https://allevents.in/racine/casino-royale-new-years-eve-gala/100002004428890770",
+  "social_url": null,
+  "contradictions": [
+   "Listed $99/$195/$750 vs JSON-LD $113.39 / $846.27"
+  ],
+  "confirmed_facts": [],
+  "assumptions_or_gaps": [
+   "No primary (venue/organizer) source reached",
+   "Age restriction not stated"
+  ],
+  "sources": [
+   {
+    "url": "https://allevents.in/racine/casino-royale-new-years-eve-gala/100002004428890770",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "inclusions",
+     "dress_code"
+    ],
+    "note": "aggregator/ticketing only"
+   },
+   {
+    "url": "https://www.3acresracine.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "DNS not found"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "low",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-masquerade-party-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "allevents.in: Thursday, December 31, 2026 to Friday, January 1, 2027, 8:00 PM-1:00 AM, doors 7:55 PM. The Marianne's official site shows no event listing; its contact page shows '625 57th Street'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": "19:55",
+  "start_time": "20:00",
+  "end_time": "01:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "The Marianne Wedding & Event Venue",
+  "address": "625 57th Street",
+  "city": "Kenosha",
+  "zip": "53140",
+  "price_text": "Enchanted Admission $70; Couples Deluxe $110 (marked sold out in data); Couples Deluxe Ticket (2 people) $120",
+  "min_price_usd": 70,
+  "max_price_usd": 120,
+  "ticket_tiers": [
+   {
+    "name": "Enchanted Admission",
+    "price": "$70",
+    "status": "conflicting (InStock and SoldOut both appear)"
+   },
+   {
+    "name": "Couples Deluxe",
+    "price": "$110",
+    "status": "sold out (per structured data)"
+   },
+   {
+    "name": "Couples Deluxe Ticket (2 people, 1 ticket)",
+    "price": "$120",
+    "status": "available (per structured data)"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "DJ Mikey Fast Life",
+   "midnight champagne toast",
+   "mystery key / prize",
+   "roaming performers",
+   "dessert selection",
+   "tattoo artist"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": true,
+  "entertainment": null,
+  "dress_code": "Masks mandatory; formal/black tie",
+  "age_restriction": "21+",
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": null,
+  "ticket_url": "https://allevents.in/kenosha/new-years-eve-masquerade-party/100002004170385574",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "No re-entry",
+   "Organizer: Elan Events"
+  ],
+  "assumptions_or_gaps": [
+   "Venue site has no event page; organizer site not found",
+   "Availability data internally inconsistent"
+  ],
+  "sources": [
+   {
+    "url": "https://allevents.in/kenosha/new-years-eve-masquerade-party/100002004170385574",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "doors_time",
+     "start_time",
+     "end_time",
+     "price_text",
+     "ticket_tiers",
+     "inclusions",
+     "dress_code",
+     "age_restriction"
+    ],
+    "note": "aggregator/ticketing only"
+   },
+   {
+    "url": "https://www.themariannevenue.com/get-in-touch",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.themariannevenue.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "no NYE info"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "low",
+  "notes": null
+ },
+ {
+  "id": "mcts-molson-coors-miller-lite-new-year-s-eve-free-rides-2026",
+  "result": "CONFIRMED",
+  "year_confirmation": "MCTS news release dated December 10, 2026: 'From 8 p.m. on Thursday, Dec. 31, 2026, through end of service on all routes'; 'Service on the following popular routes will be extended to 4 a.m. on Friday, Jan. 1, 2027.'",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "20:00",
+  "end_time": "04:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "MCTS (all routes)",
+  "address": null,
+  "city": "Milwaukee County",
+  "zip": null,
+  "price_text": "Free rides on all MCTS routes from 8 p.m. Dec 31 through end of service",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://www.ridemcts.com/millerlitefreerides",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Sponsor: Molson Coors Beverage Company ('SIP Smart, Ride Smart')",
+   "Extended to 4 a.m. Jan 1, 2027: CONNECT 1 BRT, Routes 14, 18 (Broadway & Knapp to 121st & Greenfield), 21 (Mayfair Mall to North Ave & Water Tower), 24, 30, PurpleLine, BlueLine, GreenLine (entire routes unless noted)",
+   "Homepage banner 'Ride Responsibly This NYE' links to this page"
+  ],
+  "assumptions_or_gaps": [
+   "Eligibility/participation details deferred to ridemcts.com; none listed on the release"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ridemcts.com/millerlitefreerides",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "confirmed_facts",
+     "year_confirmation"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.ridemcts.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "official_url"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "mcts-service-on-new-year-s-day-fri-jan-1-2027",
+  "result": "PARTIAL",
+  "year_confirmation": "MCTS route page states 'MCTS operates on a holiday schedule on the following observed holiday dates:' and lists 'New Year's Day' (undated policy). No 2027-specific notice found on alerts, service-changes, or homepage; holiday-schedule URLs guessed returned 404.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "MCTS",
+  "address": null,
+  "city": null,
+  "zip": null,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://www.ridemcts.com/Routes-Schedules/35",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "New Year's Day is an MCTS observed holiday on which a 'holiday schedule' operates",
+   "Overnight extended NYE service until 4 a.m. Jan 1 on select routes (see free-rides item)"
+  ],
+  "assumptions_or_gaps": [
+   "MCTS does not say on reachable pages whether 'holiday schedule' = Sunday schedule; do not assert",
+   "No Dec 31 daytime service change stated"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ridemcts.com/Routes-Schedules/35",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.ridemcts.com/alerts",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "no NYD alert"
+   },
+   {
+    "url": "https://www.ridemcts.com/routes-schedules/service-changes",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "no holiday info"
+   },
+   {
+    "url": "https://www.ridemcts.com/rider-info/holiday-schedule",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "404"
+   },
+   {
+    "url": "https://www.ridemcts.com/rider-info/holidays",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "404"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "the-hop-streetcar-nye-2026-nyd-2027-hours-and-fares",
+  "result": "PARTIAL",
+  "year_confirmation": "thehopmke.com fares-hours page (© 2026): 'The Hop is free to ride!'; regular hours Mon-Fri 5 a.m.-12 a.m., Sat 7 a.m.-12 a.m., Sun 7 a.m.-10 p.m. 'Holidays On The Hop' page (thehopmke.com/holidays) has no NYE/NYD hours; alerts page 404.",
+  "date": null,
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "The Hop (Milwaukee streetcar)",
+  "address": null,
+  "city": null,
+  "zip": null,
+  "price_text": "Free ('No tickets or vouchers needed!')",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://thehopmke.com/fares-hours",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Fare: free",
+   "Regular hours Mon-Fri 5 a.m.-12 a.m.; Sat 7 a.m.-12 a.m.; Sun 7 a.m.-10 p.m.; every 15-20 min"
+  ],
+  "assumptions_or_gaps": [
+   "No official NYE extended-hours or NYD holiday-hours statement found; do not assert either",
+   "Thu Dec 31 / Fri Jan 1 would be weekday hours only if no holiday schedule is posted"
+  ],
+  "sources": [
+   {
+    "url": "https://thehopmke.com/fares-hours",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "price_text",
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://thehopmke.com/holidays",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "no NYE/NYD hours"
+   },
+   {
+    "url": "https://thehopmke.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "no notice"
+   },
+   {
+    "url": "https://thehopmke.com/alerts",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "404"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "rideshare-taxi-designated-pickup-zones-deer-district-and-water-street-nye-2026",
+  "result": "PARTIAL",
+  "year_confirmation": "No NYE-2026-specific pickup-zone announcement found (WebSearch budget exhausted; MPD, DPW, Deer District pages carry none). Fiserv Forum's standing Directions & Parking page gives permanent rideshare zones.",
+  "date": null,
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Fiserv Forum / Deer District",
+  "address": "1111 Vel R. Phillips Ave",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://www.fiservforum.com/plan-your-visit/directions-parking",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Fiserv Forum: official rideshare (Lyft partner) pickup/drop-off is Juneau Avenue; if Juneau is closed to vehicles, use Vel R. Phillips Ave & Highland Ave",
+   "Shuttle quick-drop zones: N. Dr. M.L.K. Jr Dr at Beer Garden entrance; W. Highland Ave & N. Vel R. Phillips Ave",
+   "Parking structures: 5th Street (1215 N 5th St, access from McKinley Ave), Highland (1030 N 6th St), Isaac's Garage (330 W Wells), Brewery Structure (1213 N 9th St); SpotHero reservations; no valet; no tailgating",
+   "Deer District 3-hour free parking offer at Highland Structure is NOT valid during events/presales",
+   "Cheer District free NYE fireworks Dec 31 at 7:30 p.m. (deerdistrict.com/cheerdistrict2026, 'more information coming soon')"
+  ],
+  "assumptions_or_gaps": [
+   "No Water Street pickup-zone info from any official source",
+   "No NYE-specific street closures or taxi stands announced by City/MPD as of Dec 29"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fiservforum.com/plan-your-visit/directions-parking",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts",
+     "address"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.deerdistrict.com/parking",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://deerdistrict.com/cheerdistrict2026/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://city.milwaukee.gov/police",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "no NYE advisories"
+   },
+   {
+    "url": "https://www.deerdistrict.com/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "no rideshare info"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "tavern-league-of-wisconsin-saferide-milwaukee-county-on-nye-2026",
+  "result": "PARTIAL",
+  "year_confirmation": "tlw.org/saferide is an evergreen program page; no NYE 2026 statement, no Milwaukee County-specific statement.",
+  "date": null,
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Tavern League of Wisconsin SafeRide",
+  "address": null,
+  "city": null,
+  "zip": null,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://tlw.org/saferide",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Free ride home from participating TLW-member establishments; ask bartender if the bar offers SafeRide",
+   "Funded by members plus OWI-conviction surcharge (Wis. Act 109, 1999), DOT oversight",
+   "Directory of SafeRide providers: members.tlw.org/directory; TLW SafeRide mobile app (iOS/Android)",
+   "TLW office: 11801 W. Silver Spring Dr #200, Milwaukee, WI 53225; 608-270-8591",
+   "2022-23: 45,527 free rides from 1,730 establishments"
+  ],
+  "assumptions_or_gaps": [
+   "No NYE-specific hours/dates; availability depends on individual member bars",
+   "Milwaukee County Tavern League page not located (search unavailable)"
+  ],
+  "sources": [
+   {
+    "url": "https://tlw.org/saferide",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "aaa-tow-to-go-christmas-new-year-s-2026-27-wisconsin",
+  "result": "CONFIRMED",
+  "year_confirmation": "AAA (The Auto Club Group) page: holiday 'January 1st, 2027 (Friday)'; service '6:00PM Thursday 12/24/2026 TO 6:00AM Monday 01/04/2027'; states list includes WI.",
+  "date": "2026-12-24",
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": "18:00",
+  "end_time": "06:00",
+  "end_date_if_past_midnight": "2027-01-04",
+  "venue": "AAA Tow to Go",
+  "address": null,
+  "city": null,
+  "zip": null,
+  "price_text": "Free, confidential; members and non-members",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://www.acg.aaa.com/drivers-safety/tow-to-go.html",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Phone (855) 286-9246 / (855) 2-TOW-2-GO",
+   "Wisconsin included (FL, GA, IA, MI, NC, ND, NE, SC, TN, WI + parts of CO, IN)",
+   "Tow truck takes vehicle and driver home or somewhere safe within 10 miles",
+   "No advance appointments; may be unavailable in rural areas or severe weather; AAA may arrange other transport"
+  ],
+  "assumptions_or_gaps": [
+   "Page shows no posting date (© 2026)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.acg.aaa.com/drivers-safety/tow-to-go.html",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "confirmed_facts",
+     "year_confirmation"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "drive-sober-or-get-pulled-over-holiday-enforcement-wisdot-wisconsin-state-patrol",
+  "result": "CONFIRMED",
+  "year_confirmation": "WisDOT news release dated December 15, 2026: 'Wisconsin State Patrol boosts efforts to get impaired drivers off the roads this holiday season'; campaign Dec 16, 2026 through New Year's Day.",
+  "date": "2026-12-16",
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "WisDOT Division of State Patrol",
+  "address": null,
+  "city": null,
+  "zip": null,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://wisconsindot.gov/Pages/about-wisdot/newsroom/news-rel/121526-dsogpo.aspx",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Campaign: Drive Sober or Get Pulled Over, Dec 16, 2026 - New Year's Day",
+   "Supt. Tim Carnahan: 'More than 7,000 crashes are caused by impaired driving each year in Wisconsin'",
+   "Prior year Dec 15-Jan 1: 360 impaired-driving crashes, 7 fatalities, 115 injuries",
+   "OWI conviction can cost ~$10,000; 20,000+ OWI convictions/yr",
+   "8,000+ ARIDE-trained officers; ~400 DREs"
+  ],
+  "assumptions_or_gaps": [
+   "End date year not printed (New Year's Day = Jan 1, 2027 by context)"
+  ],
+  "sources": [
+   {
+    "url": "https://wisconsindot.gov/Pages/about-wisdot/newsroom/news-rel/121526-dsogpo.aspx",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "confirmed_facts",
+     "year_confirmation"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "milwaukee-county-sheriff-mpd-new-year-s-eve-owi-task-force-and-safety-advisories",
+  "result": "NOT_CONFIRMED",
+  "year_confirmation": "As of Dec 29, 2026: Milwaukee County Sheriff's Office site shows no December 2026 NYE/OWI release (only policy updates); MPD site shows no December 2026 NYE advisory; City 'Latest News' page 1 has none. WebSearch budget exhausted, so news coverage could not be checked.",
+  "date": null,
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": null,
+  "address": null,
+  "city": null,
+  "zip": null,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://county.milwaukee.gov/EN/Sheriff",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "No official NYE OWI task force or safety advisory posted on MCSO or MPD web pages as of retrieval"
+  ],
+  "assumptions_or_gaps": [
+   "Agencies may post on social media or issue releases Dec 30-31; re-check",
+   "Statewide Drive Sober campaign (WisDOT) is the only confirmed enforcement statement"
+  ],
+  "sources": [
+   {
+    "url": "https://county.milwaukee.gov/EN/Sheriff",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "no NYE release"
+   },
+   {
+    "url": "https://city.milwaukee.gov/police",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "no NYE release"
+   },
+   {
+    "url": "https://city.milwaukee.gov/news-events/news",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "page 1 only; none"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "city-of-milwaukee-dpw-parking-enforcement-new-year-s-holiday-2026-27",
+  "result": "CONFIRMED",
+  "year_confirmation": "DPW press release (published via Urban Milwaukee, Dec 23, 2026, 11:50 am, submitted by City of Milwaukee DPW): offices closed 'Thursday, Dec 31, 2026 and Friday, Jan 1, 2027'; parking rules for Jan 1, Jan 2, Jan 4. City DPW news-releases page did not yet list it.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "City of Milwaukee DPW",
+  "address": null,
+  "city": null,
+  "zip": null,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://urbanmilwaukee.com/pressrelease/department-of-public-works-2026-27-new-year-holiday-schedules/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "No meter or hourly-restriction enforcement Friday Jan 1",
+   "No overnight (night) parking enforcement 2-6 a.m. on Jan 1 and Jan 2; vehicles must still be legally parked",
+   "Night parking enforcement resumes Sunday night into Monday Jan 4, 2-6 a.m.",
+   "Snow Emergency rules take precedence if declared",
+   "No garbage/recycling pickup Fri Jan 1; collection shifts after holiday; crews extended hours Dec 28-31",
+   "Drop-off centers open Dec 31, closed Jan 1",
+   "Tow lot open Dec 31 9 a.m.-1 p.m., closed Jan 1",
+   "Water Works customer service (841 N Broadway) closed Dec 31 and Jan 1"
+  ],
+  "assumptions_or_gaps": [
+   "Primary host is Urban Milwaukee's press-release feed (verbatim City release); same text not yet found on city.milwaukee.gov",
+   "Dec 31 parking enforcement not addressed (assume normal rules; not stated)"
+  ],
+  "sources": [
+   {
+    "url": "https://urbanmilwaukee.com/pressrelease/department-of-public-works-2026-27-new-year-holiday-schedules/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "confirmed_facts",
+     "year_confirmation"
+    ],
+    "note": "verbatim City DPW release"
+   },
+   {
+    "url": "https://city.milwaukee.gov/dpw/news-releases",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "release not listed as of retrieval"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "deer-district-fiserv-forum-events-and-parking-dec-31-2026-globetrotters-and-jan-",
+  "result": "CONFIRMED",
+  "year_confirmation": "Fiserv Forum events page: 'Harlem Globetrotters, Rivalry Tour Presented By Sprite' 'Dec. 31, 2026'; event detail page: showtimes 12:00 PM and 5:00 PM. Bucks home game Jan 1, 2027 vs Philadelphia 8:00 PM (ESPN schedule; nba.com/bucks/schedule did not render).",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "12:00",
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Fiserv Forum",
+  "address": "1111 Vel R. Phillips Avenue",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://www.fiservforum.com/events/detail/harlem-globetrotters-26",
+  "ticket_url": "http://www.ticketmaster.com/artist/806223?venueId=57843",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Globetrotters Dec 31, 2026: 12:00 PM and 5:00 PM shows, 'On Sale Now'",
+   "Bucks Dec 31, 2026: at Atlanta 3:00 PM (away); Jan 1, 2027: vs Philadelphia 8:00 PM at Fiserv Forum (ESPN; timezone not labeled, presumed ET on ESPN = 7:00 PM CT, unverified)",
+   "Cheer District free fireworks Dec 31 at 7:30 p.m. (Deer District)",
+   "Deer District Prep Showcase Jan 2, 2027 11:00 AM",
+   "Kwik Trip Holiday Face-Off Dec 29-30, 2026",
+   "Parking: Ticketmaster-prepaid 5th Street and Highland structures; Isaac's Garage and Brewery Structure reservations; SpotHero; no rates listed; 3-hour Deer District free parking offer not valid on event days"
+  ],
+  "assumptions_or_gaps": [
+   "Bucks tip time source is ESPN (secondary); confirm on bucks.com",
+   "Globetrotters ticket prices not shown"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fiservforum.com/events",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "confirmed_facts",
+     "address"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.fiservforum.com/events/detail/harlem-globetrotters-26",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "start_time",
+     "ticket_url"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.espn.com/nba/team/schedule/_/name/mil/milwaukee-bucks",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": "secondary"
+   },
+   {
+    "url": "https://www.fiservforum.com/plan-your-visit/directions-parking",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://deerdistrict.com/cheerdistrict2026/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "milwaukee-downtown-bid-21-where-to-celebrate-new-year-s-eve-2026-in-downtown-mil",
+  "result": "CONFIRMED",
+  "year_confirmation": "Article 'Celebrate New Year's Eve 2026 in Downtown Milwaukee', 'Published On: December 16, 2026' (datePublished 2026-12-16T17:18:20Z).",
+  "date": "2026-12-16",
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Milwaukee Downtown, BID #21",
+  "address": "301 W. Wisconsin Avenue Suite 106",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://www.milwaukeedowntown.com/celebrate-new-years-eve-2026-in-downtown-milwaukee/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Lists (all Thu Dec 31 unless noted): Betty Brinn NYE at Noon 9 AM-2 PM; Harlem Globetrotters 12 PM & 5 PM Fiserv Forum; Cheer District fireworks 7:30 PM Deer District (free); NYE at the Bar, Saint Kate 3 PM-close; Upper Bar party 4 PM-close; Mason Street Grill prix fixe $125/person 5-10 PM; Slice of Ice (weather permitting, free with own skates); NYE in Blu, Pfister, seatings from 7 PM; Let's Go Dancing NYE Party, Hyatt Regency VUE, 9 PM; NYE at the Hoan presented by Miller Lite, time TBD (lightthehoan.com/schedule); Gatsby NYE at Bradley Symphony Center 9 PM-1:30 AM; SafeHouse Bond Ball 10 PM-2 AM (all-you-can-drink tickets, advance purchase); Sip Smart free MCTS buses 8 PM-4 AM; Fri Jan 1: Cool Fool Kite & Snow Carving Festival, Veterans Park 11 AM-5 PM (free, free parking, complimentary hot chocolate/coffee/snacks while supplies last); Polar Plunge Milwaukee, Bradford Beach, Fri Jan 1 12 PM (described as 'Milwaukee's annual Polar Bear Plunge'; no organizer named)",
+   "Milwaukee Holiday Lights Festival Nov 19, 2026 - Jan 1, 2027"
+  ],
+  "assumptions_or_gaps": [
+   "BID 21 is a secondary compiler for each venue; use venue sources for details",
+   "Page text only partially rendered via WebFetch; full text obtained via direct HTML download"
+  ],
+  "sources": [
+   {
+    "url": "https://www.milwaukeedowntown.com/celebrate-new-years-eve-2026-in-downtown-milwaukee/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "confirmed_facts",
+     "year_confirmation"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "holiday-closures-milwaukee-public-library",
+  "result": "CONFIRMED",
+  "year_confirmation": "MPL hours page notice: 'All Milwaukee Public Library Locations Closed for Christmas & New Year's...' listing 'Thursday, Dec. 31' and 'Friday, Jan. 1, 2027'.",
+  "date": "2026-12-31",
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Milwaukee Public Library (all locations)",
+  "address": "Central Library, 814 W. Wisconsin Avenue",
+  "city": "Milwaukee",
+  "zip": "53233",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://www.mpl.org/hours_locations/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "All locations closed Thu Dec 31, 2026 and Fri Jan 1, 2027"
+  ],
+  "assumptions_or_gaps": [
+   "Jan 2-3 hours not stated in notice (regular hours presumed; not asserted)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mpl.org/hours_locations/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "confirmed_facts",
+     "address"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "holiday-closures-milwaukee-county-parks-facilities-domes-ice-rinks-pools-dec-31-",
+  "result": "PARTIAL",
+  "year_confirmation": "Parks home page has no consolidated holiday notice. Facility pages: Domes lists 'New Years Eve' and 'New Years Day' under 'Saturday, Sunday & Holidays: 9 am-4 pm, last admission 3 pm' (undated); Wilson Ice Arena: Dec 31 and Jan 1 open skate noon-3 & 3:30-6:30, closed Sun Jan 3 (undated, weekdays match); Slice of Ice: 'Saturday, December 26th through Sunday, January 2nd' 10 a.m.-11 p.m. (weekday mismatch: Jan 2, 2027 is a Saturday).",
+  "date": null,
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Milwaukee County Parks facilities",
+  "address": null,
+  "city": null,
+  "zip": null,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://county.milwaukee.gov/EN/Parks",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [
+   "Slice of Ice page says 'Sunday, January 2nd' but Jan 2, 2027 is a Saturday; page may be last season's text"
+  ],
+  "confirmed_facts": [
+   "Mitchell Park Domes: closed only Thanksgiving and Christmas Day; NYE and NYD listed as 'holidays' with 9 am-4 pm (last admission 3 pm); Domes After Dark Sat Jan 2; Latin Sound System Jan 2, 2027 6:30-7:45 pm",
+   "Wilson Ice Arena: open Dec 31 and Jan 1 (two sessions), closed Jan 3",
+   "Slice of Ice (920 N. Water St): free with own skates; rentals adult $11 / youth $9; extended holiday hours 10 a.m.-11 p.m. Dec 26-Jan 2 (year not printed)",
+   "Parks office hours Mon-Fri 8:30-4 (no holiday note)"
+  ],
+  "assumptions_or_gaps": [
+   "No pools/aquatic or golf holiday statement found",
+   "WebSearch unavailable to find a county-wide holiday closure notice"
+  ],
+  "sources": [
+   {
+    "url": "https://milwaukeedomes.org/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://county.milwaukee.gov/EN/Parks/Explore/CommunityCenters/Wilson-Ice-Arena",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://county.milwaukee.gov/EN/Parks/Experiences/Slice-of-Ice",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts",
+     "contradictions"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://county.milwaukee.gov/EN/Parks",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "no holiday notice"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "holiday-closures-dmv-post-office-banks-jan-1-2027",
+  "result": "PARTIAL",
+  "year_confirmation": "USPS newsroom: '2027 holidays' lists 'New Year's Day' Friday, January 1 (no asterisk; asterisked exceptions are June 18 and Dec 24 only) - list is of 'USPS holidays (no mail service)'. Federal Reserve K.8: 2027 New Year's Day observed 'January 1'. WisDOT DMV: Saturday-hours offices 'will not be open on legal holidays' (no explicit Jan 1, 2027 list found).",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": null,
+  "address": null,
+  "city": null,
+  "zip": null,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://about.usps.com/newsroom/events/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "USPS: Jan 1, 2027 is a postal holiday (no mail service)",
+   "Federal Reserve Banks closed Jan 1, 2027 (K.8 holiday schedule) - banks generally follow; individual bank hours not verified",
+   "WisDOT DMV: offices closed on legal holidays (generic statement); DMV page also warned in-person services were unavailable due to technical problems at retrieval"
+  ],
+  "assumptions_or_gaps": [
+   "No DMV page explicitly naming Jan 1, 2027 was reachable (two guessed URLs 404)",
+   "Dec 31 early closures for banks/DMV not stated"
+  ],
+  "sources": [
+   {
+    "url": "https://about.usps.com/newsroom/events/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "date",
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://wisconsindot.gov/Pages/online-srvcs/find-dmv/default.aspx",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.usa.gov/holidays",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": "generic federal list"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "hotel-nye-2026-overnight-packages-downtown-milwaukee-hotels",
+  "result": "PARTIAL",
+  "year_confirmation": "Pfister 'New Year's Eve in Blu' page: 'Thursday, December 31' (no year; © 2026), 'This event is sold out'. Pfister offers page: 'A Leisurely New Year' package (overnight parking, $50 daily dining credit) with no dates/price; 'A Suite Holiday Tradition' 25% off suites through Dec 30. Saint Kate offers page 404.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "19:00",
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Blu, The Pfister Hotel (23rd floor)",
+  "address": "424 East Wisconsin Ave",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "NYE in Blu: Diamond $500 (table up to 4, window), Gold $450 (table up to 4, partial/interior), Silver $350 (bar/high-top up to 2) - SOLD OUT",
+  "min_price_usd": 350,
+  "max_price_usd": 500,
+  "ticket_tiers": [
+   {
+    "name": "Diamond Package",
+    "price": "$500",
+    "status": "sold out"
+   },
+   {
+    "name": "Gold Package",
+    "price": "$450",
+    "status": "sold out"
+   },
+   {
+    "name": "Silver Package",
+    "price": "$350",
+    "status": "sold out"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "skyline views",
+   "live music",
+   "party favors",
+   "bottle of Veuve Clicquot Yellow Label",
+   "house-made petite desserts"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "sold out",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.thepfisterhotel.com/happenings/new-years-eve-in-blu/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "NYE in Blu sold out; 72-hour cancellation policy; credit card guarantee",
+   "Pfister 'A Leisurely New Year' post-holiday package exists (no price/dates shown)",
+   "Mason Street Grill NYE prix fixe $125/person 5-10 PM (per BID 21)"
+  ],
+  "assumptions_or_gaps": [
+   "No explicit NYE overnight room package with price found at Pfister or Saint Kate",
+   "Other downtown hotels not checked (search unavailable)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.thepfisterhotel.com/happenings/new-years-eve-in-blu/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "price_text",
+     "ticket_tiers",
+     "availability_status",
+     "inclusions",
+     "address"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.thepfisterhotel.com/offers/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://www.saintkatearts.com/offers/",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [],
+    "note": "404"
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "weather-outlook-dec-31-2026-jan-1-2027-sunset-sunrise-weather-cancellations",
+  "result": "CONFIRMED",
+  "year_confirmation": "NWS Milwaukee/Sullivan point forecast 'Last Update: 10:21 pm CST Dec 29, 2026'; Hazardous Weather Outlook issued '643 PM CST Tue Dec 29 2026'; USNO data for 2026-12-31 and 2027-01-01.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "National Weather Service Milwaukee/Sullivan",
+  "address": null,
+  "city": null,
+  "zip": null,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://forecast.weather.gov/MapClick.php?lat=43.0389&lon=-87.9065&unit=0&lg=english&FcstType=text&TextType=1",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Thu Dec 31: Mostly sunny, high near 45, S wind 5-10 mph; Thu night: mostly cloudy, low around 33",
+   "Fri Jan 1: Mostly cloudy, high near 44, calm becoming N ~5 mph; Fri night: low around 35",
+   "Wed Dec 30: high near 40; Sat Jan 2: mostly cloudy, high near 42, NE 5-10; Sun Jan 3: mostly cloudy, high near 43",
+   "HWO: 'No hazardous weather is expected at this time' Wednesday through Tuesday (land); nearshore Small Craft Advisory conditions possible late Sat Jan 2 into early next week",
+   "Sunrise/sunset (USNO, CST): Dec 31 - rise 07:23, set 16:27; Jan 1 - rise 07:23, set 16:27",
+   "No weather cancellations found for any item as of Dec 29"
+  ],
+  "assumptions_or_gaps": [
+   "No precipitation probabilities printed in the retrieved text",
+   "Forecast will change; re-pull Dec 31 morning"
+  ],
+  "sources": [
+   {
+    "url": "https://forecast.weather.gov/MapClick.php?lat=43.0389&lon=-87.9065&unit=0&lg=english&FcstType=text&TextType=1",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts",
+     "year_confirmation"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://forecast.weather.gov/product.php?site=MKX&issuedby=MKX&product=HWO&format=CI&version=1&glossary=0",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://aa.usno.navy.mil/calculated/rstt/oneday?date=2026-12-31&lat=43.0389&lon=-87.9065&label=Milwaukee&tz=6&tz_sign=-1&tz_label=false&dst=false&submit=Get+Data",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   },
+   {
+    "url": "https://aa.usno.navy.mil/calculated/rstt/oneday?date=2027-01-01&lat=43.0389&lon=-87.9065&label=Milwaukee&tz=6&tz_sign=-1&tz_label=false&dst=false&submit=Get+Data",
+    "retrieved_at": "2026-12-29T22:45:00-06:00",
+    "supports": [
+     "confirmed_facts"
+    ],
+    "note": null
+   }
+  ],
+  "verified_at": "2026-12-29T22:45:00-06:00",
+  "confidence": "high",
+  "notes": null
+ }
+]

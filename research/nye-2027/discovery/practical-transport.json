@@ -1,0 +1,447 @@
+[
+  {
+    "topic": "MCTS Molson Coors / Miller Lite New Year's Eve Free Rides 2026",
+    "status": "confirmed_2026",
+    "details": "Official MCTS page (dated Dec 10, 2026): 'From 8 p.m. on Thursday, Dec. 31, 2026, through end of service on all routes, riders can enjoy free rides on MCTS.' Nine routes extended until 4 a.m. Friday, Jan. 1, 2027: CONNECT 1 BRT (entire route); 14 (entire route); 18 (Broadway & Knapp to 121st & Greenfield); 21 (Mayfair Mall to North Ave & Water Tower); 24 (entire route); 30 (entire route, both branches); PURPLELINE (entire); BLUELINE (entire); GREENLINE (entire). Program 'dates to 1988'; 2025 edition gave 351,000+ rides across seven cities. Quotes: Brian Wojcik (MCTS COO) 'Make the bus part of your plans and enjoy ringing in 2027 safely.' American Craft Beer (Dec 15, 2026) corroborates: 'All Milwaukee County Transit System bus routes are free from 8 p.m. through the end of service' with nine routes to 4 a.m. MCTS homepage carries the banner 'Molson Coors offers free rides on Milwaukee County Transit System in Milwaukee this New Year's Eve' / 'SIP Smart, Ride Smart'.",
+    "official_url": "https://www.ridemcts.com/millerlitefreerides",
+    "sources": [
+      {
+        "url": "https://www.ridemcts.com/millerlitefreerides",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Official MCTS announcement dated December 10, 2026; full route list and 8 p.m.-to-4 a.m. window quoted."
+      },
+      {
+        "url": "https://www.ridemcts.com/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Homepage banner confirms program live for this NYE; also notes winter schedules began Dec 6, 2026."
+      },
+      {
+        "url": "https://www.americancraftbeer.com/molson-coors-free-new-years-eve-rides-2026/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dec 15, 2026 article: six cities on Thursday Dec 31; Milwaukee 8 p.m. to end of service, nine routes to 4 a.m."
+      },
+      {
+        "url": "https://onmilwaukee.com/articles/miller-lite-free-rides",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Search snippet says OnMilwaukee article dated Dec 10 describes 38th-year return; page returned HTTP 403 on fetch, not verified."
+      },
+      {
+        "url": "https://milwaukeerecord.com/press-release/molson-coors-free-rides-returns-to-milwaukee-for-new-years-eve-in-partnership-with-milwaukee-county-transit-system/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Press release mirror; HTTP 403 on fetch, not verified."
+      }
+    ],
+    "confidence": "high",
+    "notes": "This is the 2026-27 edition, not the 2025 one. MCTS page says 'end of service on all routes' for non-extended routes (i.e., normal Thursday end times). No 'Miller Lite' branding in the 2026 MCTS copy; it is 'Molson Coors Free Rides' / 'SIP Smart, Ride Smart'."
+  },
+  {
+    "topic": "MCTS service on New Year's Day (Fri Jan 1, 2027)",
+    "status": "confirmed_2026",
+    "details": "MCTS standing policy page: 'MCTS operates on a holiday schedule on the following observed holiday dates:' Memorial Day, 4th of July, Labor Day, Thanksgiving Day, Christmas Day, New Year's Day. The fetched page text did not literally say 'Sunday schedule' (a search snippet did). No 2026-specific Jan 1 alert found on ridemcts.com/alerts (only Route 81 Amazon holiday-season revision). Nine free-ride routes run until 4 a.m. Jan 1 per the Free Rides page.",
+    "official_url": "https://www.ridemcts.com/Routes-Schedules/35",
+    "sources": [
+      {
+        "url": "https://RIDEMCTS.com/Routes-Schedules/35",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Standing holiday-schedule list including New Year's Day; undated policy page."
+      },
+      {
+        "url": "https://www.ridemcts.com/alerts",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "No NYE/NYD alerts as of retrieval; only 'Route 81 will be operating on a revised schedule to accommodate Amazon's shift times throughout the 2026 holiday season.'"
+      },
+      {
+        "url": "https://www.ridemcts.com/servicechanges",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Winter service changes 'Starting Sunday, December 6th'; no holiday notes."
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Guide should say 'holiday (reduced) schedule on Jan 1' and point to ridemcts.com; do not assert 'Sunday schedule' without MCTS wording."
+  },
+  {
+    "topic": "The Hop streetcar: NYE 2026 / NYD 2027 hours and fares",
+    "status": "not_yet_announced",
+    "details": "As of Dec 29, 2026 no 2026 holiday-hours release exists: The Hop's press-release feed (Urban Milwaukee author page) shows the latest item as Nov 24, 2026 ('Hoppy Holiday' decorated streetcar; onboard music Dec 6 & 13), and thehopmke.com/holidays, /fares-hours and /service-updates-alerts carry no holiday schedule. Regular hours: 'Monday-Friday 5 a.m. - 12 a.m.; Saturday 7 a.m. - 12 a.m.; Sunday 7 a.m. - 10 p.m.'; 'The Hop is free to ride!' / 'As always, rides are FREE!' Precedent (Dec 11, 2025 release for NYE 2025): 'New Year's Eve: Saturday F-Line schedule in effect (7 a.m. - 1 a.m. with all streetcars serving all stations)'; 'New Year's Day: Sunday schedule in effect (7 a.m. - 10 p.m.)'. Earlier years ran to 2 a.m.",
+    "official_url": "https://thehopmke.com/fares-hours",
+    "sources": [
+      {
+        "url": "https://thehopmke.com/fares-hours",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Regular hours and free fare quoted; no holiday notes."
+      },
+      {
+        "url": "https://thehopmke.com/holidays",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'Holidays On The Hop' page: decorated streetcar, free rides; no hours."
+      },
+      {
+        "url": "https://thehopmke.com/service-updates-alerts",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Latest alerts Oct 2026; nothing on holidays."
+      },
+      {
+        "url": "https://urbanmilwaukee.com/author/the-hop/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Release list: most recent Nov 24, 2026; last holiday-hours release Dec 11, 2025."
+      },
+      {
+        "url": "https://urbanmilwaukee.com/pressrelease/the-hop-announces-holiday-hours-for-christmas-and-new-years-3/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dec 11, 2025 release (LAST YEAR) quoted for precedent only."
+      }
+    ],
+    "confidence": "high",
+    "notes": "Write as 'expected extended service; 2026 hours not yet posted; check thehopmke.com'. Last year's announcement came Dec 11, so a 2026 release is overdue and may be posted Dec 30-31."
+  },
+  {
+    "topic": "Rideshare / taxi designated pickup zones, Deer District and Water Street, NYE 2026",
+    "status": "unknown",
+    "details": "No MPD, City, Deer District or Fiserv Forum announcement of NYE 2026 rideshare zones or Water Street / Old World Third / Deer District street closures was found. Deer District parking page lists only the Highland Parking Structure (1030 N 6th St) and states the free 3-hour Customer Parking Offer 'is not valid during events or when event presale is in effect'; no rideshare pickup locations listed. Fiserv Forum: 'valet service is not available'. A low-quality aggregator site claimed 'rolling road closures starting at 8:00 p.m.' near Deer District; NOT corroborated by any official source and should not be used. Prior-year reporting (Fox6, Dec 31, 2025) quoted a Lyft driver planning to work Water Street and Brady Street.",
+    "official_url": null,
+    "sources": [
+      {
+        "url": "https://www.deerdistrict.com/parking",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Highland Parking Structure; customer offer not valid during events; no rideshare info."
+      },
+      {
+        "url": "https://www.deerdistrict.com/events",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Events list did not render ('Loading...')."
+      },
+      {
+        "url": "https://www.fox6now.com/news/new-years-eve-safety-milwaukee-agencies-urge-safe-rides-amid-celebrations",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dated Dec 31, 2025 (last year); AAA, Lyft driver, MCTS free rides; no MPD/Sheriff statements."
+      },
+      {
+        "url": "https://city.milwaukee.gov/mpw/infrastructure/StreetClosures",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "City permit street-closure page surfaced in search; snippet showed no Water Street / NYE entries; not fetched in full."
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Treat as 'none announced'. Deer District fireworks are reported at 8:30 p.m. Dec 31 by third-party guides (rove.me) and The New Fashioned press release references watching Deer District fireworks Dec 31, 2026; the city-events agent should verify."
+  },
+  {
+    "topic": "Tavern League of Wisconsin SafeRide (Milwaukee County) on NYE 2026",
+    "status": "unknown",
+    "details": "Official TLW page describes SafeRide as a year-round program: 'Offering a free ride home to keep our roads safe'; 'ask your bartender if their establishment is a Tavern League member offering the SafeRide program'; funded by TLW members and surcharges on Wisconsin DWI convictions (1999 Wisconsin Act 109); free TLW SafeRide app (Apple/Android) 'shows you which members are nearby'; 'over 1,000,000 rides since 2004'; 2022-23: 45,527 rides from 1,730 member establishments. Contact 608-270-8591, info@tlw.org, 11801 W. Silver Spring Dr #200, Milwaukee 53225. The page does not mention New Year's Eve or 2026 specifically. No December 2026 Milwaukee County participating-bar list or NYE press was found (search budget exhausted before a direct Milwaukee County Tavern League check). Prior coverage: CBS58 Dec 30, 2025 explainer; CBS58 Dec 31, 2016 '120 Milwaukee Co. bars' and '$25 cab ride home'; rides are to home only (no bar-to-bar).",
+    "official_url": "https://tlw.org/saferide",
+    "sources": [
+      {
+        "url": "https://tlw.org/saferide",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Official program description, app, contacts; no NYE-specific text."
+      },
+      {
+        "url": "https://www.cbs58.com/news/going-out-for-nye-heres-how-to-use-the-tavern-league-of-wisconsins-saferide-program",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dated Dec 30, 2025 (last year); points to tlw.org/SafeRide."
+      },
+      {
+        "url": "https://www.cbs58.com/news/theres-no-excuse-120-milwaukee-co-bars-offering-free-rides-home-on-nye",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dated Dec 31, 2016; '120 bars across Milwaukee County', '$25 cab ride home', runs every night of the year."
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Program is standing/year-round so it will be available NYE 2026 in practice, but no 2026-specific announcement was captured. Participating-bar counts (120 in 2016) are stale; do not reuse without a fresh source."
+  },
+  {
+    "topic": "AAA Tow to Go, Christmas-New Year's 2026-27 (Wisconsin)",
+    "status": "confirmed_2026",
+    "details": "AAA - The Auto Club Group page: Christmas - New Year's, Dec 25, 2026 to Jan 1, 2027, activation '6:00PM Thursday 12/24/2026 TO 6:00AM Monday 01/04/2027' (local time). Service area list includes WI ('FL, GA, IA, MI, NC, ND, NE, SC, TN, WI, CO (Denver, Boulder, Fort Collins, Colorado Springs) and IN (Fort Wayne/South Bend)'). Phone (855) 2-Tow-2-Go = (855) 286-9246. 'Free confidential ride available to AAA Members and non-members.' 'The AAA tow truck transports the vehicle and driver home or somewhere safe within 10 miles.' 'Appointments cannot be scheduled in advance.' 'Tow to Go may not be available in rural areas or during severe weather conditions.'",
+    "official_url": "https://www.acg.aaa.com/drivers-safety/tow-to-go.html",
+    "sources": [
+      {
+        "url": "https://www.acg.aaa.com/drivers-safety/tow-to-go.html",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Official activation table and rules quoted; 2026-27 row present."
+      }
+    ],
+    "confidence": "high",
+    "notes": "Note the 2026-27 window runs through Monday Jan 4, 2027 at 6 a.m. (longer than last year's Jan 2 end)."
+  },
+  {
+    "topic": "Drive Sober or Get Pulled Over holiday enforcement (WisDOT / Wisconsin State Patrol)",
+    "status": "confirmed_2026",
+    "details": "WisDOT news release dated December 15, 2026: 'Wisconsin State Patrol boosts efforts to get impaired drivers off the roads this holiday season'; campaign runs December 16, 2026 through New Year's Day (January 1, 2027) with the Division of State Patrol and law enforcement agencies statewide. Superintendent Tim Carnahan: 'More than 7,000 crashes are caused by impaired driving each year in Wisconsin and that is unacceptable'; 'These crashes are preventable'. City of Madison notice gives national window Dec 16, 2026 - Jan 1, 2027.",
+    "official_url": "https://wisconsindot.gov/Pages/about-wisdot/newsroom/news-rel/121526-dsogpo.aspx",
+    "sources": [
+      {
+        "url": "https://wisconsindot.gov/Pages/about-wisdot/newsroom/news-rel/121526-dsogpo.aspx",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Official Dec 15, 2026 release; dates and quotes."
+      },
+      {
+        "url": "https://www.wispolitics.com/2026/dept-of-transportation-wisconsin-state-patrol-boosts-efforts-to-get-impaired-drivers-off-the-roads-this-holiday-season/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Mirror of release; 'runs tomorrow, Dec. 16, through New Year's Day'."
+      }
+    ],
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "topic": "Milwaukee County Sheriff / MPD New Year's Eve OWI task force and safety advisories (Dec 2026)",
+    "status": "not_yet_announced",
+    "details": "No December 2026 MCSO or MPD New Year's Eve release was found (OWI saturation patrol, 'Operation Drive Sober', celebratory-gunfire warning, Water Street staffing). All search hits were prior-year stories (e.g., MCSO '13 OWI arrests on New Year's Eve', 'Operation Drive Sober' 27 arrests, Sheriff Lucas celebratory-gunfire pressers). MCSO typically issues its NYE patrol statement Dec 30-31 and results Jan 1-2.",
+    "official_url": null,
+    "sources": [
+      {
+        "url": "https://www.fox6now.com/news/new-years-owi-patrol-milwaukee",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Prior-year MCSO results story surfaced in search; undated in snippet; not used for 2026."
+      },
+      {
+        "url": "https://www.tmj4.com/news/local-news/milwaukee-county-sheriffs-office-increasing-patrol-warns-against-drunk-driving-new-years-eve",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Prior-year MCSO advisory; not 2026."
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Re-check county.milwaukee.gov/EN/Sheriff newsroom and MPD social on Dec 30-31."
+  },
+  {
+    "topic": "City of Milwaukee DPW parking enforcement, New Year's holiday 2026-27",
+    "status": "confirmed_2026",
+    "details": "DPW 2026-27 New Year Holiday Schedules (Urban Milwaukee press release; Fox6 Dec 23, 2026): 'No parking meter or hourly restriction enforcement on Friday, January 1.' 'There will be no overnight parking enforcement on Thursday night into Friday morning (Jan. 1 from 2 a.m. to 6 a.m.)' and also no overnight enforcement 2-6 a.m. Jan 2 (Friday night into Saturday). 'However, vehicles still must be legally parked and not in violation of any posted parking regulations.' 'Night parking enforcement resumes on Sunday night into Monday morning (Jan. 4 from 2 a.m. to 6 a.m.).' 'If a Snow Emergency is declared Snow Emergency regulations take precedence.' Tow lot: 'Open Thursday, December 31 from 9 a.m.-1 p.m., but closed on Friday, January 1.' Meters ARE enforced normally on Thursday Dec 31 (Dec 31 is not listed as exempt). Standing meter policy: 'No payment required nor any restrictions are enforced at metered space on Sundays and on the following holidays: New Year's Day, Martin Luther King Jr. Day, Memorial Day, July 4th, Labor Day, Thanksgiving Day, and Christmas Day.' Street sweeping is not in season; not addressed.",
+    "official_url": "https://urbanmilwaukee.com/pressrelease/department-of-public-works-2026-27-new-year-holiday-schedules/",
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/pressrelease/department-of-public-works-2026-27-new-year-holiday-schedules/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Full DPW 2026-27 release text quoted."
+      },
+      {
+        "url": "https://www.fox6now.com/news/milwaukee-dpw-2026-holiday-schedule-garbage-pick-up-parking",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Published Dec 23, 2026; Christmas and New Year's sections match DPW release."
+      },
+      {
+        "url": "https://city.milwaukee.gov/Parking/ParkingMeters",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Standing meter holiday list incl. New Year's Day."
+      }
+    ],
+    "confidence": "high",
+    "notes": "Night-parking permit holders unaffected; the waiver means no overnight citations NYE night and Jan 1 night. City directs to milwaukee.gov/parking."
+  },
+  {
+    "topic": "Deer District / Fiserv Forum events and parking, Dec 31, 2026 (Globetrotters) and Jan 1, 2027 (Bucks)",
+    "status": "confirmed_2026",
+    "details": "Fiserv Forum events page lists 'Harlem Globetrotters, Rivalry Tour Presented By Sprite' on Dec. 31, 2026 (Milwaukee Magazine: performances at noon and 5:00 p.m. with free pregame tip-off party) and 'Deer District Prep Showcase' Jan. 2, 2027 @ 11:00 AM. A Bucks HOME GAME ON JAN 1, 2027 IS NOT CONFIRMED: the events page shows only a season range 'Milwaukee Bucks, Jan. 1 - Apr. 8, 2027' with no Jan 1 game time. Parking: Deer District Highland Parking Structure (1030 N 6th St); free 3-hour customer offer 'not valid during events or when event presale is in effect'; Fiserv Forum lists official garages with event-rate presale, limited metered street parking at City rates, no valet, bike parking at Bucks Pro Shop. Jan 1 street meters are free citywide (DPW).",
+    "official_url": "https://www.fiservforum.com/events",
+    "sources": [
+      {
+        "url": "https://www.fiservforum.com/events",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dec 31 Globetrotters, Jan 1-Apr 8 Bucks season range, Jan 2 Prep Showcase."
+      },
+      {
+        "url": "https://www.deerdistrict.com/parking",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Highland structure and customer-offer exclusion during events."
+      },
+      {
+        "url": "https://www.fiservforum.com/parking",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Search-snippet summary: official garages, no valet, City meter rates; page not fully fetched."
+      },
+      {
+        "url": "https://www.milwaukeemag.com/close-out-2026-at-these-new-years-eve-events/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Globetrotters noon and 5 p.m. Dec 31, 2026."
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Verify Bucks schedule for Jan 1, 2027 directly (nba.com/bucks/schedule) before stating a game; our fetch could not confirm one."
+  },
+  {
+    "topic": "Milwaukee Downtown BID 21 'Where to Celebrate New Year's Eve 2026 in Downtown Milwaukee'",
+    "status": "unknown",
+    "details": "Page exists (title confirmed) but body did not render on fetch (1,178 characters of nav only); no parking/transit tips captured.",
+    "official_url": "https://www.milwaukeedowntown.com/celebrate-new-years-eve-2026-in-downtown-milwaukee/",
+    "sources": [
+      {
+        "url": "https://www.milwaukeedowntown.com/celebrate-new-years-eve-2026-in-downtown-milwaukee/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Fetched twice; only header/nav returned."
+      }
+    ],
+    "confidence": "low",
+    "notes": "Re-fetch via browser if BID tips are wanted."
+  },
+  {
+    "topic": "Holiday closures: City offices, DPW, garbage/recycling, tow lot, Water Works",
+    "status": "confirmed_2026",
+    "details": "DPW: 'DPW offices will be closed on Thursday, Dec. 31 and Friday, Jan. 1 for the New Year's holiday.' Garbage/recycling: 'Crews will work extended hours on Dec. 28-31'; many households have a two-day window ('If not collected that first day, leave carts out to allow for service the second day'); 'There will be no garbage and recycling pick-up on Friday, January 1'; 'Collection days shift forward after each City holiday.' 'Drop-Off Centers will be open on Thursday, December 31, but closed on Friday, January 1.' Tow lot open Dec 31 9 a.m.-1 p.m., closed Jan 1. Milwaukee Water Works Customer Service Center (841 N. Broadway) closed Dec 31 and Jan 1; automated payments (414) 286-2830; emergencies (414) 286-3710. General city line (414) 286-CITY.",
+    "official_url": "https://urbanmilwaukee.com/pressrelease/department-of-public-works-2026-27-new-year-holiday-schedules/",
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/pressrelease/department-of-public-works-2026-27-new-year-holiday-schedules/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Full release."
+      },
+      {
+        "url": "https://www.fox6now.com/news/milwaukee-dpw-2026-holiday-schedule-garbage-pick-up-parking",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dec 23, 2026 coverage."
+      }
+    ],
+    "confidence": "high",
+    "notes": "City offices generally observe Dec 31 (half-day/floating in past years) and Jan 1; DPW is the only department explicitly confirmed closed both days here."
+  },
+  {
+    "topic": "Holiday closures: Milwaukee Public Library",
+    "status": "confirmed_2026",
+    "details": "mpl.org hours page banner: 'All Milwaukee Public Library Locations Closed for Christmas & New Year's...' listing 'Thursday, Dec. 24, Friday, Dec. 25, Saturday, Dec. 26, Sunday, Dec. 27, Thursday, Dec. 31, Friday, Jan. 1, 2027, Saturday, Jan. 2, 2027, and Sunday, Jan. 3, 2027.' 2026 Schedule of Hours PDF (updated Sept 8, 2026): '2026 Holiday Closings ... Dec 20, 24-27, 31; Jan. 1, 2027'. Central Library regular hours: Mon-Tue 10-7, Wed-Fri 10-6, Sat 9-5, Sun 10-5.",
+    "official_url": "https://www.mpl.org/hours_locations/",
+    "sources": [
+      {
+        "url": "https://www.mpl.org/hours_locations/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Closure banner quoted."
+      },
+      {
+        "url": "https://www.mpl.org/content/pdfs/ScheduleofHours_Current.pdf",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "2026 holiday closings list extracted from PDF streams."
+      }
+    ],
+    "confidence": "high",
+    "notes": "All MPL branches closed Dec 31 through Jan 3, 2027 (reopen Mon Jan 4)."
+  },
+  {
+    "topic": "Holiday closures: Milwaukee County Parks facilities (Domes, ice rinks, pools) Dec 31 / Jan 1",
+    "status": "unknown",
+    "details": "No 2026-27 Parks holiday-hours notice found. county.milwaukee.gov Ice-Rinks and Slice-of-Ice URLs returned 404; search surfaced only prior-year releases (Pulaski Indoor Pool closed Christmas Day and New Year's Day; Wilson Ice Arena 'look for night skating on New Year's Day' in an undated release). Parks main office (414) 257-7275.",
+    "official_url": null,
+    "sources": [
+      {
+        "url": "https://county.milwaukee.gov/EN/Parks/Explore/Ice-Rinks",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "404."
+      },
+      {
+        "url": "https://county.milwaukee.gov/EN/Parks/Explore/Slice-of-Ice",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "404."
+      },
+      {
+        "url": "https://urbanmilwaukee.com/pressrelease/family-fun-this-winter-break-dive-into-indoor-pools-enjoy-open-gym-ice-skate-hike-and-more-at-the-milwaukee-county-parks/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Prior-year winter-break release in search results; year not verified."
+      }
+    ],
+    "confidence": "low",
+    "notes": "Milwaukee County Zoo lists 'Wild Lights Zoo Year's Eve' Thu Dec 31 5:30 p.m. (county events sidebar; Milwaukee Mag 5:30-9 p.m.) - city-events agent's slice."
+  },
+  {
+    "topic": "Holiday closures: DMV, post office, banks (Jan 1, 2027)",
+    "status": "confirmed_2026",
+    "details": "USPS 2027 holidays list: 'Friday, January 1, New Year's Day' (no mail service; post offices closed). Federal Reserve K.8 holiday schedule 2027: 'New Year's Day - January 1' (banks closed). WisDOT 2026 and 2027 holiday PDFs (oversize/overweight permit office) list 'December 31st, 2026 and January 1st, 2027 (Thu/Fri) New Year's Eve/Day - Office Closed Thu-Sun'; DMV customer service centers are state offices and observe Jan 1 (and are normally closed weekends); a DMV-specific Dec 31 notice was not found.",
+    "official_url": "https://about.usps.com/newsroom/events/",
+    "sources": [
+      {
+        "url": "https://about.usps.com/newsroom/events/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "USPS 2027 holiday list."
+      },
+      {
+        "url": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Federal Reserve 2027 holidays."
+      },
+      {
+        "url": "https://www.wisconsindot.gov/Documents/dmv/com-drv-vehs/mtr-car-trkr/2027-holidays.pdf",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "WisDOT 2027 holiday doc dated Oct 27, 2026 (permit office) via search snippet."
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Jan 1, 2027 is a Friday, so the federal holiday is observed on the day itself (no Monday shift)."
+  },
+  {
+    "topic": "Hotel NYE 2026 overnight packages (downtown Milwaukee hotels)",
+    "status": "unknown",
+    "details": "No downtown Milwaukee hotel posted an explicit NYE 2026 overnight package with price that we could verify. Findings: THE PFISTER - 'New Year's Eve in Blu' (23rd floor, Dec 31, 7 PM-12 AM) Diamond $500 / Gold $450 / Silver $350, 'this event is sold out' (Pfister page; Tock listing also sold out); offers page has 'A Leisurely New Year' stay (overnight parking + $50 daily dining credit, 'After the New Year festivities end', no price) and 'Winter Luxury' from $159 in January - neither is a Dec 31 package. POTAWATOMI CASINO HOTEL - 'New Year's at Potawatomi Casino Hotel' 12/30/2026-01/02/2027: Dream Dance Steakhouse NYE menu '$125 ea. / $150 ea. with Champagne pairing' (seatings 5 p.m.-midnight); free DJ/band shows 9 p.m.-1 a.m. Dec 31 (Heaven & Hell at Rock & Brews, DJ Whyte Nite, DJ Bizzon at Bar 360, DJ Goose at ElevenHundred); Canal Street Cafe Jan 1 brunch buffet $32; all casino bars close 2:30 a.m.; Noon Year's Eve drawings; no hotel package/room rate listed. IRON HORSE HOTEL - 'New Year's Eve - Leather and Lace Party' 12.31.26, 8 pm-1 am, 'Free general admission and exclusive VIP experiences available' (allevents shows Free-$86.32); no overnight package. SAINT KATE - site page 404; only 2025 coverage found (Bar party, $175 omakase, Jan 1 Bubbles & Brunch were LAST year). KIMPTON JOURNEYMAN - site 403; 2025 'Champagne Supernova' at The Outsider $134.40 was last year. Hilton Milwaukee City Center, Hyatt Regency (Milwaukee Mag lists 'Let's Go Dancing!' Vue Rooftop 9 p.m.-1 a.m. Dec 31, 2026, no price), The Trade, Drury, Kinn, Dubbel Dutch, Ambassador, Hotel Madrid, Westin, Marriott, Cambria, Aloft, Brewhouse Inn: no NYE 2026 package found (search budget exhausted before every property could be checked individually).",
+    "official_url": "https://www.thepfisterhotel.com/happenings/new-years-eve-in-blu/",
+    "sources": [
+      {
+        "url": "https://www.thepfisterhotel.com/happenings/new-years-eve-in-blu/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Search snippet: $500/$450/$350 packages, sold out (page itself not fetched)."
+      },
+      {
+        "url": "https://www.exploretock.com/the-pfister-hotel/event/619829/new-years-eve-in-blu-2026",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Tock listing 'New Year's Eve in Blu 2026' sold out (search snippet)."
+      },
+      {
+        "url": "https://www.thepfisterhotel.com/offers/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Offers page: 'A Leisurely New Year', 'Winter Luxury' from $159 January."
+      },
+      {
+        "url": "https://www.potawatomi.com/events/new-years-potawatomi-casino-hotel",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Full NYE lineup, Dream Dance $125/$150, Jan 1 brunch $32; no hotel package."
+      },
+      {
+        "url": "https://www.potawatomi.com/events",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Four free shows Dec 31, 9 p.m."
+      },
+      {
+        "url": "https://www.theironhorsehotel.com/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Leather and Lace party 12.31.26 8 pm-1 am, free GA."
+      },
+      {
+        "url": "https://www.milwaukeemag.com/close-out-2026-at-these-new-years-eve-events/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Hyatt Regency Vue Rooftop 'Let's Go Dancing!' 9 p.m.-1 a.m.; Potawatomi 'various hours'."
+      },
+      {
+        "url": "https://www.milwaukeemag.com/milwaukee-new-years-eve-2026/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Published Dec 22, 2025 - LAST YEAR's guide (Saint Kate omakase $175, Outsider $134.40, etc.); not valid for 2026."
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Only Lake Geneva-area resorts (see suburbs file) posted true NYE overnight packages with prices. Hotel desk calls recommended for Saint Kate / Journeyman / Hilton."
+  },
+  {
+    "topic": "Weather outlook Dec 31, 2026 - Jan 1, 2027; sunset/sunrise; weather cancellations",
+    "status": "confirmed_2026",
+    "details": "NWS Milwaukee/Sullivan point forecast for downtown Milwaukee, 'Last Update: 8:16 pm CST Dec 29, 2026': Wednesday (Dec 30) 'Patchy fog before 9am. Otherwise, mostly cloudy, then gradually becoming sunny, with a high near 42'; Wednesday Night 'Increasing clouds, with a low around 29'; Thursday (Dec 31) 'Partly sunny, with a high near 44. South wind 5 to 10 mph'; Thursday Night 'Mostly cloudy, with a low around 33. South wind around 5 mph becoming calm in the evening'; New Year's Day 'Mostly cloudy, with a high near 44. Light and variable wind becoming north 5 to 10 mph in the morning'; Friday Night low around 35; rain chances arrive Sunday night/Monday (Jan 3-4). FOX6 (Dec 27, 2026): 'Mild and dry through New Year's Eve'; Thu Dec 31 mostly sunny 29/43 SE 5-10; Fri Jan 1 partly sunny 30/43; 'No big weather systems to worry about this week.' Sun: Dec 31, 2026 sunrise 7:20 AM, sunset 4:29 PM; Jan 1, 2027 sunrise 7:20 AM, sunset 4:30 PM (sunrisesunset.io, Milwaukee). No weather-related NYE cancellations found. Mild-weather notes: DNR says First Day Hikes 'may be canceled in cases of inclement weather'; AAA Tow to Go 'may not be available ... during severe weather'; no snow emergency in effect.",
+    "official_url": "https://forecast.weather.gov/MapClick.php?lat=43.0389&lon=-87.9065&unit=0&lg=english&FcstType=text&TextType=1",
+    "sources": [
+      {
+        "url": "https://forecast.weather.gov/MapClick.php?lat=43.0389&lon=-87.9065&unit=0&lg=english&FcstType=text&TextType=1",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "NWS text forecast, updated 8:16 pm CST Dec 29, 2026."
+      },
+      {
+        "url": "https://www.fox6now.com/weather/milwaukee-weather-forecast-today-122726",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "FOX6 Dec 27, 2026 7-day."
+      },
+      {
+        "url": "https://sunrisesunset.io/us/wisconsin/milwaukee/2026/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Row '31 Thu | 7:20 AM | 4:29 PM'."
+      },
+      {
+        "url": "https://sunrisesunset.io/us/wisconsin/milwaukee/2027/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Row '1 Fri | 7:20 AM | 4:30 PM'."
+      }
+    ],
+    "confidence": "high",
+    "notes": "Unusually mild for NYE (normal high ~30F). Lake ice will be thin/absent: plunges fine, but no on-ice activities. Re-check NWS Dec 31 morning."
+  }
+]

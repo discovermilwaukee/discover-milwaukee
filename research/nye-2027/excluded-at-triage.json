@@ -1,0 +1,738 @@
+[
+ {
+  "id": "gatsby-mke-new-year-s-eve-dinner-and-party-trade-hotel-listing-2026-12-31",
+  "name": "Gatsby MKE New Year's Eve Dinner and Party (Trade Hotel listing)",
+  "venue": "The Trade Hotel, Autograph Collection",
+  "date": "2026-12-31",
+  "source_file": "nye-parties-upscale.json",
+  "reason": "Superseded: Gatsby NYE appears to have moved to the Bradley Symphony Center; Trade Hotel listing not confirmed for 2026"
+ },
+ {
+  "id": "milwaukee-new-year-s-eve-bar-crawl-2027-the-countdown-crawl-2026-12-31",
+  "name": "Milwaukee New Year's Eve Bar Crawl 2027 | The Countdown Crawl",
+  "venue": "Venues TBA (wristband venue, middle stop, final countdown venue emailed before event)",
+  "date": "2026-12-31",
+  "source_file": "nye-parties-upscale.json",
+  "reason": "Bar crawl with every venue still 'TBA' two days out; cannot describe what a ticket buys"
+ },
+ {
+  "id": "mo-s-irish-pub-milwaukee-nye-party-2027-midnight-kiss-2026-12-31",
+  "name": "Mo's Irish Pub Milwaukee NYE Party 2027 | Midnight Kiss",
+  "venue": "Mo's Irish Pub Downtown",
+  "date": "2026-12-31",
+  "source_file": "nye-parties-upscale.json",
+  "reason": "Third-party promoter reselling cover waivers at Mo's; Mo's own karaoke event is listed instead"
+ },
+ {
+  "id": "la-merenda-new-year-s-celebration-at-engine-company-no-3-unconfirmed-for-2026-20",
+  "name": "La Merenda New Year's Celebration at Engine Company No. 3 (UNCONFIRMED for 2026)",
+  "venue": "Engine Company No. 3",
+  "date": "2026-12-31",
+  "source_file": "nye-parties-upscale.json",
+  "reason": "Not re-announced for 2026 anywhere; 2025 edition only (unverified recurring event)"
+ },
+ {
+  "id": "daft-disko-new-year-s-eve-2026-12-31",
+  "name": "Daft Disko - New Year's Eve",
+  "venue": "The Argo",
+  "date": "2026-12-31",
+  "source_file": "nye-parties-upscale.json",
+  "reason": "Duplicate of the Argo Daft Disko entertainment record"
+ },
+ {
+  "id": "nye-funday-bash-at-schmidty-s-with-the-american-graffiti-band-2026-12-31",
+  "name": "NYE Funday Bash at Schmidty's with The American Graffiti Band",
+  "venue": "Schmidty's Bar & Grill",
+  "date": "2026-12-31",
+  "source_file": "nye-parties-upscale.json",
+  "reason": "No price, time or details; minor suburban afternoon listing"
+ },
+ {
+  "id": "nye-at-d-i-x-2026-12-31",
+  "name": "NYE at D.I.X.",
+  "venue": "D.I.X. Milwaukee",
+  "date": "2026-12-31",
+  "source_file": "nye-bars-nightlife-unique.json",
+  "reason": "Teaser post only: no time, cover or performers"
+ },
+ {
+  "id": "theme-queens-drag-show-new-year-s-day-edition-2027-01-01",
+  "name": "Theme Queens Drag Show (New Year's Day edition)",
+  "venue": "POP Walker's Point",
+  "date": "2027-01-01",
+  "source_file": "nye-bars-nightlife-unique.json",
+  "reason": "Recurring weekly show that happens to fall on Jan 1; not a New Year's event"
+ },
+ {
+  "id": "new-year-s-eve-at-trinity-three-irish-pubs-2026-12-31",
+  "name": "New Year's Eve at Trinity Three Irish Pubs",
+  "venue": "Trinity Three Irish Pubs",
+  "date": "2026-12-31",
+  "source_file": "nye-bars-nightlife-unique.json",
+  "reason": "Generic 'call to inquire' promo with no details"
+ },
+ {
+  "id": "new-year-s-eve-celebration-at-mo-s-irish-pub-wauwatosa-2026-12-31",
+  "name": "New Year's Eve Celebration at Mo's Irish Pub Wauwatosa",
+  "venue": "Mo's Irish Pub",
+  "date": "2026-12-31",
+  "source_file": "nye-bars-nightlife-unique.json",
+  "reason": "Closes at 10 p.m. per source; no countdown on site and details unclear"
+ },
+ {
+  "id": "new-year-s-eve-celebration-at-monarch-lounge-2026-12-31",
+  "name": "New Year's Eve Celebration at Monarch Lounge",
+  "venue": "Monarch Lounge, Hilton Milwaukee",
+  "date": "2026-12-31",
+  "source_file": "nye-bars-nightlife-unique.json",
+  "reason": "No details beyond a date"
+ },
+ {
+  "id": "new-year-s-eve-celebration-at-on-tap-2026-12-31",
+  "name": "New Year's Eve Celebration at On Tap",
+  "venue": "On Tap",
+  "date": "2026-12-31",
+  "source_file": "nye-bars-nightlife-unique.json",
+  "reason": "No details beyond a date"
+ },
+ {
+  "id": "new-year-s-eve-dance-party-cosmic-social-club-2026-12-31",
+  "name": "New Year's Eve Dance Party + Cosmic Social Club",
+  "venue": "Star Bar MKE",
+  "date": "2026-12-31",
+  "source_file": "entertainment-sports.json",
+  "reason": "No details beyond a date"
+ },
+ {
+  "id": "new-year-s-eve-at-high-stakes-by-bartolotta-menu-and-hours-tba-2026-12-31",
+  "name": "New Year's Eve at High Stakes by Bartolotta (menu and hours TBA)",
+  "venue": "High Stakes by Bartolotta",
+  "date": "2026-12-31",
+  "source_file": "nye-dinners.json",
+  "reason": "Restaurant page says 'Menu and Hours to Come'; nothing to publish"
+ },
+ {
+  "id": "new-year-s-eve-celebration-at-morel-details-tbd-2026-12-31",
+  "name": "New Year's Eve Celebration at Morel (details TBD)",
+  "venue": "Morel",
+  "date": "2026-12-31",
+  "source_file": "nye-dinners.json",
+  "reason": "Teaser only; menu and price unknown"
+ },
+ {
+  "id": "new-year-s-eve-at-the-inn-2026-12-31",
+  "name": "New Year's Eve at The INN",
+  "venue": "The INN",
+  "date": "2026-12-31",
+  "source_file": "suburbs-outlying.json",
+  "reason": "No official URL and third-party only"
+ },
+ {
+  "id": "new-year-s-smokin-eve-gala-2026-12-31",
+  "name": "New Year's SMOKIN' EVE Gala",
+  "venue": "Smoke on the Water",
+  "date": "2026-12-31",
+  "source_file": "suburbs-outlying.json",
+  "reason": "No official URL and third-party only"
+ },
+ {
+  "id": "new-year-s-eve-at-travieso-latin-fusion-the-clarke-hotel-2026-12-31",
+  "name": "New Year's Eve at Travieso Latin Fusion (The Clarke Hotel)",
+  "venue": "Travieso Latin Fusion at the Clarke Hotel",
+  "date": "2026-12-31",
+  "source_file": "suburbs-outlying.json",
+  "reason": "No official URL and third-party only"
+ },
+ {
+  "id": "salute-to-vienna-new-year-s-concert-milwaukee-symphony-orchestra-strauss-symphon",
+  "name": "Salute to Vienna New Year's Concert (Milwaukee Symphony Orchestra / Strauss Symphony of America)",
+  "venue": "Bradley Symphony Center",
+  "date": "2026-12-29",
+  "source_file": "entertainment-sports.json",
+  "reason": "Dec 29 (today); outside the Dec 30-Jan 3 window"
+ },
+ {
+  "id": "kwik-trip-holiday-face-off-presented-by-toyota-college-hockey-semifinal-doublehe",
+  "name": "Kwik Trip Holiday Face-Off presented by Toyota (college hockey) - Semifinal doubleheader",
+  "venue": "Fiserv Forum",
+  "date": "2026-12-29",
+  "source_file": "entertainment-sports.json",
+  "reason": "Dec 29 (today); outside the Dec 30-Jan 3 window"
+ },
+ {
+  "id": "la-fete-joyeuses-nye-with-professor-pinkerton-s-irrelevant-orchestra-sold-out-20",
+  "name": "La Fete Joyeuses: NYE with Professor Pinkerton's Irrelevant Orchestra - SOLD OUT",
+  "venue": "Thelma Carol Wine Merchants",
+  "date": "2026-12-31",
+  "source_file": "entertainment-sports.json",
+  "reason": "Sold out pre-sale-only event"
+ },
+ {
+  "id": "comedysportz-saturday-matches-7-30-pm-and-10-00-pm-first-of-2027-2027-01-02",
+  "name": "ComedySportz Saturday Matches (7:30 PM and 10:00 PM) - first of 2027",
+  "venue": "ComedySportz Milwaukee",
+  "date": "2027-01-02",
+  "source_file": "entertainment-sports.json",
+  "reason": "Low-priority regular Saturday show"
+ },
+ {
+  "id": "harley-davidson-museum-open-daily-10-5-holiday-hours-unconfirmed-2026-12-31",
+  "name": "Harley-Davidson Museum (open daily 10-5; holiday hours unconfirmed)",
+  "venue": "Harley-Davidson Museum",
+  "date": "2026-12-31 and 2027-01-01 (unconfirmed)",
+  "source_file": "nye-free-family.json",
+  "reason": "Hours unconfirmed by the museum; needs a phone check"
+ },
+ {
+  "id": "harley-davidson-museum-jan-1-hours-unconfirmed-2027-01-01",
+  "name": "Harley-Davidson Museum - Jan 1 hours unconfirmed",
+  "venue": "Harley-Davidson Museum",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Hours unconfirmed by the museum; needs a phone check"
+ },
+ {
+  "id": "new-year-s-eve-craft-drop-in-while-supplies-last-2026-12-31",
+  "name": "New Year's Eve craft (drop-in, while supplies last)",
+  "venue": "Brookfield Public Library - Harnischfeger Activity Room",
+  "date": "2026-12-31",
+  "source_file": "nye-free-family.json",
+  "reason": "Craft table only, not a New Year's event"
+ },
+ {
+  "id": "free-mcts-bus-rides-on-new-year-s-eve-molson-coors-2026-12-31",
+  "name": "Free MCTS bus rides on New Year's Eve (Molson Coors)",
+  "venue": "Milwaukee County Transit System - all routes",
+  "date": "2026-12-31",
+  "source_file": "nye-free-family.json",
+  "reason": "Covered in the practical/transport section"
+ },
+ {
+  "id": "sheboygan-polar-bear-club-new-year-s-day-plunge-2027-01-01",
+  "name": "Sheboygan Polar Bear Club New Year's Day Plunge",
+  "venue": "North Beach at Deland Park",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "first-day-hike-kohler-andrae-state-park-2027-01-01",
+  "name": "First Day Hike - Kohler-Andrae State Park",
+  "venue": "Bathhouse near South Beach parking lot",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "first-day-hike-kettle-moraine-state-forest-northern-unit-mauthe-lake-2027-01-01",
+  "name": "First Day Hike - Kettle Moraine State Forest, Northern Unit (Mauthe Lake)",
+  "venue": "Mauthe Lake Day Use Shelter",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "first-day-hike-horicon-marsh-state-wildlife-area-winter-bird-walk-2027-01-01",
+  "name": "First Day Hike - Horicon Marsh State Wildlife Area (winter bird walk)",
+  "venue": "Horicon Marsh Education and Visitor Center",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "dip-for-dave-benefits-kisses-from-friends-2027-01-01",
+  "name": "Dip for Dave (benefits Kisses From Friends)",
+  "venue": "The Boat House, Geneva Lake",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "williams-bay-community-plunge-2027-01-01",
+  "name": "Williams Bay Community Plunge",
+  "venue": "Williams Bay Beach, Geneva Lake",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "enchanted-forest-a-magical-new-year-s-eve-at-maxwell-mansion-2026-12-31",
+  "name": "Enchanted Forest: A Magical New Year's Eve at Maxwell Mansion",
+  "venue": "Maxwell Mansion",
+  "date": "2026-12-31",
+  "source_file": "suburbs-outlying.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "new-year-s-eve-dining-and-parties-at-grand-geneva-resort-spa-2026-12-31",
+  "name": "New Year's Eve dining and parties at Grand Geneva Resort & Spa",
+  "venue": "Grand Geneva Resort & Spa (Geneva ChopHouse, Ristorante Brissago, Grand Cafe, Lobby Lounge, Evolve, Mountain Top)",
+  "date": "2026-12-31",
+  "source_file": "suburbs-outlying.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "lake-lawn-resort-new-year-s-eve-midnight-at-the-lake-package-full-party-experien",
+  "name": "Lake Lawn Resort New Year's Eve: 'Midnight at the Lake' package, Full Party Experience, Party-Only Pass, Jan 1 brunch",
+  "venue": "Lake Lawn Resort",
+  "date": "2026-12-31",
+  "source_file": "suburbs-outlying.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "the-abbey-resort-new-year-s-eve-gala-celebration-package-and-abbeywood-family-pa",
+  "name": "The Abbey Resort New Year's Eve: Gala Celebration package and Abbeywood Family Party",
+  "venue": "The Abbey Resort & Avani Spa",
+  "date": "2026-12-31",
+  "source_file": "suburbs-outlying.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "noon-year-s-eve-party-at-lakeland-park-2026-12-31",
+  "name": "Noon Year's Eve Party at Lakeland Park",
+  "venue": "Lakeland Park",
+  "date": "2026-12-31",
+  "source_file": "suburbs-outlying.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "geneva-lake-new-year-s-day-plunges-dip-for-dave-boat-house-and-williams-bay-comm",
+  "name": "Geneva Lake New Year's Day plunges: Dip for Dave (Boat House) and Williams Bay Community Plunge",
+  "venue": "The Boat House (N2062 S Lake Shore Dr, Lake Geneva) and Williams Bay Beach (Geneva St, Williams Bay)",
+  "date": "2027-01-01",
+  "source_file": "suburbs-outlying.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "sunburst-winter-sports-park-snow-tubing-and-skiing-2027-01-01",
+  "name": "Sunburst Winter Sports Park - snow tubing and skiing",
+  "venue": "Sunburst",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "new-year-s-eve-fireworks-2026-12-31",
+  "name": "New Year's Eve Fireworks",
+  "venue": "Sunburst Ski Area",
+  "date": "2026-12-31",
+  "source_file": "suburbs-outlying.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "last-call-for-2026-beek-s-nye-bash-2026-12-31",
+  "name": "Last Call for 2026! Beek's NYE Bash",
+  "venue": "Beek's Pizza (per address)",
+  "date": "2026-12-31",
+  "source_file": "suburbs-outlying.json",
+  "reason": "Outside the ~45-minute radius"
+ },
+ {
+  "id": "port-washington-polar-bear-plunge-2027-01-01",
+  "name": "Port Washington Polar Bear Plunge",
+  "venue": "South Beach",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "No official source; third-party listing only"
+ },
+ {
+  "id": "foolery-s-new-year-s-polar-plunge-2027-01-01",
+  "name": "Foolery's New Year's Polar Plunge",
+  "venue": "Foolery's Liquid Therapy, Okauchee Lake",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "No official source; third-party listing only"
+ },
+ {
+  "id": "foolery-s-new-year-s-polar-plunge-2027-01-01-2",
+  "name": "Foolery's New Year's Polar Plunge",
+  "venue": "Foolery's Liquid Therapy",
+  "date": "2027-01-01",
+  "source_file": "suburbs-outlying.json",
+  "reason": "No official source; third-party listing only"
+ },
+ {
+  "id": "milwaukee-county-parks-natural-ice-rinks-and-sledding-hills-conditions-permittin",
+  "name": "Milwaukee County Parks natural-ice rinks and sledding hills (conditions permitting)",
+  "venue": "Lake Park, Humboldt Park lagoon, Washington Park lagoon (UEC), Center Street Park, Scout Lake Park rinks; Currie Park and Humboldt Park lit sledding hills; daytime hills at Brown Deer, Kletzsch, McGovern, Whitnall, Wilson and others",
+  "date": "2027-01-01 to 2027-01-03, when conditions allow (ice must be 6 inches thick to open)",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Weather-dependent natural ice; county says rinks need 6 inches of ice and the lake outlook is warm"
+ },
+ {
+  "id": "urban-ecology-center-all-branches-closed-dec-31-and-jan-1-open-sat-jan-2-9-3-202",
+  "name": "Urban Ecology Center (all branches closed Dec 31 and Jan 1; open Sat Jan 2 9-3)",
+  "venue": "Riverside Park / Washington Park / Menomonee Valley branches",
+  "date": "2027-01-02",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "wehr-nature-center-whitnall-park-jan-3-programs-visitor-center-closed-dec-31-202",
+  "name": "Wehr Nature Center (Whitnall Park) - Jan 3 programs; Visitor Center closed Dec 31",
+  "venue": "Wehr Nature Center",
+  "date": "2027-01-03",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "grohmann-museum-msoe-closed-dec-24-jan-1-reopens-sat-jan-2-2027-01-02",
+  "name": "Grohmann Museum (MSOE) - closed Dec 24-Jan 1; reopens Sat Jan 2",
+  "venue": "Grohmann Museum",
+  "date": "2027-01-02",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "jewish-museum-milwaukee-closed-fri-jan-1-sun-jan-3-12-4-2027-01-03",
+  "name": "Jewish Museum Milwaukee - closed Fri Jan 1; Sun Jan 3 12-4",
+  "venue": "Jewish Museum Milwaukee",
+  "date": "2027-01-03",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "haggerty-museum-of-art-marquette-closed-dec-20-2026-jan-3-2027-2027-01-01",
+  "name": "Haggerty Museum of Art (Marquette) - closed Dec 20, 2026-Jan 3, 2027",
+  "venue": "Haggerty Museum of Art",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "villa-terrace-decorative-arts-museum-closed-new-years-weekend-2027-01-01",
+  "name": "Villa Terrace Decorative Arts Museum - closed 'New Years Weekend'",
+  "venue": "Villa Terrace",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "charles-allis-art-museum-closed-nye-nyd-sat-jan-2-docent-tours-2027-01-02",
+  "name": "Charles Allis Art Museum - closed NYE/NYD; Sat Jan 2 docent tours",
+  "venue": "Charles Allis Art Museum",
+  "date": "2027-01-02",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "milwaukee-public-library-all-locations-closed-dec-31-through-jan-3-2027-01-01",
+  "name": "Milwaukee Public Library - ALL locations closed Dec 31 through Jan 3",
+  "venue": "Milwaukee Public Library (all branches incl. Central)",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "driftwood-sauna-club-temporarily-closed-fire-2027-01-01",
+  "name": "Driftwood Sauna Club - TEMPORARILY CLOSED (fire)",
+  "venue": "Driftwood Sauna Club",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "marquette-men-s-basketball-no-home-game-jan-1-3-at-creighton-dec-31-home-vs-prov",
+  "name": "Marquette men's basketball - NO home game Jan 1-3 (at Creighton Dec 31; home vs Providence Tue Jan 5)",
+  "venue": "Fiserv Forum",
+  "date": "2027-01-05",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "uw-milwaukee-panthers-men-s-basketball-no-home-game-jan-1-3-at-detroit-mercy-dec",
+  "name": "UW-Milwaukee Panthers men's basketball - NO home game Jan 1-3 (at Detroit Mercy Dec 30; at Oakland Sun Jan 3, 2:00 PM)",
+  "venue": "UW-Milwaukee Panther Arena (home)",
+  "date": "2027-01-03",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "green-bay-packers-no-game-jan-1-3-monday-night-football-vs-houston-texans-at-lam",
+  "name": "Green Bay Packers - no game Jan 1-3; Monday Night Football vs. Houston Texans at Lambeau Mon Jan 4, 7:15 PM CT (ESPN)",
+  "venue": "Lambeau Field (watch parties: none confirmed by any bar)",
+  "date": "2027-01-04",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "college-football-playoff-quarterfinals-on-new-year-s-day-tv-cotton-bowl-peach-bo",
+  "name": "College Football Playoff quarterfinals on New Year's Day (TV) - Cotton Bowl, Peach Bowl, Rose Bowl",
+  "venue": "TV (no Milwaukee bar watch party verified)",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "wisconsin-badgers-in-the-citrus-bowl-vs-oklahoma-tv-sat-jan-2-11-00-am-ct-abc-20",
+  "name": "Wisconsin Badgers in the Citrus Bowl vs. Oklahoma (TV) - Sat Jan 2, 11:00 AM CT, ABC",
+  "venue": "Camping World Stadium, Orlando (TV); no Milwaukee bar watch party verified",
+  "date": "2027-01-02",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Closure or non-event record used only for the FAQ, not a listing"
+ },
+ {
+  "id": "pabst-mansion-jan-1-status-unconfirmed-2027-01-01",
+  "name": "Pabst Mansion - Jan 1 status unconfirmed",
+  "venue": "Pabst Mansion",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Unconfirmed for 2027 / no official posting"
+ },
+ {
+  "id": "molson-coors-miller-brewery-tour-and-best-place-at-the-historic-pabst-brewery-cl",
+  "name": "Molson Coors (Miller) Brewery Tour and Best Place at the Historic Pabst Brewery - closed New Year's Day (unverified for 2027)",
+  "venue": "Miller Brewery Visitor Center (4251 W. State St.); Best Place (901 W. Juneau Ave.)",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Unconfirmed for 2027 / no official posting"
+ },
+ {
+  "id": "bayshore-mayfair-brookfield-square-new-year-s-day-hours-not-confirmed-2027-01-01",
+  "name": "Bayshore / Mayfair / Brookfield Square - New Year's Day hours NOT confirmed",
+  "venue": "Bayshore (Glendale), Mayfair (Wauwatosa), Brookfield Square (Brookfield)",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Unconfirmed for 2027 / no official posting"
+ },
+ {
+  "id": "milwaukee-recreation-yoga-fest-2027-new-year-s-day-date-tba-2027-01-01",
+  "name": "Milwaukee Recreation Yoga Fest 2027 (New Year's Day) - date TBA",
+  "venue": "Beulah Brinton Community Center",
+  "date": "2027-01-01 (TBA; 'typically Jan. 1')",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Unconfirmed for 2027 / no official posting"
+ },
+ {
+  "id": "everyday-bliss-new-year-s-day-candlelight-yoga-sankalpa-annual-2027-unconfirmed-",
+  "name": "Everyday Bliss - New Year's Day Candlelight Yoga & Sankalpa (annual; 2027 unconfirmed)",
+  "venue": "Everyday Bliss",
+  "date": "2027-01-01 (unconfirmed)",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Unconfirmed for 2027 / no official posting"
+ },
+ {
+  "id": "awell-infrared-sauna-and-cold-plunge-third-ward-jan-1-hours-unconfirmed-2027-01-",
+  "name": "AWELL - infrared sauna and cold plunge (Third Ward); Jan 1 hours unconfirmed",
+  "venue": "AWELL",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Unconfirmed for 2027 / no official posting"
+ },
+ {
+  "id": "holiday-mile-a-national-tradition-racine-jan-1-2027-2027-01-01",
+  "name": "Holiday Mile, a National Tradition - Racine (Jan 1, 2027)",
+  "venue": "Racine (location not stated; likely virtual/self-timed with mailed medal)",
+  "date": "2027-01-01",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Unconfirmed for 2027 / no official posting"
+ },
+ {
+  "id": "boerner-botanical-gardens-winter-wonders-not-found-for-2026-27",
+  "name": "Boerner Botanical Gardens 'Winter Wonders' - NOT FOUND for 2026-27",
+  "venue": "Boerner Botanical Gardens",
+  "date": null,
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Unconfirmed for 2027 / no official posting"
+ },
+ {
+  "id": "candy-cane-lane-west-allis-ended-dec-25-2026-2026-12-25",
+  "name": "Candy Cane Lane (West Allis) - ENDED Dec 25, 2026",
+  "venue": "Residential neighborhood, 92nd-96th St., Montana to Oklahoma Ave.",
+  "date": "2026-12-25",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Ended before the New Year's window"
+ },
+ {
+  "id": "enchantment-in-the-park-west-bend-ended-dec-24-2026-2026-12-24",
+  "name": "Enchantment in the Park (West Bend) - ENDED Dec 24, 2026",
+  "venue": "Regner Park",
+  "date": "2026-12-24",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Ended before the New Year's window"
+ },
+ {
+  "id": "christmas-in-the-ward-historic-third-ward-one-night-dec-4-2026-ended-2026-12-04",
+  "name": "Christmas in the Ward (Historic Third Ward) - one night, Dec 4, 2026 (ENDED)",
+  "venue": "Catalano Square",
+  "date": "2026-12-04",
+  "source_file": "nyd-outdoors-attractions.json",
+  "reason": "Ended before the New Year's window"
+ },
+ {
+  "id": "new-year-s-eve-regular-thursday-late-hours-2026-12-31",
+  "name": "New Year's Eve (regular Thursday late hours)",
+  "venue": "Real Chili - Downtown",
+  "date": "2026-12-31",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-eve-late-delivery-regular-hours-2026-12-31",
+  "name": "New Year's Eve late delivery (regular hours)",
+  "venue": "Pizza Shuttle",
+  "date": "2026-12-31",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-eve-regular-thursday-hours-2026-12-31",
+  "name": "New Year's Eve (regular Thursday hours)",
+  "venue": "Vanguard",
+  "date": "2026-12-31",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-eve-regular-hours-2027-01-01",
+  "name": "New Year's Eve (regular hours)",
+  "venue": "The Wicked Hop",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-day-regular-friday-hours-holiday-not-addressed-2027-01-01",
+  "name": "New Year's Day (regular Friday hours; holiday not addressed)",
+  "venue": "Sobelman's Pub & Grill (original)",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-day-regular-hours-holiday-not-addressed-2027-01-01",
+  "name": "New Year's Day (regular hours; holiday not addressed)",
+  "venue": "Blue's Egg + Bakery",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-day-regular-friday-hours-holiday-not-addressed-2027-01-01-2",
+  "name": "New Year's Day (regular Friday hours; holiday not addressed)",
+  "venue": "Beerline Cafe",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-day-aggregator-kitchen-11-3-bar-11-midnight-2027-01-01",
+  "name": "New Year's Day (aggregator: kitchen 11-3, bar 11-midnight)",
+  "venue": "Jackson's Blue Ribbon Pub",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "open-new-year-s-eve-day-aggregator-hours-missing-2027-01-01",
+  "name": "Open New Year's Eve & Day (aggregator; hours missing)",
+  "venue": "Riley's Social House / Riley's Bar + Burger",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-day-regular-friday-hours-historically-open-nyd-2027-01-01",
+  "name": "New Year's Day (regular Friday hours; historically open NYD)",
+  "venue": "Mader's Restaurant",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-day-regular-hours-holiday-not-addressed-2027-01-01-2",
+  "name": "New Year's Day (regular hours; holiday not addressed)",
+  "venue": "Uncle Wolfie's Breakfast Tavern (Brewers Hill) / The Wolf on Broadway",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-day-regular-hours-only-christmas-closure-posted-2027-01-01",
+  "name": "New Year's Day (regular hours; only Christmas closure posted)",
+  "venue": "Honeypie Cafe",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-day-dim-sum-brunch-tradition-2027-not-posted-2027-01-01",
+  "name": "New Year's Day Dim Sum Brunch (tradition; 2027 not posted)",
+  "venue": "DanDan",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "weekend-bottomless-brunch-not-scheduled-fri-jan-1-per-regular-hours-2027-01-01",
+  "name": "Weekend Bottomless Brunch (not scheduled Fri Jan 1 per regular hours)",
+  "venue": "Movida at Hotel Madrid",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "new-year-s-day-taproom-hours-unverified-2027-01-01",
+  "name": "New Year's Day Taproom Hours (unverified)",
+  "venue": "Indeed Brewing Company - Milwaukee",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "closed-new-year-s-day-aggregator-market-site-silent-2027-01-01",
+  "name": "CLOSED New Year's Day (aggregator); market site silent",
+  "venue": "Milwaukee Public Market",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Regular hours only; holiday not addressed by the restaurant (cannot be presented as confirmed holiday hours)"
+ },
+ {
+  "id": "closed-new-year-s-day-2027-01-01",
+  "name": "CLOSED New Year's Day",
+  "venue": "Sprocket Cafe",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Confirmed closed Jan 1 (kept for the FAQ)"
+ },
+ {
+  "id": "closed-for-winter-break-dec-25-jan-1-2027-01-01",
+  "name": "CLOSED for Winter Break Dec 25 - Jan 1",
+  "venue": "Rocket Baby Bakery",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Confirmed closed Jan 1 (kept for the FAQ)"
+ },
+ {
+  "id": "closed-new-year-s-day-2027-01-01-2",
+  "name": "CLOSED New Year's Day",
+  "venue": "Lakefront Brewery",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Confirmed closed Jan 1 (kept for the FAQ)"
+ },
+ {
+  "id": "closed-new-year-s-day-2027-01-01-3",
+  "name": "CLOSED New Year's Day",
+  "venue": "Amorphic Beer",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Confirmed closed Jan 1 (kept for the FAQ)"
+ },
+ {
+  "id": "new-year-s-eve-day-hours-2027-01-01",
+  "name": "New Year's Eve & Day Hours",
+  "venue": "Cooper's Hawk Winery & Restaurant - Brookfield",
+  "date": "2027-01-01",
+  "source_file": "nyd-brunch-food.json",
+  "reason": "Chain restaurant open regular-style hours; not a New Year's offering"
+ },
+ {
+  "id": "new-year-s-eve-hours-no-special-event-2026-12-31",
+  "name": "New Year's Eve hours (no special event)",
+  "venue": "Anvil Pub & Grille (Cedar Creek Settlement)",
+  "date": "2026-12-31",
+  "source_file": "suburbs-outlying.json",
+  "reason": "Regular hours, closes 3 p.m.; no event"
+ }
+]

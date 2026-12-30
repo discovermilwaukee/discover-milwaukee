@@ -1,0 +1,631 @@
+[
+ {
+  "id": "daft-disko-nye-2027-french-house-disco-party-2026-12-31",
+  "name": "Daft Disko [NYE 2027] - French house & disco party",
+  "venue": "The Argo | The Venue",
+  "city": "Whitefish Bay",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "entertainment",
+  "starting_urls": [
+   "https://www.eventbrite.com/e/daft-disko-nye-2027-21-tickets-2004097160556"
+  ]
+ },
+ {
+  "id": "irish-new-year-s-eve-with-paddygrass-toast-at-6-pm-irish-midnight-2026-12-31",
+  "name": "Irish New Year's Eve with Paddygrass (toast at 6 PM Irish midnight)",
+  "venue": "The Explorium Brewpub - Third Ward",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "budget",
+  "starting_urls": [
+   "https://www.exploriumbrew.com/livemusicandevents",
+   "https://www.exploriumbrew.com/events",
+   "https://www.exploriumbrew.com/"
+  ]
+ },
+ {
+  "id": "new-year-s-party-at-club-timbuktu-new-year-s-day-night-2027-01-01",
+  "name": "New Year's party at Club Timbuktu (New Year's Day night)",
+  "venue": "Club Timbuktu",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://allevents.in/milwaukee/new-years-party/100002005669582713"
+  ]
+ },
+ {
+  "id": "milwaukee-bucks-vs-philadelphia-76ers-new-year-s-day-2027-01-01",
+  "name": "Milwaukee Bucks vs. Philadelphia 76ers (New Year's Day)",
+  "venue": "Fiserv Forum",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://www.fiservforum.com/events/detail/milwaukee-bucks-26-27",
+   "https://www.ticketmaster.com/milwaukee-bucks-vs-philadelphia-76ers-milwaukee-wisconsin-01-01-2027/event/07006507EB02DBCA",
+   "https://www.nba.com/bucks/schedule",
+   "https://www.nba.com/bucks/tickets"
+  ]
+ },
+ {
+  "id": "milwaukee-bucks-vs-charlotte-hornets-2027-01-03",
+  "name": "Milwaukee Bucks vs. Charlotte Hornets",
+  "venue": "Fiserv Forum",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-03",
+  "kind": "event",
+  "section": "weekend",
+  "starting_urls": [
+   "https://www.fiservforum.com/events/detail/milwaukee-bucks-26-27",
+   "https://www.ticketmaster.com/milwaukee-bucks-vs-charlotte-hornets-milwaukee-wisconsin-01-03-2027/event/07006507EB30DC2F"
+  ]
+ },
+ {
+  "id": "milwaukee-admirals-vs-grand-rapids-griffins-winter-hat-giveaway-pat-mccurdy-perf",
+  "name": "Milwaukee Admirals vs. Grand Rapids Griffins (Winter Hat giveaway; Pat McCurdy performs)",
+  "venue": "UW-Milwaukee Panther Arena",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-02",
+  "kind": "event",
+  "section": "weekend",
+  "starting_urls": [
+   "https://www.milwaukeeadmirals.com/promotions/",
+   "https://www.ticketmaster.com/milwaukee-admirals-vs-grand-rapids-griffins-milwaukee-wisconsin-01-02-2027/event/07006515F7F5E01E",
+   "https://www.milwaukeeadmirals.com/schedule/"
+  ]
+ },
+ {
+  "id": "marquette-women-s-basketball-vs-seton-hall-2027-01-03",
+  "name": "Marquette Women's Basketball vs. Seton Hall",
+  "venue": "Al McGuire Center",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-03",
+  "kind": "event",
+  "section": "weekend",
+  "starting_urls": [
+   "https://gomarquette.com/sports/womens-basketball/schedule",
+   "https://www.ticketmaster.com/marquette-golden-eagles-womens-basketball-vs-milwaukee-wisconsin-01-03-2027/event/07006539DFC58E8A"
+  ]
+ },
+ {
+  "id": "deer-district-prep-showcase-high-school-boys-basketball-6-games-2027-01-02",
+  "name": "Deer District Prep Showcase (high school boys basketball, 6 games)",
+  "venue": "Fiserv Forum",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-02",
+  "kind": "event",
+  "section": "weekend",
+  "starting_urls": [
+   "https://www.fiservforum.com/events/detail/deer-district-prep-showcase-1",
+   "https://am.ticketmaster.com/bucks/buy/Deerdistrict27"
+  ]
+ },
+ {
+  "id": "new-year-s-eve-at-noon-beach-ball-dance-bash-2026-12-31",
+  "name": "New Year's Eve at Noon (Beach Ball Dance Bash)",
+  "venue": "Betty Brinn Children's Museum",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://bbcmkids.org/programs-events/",
+   "https://ecom.roller.app/bettybrinnchildrensmuseum/onlinecheckout/en-us/product/32478?date=2026-12-31",
+   "https://www.bbcmkids.org/"
+  ]
+ },
+ {
+  "id": "deer-district-new-year-s-eve-fireworks-cheer-district-finale-2026-12-31",
+  "name": "Deer District New Year's Eve Fireworks (Cheer District finale)",
+  "venue": "Deer District Plaza (outside Fiserv Forum)",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "budget",
+  "starting_urls": [
+   "https://deerdistrict.com/cheerdistrict2026/"
+  ]
+ },
+ {
+  "id": "wild-lights-zoo-year-s-eve-2026-12-31",
+  "name": "Wild Lights Zoo Year's Eve",
+  "venue": "Milwaukee County Zoo",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://milwaukeezoo.org/visit/upcoming-events/wild-lights-zye/",
+   "https://tickets.milwaukeezoo.org/webstore/shop/viewitems.aspx?CG=976&C=980#994",
+   "https://milwaukeezoo.org/visit/upcoming-events/wild-lights/",
+   "https://milwaukeezoo.org/visit/upcoming-events/"
+  ]
+ },
+ {
+  "id": "frosty-free-week-free-daytime-zoo-admission-2026-12-26",
+  "name": "Frosty Free Week (free daytime zoo admission)",
+  "venue": "Milwaukee County Zoo",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-26 to 2026-12-30",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://milwaukeezoo.org/visit/upcoming-events/frosty-free-week/"
+  ]
+ },
+ {
+  "id": "swedish-new-year-2026-12-31",
+  "name": "Swedish New Year",
+  "venue": "Lakefront Brewery Beer Hall",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://lakefrontbrewery.com/events/swedish-new-year-3",
+   "https://www.exploretock.com/lakefront-brewery/event/632150/swedish-new-year"
+  ]
+ },
+ {
+  "id": "kid-boogie-down-noon-year-s-eve-dance-party-2026-12-31",
+  "name": "Kid Boogie Down Noon Year's Eve Dance Party",
+  "venue": "The Bavarian Bierhaus",
+  "city": "Glendale",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://kidboogiedown.com/events/new-years-eve/"
+  ]
+ },
+ {
+  "id": "new-year-s-eve-pajama-party-noon-balloon-drop-2026-12-31",
+  "name": "New Year's Eve Pajama Party (noon balloon drop)",
+  "venue": "Milwaukee Yard (The Yard)",
+  "city": "Oak Creek",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://milwaukee.the-yard.com/special-events/"
+  ]
+ },
+ {
+  "id": "noon-year-s-eve-balloon-drop-jordaan-room-2026-12-31",
+  "name": "Noon Year's Eve Balloon Drop (Jordaan Room)",
+  "venue": "Cafe Hollander Tosa Village",
+  "city": "Wauwatosa",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://toast.app/r/cafe-hollander-tosa-village-7677-west-state-street"
+  ]
+ },
+ {
+  "id": "new-year-s-eve-for-kids-countdown-with-greece-2026-12-31",
+  "name": "New Year's Eve for Kids: Countdown with Greece!",
+  "venue": "The Argo",
+  "city": "Whitefish Bay",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://www.eventbrite.com/e/new-years-eve-for-kids-countdown-with-greece-tickets-2006670250738"
+  ]
+ },
+ {
+  "id": "british-new-year-countdown-at-6-p-m-2026-12-31",
+  "name": "British New Year Countdown at 6 p.m.",
+  "venue": "Three Lions Pub",
+  "city": "Shorewood",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://www.threelionspub.com/"
+  ]
+ },
+ {
+  "id": "new-year-s-eve-at-the-hoan-presented-by-miller-lite-bridge-light-countdowns-2026",
+  "name": "New Year's Eve at the Hoan presented by Miller Lite (bridge light countdowns)",
+  "venue": "Hoan Bridge (Light the Hoan) - public viewing: Riverwalk at E. Erie St. near the Pierhead Light; Milwaukee Riverfront Boat Launch, 600 S. Water St.",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "budget",
+  "starting_urls": [
+   "https://lightthehoan.com/events/new-years-eve-at-the-hoan-presented-by-miller-lite-2/",
+   "https://www.lightthehoan.com/"
+  ]
+ },
+ {
+  "id": "2nd-annual-new-year-s-eve-sobriety-pow-wow-2026-12-31",
+  "name": "2nd Annual New Year's Eve Sobriety Pow Wow",
+  "venue": "Indian Community School",
+  "city": "Franklin",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "budget",
+  "starting_urls": [
+   "https://www.mkeintertribalcircle.org/"
+  ]
+ },
+ {
+  "id": "new-year-s-eve-mass-5-15-p-m-and-new-year-s-day-mass-9-a-m-2026-12-31",
+  "name": "New Year's Eve Mass (5:15 p.m.) and New Year's Day Mass (9 a.m.)",
+  "venue": "Cathedral of St. John the Evangelist",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "budget",
+  "starting_urls": [
+   "https://www.stjohncathedral.org/"
+  ]
+ },
+ {
+  "id": "winter-walk-at-wehr-2026-12-31",
+  "name": "Winter Walk at Wehr",
+  "venue": "Wehr Nature Center (Whitnall Park)",
+  "city": "Franklin",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://www.wehrnaturecenter.com/event/winter-walk-at-wehr-2/"
+  ]
+ },
+ {
+  "id": "milwaukee-holiday-lights-festival-final-nights-through-jan-1-2026-11-19",
+  "name": "Milwaukee Holiday Lights Festival (final nights, through Jan 1)",
+  "venue": "Downtown parks: Pere Marquette Park, Cathedral Square Park, Zeidler Union Square",
+  "city": "Milwaukee",
+  "intended_date": "2026-11-19 to 2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://www.milwaukeedowntown.com/signature-events/milwaukee-holiday-lights-festival/",
+   "https://city.milwaukee.gov/holidays"
+  ]
+ },
+ {
+  "id": "slice-of-ice-outdoor-skating-holiday-hours-2026-12-26",
+  "name": "Slice of Ice outdoor skating (holiday hours)",
+  "venue": "Red Arrow Park",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-26 to 2027-01-02 holiday hours (incl. Dec 31 and Jan 1)",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://county.milwaukee.gov/EN/Parks/Explore/Slice-of-Ice"
+  ]
+ },
+ {
+  "id": "pettit-national-ice-center-public-skating-olympic-oval-2027-01-01",
+  "name": "Pettit National Ice Center - Public Skating (Olympic Oval)",
+  "venue": "Pettit National Ice Center",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://thepettit.com/public-skate",
+   "https://thepettit.com/public-skating/"
+  ]
+ },
+ {
+  "id": "mitchell-park-domes-holiday-show-through-jan-3-2026-11-21",
+  "name": "Mitchell Park Domes Holiday Show (through Jan 3)",
+  "venue": "Mitchell Park Horticultural Conservatory (The Domes)",
+  "city": "Milwaukee",
+  "intended_date": "2026-11-21 to 2027-01-03",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://milwaukeedomes.org/event-calendar/category/holiday",
+   "https://county.milwaukee.gov/County-Events/Mitchell-Park-Domes-Holiday-Show"
+  ]
+ },
+ {
+  "id": "milwaukee-public-museum-final-days-open-dec-31-and-jan-1-last-day-jan-3-2027-202",
+  "name": "Milwaukee Public Museum - final days open Dec 31 and Jan 1 (last day Jan 3, 2027)",
+  "venue": "Milwaukee Public Museum",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-31 and 2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://www.mpm.edu/plan-visit/hours",
+   "https://mpm.ticketapp.org/portal/product/90",
+   "https://mpm.ticketapp.org"
+  ]
+ },
+ {
+  "id": "milwaukee-art-museum-open-dec-31-10-3-closed-jan-1-2026-12-31",
+  "name": "Milwaukee Art Museum - open Dec 31 (10-3), closed Jan 1",
+  "venue": "Milwaukee Art Museum",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://mam.org/visit/",
+   "https://mam.org/visit"
+  ]
+ },
+ {
+  "id": "discovery-world-holiday-break-hours-dec-28-jan-3-2026-12-28",
+  "name": "Discovery World - holiday-break hours (Dec 28-Jan 3)",
+  "venue": "Discovery World",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-28 to 2027-01-03 (banner); Dec 31 and Jan 1 not individually listed",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://www.discoveryworld.org/visit/",
+   "https://discoveryworld.org/visit/buy-tickets/",
+   "https://discoveryworld.org/calendar-of-events/month/2027-01/"
+  ]
+ },
+ {
+  "id": "pulaski-indoor-pool-open-swim-3-december-special-2026-12-30",
+  "name": "Pulaski Indoor Pool open swim ($3 December special)",
+  "venue": "Pulaski Park Indoor Pool (Milwaukee County Parks)",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-30 (2-4:45 p.m.) and 2026-12-31 (1-3 p.m.); closed Jan 1",
+  "kind": "event",
+  "section": "budget",
+  "starting_urls": [
+   "https://county.milwaukee.gov/EN/Parks/Explore/Pools/Indoor/Pulaski"
+  ]
+ },
+ {
+  "id": "paint-a-fairy-door-enchanted-woodland-free-drop-in-dec-30-2026-12-30",
+  "name": "Paint a Fairy Door: Enchanted Woodland (free drop-in, Dec 30)",
+  "venue": "Urban Ecology Center - Washington Park",
+  "city": "Milwaukee",
+  "intended_date": "2026-12-30",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://www.urbanecologycenter.org/calendar"
+  ]
+ },
+ {
+  "id": "noon-year-s-eve-party-dec-30-balloon-drop-2026-12-30",
+  "name": "Noon Year's Eve Party (Dec 30, balloon drop)",
+  "venue": "Pewaukee Public Library - Community Room",
+  "city": "Pewaukee",
+  "intended_date": "2026-12-30",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://www.pewaukeelibrary.org/event/noon-years-eve-party-10339",
+   "https://allevents.in/pewaukee/noon-years-eve-party/200031078896716"
+  ]
+ },
+ {
+  "id": "noon-year-s-eve-dec-30-countdown-at-11-55-2026-12-30",
+  "name": "Noon Year's Eve (Dec 30; countdown at 11:55)",
+  "venue": "Delafield Public Library",
+  "city": "Delafield",
+  "intended_date": "2026-12-30",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://delafield.librarycalendar.com/events/month/2026/12",
+   "https://delafield.librarycalendar.com/events/month"
+  ]
+ },
+ {
+  "id": "noon-year-s-eve-eve-dec-30-2026-12-30",
+  "name": "Noon Year's Eve Eve (Dec 30)",
+  "venue": "North Shore Library - Community Room",
+  "city": "Glendale",
+  "intended_date": "2026-12-30",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://www.northshorelibrary.org/allevents"
+  ]
+ },
+ {
+  "id": "noon-year-s-eve-eve-dec-30-ages-5-and-under-2026-12-30",
+  "name": "Noon Year's Eve Eve (Dec 30; ages 5 and under)",
+  "venue": "Brown Deer Public Library",
+  "city": "Brown Deer",
+  "intended_date": "2026-12-30",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://www.browndeerpubliclibrary.org/calendar-of-events"
+  ]
+ },
+ {
+  "id": "family-new-year-s-eve-games-2027-crafts-special-countdown-2026-12-31",
+  "name": "Family New Year's Eve (games, 2027 crafts, special countdown)",
+  "venue": "Menomonee Falls Public Library - Community Room",
+  "city": "Menomonee Falls",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://menomoneefallslibrary.libcal.com/calendar/mfplevents"
+  ]
+ },
+ {
+  "id": "noon-year-s-eve-run-free-kiddos-1k-noon-ball-drop-2026-12-31",
+  "name": "Noon Year's Eve Run (free Kiddos 1K + noon ball drop)",
+  "venue": "Meadow View Elementary School",
+  "city": "Oconomowoc",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://runsignup.com/Race/WI/Oconomowoc/NoonYearsEve",
+   "https://runsignup.com/Race/Info/WI/Oconomowoc/NoonYearsEve"
+  ]
+ },
+ {
+  "id": "run-into-the-new-year-5k-10k-2026-12-31",
+  "name": "Run Into the New Year 5K/10K",
+  "venue": "Estabrook Park",
+  "city": "Shorewood",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "unique",
+  "starting_urls": [
+   "https://runsignup.com/Race/WI/Shorewood/RunintotheNewYear5k10kWalk"
+  ]
+ },
+ {
+  "id": "cool-fool-kite-snow-carving-festival-new-year-s-day-2027-01-01",
+  "name": "Cool Fool Kite & Snow Carving Festival (New Year's Day)",
+  "venue": "Veterans Park (lakefront)",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://www.travelwisconsin.com/events/cool-fool-kite-and-snow-carving-festival",
+   "https://giftofwings.com/"
+  ]
+ },
+ {
+  "id": "milwaukee-polar-bear-plunge-new-year-s-day-dip-2027-01-01",
+  "name": "Milwaukee Polar Bear Plunge (New Year's Day dip)",
+  "venue": "Bradford Beach, Lake Michigan",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "plunge",
+  "starting_urls": []
+ },
+ {
+  "id": "gentlemen-of-shorewood-polar-plunge-shorewood-chili-cookoff-2027-01-01",
+  "name": "Gentlemen of Shorewood Polar Plunge + Shorewood Chili Cookoff",
+  "venue": "Atwater Park / Atwater Beach",
+  "city": "Shorewood",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "plunge",
+  "starting_urls": [
+   "https://thegentlemenofshorewood.com/polar-plunge.html",
+   "https://www.thegentlemenofshorewood.com/polar-plunge.html",
+   "https://www.threelionspub.com/"
+  ]
+ },
+ {
+  "id": "kenosha-polar-bear-swim-diver-dan-s-2027-01-01",
+  "name": "Kenosha Polar Bear Swim (Diver Dan's)",
+  "venue": "Simmons Island Beach",
+  "city": "Kenosha",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "plunge",
+  "starting_urls": [
+   "https://allevents.in/kenosha/january-1st-polar-plunge/200031388290601"
+  ]
+ },
+ {
+  "id": "racine-dash-and-splash-5k-north-beach-polar-plunge-2027-01-01",
+  "name": "Racine Dash and Splash 5K + North Beach Polar Plunge",
+  "venue": "North Beach (Oasis) / Racine Yacht Club",
+  "city": "Racine",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "plunge",
+  "starting_urls": [
+   "https://5kevents.raceentry.com/splash-and-dash-5k/race-information"
+  ]
+ },
+ {
+  "id": "highwater-polar-plunge-benefits-ms-just-keep-moving-2027-01-01",
+  "name": "HighWater Polar Plunge (benefits MS Just Keep Moving)",
+  "venue": "HighWater, Upper Nemahbin Lake",
+  "city": "Summit",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "plunge",
+  "starting_urls": [
+   "https://highwaterbarandgrill.com/"
+  ]
+ },
+ {
+  "id": "first-day-hikes-havenwoods-state-forest-two-guided-hikes-2027-01-01",
+  "name": "First Day Hikes - Havenwoods State Forest (two guided hikes)",
+  "venue": "Havenwoods State Forest",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://dnr.wisconsin.gov/events/132671"
+  ]
+ },
+ {
+  "id": "first-day-hike-kettle-moraine-state-forest-lapham-peak-unit-2027-01-01",
+  "name": "First Day Hike - Kettle Moraine State Forest, Lapham Peak Unit",
+  "venue": "Mike Fort Shelter, Homestead Hollow area, Lapham Peak",
+  "city": "Delafield",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://dnr.wisconsin.gov/events/132561"
+  ]
+ },
+ {
+  "id": "first-day-hike-kettle-moraine-state-forest-southern-unit-self-guided-2027-01-01",
+  "name": "First Day Hike - Kettle Moraine State Forest, Southern Unit (self-guided)",
+  "venue": "Scuppernong Hiking Trails",
+  "city": "Dousman",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://dnr.wisconsin.gov/events/132186"
+  ]
+ },
+ {
+  "id": "first-day-hike-kettle-moraine-state-forest-pike-lake-unit-2027-01-01",
+  "name": "First Day Hike - Kettle Moraine State Forest, Pike Lake Unit",
+  "venue": "Pike Lake amphitheater",
+  "city": "Hartford",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://dnr.wisconsin.gov/events/131521"
+  ]
+ },
+ {
+  "id": "first-day-hike-harrington-beach-state-park-2027-01-01",
+  "name": "First Day Hike - Harrington Beach State Park",
+  "venue": "Campfire ring behind Ansay Welcome Center",
+  "city": "Belgium",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://dnr.wisconsin.gov/events/132516"
+  ]
+ },
+ {
+  "id": "first-day-hike-richard-bong-state-recreation-area-2027-01-01",
+  "name": "First Day Hike - Richard Bong State Recreation Area",
+  "venue": "Shelter 1",
+  "city": "Kansasville",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://dnr.wisconsin.gov/events/131511"
+  ]
+ }
+]

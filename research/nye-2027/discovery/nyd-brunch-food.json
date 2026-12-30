@@ -1,0 +1,2458 @@
+[
+  {
+    "name": "New Years Brunch: Manhattan Meets Milwaukee - The Morning After",
+    "venue": "Oak Barrel Public House",
+    "address": "1033 N Dr. Martin Luther King Jr. Dr",
+    "city": "Milwaukee",
+    "zip": "53203",
+    "neighborhood": "Downtown / Westown",
+    "category": "bottomless-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Friday, January 1, 2027, 8 AM - 2 PM",
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "price_text": "All-you-can-eat brunch buffet $34.99; bottomless mimosa bar add-on (price not listed on Eventbrite; Venunite mirror shows $42.26 total, likely fee-inclusive)",
+    "min_price_usd": 34.99,
+    "max_price_usd": 42.26,
+    "bottomless_details": "Optional bottomless mimosa bar add-on to the buffet; unlimited mimosas during event; add-on price not stated",
+    "bloody_mary_details": null,
+    "reservation_platform": "Eventbrite",
+    "reservation_required": true,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": "No kids/age notes on listing",
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": "Tickets on sale (Get Tickets button, no sold-out notice); no refunds",
+    "official_url": "https://www.eventbrite.com/e/new-years-brunch-manhattan-meets-milwaukee-the-morning-after-oak-barrel-tickets-2005478996665",
+    "reservation_url": "https://www.eventbrite.com/e/new-years-brunch-manhattan-meets-milwaukee-the-morning-after-oak-barrel-tickets-2005478996665",
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.eventbrite.com/e/new-years-brunch-manhattan-meets-milwaukee-the-morning-after-oak-barrel-tickets-2005478996665",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text",
+          "price_text",
+          "bottomless_details",
+          "menu"
+        ],
+        "note": "Organizer CreamCity Concepts. Buffet: Quiche Lorraine, butternut squash & goat cheese frittata, cherrywood bacon, biscuits & gravy, rosemary fingerlings, brioche French toast bake, citrus/pomegranate salad, farro salad, croissants, mini cinnamon rolls, Good Luck Table (brown sugar & Dijon glazed ham, jalapeno cheddar cornbread)"
+      },
+      {
+        "url": "https://venunite.com/events/new-years-brunch-manhattan-meets-milwaukee-the-morning-after-oak-barrel",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "price_text",
+          "address"
+        ],
+        "note": "Mirror listing shows $42.26"
+      }
+    ],
+    "year_confirmed_how": "Eventbrite listing explicitly dated Friday, January 1, 2027",
+    "confidence": "high",
+    "notes": "Strongest confirmed NYD bottomless brunch found. Verify kids admission and mimosa add-on price with venue."
+  },
+  {
+    "name": "New Year's Day Brunch at The Studio Kitchen & Cocktails",
+    "venue": "Saint Kate - The Arts Hotel (The Studio Kitchen & Cocktails)",
+    "address": "139 E Kilbourn Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown / East Town",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Friday, January 1 | 8:00 AM - 1:00 PM",
+    "start_time": "08:00",
+    "end_time": "13:00",
+    "price_text": "Not listed on restaurant page (aggregator mentions mimosa flights and a $10/person OpenTable hold; not verified - OpenTable fetch timed out)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "OpenTable",
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": "Reserve Your Seat link live",
+    "official_url": "https://thestudiomke.com/specials",
+    "reservation_url": "https://www.opentable.com/r/the-studio-kitchen-cocktails-milwaukee",
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://thestudiomke.com/specials",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text",
+          "reservation_platform"
+        ],
+        "note": "Page: 'Welcome the New Year with a leisurely brunch at The Studio Kitchen & Cocktails... Enjoy brunch favorites, handcrafted beverages'. NYE breakfast 6:30-10:30 AM and prix fixe dinner 5-10 PM also listed"
+      },
+      {
+        "url": "https://www.saintkatearts.com/events",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date"
+        ],
+        "note": "Hotel events calendar lists Jan 1 2027 NYE Encore; Dec 31 2026 events"
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "price_text"
+        ],
+        "note": "Aggregator: 'Bubbles & Brunch', mimosa flights, $10 OpenTable hold - unverified"
+      }
+    ],
+    "year_confirmed_how": "Weekday 'Friday, January 1' matches 2027; footer 2026; NYE menu file named 202612",
+    "confidence": "high",
+    "notes": "Also: Saint Kate NYE Encore at The Bar Jan 1 3pm-2am (separate entry)."
+  },
+  {
+    "name": "NYE Encore",
+    "venue": "The Bar at Saint Kate - The Arts Hotel",
+    "address": "139 E Kilbourn Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown / East Town",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "3:00pm - 2:00am",
+    "start_time": "15:00",
+    "end_time": "02:00",
+    "price_text": "No cover/price listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": "Live music (performers not named), midnight balloon drop, champagne toast, prizes",
+    "kids_notes": "'Everyone's welcome!' - no age restriction stated",
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": "Listed as Featured Event",
+    "official_url": "https://www.saintkatearts.com/events/saint-kates-nye-encore/?date=2027-01-01",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.saintkatearts.com/events/saint-kates-nye-encore/?date=2027-01-01",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text",
+          "live_entertainment",
+          "kids_notes"
+        ],
+        "note": "Second NYE celebration for those who worked NYE or missed it; 'The encore is always worth staying for.'"
+      }
+    ],
+    "year_confirmed_how": "Event URL dated 2027-01-01",
+    "confidence": "high",
+    "notes": "Bar event, not a brunch; food details not listed beyond champagne toast. Same venue's NYE at the Bar runs Dec 31 3pm-2am."
+  },
+  {
+    "name": "New Year's Day Brunch Buffet",
+    "venue": "Canal Street Cafe at Potawatomi Casino Hotel",
+    "address": "1721 W Canal St",
+    "city": "Milwaukee",
+    "zip": "53233",
+    "neighborhood": "Menomonee Valley",
+    "category": "buffet",
+    "date": "2027-01-01",
+    "hours_text": "Hours NOT stated on Potawatomi New Year's page; aggregator reports 8 a.m.-3 p.m.; cafe regular hours Wed-Sun 7 a.m.-2 p.m.",
+    "start_time": null,
+    "end_time": null,
+    "price_text": "$32 ea.",
+    "min_price_usd": 32,
+    "max_price_usd": 32,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "SevenRooms (per Potawatomi New Year's page)",
+    "reservation_required": false,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": "Casino site is 21+ to view; aggregator says call 414-847-8510 about access for anyone under 21",
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": "Reservations recommended",
+    "official_url": "https://www.potawatomi.com/events/new-years-potawatomi-casino-hotel",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.potawatomi.com/events/new-years-potawatomi-casino-hotel",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "price_text",
+          "reservation_platform",
+          "menu"
+        ],
+        "note": "Buffet: prime rib w/ horseradish cream, salmon, shrimp cocktail, omelet station, desserts; 'regular menu also available'. Also Jan 1: Sportsbook noon-11pm (bar 11am-midnight), Bar 360 opens 11am"
+      },
+      {
+        "url": "https://www.potawatomi.com/restaurants/canal-street-cafe",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "Regular hours Wed-Sun 7am-2pm; Mon-Tue closed; no NYD buffet mention on cafe page"
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/wisconsin-new-years-day-brunch",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "Aggregator: buffet 8 a.m.-3 p.m."
+      }
+    ],
+    "year_confirmed_how": "Potawatomi New Year's page is the 2026-27 season page (NYE Dec 31 2026 events listed)",
+    "confidence": "medium",
+    "notes": "Buffet hours need phone confirmation (414-847-8510)."
+  },
+  {
+    "name": "New Year's Day Brunch (regular Greek brunch menu)",
+    "venue": "Avli Milwaukee",
+    "address": "1818 N Hubbard St",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Brewers Hill / Harambee",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Friday, January 1, 2027: 'We'll be open from 10am to 10pm, serving our regular brunch menu until 4pm followed by the regular dinner menu.'",
+    "start_time": "10:00",
+    "end_time": "22:00",
+    "price_text": "Not listed (regular menu pricing)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "OpenTable (experience booking)",
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": "Aggregator: kids' menu available all day (not on Avli page)",
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": "BOOK NOW live",
+    "official_url": "https://avli.us/avli-milwaukee",
+    "reservation_url": "https://avli.us/avli-milwaukee",
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://avli.us/avli-milwaukee",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text",
+          "reservation_platform"
+        ],
+        "note": "NYE Dec 31 2026: celebratory buffet from 4PM (seafood, charcuterie, whole baked grouper, prime rib carving); aggregator says $80 adult / $25 ages 12 & under"
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "kids_notes",
+          "price_text"
+        ],
+        "note": "Aggregator detail"
+      }
+    ],
+    "year_confirmed_how": "Restaurant page states Friday, January 1, 2027",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "New Year's Day Extended Brunch",
+    "venue": "Cafe Benelux",
+    "address": "346 N Broadway",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Jan 1 'Extended Brunch: Brunch ends at 2pm instead of 11am!' (also Dec 31). Full-day hours not spelled out; regular Sun-Thu 8am-11pm; aggregator lists 8am-midnight Jan 1",
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "Lowlands website (Winter Experiences domes/igloos bookable)",
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://lowlandsgroup.com/holiday-hours",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://lowlandsgroup.com/holiday-hours",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text"
+        ],
+        "note": "'2026 Holiday Hours' post dated Nov 4, 2026; no bottomless/Bloody Mary mention"
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "8 a.m.-midnight Jan 1 per aggregator"
+      }
+    ],
+    "year_confirmed_how": "Lowlands post titled '2026 Holiday Hours', dated Nov 4 2026; Dec 31/Jan 1 listed",
+    "confidence": "high",
+    "notes": "Last year Benelux ran a crab cake benedict NYD special (Milwaukee Mag, Jan 2026); no 2027 special posted yet."
+  },
+  {
+    "name": "New Year's Day Extended Brunch",
+    "venue": "Cafe Hollander Downer Avenue",
+    "address": "2608 N Downer Ave",
+    "city": "Milwaukee",
+    "zip": "53211",
+    "neighborhood": "East Side / Downer Ave",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Jan 1 (All Locations) 'Extended Brunch: Brunch ends at 2pm instead of 11am!'; Dec 31 'Usual Hours'. Regular Sun-Thu 8am-10pm; aggregator lists 8am-11pm Jan 1",
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://lowlandsgroup.com/holiday-hours",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://lowlandsgroup.com/holiday-hours",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text"
+        ],
+        "note": "Listed as 'Cafe Hollander (All Locations)'"
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": "Aggregator: open 8 a.m.-11 p.m., brunch 8-2"
+      }
+    ],
+    "year_confirmed_how": "Lowlands '2026 Holiday Hours' post (Nov 4 2026)",
+    "confidence": "high",
+    "notes": "Last year's NYD special was biscuits & gravy (Milwaukee Mag, Jan 2026); 2027 special not posted."
+  },
+  {
+    "name": "New Year's Day Extended Brunch",
+    "venue": "Cafe Hollander Wauwatosa",
+    "address": "7677 W State St",
+    "city": "Wauwatosa",
+    "zip": "53213",
+    "neighborhood": "Wauwatosa Village",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Jan 1 (All Locations) 'Extended Brunch: Brunch ends at 2pm instead of 11am!'; Dec 31 'Usual Hours'. Regular Sun-Thu 8am-10pm; aggregator lists 8am-11pm Jan 1",
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://lowlandsgroup.com/holiday-hours",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://lowlandsgroup.com/holiday-hours",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text"
+        ],
+        "note": "Listed as 'Cafe Hollander (All Locations)'"
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": "Aggregator: open 8 a.m.-11 p.m., brunch 8-2"
+      }
+    ],
+    "year_confirmed_how": "Lowlands '2026 Holiday Hours' post (Nov 4 2026)",
+    "confidence": "high",
+    "notes": "Last year's NYD special was biscuits & gravy (Milwaukee Mag, Jan 2026); 2027 special not posted."
+  },
+  {
+    "name": "New Year's Day Extended Brunch",
+    "venue": "Cafe Hollander Brookfield",
+    "address": "20150 Union St",
+    "city": "Brookfield",
+    "zip": "53045",
+    "neighborhood": "The Corners of Brookfield",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Jan 1 (All Locations) 'Extended Brunch: Brunch ends at 2pm instead of 11am!'; Dec 31 'Usual Hours'. Regular Sun-Thu 8am-10pm; aggregator lists 8am-11pm Jan 1",
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://lowlandsgroup.com/holiday-hours",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://lowlandsgroup.com/holiday-hours",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text"
+        ],
+        "note": "Listed as 'Cafe Hollander (All Locations)'"
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": "Aggregator: open 8 a.m.-11 p.m., brunch 8-2"
+      }
+    ],
+    "year_confirmed_how": "Lowlands '2026 Holiday Hours' post (Nov 4 2026)",
+    "confidence": "high",
+    "notes": "Last year's NYD special was biscuits & gravy (Milwaukee Mag, Jan 2026); 2027 special not posted."
+  },
+  {
+    "name": "New Year's Day Extended Brunch",
+    "venue": "Cafe Hollander Mequon",
+    "address": "5900 W Mequon Rd",
+    "city": "Mequon",
+    "zip": "53092",
+    "neighborhood": "Mequon Town Center",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Jan 1 (All Locations) 'Extended Brunch: Brunch ends at 2pm instead of 11am!'; Dec 31 'Usual Hours'. Regular Sun-Thu 8am-10pm; aggregator lists 8am-11pm Jan 1",
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://lowlandsgroup.com/holiday-hours",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://lowlandsgroup.com/holiday-hours",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text"
+        ],
+        "note": "Listed as 'Cafe Hollander (All Locations)'"
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": "Aggregator: open 8 a.m.-11 p.m., brunch 8-2"
+      }
+    ],
+    "year_confirmed_how": "Lowlands '2026 Holiday Hours' post (Nov 4 2026)",
+    "confidence": "high",
+    "notes": "Last year's NYD special was biscuits & gravy (Milwaukee Mag, Jan 2026); 2027 special not posted."
+  },
+  {
+    "name": "New Year's Day Extended Brunch",
+    "venue": "Centraal Grand Cafe & Tappery",
+    "address": "2306 S Kinnickinnic Ave",
+    "city": "Milwaukee",
+    "zip": "53207",
+    "neighborhood": "Bay View",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Jan 1 'Extended Brunch: Brunch ends at 2pm instead of 11am!'; Dec 31 'Usual Hours'. Regular Sun-Thu 8am-11pm; aggregator lists 8am-midnight Jan 1",
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://lowlandsgroup.com/holiday-hours",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://lowlandsgroup.com/holiday-hours",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "Lowlands '2026 Holiday Hours' post (Nov 4 2026)",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "New Year's Day - Open Early",
+    "venue": "Buckatabon Supper Club & Tavern",
+    "address": "7700 Harwood Ave",
+    "city": "Wauwatosa",
+    "zip": "53213",
+    "neighborhood": "Wauwatosa Village",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "Jan 1 'Open Earlier: Lunch opens at 10am instead of 11am!'; Dec 31 'Usual Hours'. Regular Mon-Fri 11am-10pm; aggregator lists 10am-10pm Jan 1",
+    "start_time": "10:00",
+    "end_time": "22:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://lowlandsgroup.com/holiday-hours",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://lowlandsgroup.com/holiday-hours",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "Lowlands '2026 Holiday Hours' post (Nov 4 2026)",
+    "confidence": "high",
+    "notes": "Supper club open Jan 1; weekend brunch normally Sat/Sun 9-3 only - Jan 1 is lunch service from 10am, not brunch."
+  },
+  {
+    "name": "New Year's Day Brunch",
+    "venue": "LuLu Cafe & Bar",
+    "address": "2265 S Howell Ave",
+    "city": "Milwaukee",
+    "zip": "53207",
+    "neighborhood": "Bay View",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "'OPEN FOR NEW YEAR'S DAY BRUNCH! 10AM - 3PM MAKE YOUR RESERVATIONS TODAY!' (year not stated on page). Aggregator: dinner 4-9pm Jan 1; Dec 31 11am-9pm",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "Phone 414-294-5858",
+    "reservation_required": false,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://www.lulubayview.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.lulubayview.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "reservation_platform"
+        ],
+        "note": "Homepage banner; regular hours Mon-Thu 11-9, Fri-Sat 11-10, Sunday brunch 10-2"
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "Parties of 5+ call; special brunch menu"
+      }
+    ],
+    "year_confirmed_how": "Current homepage banner (Dec 29 2026 fetch); Jan 1 2027 is a Friday so a 10-3 brunch is a holiday special",
+    "confidence": "medium-high",
+    "notes": "Confirm year by phone; no menu/prices posted."
+  },
+  {
+    "name": "New Year's Day All-Day Brunch",
+    "venue": "Don's TV & Repair",
+    "address": "1100 S 1st St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "'Jan 1 | Friday' 11:00 AM - 9:00 PM all-day brunch",
+    "start_time": "11:00",
+    "end_time": "21:00",
+    "price_text": "Not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "donsmke.com/reservations (own site)",
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://donsmke.com/",
+    "reservation_url": "https://donsmke.com/reservations",
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://donsmke.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text",
+          "reservation_platform",
+          "menu"
+        ],
+        "note": "Menu mentions Boozy Blueberry & Bourbon Stack, Fanta-Stic Creamsicle Stack, Fruity Pebbles Pancakes. Tables held 1h15m; 20% service charge. NYE: 10-cent martinis with dinner entree 4-8 PM (header says 4-9 PM), 'Saying goodbye to 2026 shouldn't cost $75 a head'"
+      }
+    ],
+    "year_confirmed_how": "Page says 'Jan 1 | Friday' and references goodbye to 2026",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "New Year's Day Pajama Brunch",
+    "venue": "Wonderland Diner (Art*Bar / Wonderlandmke)",
+    "address": "718-732 E Burleigh St",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Riverwest",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "'NYD PAJAMA BRUNCH AT WONDERLAND 9am - 3pm!' (Fri. Jan. 1, 2027)",
+    "start_time": "09:00",
+    "end_time": "15:00",
+    "price_text": "Not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "Own site; reservations only for groups of 6-15, 24 hrs in advance",
+    "reservation_required": false,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://www.artbarwonderland.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.artbarwonderland.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text",
+          "reservation_platform"
+        ],
+        "note": "Dec 31: 'all regular hours'; NYE Dance Party at Art*Bar 9pm, no cover before 9, $5 9-11pm, $10 after 11pm, 21+"
+      },
+      {
+        "url": "https://www.evntally.com/events/our-first-ever-new-years-day-pajama-brunch-milwaukee-50a33e",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text"
+        ],
+        "note": "Mirror of AllEvents listing 'Our FIRST EVER New Years Day Pajama Brunch!'"
+      }
+    ],
+    "year_confirmed_how": "Venue site lists Fri. Jan. 1, 2027",
+    "confidence": "high",
+    "notes": "Brunch normally Fri-Sun 9-3, so Jan 1 is a themed version of regular brunch."
+  },
+  {
+    "name": "Open New Year's Eve and New Year's Day",
+    "venue": "Comet Cafe",
+    "address": "1947 N Farwell Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Side",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "'We are OPEN New Year's Eve and New Year's Day 9am-9pm.'",
+    "start_time": "09:00",
+    "end_time": "21:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": "Site shows 'Bloody Mary with Bacon' image; no price",
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://www.thecometcafe.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.thecometcafe.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "bloody_mary_details"
+        ],
+        "note": "Same notice: closed Christmas Eve/Day; weekend brunch mentioned (Jan 1 is a Friday - brunch menu availability unknown)"
+      }
+    ],
+    "year_confirmed_how": "Notice does not state year; sits alongside Christmas 2026 closure notice on live homepage",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "New Year's Day Hours",
+    "venue": "The Cafe at the Plaza (Plaza Hotel)",
+    "address": "1007 N Cass St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown / East Town",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "'New Years Day: 8am-3pm' ; 'New Years Eve: 7am-2pm' (regular 7am-2pm daily)",
+    "start_time": "08:00",
+    "end_time": "15:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "None; groups of 6+ call ahead for wait list",
+    "reservation_required": false,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://plazahotelmilwaukee.com/eat/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://plazahotelmilwaukee.com/eat/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "reservation_platform"
+        ],
+        "note": "Breakfast, lunch, brunch and cocktails; menus are PDFs; Chef's Hour returns late spring 2027"
+      }
+    ],
+    "year_confirmed_how": "Holiday list undated; page references 2027 elsewhere; Thanksgiving/Christmas 2026 in same list",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "New Year's Day Hours",
+    "venue": "The Original Pancake House - Brookfield",
+    "address": "16460 W Bluemound Rd",
+    "city": "Brookfield",
+    "zip": "53005",
+    "neighborhood": "Bluemound Rd corridor",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "'New Year's Day 7:00 am - 2:30 pm'; 'New Year's Eve 7:00 am - 1:30 pm'",
+    "start_time": "07:00",
+    "end_time": "14:30",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://www.ophbrookfield.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.ophbrookfield.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "Footer (c) 2026; regular M-F 7-1:30, Sa-Su 7-2:30"
+      }
+    ],
+    "year_confirmed_how": "Footer 2026; holiday block undated",
+    "confidence": "medium-high",
+    "notes": null
+  },
+  {
+    "name": "Open New Year's Day",
+    "venue": "The Breakfast Place",
+    "address": "18895 Capitol Dr",
+    "city": "Brookfield",
+    "zip": "53045",
+    "neighborhood": "Capitol Dr",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "'We are Open New Years Day!' - regular hours 7AM-3PM every day",
+    "start_time": "07:00",
+    "end_time": "15:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "Online booking / phone (262) 788-5053; reservations recommended",
+    "reservation_required": false,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://thebfplace.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://thebfplace.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "reservation_platform"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "Undated banner on live homepage",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "New Year's Eve & Day Hours",
+    "venue": "Cooper's Hawk Winery & Restaurant - Brookfield",
+    "address": "15 S Moorland Rd",
+    "city": "Brookfield",
+    "zip": "53005",
+    "neighborhood": "Moorland Rd",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "'December 31 & January 1: 11am - 10pm'",
+    "start_time": "11:00",
+    "end_time": "22:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "chwinery.com/reservations; 'highly recommended'",
+    "reservation_required": false,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://chwinery.com/locations/brookfield",
+    "reservation_url": "https://chwinery.com/reservations",
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://chwinery.com/locations/brookfield",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "reservation_platform"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "price_text"
+        ],
+        "note": "Aggregator: seasonal sangrias $8 through Jan 4, 2027; Greenfield location also 11-10 Jan 1"
+      }
+    ],
+    "year_confirmed_how": "Holiday hours block on live location page",
+    "confidence": "high",
+    "notes": "Not a brunch; lunch/dinner."
+  },
+  {
+    "name": "New Year's Day Dinner Hours",
+    "venue": "Relish Supper Club",
+    "address": "N116W15841 Main St",
+    "city": "Germantown",
+    "zip": "53022",
+    "neighborhood": "Downtown Germantown",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "'New Year's Day (Fri, Jan 1) - 4 PM - 9 PM'; NYE Thu Dec 31 3-9 PM, live music Greg Rogalinski 5-8 PM",
+    "start_time": "16:00",
+    "end_time": "21:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "Own site 'Reserve Your Table'; 262-415-7043",
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": "NYE only: Greg Rogalinski 5-8 PM",
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://www.relishsupperclub.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.relishsupperclub.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text",
+          "live_entertainment",
+          "reservation_platform"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "Page states Fri, Jan 1 and Thu, Dec 31",
+    "confidence": "high",
+    "notes": "Outside priority cities but one of the few supper clubs confirmed open Jan 1."
+  },
+  {
+    "name": "New Year's Eve & Day Hours (all three brewpubs)",
+    "venue": "The Explorium Brewpub (Third Ward / Greendale / Wauwatosa)",
+    "address": "143 W St. Paul Ave (Third Ward); 5300 S 76th St (Greendale); 11200 W Burleigh St (Wauwatosa)",
+    "city": "Milwaukee / Greendale / Wauwatosa",
+    "zip": "53203 / 53129 / 53222",
+    "neighborhood": "Historic Third Ward; Southridge; Mayfair Collection",
+    "category": "brewery-open",
+    "date": "2027-01-01",
+    "hours_text": "'New Year's Day, Friday January 1: 11 AM to 10 PM'; 'New Year's Eve, Thursday December 31: 11 AM to 10 PM' (Greendale/Tosa: kitchen until 9)",
+    "start_time": "11:00",
+    "end_time": "22:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": "Explorium known for classic Bloody Mary per Milwaukee guides; not on holiday post",
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://www.exploriumbrew.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.exploriumbrew.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text"
+        ],
+        "note": "Countdown post says 'ringing in 2027'; Third Ward Irish New Year post: open 11 to 10 NYE, back open NYD at 11"
+      }
+    ],
+    "year_confirmed_how": "Post says 'ringing in 2027'; weekdays match",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "New Year's Day Taproom Hours (unverified)",
+    "venue": "Indeed Brewing Company - Milwaukee",
+    "address": "530 S 2nd St (address from general knowledge; verify)",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "category": "brewery-open",
+    "date": "2027-01-01",
+    "hours_text": "Search snippet of indeedbrewing.com/milwaukee: New Year's Day 11am-9pm (page ~Oct 2026); direct fetch returned 403",
+    "start_time": "11:00",
+    "end_time": "21:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://indeedbrewing.com/milwaukee/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://indeedbrewing.com/milwaukee/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "Seen only in search-result snippet; site blocked fetch (403)"
+      }
+    ],
+    "year_confirmed_how": "Not confirmed; snippet dated ~76 days before Dec 29 2026",
+    "confidence": "low",
+    "notes": "Needs manual check."
+  },
+  {
+    "name": "New Year's Day Brunch with Bottomless Mimosas & Bloody Marys / Walker's Point Pub Crawl",
+    "venue": "LaCage Niteclub / The Den",
+    "address": "801 S 2nd St (page lists entrances at 2nd St & National Ave)",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "category": "bottomless-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Jan 1 listing: 'Brunch, Pub Crawl, and DJs all day'; venue hours 4 PM-2:30 AM (The Den 4 PM, Kitchen 4 PM, Nite Club 10 PM). Brunch start time and price NOT specified",
+    "start_time": null,
+    "end_time": null,
+    "price_text": "Not listed; Nite Club cover $10 standard / $5 VIP; The Den no cover",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": "'brunch with bottomless Mimosas and Bloody Marys' - price/time limit not stated",
+    "bloody_mary_details": "Bottomless Bloody Marys included in brunch listing",
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": "HAUNT3D HOUS3 (afternoon), DJ Ricky Sixx (evening), AJ Dubbz (night)",
+    "kids_notes": "Strictly 21+, government ID required",
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://lacage.club/events",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://lacage.club/events",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text",
+          "bottomless_details",
+          "live_entertainment",
+          "kids_notes"
+        ],
+        "note": "Part of 'One Night. Two Days. 34 Hours of Nonstop Fun!' Dec 31-Jan 1. Sun Jan 3: Bottomless Mimosas & Bloody Marys 11 AM-7 PM"
+      }
+    ],
+    "year_confirmed_how": "Events calendar dated Fri Jan 1, 2027",
+    "confidence": "medium",
+    "notes": "Brunch timing contradicts posted 4 PM kitchen open; confirm with venue."
+  },
+  {
+    "name": "NYE '34 Hours of Nonstop Fun' - 3 AM Pasta Bar / Late-Night Feast",
+    "venue": "LaCage Niteclub",
+    "address": "801 S 2nd St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "category": "nye-late-night",
+    "date": "2026-12-31",
+    "hours_text": "Doors 4 PM; midnight Martini & Rossi toast and balloon drop; '3 AM pasta bar'; calendar lists closing time 2:00 AM (contradiction as posted)",
+    "start_time": "16:00",
+    "end_time": "02:00",
+    "price_text": "No general cover listed; Advance Ultra VIP tickets (skip line, coat check, one drink)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": "AJ Dubbz; 'Tucked & Loaded: New Year's with the Royal Court' drag show 10:30 PM; DJ Zae",
+    "kids_notes": "21+",
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://lacage.club/events",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://lacage.club/events",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "live_entertainment",
+          "price_text"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "Calendar dated Thu Dec 31, 2026",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "New Year's Eve Party at SafeHouse (Masquerade Bond Ball)",
+    "venue": "SafeHouse Milwaukee",
+    "address": "779 N Front St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown / East Town",
+    "category": "nye-late-night",
+    "date": "2026-12-31",
+    "hours_text": "Starts 10 PM; 10 PM to 2 AM",
+    "start_time": "22:00",
+    "end_time": "02:00",
+    "price_text": "$110 all-inclusive general admission (JS article lists $128.64 w/ fees); VIP tables/booths priced separately",
+    "min_price_usd": 110,
+    "max_price_usd": 128.64,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "Eventbrite",
+    "reservation_required": true,
+    "walk_ins_stated": "Tickets at door Dec 31 subject to availability",
+    "live_entertainment": "DJs, live magicians, photo booth",
+    "kids_notes": "21+",
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": "On sale; no refunds",
+    "official_url": "https://www.safe-house.com/events",
+    "reservation_url": "https://www.eventbrite.com/e/new-years-eve-party-at-safehouse-tickets-2004790746089",
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.eventbrite.com/e/new-years-eve-party-at-safehouse-tickets-2004790746089",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "price_text",
+          "food"
+        ],
+        "note": "'All You Can Eat Buffet' 10 PM-2 AM; 'All You Can Drink: House Wines, Draft Beers, and Call Cocktails'"
+      },
+      {
+        "url": "https://www.safe-house.com/events",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date"
+        ],
+        "note": "Dress code 007 tuxedo/evening gown"
+      },
+      {
+        "url": "https://www.yahoo.com/lifestyle/food-drink/articles/ready-ring-2027-festivities-milwaukee-110249726.html",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "price_text"
+        ],
+        "note": "Journal Sentinel (Cathy Kozlowicz, Dec 17 2026): $128.64/person incl. all-you-can-eat buffet"
+      }
+    ],
+    "year_confirmed_how": "Eventbrite Thursday Dec 31 (2026); JS article Dec 2026",
+    "confidence": "high",
+    "notes": "Only confirmed ticketed buffet serving food past midnight into Jan 1."
+  },
+  {
+    "name": "New Year's Eve Late-Night Bar Menu",
+    "venue": "CASSIS",
+    "address": "333 N Water St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "category": "nye-late-night",
+    "date": "2026-12-31",
+    "hours_text": "'4pm - 10pm: 5 courses starting at $110pp'; '11pm - 1am: late night menu at the bar'",
+    "start_time": "23:00",
+    "end_time": "01:00",
+    "price_text": "5-course prix fixe from $110pp; late-night bar menu a la carte (items in PDF, not extracted)",
+    "min_price_usd": 110,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "OpenTable; separate reservations for dining room, bar, bar-area tables",
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://cassis-restaurant.squarespace.com/nye",
+    "reservation_url": "https://cassis-restaurant.squarespace.com/",
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://cassis-restaurant.squarespace.com/nye",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "price_text",
+          "reservation_platform"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-year-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "Aggregator matches: bar menu 11pm-1am"
+      }
+    ],
+    "year_confirmed_how": "NYE page undated; aggregator lists for 2026; regular Thu hours differ",
+    "confidence": "medium-high",
+    "notes": "Jan 1 status not stated."
+  },
+  {
+    "name": "New Year's Eve - Bar Open Until 1 AM",
+    "venue": "Mason Street Grill (The Pfister Hotel)",
+    "address": "425 E Mason St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown / East Town",
+    "category": "nye-late-night",
+    "date": "2026-12-31",
+    "hours_text": "'THURSday, december 31 | Dinner 4-10 PM | bar open until 1 am' - special NYE prix fixe (price not listed; aggregator says $125)",
+    "start_time": "16:00",
+    "end_time": "01:00",
+    "price_text": "Prix fixe price not on site; aggregator $125",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "Phone (414) 298-3131",
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://www.masonstreetgrill.com/happenings/specials-events/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.masonstreetgrill.com/happenings/specials-events/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "'continue the celebration at our bar, open until 1:00 AM'; no late-night menu listed"
+      },
+      {
+        "url": "https://www.thepfisterhotel.com/holidays",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "availability_status"
+        ],
+        "note": "NYE in Blu (23rd floor) marked SOLD OUT"
+      }
+    ],
+    "year_confirmed_how": "Thursday, December 31 = 2026",
+    "confidence": "high",
+    "notes": "Pfister New Year's Day brunch: none found for 2027 (past Shepherd Express listings are 2017/2018)."
+  },
+  {
+    "name": "New Year's Eve Late-Night Dining (casino outlets)",
+    "venue": "Potawatomi Casino Hotel - Marketplace, RuYi, Cream City Coffee Co., Rock & Brews, Dream Dance",
+    "address": "1721 W Canal St",
+    "city": "Milwaukee",
+    "zip": "53233",
+    "neighborhood": "Menomonee Valley",
+    "category": "nye-late-night",
+    "date": "2026-12-31",
+    "hours_text": "Marketplace 11 a.m.-3 a.m. (Royal Slush bar to 2:30); RuYi 11 a.m.-3 a.m.; Cream City Coffee Co. 6 a.m.-3 a.m.; Rock & Brews 5 p.m.-2 a.m. (bar 2:30); Sportsbook 4 p.m.-2 a.m.; Dream Dance dinner 5 p.m.-midnight, final seating midnight, bar 4 p.m.-1 a.m.; all casino bars close 2:30 a.m.",
+    "start_time": null,
+    "end_time": "03:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "SevenRooms (Dream Dance, Canal Street Cafe)",
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": "Casino floor 21+",
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://www.potawatomi.com/events/new-years-potawatomi-casino-hotel",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.potawatomi.com/events/new-years-potawatomi-casino-hotel",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "reservation_platform"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "2026-27 New Year's event page",
+    "confidence": "high",
+    "notes": "Latest confirmed NYE food in the city (3 a.m.)."
+  },
+  {
+    "name": "Leather and Lace New Year's Eve Party",
+    "venue": "The Iron Horse Hotel",
+    "address": "500 W Florida St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "category": "nye-late-night",
+    "date": "2026-12-31",
+    "hours_text": "'12.31.26 from 8 pm - 1 am'",
+    "start_time": "20:00",
+    "end_time": "01:00",
+    "price_text": "Free general admission with registration; VIP $80 incl. 'late night munchies' and six drinks per person (per Journal Sentinel; VIP price not on hotel homepage)",
+    "min_price_usd": 0,
+    "max_price_usd": 80,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "Registration via theironhorsehotel.com",
+    "reservation_required": true,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "restaurant posted holiday hours",
+    "availability_status": null,
+    "official_url": "https://www.theironhorsehotel.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.theironhorsehotel.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "date",
+          "hours_text",
+          "price_text"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.yahoo.com/lifestyle/food-drink/articles/ready-ring-2027-festivities-milwaukee-110249726.html",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "price_text"
+        ],
+        "note": "JS: $80 VIP Experience includes late night munchies and six drinks"
+      }
+    ],
+    "year_confirmed_how": "Hotel page states 12.31.26",
+    "confidence": "high",
+    "notes": "Food only in VIP tier; GA has no stated food."
+  },
+  {
+    "name": "New Year's Eve (regular Thursday late hours)",
+    "venue": "Real Chili - Downtown",
+    "address": "419 E Wells St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown / East Town",
+    "category": "nye-late-night",
+    "date": "2026-12-31",
+    "hours_text": "Regular hours: Thur 11:00am - 2:30am; Fri, Sat 11:00am - 3:00am; Sun closed. No holiday notice. (Marquette, 1625 W Wells: Thu 11am-2:30am, Sun 11am-10pm)",
+    "start_time": "11:00",
+    "end_time": "02:30",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "http://realchilimilwaukee.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "http://realchilimilwaukee.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": "realchili.com redirects here; no NYE/NYD notice"
+      },
+      {
+        "url": "https://www.discover-milwaukee.com/late-night-food-milwaukee",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "DM late-night guide"
+      }
+    ],
+    "year_confirmed_how": "Not applicable (regular hours)",
+    "confidence": "medium",
+    "notes": "Dec 31 is a Thursday, so regular close is 2:30am; Jan 1 (Fri) regular 11am-3am. Not confirmed as holiday hours."
+  },
+  {
+    "name": "New Year's Eve late delivery (regular hours)",
+    "venue": "Pizza Shuttle",
+    "address": "1827 N Farwell Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Side",
+    "category": "nye-late-night",
+    "date": "2026-12-31",
+    "hours_text": "Dine-in 'Daily, 10am-midnight'; Delivery & Takeout 'Daily, 10am-3am'. No holiday notice",
+    "start_time": null,
+    "end_time": "03:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.pizzashuttle.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.pizzashuttle.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "n/a",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "New Year's Eve (regular Thursday hours)",
+    "venue": "Vanguard",
+    "address": "2659 S Kinnickinnic Ave",
+    "city": "Milwaukee",
+    "zip": "53207",
+    "neighborhood": "Bay View",
+    "category": "nye-late-night",
+    "date": "2026-12-31",
+    "hours_text": "Bar Sun-Thu 11am-1am, Fri-Sat 11am-2am; kitchen closes midnight Sun-Thu, 1am Fri-Sat. No holiday notice",
+    "start_time": null,
+    "end_time": "00:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.vanguardbar.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.vanguardbar.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "n/a",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "New Year's Eve (regular hours)",
+    "venue": "The Wicked Hop",
+    "address": "345 N Broadway",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "category": "bloody-mary",
+    "date": "2027-01-01",
+    "hours_text": "Regular: Fri bar 11am-2:30am, kitchen 11am-11pm; Thu bar to 2am, kitchen to 10pm. Brunch Sat/Sun 9-3 only. No holiday notice or NYE event on homepage",
+    "start_time": null,
+    "end_time": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": "Self-billed 'Milwaukee's Best Bloody Mary'; no price listed",
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.thewickedhop.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.thewickedhop.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "bloody_mary_details",
+          "address"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "n/a",
+    "confidence": "low",
+    "notes": "Jan 1 is Friday: no brunch per regular schedule; Bloody Marys served from 11am regardless if open. Holiday status unconfirmed."
+  },
+  {
+    "name": "New Year's Day (regular Friday hours; holiday not addressed)",
+    "venue": "Sobelman's Pub & Grill (original)",
+    "address": "1900 W St. Paul Ave",
+    "city": "Milwaukee",
+    "zip": "53233",
+    "neighborhood": "Menomonee Valley / Near West Side",
+    "category": "bloody-mary",
+    "date": "2027-01-01",
+    "hours_text": "Regular: Fri 11-9pm; Sat/Sun 10-9. No holiday notice posted",
+    "start_time": null,
+    "end_time": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": "'AWARD-WINNING BURGERS & BLOODY MARYS'; options The Masterpiece, The Classic, The Baconado; no prices listed",
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.sobelmanspubandgrill.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.sobelmanspubandgrill.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "bloody_mary_details",
+          "address"
+        ],
+        "note": "Also Sobelmans Waukesha, 332 Williams St"
+      }
+    ],
+    "year_confirmed_how": "n/a",
+    "confidence": "low",
+    "notes": "No 2027 NYD Bloody Mary special found; past years had NYD specials (2014 Surf & Turf). Call to confirm."
+  },
+  {
+    "name": "New Year's Day (regular hours; holiday not addressed)",
+    "venue": "Blue's Egg + Bakery",
+    "address": "317 N 76th St",
+    "city": "Milwaukee",
+    "zip": "53213",
+    "neighborhood": "Story Hill / West Side",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Aggregator (citing bluesegg.com/brunch-milwaukee): open Jan 1 8 a.m.-2 p.m., regular brunch menu. Restaurant site returned 403; not independently verified",
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.bluesegg.com/brunch-milwaukee",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "Aggregator entry; Dec 31 'call first'"
+      },
+      {
+        "url": "https://www.bluesegg.com/brunch-milwaukee",
+        "retrieved_at": "2026-12-29",
+        "supports": [],
+        "note": "403 Forbidden on fetch"
+      }
+    ],
+    "year_confirmed_how": "Not confirmed",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "name": "New Year's Day (regular Friday hours; holiday not addressed)",
+    "venue": "Beerline Cafe",
+    "address": "2076 N Commerce St",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Brewers Hill / Beerline",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "Regular: Fri 9:00 AM-3:00 PM; Tue closed. Site has no holiday notice. Aggregator lists Jan 1 9am-3pm regular menu",
+    "start_time": "09:00",
+    "end_time": "15:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.beerlinecafe.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.beerlinecafe.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "n/a",
+    "confidence": "low-medium",
+    "notes": "Vegetarian cafe; call (414) 265-5644."
+  },
+  {
+    "name": "New Year's Day Kitchen Hours + Shorewood Chili Cookoff (aggregator only)",
+    "venue": "Three Lions Pub",
+    "address": "4515 N Oakland Ave",
+    "city": "Shorewood",
+    "zip": "53211",
+    "neighborhood": "Shorewood",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "Aggregator: kitchen noon-10 p.m. Jan 1; bar opens 11 a.m.; Shorewood Chili Cookoff 1-4 p.m. ($5 chili passport). NYE: British countdown 6 pm, Wisconsin countdown midnight, no cover. Pub site returned 403",
+    "start_time": "12:00",
+    "end_time": "22:00",
+    "price_text": "$5 chili passport (aggregator)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.threelionspub.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "price_text"
+        ],
+        "note": "Aggregator cites threelionspub.com"
+      },
+      {
+        "url": "https://www.threelionspub.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [],
+        "note": "403 on fetch; Toast ordering page also 403"
+      }
+    ],
+    "year_confirmed_how": "Not confirmed on primary source",
+    "confidence": "low",
+    "notes": "Premier League pub; Jan 1 EPL fixtures likely draw crowd. Call 414-763-6992."
+  },
+  {
+    "name": "New Year's Day (aggregator: kitchen 11-3, bar 11-midnight)",
+    "venue": "Jackson's Blue Ribbon Pub",
+    "address": "11302 W Bluemound Rd",
+    "city": "Wauwatosa",
+    "zip": "53226",
+    "neighborhood": "Bluemound Rd",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "Aggregator: kitchen 11 a.m.-3 p.m., bar 11 a.m.-midnight Jan 1; site (c)2025 shows only regular hours (kitchen 11-10 Sun-Thu, 11-11 Fri-Sat; bar 11-midnight)",
+    "start_time": null,
+    "end_time": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.jacksonsblueribbonpub.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.jacksonsblueribbonpub.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "address"
+        ],
+        "note": "No holiday notice; footer 2025"
+      }
+    ],
+    "year_confirmed_how": "Not confirmed",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "name": "Open New Year's Eve & Day (aggregator; hours missing)",
+    "venue": "Riley's Social House / Riley's Bar + Burger",
+    "address": "411 E Menomonee St (Social House); 100 E Montana St (Bar + Burger)",
+    "city": "Milwaukee",
+    "zip": "53202 / 53207",
+    "neighborhood": "Third Ward; Bay View",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "Aggregator: open Jan 1, hours missing, 'call about brunch'; NYE Social House 2-8 pm $5 champagne toast, hourly giveaways, Family Feud ~3 pm. Riley's site shows only 'New Year's Eve Party - Dec 31' graphic",
+    "start_time": null,
+    "end_time": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.rileysandwich.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.rileysandwich.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/new-years-restaurants",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "Not confirmed",
+    "confidence": "low",
+    "notes": "Phones: Bay View (414) 455-3022, Third Ward (414) 316-9118; IG @rileysbarandburger @rileysandwich"
+  },
+  {
+    "name": "New Year's Day (regular Friday hours; historically open NYD)",
+    "venue": "Mader's Restaurant",
+    "address": "1041 N Old World 3rd St",
+    "city": "Milwaukee",
+    "zip": "53203",
+    "neighborhood": "Downtown / Westown",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "Regular: Fri 11:30am-10pm. No holiday notice. Historically 'open every day including New Year's Day' (older Key Milwaukee/OnMilwaukee refs)",
+    "start_time": "11:30",
+    "end_time": "22:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "Resy; (414) 271-3377",
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.madersrestaurant.com/",
+    "reservation_url": "https://resy.com/cities/milwaukee-wi/venues/maders-restaurant",
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.madersrestaurant.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "reservation_platform",
+          "address"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "n/a",
+    "confidence": "low-medium",
+    "notes": null
+  },
+  {
+    "name": "New Year's Day (regular hours; holiday not addressed)",
+    "venue": "Uncle Wolfie's Breakfast Tavern (Brewers Hill) / The Wolf on Broadway",
+    "address": "234 E Vine St; 600 N Broadway",
+    "city": "Milwaukee",
+    "zip": "53212; 53202",
+    "neighborhood": "Brewers Hill; Downtown",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Regular: Mon-Fri 8a-2p, Sat-Sun 8a-3p, 'open every day'; brunch walk-in only (no reservations). No holiday notice",
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "None for brunch (walk-in only); Tock for Wolf dinner",
+    "reservation_required": false,
+    "walk_ins_stated": "Yes - brunch is walk-in only",
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.unclewolfies.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.unclewolfies.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "walk_ins_stated",
+          "address"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "n/a",
+    "confidence": "low",
+    "notes": "Ran a special holiday menu schedule in 2025; nothing posted for 2027 yet. Phone 414-763-3021."
+  },
+  {
+    "name": "New Year's Day (regular hours; only Christmas closure posted)",
+    "venue": "Honeypie Cafe",
+    "address": "2569 S Kinnickinnic Ave",
+    "city": "Milwaukee",
+    "zip": "53207",
+    "neighborhood": "Bay View",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "'Open Daily 9am to 9pm'; weekday breakfast & lunch 9-3; brunch Sat/Sun only. Notice: closed Christmas Eve/Day; nothing about New Year's",
+    "start_time": "09:00",
+    "end_time": "21:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.honeypiecafe.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.honeypiecafe.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "n/a",
+    "confidence": "low",
+    "notes": "Sister spot Palomino (2491 S Superior St) likewise posts only Christmas closure."
+  },
+  {
+    "name": "New Year's Day Dim Sum Brunch (tradition; 2027 not posted)",
+    "venue": "DanDan",
+    "address": "360 E Erie St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "category": "nyd-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Jan 1 2026 ran a la carte dim-sum brunch 11am-2pm (Milwaukee Mag). 2027: not posted; regular Fri lunch 11am-2pm",
+    "start_time": "11:00",
+    "end_time": "14:00",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": "OpenTable; (414) 488-8036",
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://www.dandanmke.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.dandanmke.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "reservation_platform"
+        ],
+        "note": "Review: 'We start every year with the New Year's Day dim sum brunch'"
+      },
+      {
+        "url": "https://www.milwaukeemag.com/milwaukee-new-years-day-2026/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "notes"
+        ],
+        "note": "Dec 23 2025 article: DanDan dim sum brunch Jan 1 (2026) 11-2"
+      }
+    ],
+    "year_confirmed_how": "Not confirmed for 2027",
+    "confidence": "low",
+    "notes": "Worth a call - recurring tradition."
+  },
+  {
+    "name": "Weekend Bottomless Brunch (not scheduled Fri Jan 1 per regular hours)",
+    "venue": "Movida at Hotel Madrid",
+    "address": "600 S 6th St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "category": "bottomless-brunch",
+    "date": "2027-01-01",
+    "hours_text": "Brunch Sat & Sun 10am-2pm only; no New Year's Day notice",
+    "start_time": null,
+    "end_time": null,
+    "price_text": "$20/person adds 90 minutes bottomless; whole table must participate",
+    "min_price_usd": 20,
+    "max_price_usd": 20,
+    "bottomless_details": "90 min, $20pp: Stone Creek coffee, OJ, mimosas, Bloody Marys, red/white/rose sangria; entire table required",
+    "bloody_mary_details": "Garden Variety Bloody Mary; included in bottomless",
+    "reservation_platform": "hotelmadridmke.com/movida-reservations",
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": "Not offered Fridays per posted schedule",
+    "official_url": "https://www.hotelmadridmke.com/brunch",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.hotelmadridmke.com/brunch",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "price_text",
+          "bottomless_details",
+          "bloody_mary_details"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "n/a",
+    "confidence": "low",
+    "notes": "Included because it is the clearest posted bottomless-brunch package in the city; Jan 1 availability unlikely unless venue adds it. Sat Jan 2 / Sun Jan 3 are normal brunch days."
+  },
+  {
+    "name": "New Year's Eve Party / regular NYD hours",
+    "venue": "Blue Hour Coffee",
+    "address": "2410 N Murray Ave",
+    "city": "Milwaukee",
+    "zip": "53211",
+    "neighborhood": "East Side / Murray Hill",
+    "category": "coffee-bakery-open",
+    "date": "2027-01-01",
+    "hours_text": "NYE: 'New Year's Eve Party 8pm to 1am - Free, RSVP', semi-formal. Jan 1: no holiday hours posted; regular Mon-Fri 7am-8pm (Google listing shows Jan 1 7 AM-8 PM 'hours might differ')",
+    "start_time": null,
+    "end_time": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": "NYE party",
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": null,
+    "official_url": "https://bluehourcoffee.com/happenings/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://bluehourcoffee.com/happenings/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "live_entertainment",
+          "address"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "NYE party listed on current happenings page",
+    "confidence": "medium",
+    "notes": "Coffee shop open past midnight NYE is unusual; good late-night non-alcohol option."
+  },
+  {
+    "name": "CLOSED New Year's Day",
+    "venue": "Sprocket Cafe",
+    "address": "3385 S Kinnickinnic Ave",
+    "city": "Milwaukee",
+    "zip": "53207",
+    "neighborhood": "Bay View",
+    "category": "coffee-bakery-open",
+    "date": "2027-01-01",
+    "hours_text": "'New Year's Eve: 9am to Noon'; 'New Year's Day: Closed' (regular daily 8am-3pm)",
+    "start_time": null,
+    "end_time": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "closed per restaurant",
+    "availability_status": "Closed Jan 1",
+    "official_url": "https://sprocketcafe.weebly.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://sprocketcafe.weebly.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "Undated holiday block on live site",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "CLOSED for Winter Break Dec 25 - Jan 1",
+    "venue": "Rocket Baby Bakery",
+    "address": "6822 W North Ave",
+    "city": "Wauwatosa",
+    "zip": "53213",
+    "neighborhood": "East Tosa",
+    "category": "coffee-bakery-open",
+    "date": "2027-01-01",
+    "hours_text": "'Closed for Winter Break from December 25th through January 1st'; 'Open as Usual January 2nd' (regular daily 7am-2pm)",
+    "start_time": null,
+    "end_time": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "closed per restaurant",
+    "availability_status": "Closed Jan 1; reopens Jan 2",
+    "official_url": "https://www.rocketbabybakery.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.rocketbabybakery.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": "Shorewood Winter Market Sundays from Jan 3, 2027"
+      }
+    ],
+    "year_confirmed_how": "Page references Jan 3-Mar 21, 2027 market season",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "CLOSED New Year's Day",
+    "venue": "Lakefront Brewery",
+    "address": "1872 N Commerce St",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Brewers Hill / Beerline",
+    "category": "brewery-open",
+    "date": "2027-01-01",
+    "hours_text": "'Friday 1/1 CLOSED'; Dec 31 'Thu NYE LIMITED MENU 11am-2pm'; Swedish New Year event Dec 31 3-7pm in Beer Hall",
+    "start_time": null,
+    "end_time": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "closed per restaurant",
+    "availability_status": "Closed Jan 1",
+    "official_url": "https://lakefrontbrewery.com/events",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://lakefrontbrewery.com/events",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "Weekday labels match 2026-27; footer 1987-2026"
+      },
+      {
+        "url": "https://lakefrontbrewery.com/events/swedish-new-year-2",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "notes"
+        ],
+        "note": "3rd annual Swedish NYE; search snippet: $60 adv / $75 door"
+      }
+    ],
+    "year_confirmed_how": "Weekday labels (Thu 12/31, Fri 1/1) match 2026-27",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "CLOSED New Year's Day",
+    "venue": "Amorphic Beer",
+    "address": "3700 N Fratney St",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Riverwest",
+    "category": "brewery-open",
+    "date": "2027-01-01",
+    "hours_text": "'Dec 31 Thu/NYE 12-6'; 'Jan 1 Fri/NYD Closed'",
+    "start_time": null,
+    "end_time": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "closed per restaurant",
+    "availability_status": "Closed Jan 1",
+    "official_url": "https://www.amorphicbeer.com/",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.amorphicbeer.com/",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": null
+      }
+    ],
+    "year_confirmed_how": "Weekday labels match 2026-27",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "CLOSED New Year's Day (aggregator); market site silent",
+    "venue": "Milwaukee Public Market",
+    "address": "400 N Water St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "category": "nyd-restaurant-open",
+    "date": "2027-01-01",
+    "hours_text": "Aggregator: closes 6 pm Dec 31; closed Jan 1. Market hours page shows only regular hours (Mon-Sat 10-8, Sun 10-6; Anodyne opens 7am) with no holiday notice",
+    "start_time": null,
+    "end_time": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "bottomless_details": null,
+    "bloody_mary_details": null,
+    "reservation_platform": null,
+    "reservation_required": null,
+    "walk_ins_stated": null,
+    "live_entertainment": null,
+    "kids_notes": null,
+    "holiday_hours_source": "regular hours only, holiday not addressed",
+    "availability_status": "Reported closed Jan 1 (unverified)",
+    "official_url": "https://milwaukeepublicmarket.org/hours-contact",
+    "reservation_url": null,
+    "menu_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/holiday-guides/whats-open-new-years-milwaukee",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text"
+        ],
+        "note": "Aggregator 'What's Open' page, updated Dec 29 2026"
+      },
+      {
+        "url": "https://milwaukeepublicmarket.org/hours-contact",
+        "retrieved_at": "2026-12-29",
+        "supports": [
+          "hours_text",
+          "address"
+        ],
+        "note": "No holiday notice"
+      }
+    ],
+    "year_confirmed_how": "Not confirmed",
+    "confidence": "low-medium",
+    "notes": null
+  }
+]

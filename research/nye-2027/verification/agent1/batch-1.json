@@ -1,0 +1,4051 @@
+[
+ {
+  "id": "new-year-s-eve-in-blu-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official page prints 'Thursday, December 31 | Seatings Start at 7 PM' with no year; Dec 31 falls on Thursday in 2026 (weekday-date match) and footer is (c) 2026. Tock event URL blocked (403).",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "19:00 (seatings start)",
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Blu, The Pfister Hotel (23rd floor)",
+  "address": "424 E Wisconsin Ave",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "Private table packages: Diamond $500 (up to 4, window view), Gold $450 (up to 4, partial window/interior), Silver $350 (up to 2, bar/high-top)",
+  "min_price_usd": 350,
+  "max_price_usd": 500,
+  "ticket_tiers": [
+   {
+    "name": "Diamond (table, window view, up to 4)",
+    "price": "$500",
+    "status": "sold out"
+   },
+   {
+    "name": "Gold (table, partial window/interior, up to 4)",
+    "price": "$450",
+    "status": "sold out"
+   },
+   {
+    "name": "Silver (bar seats/high-top, up to 2)",
+    "price": "$350",
+    "status": "sold out"
+   }
+  ],
+  "fees": "Credit card guarantee required; 72-hour cancellation notice or full amount charged",
+  "early_bird_note": null,
+  "inclusions": [
+   "skyline views",
+   "live music",
+   "festive party favors",
+   "bottle of Veuve Clicquot Yellow Label Champagne",
+   "house-made petite desserts"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "Live music (no act named)",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "sold out",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.thepfisterhotel.com/happenings/new-years-eve-in-blu/",
+  "ticket_url": "https://www.exploretock.com/the-pfister-hotel/event/619829",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Page states 'This event is sold out'",
+   "Seatings start 7 PM",
+   "Three package tiers $350/$450/$500",
+   "Reservations required with card guarantee"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed on page (weekday match only)",
+   "No end time",
+   "Whether champagne bottle is per table or per package not stated",
+   "Dress code/age not stated",
+   "Tock page returned 403 so ticket-side status not independently checked"
+  ],
+  "sources": [
+   {
+    "url": "https://www.thepfisterhotel.com/happenings/new-years-eve-in-blu/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "ticket_tiers",
+     "inclusions",
+     "availability_status",
+     "address"
+    ],
+    "note": "Official hotel event page; 'This event is sold out'"
+   },
+   {
+    "url": "https://www.exploretock.com/the-pfister-hotel/event/619829",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "HTTP 403 Forbidden; not readable"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": "Sold out per official page."
+ },
+ {
+  "id": "new-year-s-eve-at-the-bar-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official page prints 'Thursday, December 31, 2026' and 'champagne toast to ring in 2027'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "15:00",
+  "end_time": "02:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "The Bar at Saint Kate - The Arts Hotel",
+  "address": "139 E Kilbourn Ave",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "live music",
+   "party favors",
+   "midnight balloon drop with prizes",
+   "champagne toast"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": true,
+  "entertainment": "Evan Christian 3 PM; Joe Jordan 6 PM",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.saintkatearts.com/events/new-years-eve-at-the-bar",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dated Dec 31, 2026 on official page",
+   "3 PM-2 AM",
+   "Live music Evan Christian 3 PM, Joe Jordan 6 PM",
+   "Balloon drop + champagne toast at midnight"
+  ],
+  "assumptions_or_gaps": [
+   "No price/cover stated (not inferred free)",
+   "No age restriction stated",
+   "No ticket/reservation link for event"
+  ],
+  "sources": [
+   {
+    "url": "https://www.saintkatearts.com/events/new-years-eve-at-the-bar",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "inclusions",
+     "entertainment",
+     "address"
+    ],
+    "note": "Official hotel event page"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "gatsby-nye-at-the-bradley-symphony-center-2026-12-31",
+  "result": "NOT_CONFIRMED",
+  "year_confirmation": "Visit Milwaukee listing renders only a title (no date, no body). No primary source found: mso.org returned 403; bradleysymphonycenter.org returned empty content; Trade Hotel site has no Gatsby listing. Only 'Gatsby' NYE event found was Gatsby MKE at The Trade Hotel dated Dec 31, 2024 (past). Bradley's known NYE event 'The NYE Xperience' page is dated Dec 31, 2025.",
+  "date": null,
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Bradley Symphony Center",
+  "address": "212 W Wisconsin Ave (per Jammin 98.3 2025 listing; not confirmed from venue site)",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://www.visitmilwaukee.org/event/gatsby-nye-at-the-bradley-symphony-center/23058/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [
+   "Only Gatsby-branded NYE event found is at The Trade Hotel (2024), not Bradley Symphony Center"
+  ],
+  "confirmed_facts": [],
+  "assumptions_or_gaps": [
+   "No organizer, date, time, price or ticket link found from any primary source",
+   "WebSearch budget exhausted mid-task; could not run further searches",
+   "Possible confusion with 'The NYE Xperience' (Bradley, Dec 31, 2025) or Gatsby MKE (Trade Hotel, 2024)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.visitmilwaukee.org/event/gatsby-nye-at-the-bradley-symphony-center/23058/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "venue"
+    ],
+    "note": "Title only; JS-rendered body not available"
+   },
+   {
+    "url": "https://www.mso.org/events/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "HTTP 403"
+   },
+   {
+    "url": "https://www.bradleysymphonycenter.org/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "Empty content returned"
+   },
+   {
+    "url": "https://urbanmilwaukee.com/event/gatsby-mke-a-glamorous-new-years-eve-celebration",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "Gatsby MKE at The Trade Hotel, Dec 31, 2024 - 'This event has passed'"
+   },
+   {
+    "url": "https://jammin983.com/events/the-nye-xperience",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "NYE Xperience at Bradley dated Dec 31, 2025 - Jan 1, 2026 (last year)"
+   },
+   {
+    "url": "https://www.thetradehotel.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "No NYE/Gatsby listing"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "low",
+  "notes": "Treat as unverified; may be last year's or mis-attributed. Recommend dropping unless another agent finds a 2026 primary source."
+ },
+ {
+  "id": "new-year-s-eve-bond-ball-at-safehouse-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official events page: 'Thursday, December 31' + 'Your final operation of 2026'. Eventbrite (venue's own listing, linked from official page): 'Thursday, December 31, 2026'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "22:00",
+  "end_time": "02:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "SafeHouse Milwaukee",
+  "address": "779 N Front St",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "General admission $110 all-inclusive; VIP reserved tables/booths available (price not listed); door tickets Dec 31 subject to availability",
+  "min_price_usd": 110,
+  "max_price_usd": 110,
+  "ticket_tiers": [
+   {
+    "name": "General Admission (all-inclusive)",
+    "price": "$110",
+    "status": "available (not marked sold out)"
+   },
+   {
+    "name": "VIP reserved table/booth",
+    "price": null,
+    "status": "available (price not listed)"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "open bar 10 PM-2 AM (house wines, draft beers, call cocktails)",
+   "all-you-can-eat buffet 10 PM-2 AM",
+   "DJs Haig and Rutger Krueger",
+   "photo booth",
+   "live magicians",
+   "party favors"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "DJs Haig and Rutger Krueger; live magicians",
+  "dress_code": "Bond theme - 'best 007 tuxedo or evening gown'",
+  "age_restriction": "21+",
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "available",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.safe-house.com/events/",
+  "ticket_url": "https://www.eventbrite.com/e/new-years-eve-party-at-safehouse-tickets-2004790746089",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 10 PM-2 AM",
+   "$110 GA all-inclusive open bar + buffet",
+   "21+",
+   "No refunds"
+  ],
+  "assumptions_or_gaps": [
+   "VIP price not listed",
+   "Champagne toast not explicitly mentioned (VIP gets bottle of sparkling wine on arrival)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.safe-house.com/events/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "dress_code",
+     "address",
+     "ticket_url"
+    ],
+    "note": "Official venue events page; 'final operation of 2026'"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/new-years-eve-party-at-safehouse-tickets-2004790746089",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "end_time",
+     "price_text",
+     "ticket_tiers",
+     "inclusions",
+     "age_restriction"
+    ],
+    "note": "Venue's own Eventbrite listing (secondary check)"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-at-the-vig-2026-12-31",
+  "result": "NOT_CONFIRMED",
+  "year_confirmation": "No evidence found. Visit Milwaukee listing is a venue profile with no NYE mention. Candidate official domains (thevigmilwaukee.com, thevigmke.com) do not resolve. WebSearch found no VIG NYE listing before budget ran out.",
+  "date": null,
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "The VIG Milwaukee",
+  "address": null,
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://www.visitmilwaukee.org/listing/the-vig-milwaukee/16169/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [],
+  "assumptions_or_gaps": [
+   "No official site located",
+   "No date/time/price/entertainment established",
+   "Street address not shown on Visit Milwaukee page (ZIP 53202 only)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.visitmilwaukee.org/listing/the-vig-milwaukee/16169/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "zip"
+    ],
+    "note": "Venue profile; no NYE content"
+   },
+   {
+    "url": "https://www.thevigmilwaukee.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "DNS not found"
+   },
+   {
+    "url": "https://thevigmke.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "DNS not found"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "low",
+  "notes": "Nothing verifiable from primary sources; social-media agent may find a post."
+ },
+ {
+  "id": "harlem-nights-in-bronzeville-a-new-year-s-eve-experience-2026-12-31-2",
+  "result": "PARTIAL",
+  "year_confirmation": "Organizer's Eventbrite listing prints 'Thursday, December 31, 2026' and 'midnight celebration welcoming 2027'. Venue (Summer of '85) website returned empty content, so no venue-side confirmation.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "21:00 (details section) / 16:00 (header)",
+  "end_time": "02:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Summer of '85",
+  "address": "2213 N Martin Luther King Jr Dr",
+  "city": "Milwaukee",
+  "zip": "53212",
+  "price_text": "NO COVER - FREE ENTRY (stated on listing)",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "ticket_tiers": [
+   {
+    "name": "Free entry / RSVP",
+    "price": "$0",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "DJ GidMoney music selections",
+   "midnight celebration welcoming 2027"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": true,
+  "entertainment": "DJ Gid Money (classic R&B, soul, funk, hip-hop)",
+  "dress_code": "Themed attire encouraged, not required (vintage glamour, suits, dresses, pearls, fedoras)",
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.eventbrite.com/e/harlem-nights-in-bronzeville-a-new-years-eve-experience-tickets-2006908820306",
+  "ticket_url": "https://www.eventbrite.com/e/harlem-nights-in-bronzeville-a-new-years-eve-experience-tickets-2006908820306",
+  "social_url": null,
+  "contradictions": [
+   "Listing header shows 4 PM-2 AM while details section says 9 PM-2 AM"
+  ],
+  "confirmed_facts": [
+   "Dec 31, 2026",
+   "Free entry per listing",
+   "Venue address 2213 N MLK Dr"
+  ],
+  "assumptions_or_gaps": [
+   "Age policy not stated ('mature atmosphere' is not an age rule)",
+   "No venue-site confirmation",
+   "Organizer is DJ, so Eventbrite is the organizer's own page"
+  ],
+  "sources": [
+   {
+    "url": "https://www.eventbrite.com/e/harlem-nights-in-bronzeville-a-new-years-eve-experience-tickets-2006908820306",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "entertainment",
+     "dress_code"
+    ],
+    "note": "Organizer's listing"
+   },
+   {
+    "url": "https://www.summerof85.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "Empty content"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "ring-in-2027-new-year-s-eve-party-for-adults-ages-45-epic-events-by-holly-2026-1",
+  "result": "CONFIRMED",
+  "year_confirmation": "Organizer page: 'December 31, 2026, 7:00 PM to 12:15 AM CST' and 'Ring in 2027'; room-block cutoff '12/01/2026'. Visit Brookfield: 'December 31, 2026, 7:00 pm to January 1, 2027, 12:15 am'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "19:00",
+  "end_time": "00:15",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Sheraton Milwaukee Brookfield Hotel",
+  "address": "375 S Moorland Rd",
+  "city": "Brookfield",
+  "zip": "53005",
+  "price_text": "$85 per person; tables for up to 10 via separate link; cash bar",
+  "min_price_usd": 85,
+  "max_price_usd": 85,
+  "ticket_tiers": [
+   {
+    "name": "Individual ticket",
+    "price": "$85",
+    "status": "available (not marked sold out)"
+   },
+   {
+    "name": "Table for up to 10",
+    "price": null,
+    "status": "limited ('Space is limited!')"
+   }
+  ],
+  "fees": "All sales final, no refunds",
+  "early_bird_note": null,
+  "inclusions": [
+   "holiday appetizers at 7 PM",
+   "live music The New Milwaukee Cats Band at 8 PM",
+   "violin performance by Joseph Ketchum",
+   "late-night pizzas and desserts",
+   "dance floor with party lights",
+   "champagne toast at midnight",
+   "cash bar (drinks not included)"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": "The New Milwaukee Cats Band (8 PM); violinist Joseph Ketchum",
+  "dress_code": "'Dress to impress in your festive best' - cocktail attire suggested",
+  "age_restriction": "Adults 45+",
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "available",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.epiceventsbyholly.com/event-signup.html",
+  "ticket_url": "https://square.link/u/gTST3Gqx",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 7 PM-12:15 AM",
+   "$85",
+   "45+",
+   "Sheraton Brookfield 375 S Moorland Rd"
+  ],
+  "assumptions_or_gaps": [
+   "Square checkout page rendered title only; live availability not visible",
+   "Hotel room rate $129 cutoff 12/01/2026 has passed"
+  ],
+  "sources": [
+   {
+    "url": "https://www.epiceventsbyholly.com/event-signup.html",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "inclusions",
+     "age_restriction",
+     "dress_code",
+     "ticket_url"
+    ],
+    "note": "Organizer's official page"
+   },
+   {
+    "url": "https://www.visitbrookfield.com/event/epic-events-by-hollys-new-years-eve-party/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip",
+     "date"
+    ],
+    "note": "Municipal tourism listing with street address"
+   },
+   {
+    "url": "https://checkout.square.site/merchant/106JW1XP6JFN7/checkout/GPJABF62TUYVG5I42PQRIQK5",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "Title only rendered: 'Ring In 2027 New Year's Eve Party'"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "annual-new-year-s-gala-2026-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Eventbrite listing: 'Thursday, December 31' with '2026' in title; description says 'ring in 2026' (inconsistent). No organizer website found (search budget exhausted); hotel site not expected to list.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "19:00",
+  "end_time": "23:30",
+  "end_date_if_past_midnight": null,
+  "venue": "Four Points by Sheraton Milwaukee North Shore",
+  "address": "8900 N Kildeer Ct",
+  "city": "Brown Deer (listed as Milwaukee)",
+  "zip": "53209",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "music"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "Music (unspecified)",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.eventbrite.com/e/annual-new-yearss-gala-2026-tickets-1979372421195",
+  "ticket_url": "https://www.eventbrite.com/e/annual-new-yearss-gala-2026-tickets-1979372421195",
+  "social_url": null,
+  "contradictions": [
+   "Description says 'ring in 2026' while title says 'Gala 2026' and date is Dec 31 (Thursday = 2026); possible copy carried over from last year",
+   "Ends 11:30 PM - before midnight"
+  ],
+  "confirmed_facts": [
+   "Organizer: Heal Our City / God Inside Out Ministries",
+   "7:00-11:30 PM",
+   "No refunds"
+  ],
+  "assumptions_or_gaps": [
+   "No price/tiers shown",
+   "No inclusions (food/drink/toast) stated",
+   "No primary organizer site found"
+  ],
+  "sources": [
+   {
+    "url": "https://www.eventbrite.com/e/annual-new-yearss-gala-2026-tickets-1979372421195",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "zip"
+    ],
+    "note": "Only source; organizer listing"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "low",
+  "notes": null
+ },
+ {
+  "id": "nye-rock-n-roll-dance-party-with-the-do-wa-wa-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Promoter's schedule page (jimmyprinceshow.com): 'Thursday, December 31, 2026'. Eventbrite: 'Thursday, December 31, 2026', 'ring in 2027'. Clifford's site confirms an NYE celebration but no year/details.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": "20:30",
+  "start_time": "21:00",
+  "end_time": "00:30",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Clifford's Supper Club",
+  "address": "10418 W Forest Home Ave",
+  "city": "Hales Corners",
+  "zip": "53130",
+  "price_text": "$40 advance (cash at Clifford's, check by mail to Prince Productions, or PayPal); $45 at door",
+  "min_price_usd": 40,
+  "max_price_usd": 45,
+  "ticket_tiers": [
+   {
+    "name": "Advance",
+    "price": "$40",
+    "status": "limited ('TICKETS ARE LIMITED!')"
+   },
+   {
+    "name": "At the door",
+    "price": "$45",
+    "status": "unknown"
+   }
+  ],
+  "fees": "PayPal service fee mentioned (amount cut off); no refunds",
+  "early_bird_note": null,
+  "inclusions": [
+   "hats",
+   "horns",
+   "midnight bubbly",
+   "late-night smorgasbord",
+   "live music by The Do Wa Wa's"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": "The Do Wa Wa's (60s-80s)",
+  "dress_code": null,
+  "age_restriction": "All ages (Eventbrite)",
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "limited",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.jimmyprinceshow.com/schedule-1",
+  "ticket_url": "https://www.eventbrite.com/e/nye-rock-n-roll-dance-party-tickets-2007729548125",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026; doors 8:30, dancing 9-12:30",
+   "$40/$45",
+   "Dinner separate; venue surf & turf special requires reservation (Eventbrite)"
+  ],
+  "assumptions_or_gaps": [
+   "Clifford's own site gives no NYE specifics",
+   "Promoter page lists only music/dancing as inclusions; party favors/smorgasbord come from Eventbrite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.jimmyprinceshow.com/schedule-1",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "doors_time",
+     "start_time",
+     "end_time",
+     "price_text",
+     "entertainment",
+     "address"
+    ],
+    "note": "Promoter (Prince Productions) schedule"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/nye-rock-n-roll-dance-party-tickets-2007729548125",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "inclusions",
+     "age_restriction",
+     "fees"
+    ],
+    "note": "Organizer listing (secondary)"
+   },
+   {
+    "url": "https://www.cliffordssupperclub.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip"
+    ],
+    "note": "Venue site; generic NYE mention, reservations recommended"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "the-seafood-shack-southside-new-year-eve-event-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Eventbrite: 'Thursday, December 31' + 'Ring in 2027'. No venue website located (seafoodshackmke.com does not resolve).",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": "21:55",
+  "start_time": "22:00",
+  "end_time": "04:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "The Seafood Shack Restaurant Southside",
+  "address": "3956 S Howell Ave",
+  "city": "Milwaukee",
+  "zip": "53207",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "food",
+   "music",
+   "midnight countdown",
+   "free parking"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": true,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": "21+",
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.eventbrite.com/e/the-seafood-shack-southside-new-year-eve-event-tickets-2007786685023",
+  "ticket_url": "https://www.eventbrite.com/e/the-seafood-shack-southside-new-year-eve-event-tickets-2007786685023",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "10 PM-4 AM",
+   "21+",
+   "Organizer Ray Calloway",
+   "Refunds up to 1 day before"
+  ],
+  "assumptions_or_gaps": [
+   "No prices/tiers shown",
+   "No venue-site confirmation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.eventbrite.com/e/the-seafood-shack-southside-new-year-eve-event-tickets-2007786685023",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "age_restriction"
+    ],
+    "note": "Only source"
+   },
+   {
+    "url": "https://www.seafoodshackmke.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "DNS not found"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "roll-in-the-new-year-at-mana-tap-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Venue's own Eventbrite listing (organizer MANA TAP): 'Thursday, December 31', 'kick off 2027'. Venue website not located (manatap.com does not resolve).",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "19:00",
+  "end_time": "23:30",
+  "end_date_if_past_midnight": null,
+  "venue": "Mana Tap",
+  "address": "10600 W Bluemound Rd",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "price_text": "Ticket price not shown; each ticket includes reservation, raffle entry and $15 food/drink credit",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "$15 food/drink credit",
+   "raffle entry",
+   "$1 shake of the hour",
+   "hourly d100 raffle",
+   "board games and bar games",
+   "live DJ",
+   "midnight champagne toast"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": "Live DJ",
+  "dress_code": null,
+  "age_restriction": "21+",
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "available (listed 'on sale')",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.eventbrite.com/e/roll-in-the-new-year-at-mana-tap-tickets-2006230578667",
+  "ticket_url": "https://www.eventbrite.com/e/roll-in-the-new-year-at-mana-tap-tickets-2006230578667",
+  "social_url": null,
+  "contradictions": [
+   "Listed end time 11:30 PM but page promises a midnight champagne toast and 'open extra late'"
+  ],
+  "confirmed_facts": [
+   "21+",
+   "No refunds",
+   "Address 10600 W Bluemound Rd"
+  ],
+  "assumptions_or_gaps": [
+   "Price not shown",
+   "No venue website found"
+  ],
+  "sources": [
+   {
+    "url": "https://www.eventbrite.com/e/roll-in-the-new-year-at-mana-tap-tickets-2006230578667",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "inclusions",
+     "age_restriction"
+    ],
+    "note": "Venue's own listing"
+   },
+   {
+    "url": "https://www.manatap.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "DNS not found"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-years-eve-toast-around-the-world-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Venue's own Eventbrite listing: 'Thursday, December 31' (no year printed; weekday matches 2026). Venue website not located.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": "13:00 (listing) / 14:00 (header)",
+  "start_time": "14:00 (toasts begin 15:00)",
+  "end_time": "00:05",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Wine Down",
+  "address": "13390 Watertown Plank Rd",
+  "city": "Elm Grove",
+  "zip": "53122",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "seven global toasts starting with Finland at 3 PM",
+   "Riedel wine glass to take home",
+   "wine tag",
+   "full menu available; guests bring festive bites",
+   "free parking"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": "21+",
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.eventbrite.com/e/new-years-eve-toast-around-the-world-tickets-2004325412263",
+  "ticket_url": "https://www.eventbrite.com/e/new-years-eve-toast-around-the-world-tickets-2004325412263",
+  "social_url": null,
+  "contradictions": [
+   "'Doors at 1 PM' vs 2 PM start in header"
+  ],
+  "confirmed_facts": [
+   "21+",
+   "No refunds",
+   "Seven toasts by time zone"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed",
+   "Price not shown",
+   "No venue website"
+  ],
+  "sources": [
+   {
+    "url": "https://www.eventbrite.com/e/new-years-eve-toast-around-the-world-tickets-2004325412263",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "inclusions",
+     "age_restriction"
+    ],
+    "note": "Venue's own listing"
+   },
+   {
+    "url": "https://www.winedownelmgrove.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "DNS not found"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "brass-monkey-new-year-s-eve-masquerade-ball-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Humanitix listing: 'Thursday, December 31, 2026, 7:00 PM to Friday, January 1, 2027, 1:00 AM (CST)'. Venue website not located.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": "19:00",
+  "start_time": "19:00",
+  "end_time": "01:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Brass Monkey Pub",
+  "address": "11904 W Greenfield Ave",
+  "city": "West Allis",
+  "zip": "53214",
+  "price_text": "General admission $70 (payment plans available)",
+  "min_price_usd": 70,
+  "max_price_usd": 70,
+  "ticket_tiers": [
+   {
+    "name": "General admission",
+    "price": "$70",
+    "status": "unknown"
+   }
+  ],
+  "fees": "Humanitix booking fee (amount not shown); optional Missed Event Protection add-on",
+  "early_bird_note": null,
+  "inclusions": [
+   "open bar 7 PM-1 AM (excluding shots)",
+   "dinner spread at 7 PM",
+   "DJ Thomas",
+   "champagne toast at midnight",
+   "custom mask contest"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": "DJ Thomas",
+  "dress_code": "Formal masquerade attire required ('ABSOLUTELY MUST BE DRESSED TO IMPRESS'); no baseball hats, hoodies, sports attire",
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://events.humanitix.com/brass-monkey-new-years-eve-masquerade-ball",
+  "ticket_url": "https://events.humanitix.com/brass-monkey-new-years-eve-masquerade-ball",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 7 PM-1 AM",
+   "$70 GA open bar + dinner",
+   "Refunds up to 1 day before"
+  ],
+  "assumptions_or_gaps": [
+   "Age restriction not stated",
+   "No venue website found"
+  ],
+  "sources": [
+   {
+    "url": "https://events.humanitix.com/brass-monkey-new-years-eve-masquerade-ball",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "inclusions",
+     "dress_code"
+    ],
+    "note": "Organizer's ticketing page"
+   },
+   {
+    "url": "https://www.brassmonkeypub.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "DNS not found"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-gala-at-american-legion-post-449-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "allevents.in aggregator: 'Thursday, December 31, 2026 to Friday, January 1, 2027'. Post 449 official site (post449.com) confirms address but shows no gala on its home page (calendar/newsletter links not retrievable).",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "18:30",
+  "end_time": "00:30",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "American Legion Post 449",
+  "address": "3245 N 124th St",
+  "city": "Brookfield",
+  "zip": "53005",
+  "price_text": "Not listed; advance ticket purchase required",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "dinner",
+   "dancing",
+   "champagne toast at midnight"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": "Rich Trueman & the 22nd Street Horn Band (8-piece soul/rock/R&B/jazz)",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "http://post449.com/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Address 3245 N 124th St, Brookfield 53005 (official site)"
+  ],
+  "assumptions_or_gaps": [
+   "Event details come only from an aggregator (allevents.in), not a primary page",
+   "No price, ticket link, dress code or age"
+  ],
+  "sources": [
+   {
+    "url": "https://allevents.in/brookfield/new-years-eve-gala-at-american-legion-post-449/200031038855323",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "inclusions",
+     "entertainment"
+    ],
+    "note": "Aggregator; no original-source link"
+   },
+   {
+    "url": "http://post449.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip"
+    ],
+    "note": "Official post site; no gala on home page"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "low",
+  "notes": null
+ },
+ {
+  "id": "paulie-s-pub-eatery-early-shift-new-year-s-eve-with-brett-the-dandy-s-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "allevents.in: 'Thursday, December 31, 2026' 4:00-7:30 pm. Venue's official site (pauliespubandeatery.com) shows New Year's 2027 flyers (image-only) referencing Dec 30 and Dec 31, a champagne toast, midnight countdown, and a 9:30 pm show, but the Early Shift text is not machine-readable.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "16:00",
+  "end_time": "19:30",
+  "end_date_if_past_midnight": null,
+  "venue": "Paulie's Pub and Eatery",
+  "address": "8031 W Greenfield Ave",
+  "city": "West Allis",
+  "zip": "53214",
+  "price_text": "No cover (aggregator); prime rib dinner $30",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "hors d'oeuvres",
+   "champagne toast",
+   "live music",
+   "dancing"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": "Brett & the Dandy's",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://pauliespubandeatery.com/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Venue address 8031 W Greenfield Ave, West Allis 53214 (official site)",
+   "Official site shows NYE 2027 flyers for Dec 30-31 with champagne toast and countdown",
+   "Bar turns over at 8:30 pm for evening show (aggregator)"
+  ],
+  "assumptions_or_gaps": [
+   "Early-shift specifics (4-7:30 pm, no cover, $30 prime rib, Brett & the Dandy's) come from aggregator only; flyers on official site are images",
+   "pauliespub.com is a parked domain"
+  ],
+  "sources": [
+   {
+    "url": "https://allevents.in/west-allis/paulies-pub-and-eatery-early-shift-new-years-eve-with-brett-and-the-dandys/200031357846437",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "inclusions",
+     "entertainment"
+    ],
+    "note": "Aggregator"
+   },
+   {
+    "url": "https://pauliespubandeatery.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip"
+    ],
+    "note": "Official site; NYE flyers as images"
+   },
+   {
+    "url": "https://www.pauliespub.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "Parked/for-sale domain"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "manhattan-meets-milwaukee-new-year-s-eve-open-bar-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Eventbrite (organizer CreamCity Concepts): 'Thursday, December 31, 2026'. Venue site oakbarrelmke.com returned 403.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "22:00 (details) / 21:30 (header)",
+  "end_time": "00:30 (details) / 23:30 (header)",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Oak Barrel Public House",
+  "address": "1033 N Dr Martin Luther King Jr Dr",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "price_text": "$59.99 preview pricing through Dec 14; $74.99 regular",
+  "min_price_usd": 59.99,
+  "max_price_usd": 74.99,
+  "ticket_tiers": [
+   {
+    "name": "Preview pricing (through Dec 14)",
+    "price": "$59.99",
+    "status": "expired"
+   },
+   {
+    "name": "Regular",
+    "price": "$74.99",
+    "status": "unknown (capacity limited)"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": "Preview price $59.99 ended December 14, 2026",
+  "inclusions": [
+   "open bar 10 PM-12:30 AM",
+   "champagne toast at midnight",
+   "dessert table",
+   "party favors"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": "Cocktail attire encouraged",
+  "age_restriction": "21+ with valid ID",
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.eventbrite.com/e/manhattan-meets-milwaukee-new-years-eve-open-bar-at-oak-barrel-tickets-2005086866794",
+  "ticket_url": "https://www.eventbrite.com/e/manhattan-meets-milwaukee-new-years-eve-open-bar-at-oak-barrel-tickets-2005086866794",
+  "social_url": null,
+  "contradictions": [
+   "Header 9:30-11:30 PM vs details 10 PM-12:30 AM"
+  ],
+  "confirmed_facts": [
+   "21+",
+   "No refunds",
+   "Separate New Year's Day brunch sold individually"
+  ],
+  "assumptions_or_gaps": [
+   "Venue website blocked (403); no venue confirmation",
+   "Current ticket status not shown"
+  ],
+  "sources": [
+   {
+    "url": "https://www.eventbrite.com/e/manhattan-meets-milwaukee-new-years-eve-open-bar-at-oak-barrel-tickets-2005086866794",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "inclusions",
+     "age_restriction",
+     "dress_code"
+    ],
+    "note": "Organizer listing"
+   },
+   {
+    "url": "https://www.oakbarrelmke.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "HTTP 403"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "leather-lace-nye-party-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official hotel page: '12.31.26', image alt 'on December 31, 2026', 'Ring in 2027'. Eventbrite: 'Thursday, December 31, 2026'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": "20:00 (GA) / 19:00 (VIP early entry)",
+  "start_time": "20:00",
+  "end_time": "01:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "The Iron Horse Hotel",
+  "address": "500 W Florida St",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "price_text": "General Admission free with registration; VIP Experience $80 per person",
+  "min_price_usd": 0,
+  "max_price_usd": 80,
+  "ticket_tiers": [
+   {
+    "name": "General Admission (registration required)",
+    "price": "$0",
+    "status": "sold out (Eventbrite shows event sold out)"
+   },
+   {
+    "name": "VIP Experience",
+    "price": "$80",
+    "status": "sold out (Eventbrite shows event sold out)"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "GA: live band and DJ, Best Dressed Contest, drink specials, complimentary sparkling wine toast at midnight",
+   "VIP: early entry 7 PM, dedicated check-in/wristband, six drink tickets, late-night munchies (10 PM), champagne toast"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": true,
+  "entertainment": "Live band and DJ (unnamed)",
+  "dress_code": "'Dress to impress, embrace the Leather & Lace theme'",
+  "age_restriction": "21+ (Eventbrite)",
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "sold out",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://theironhorsehotel.com/happenings/new-years-eve-leather-and-lace-party/",
+  "ticket_url": "https://www.eventbrite.com/e/leather-lace-nye-party-tickets-2002964103552",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026, 8 PM-1 AM",
+   "GA free w/ registration; VIP $80",
+   "Eventbrite shows sold out",
+   "Paid parking; refunds up to 7 days before"
+  ],
+  "assumptions_or_gaps": [
+   "Official page does not itself show sold-out status; sold-out comes from the hotel's Eventbrite listing"
+  ],
+  "sources": [
+   {
+    "url": "https://theironhorsehotel.com/happenings/new-years-eve-leather-and-lace-party/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "ticket_tiers",
+     "inclusions",
+     "dress_code"
+    ],
+    "note": "Official hotel page"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/leather-lace-nye-party-tickets-2002964103552",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "availability_status",
+     "age_restriction"
+    ],
+    "note": "Hotel's Eventbrite listing (secondary); shows sold out"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "the-nye-boiler-room-afterparty-2027-01-01",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official venue page: 'Jan 01, 2027, 2:00 AM - 6:00 AM'; Early Bird 'valid from December 6, 2026'.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "02:00",
+  "end_time": "06:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Freight 38",
+  "address": "838 S 1st St",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "price_text": "Early Bird GA $15 + $0.38 fee; General Admission $20 + $0.50 fee",
+  "min_price_usd": 15,
+  "max_price_usd": 20,
+  "ticket_tiers": [
+   {
+    "name": "Early Bird GA",
+    "price": "$15 (+$0.38 fee)",
+    "status": "in stock"
+   },
+   {
+    "name": "General Admission",
+    "price": "$20 (+$0.50 fee)",
+    "status": "in stock"
+   }
+  ],
+  "fees": "$0.38 / $0.50 service fee",
+  "early_bird_note": null,
+  "inclusions": [
+   "breakfast at 4 AM",
+   "go-go dancers",
+   "laser light show",
+   "pyrotechnics and visual installations",
+   "4 back-to-back DJs"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "4 B2B DJs (unnamed)",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "available",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.freight38.space/event-details/nye-360-boiler-room-set-after-hours-pt-2",
+  "ticket_url": "https://www.freight38.space/event-details/nye-360-boiler-room-set-after-hours-pt-2",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Jan 1, 2027 2-6 AM",
+   "$15 early bird / $20 GA, both in stock",
+   "Breakfast at 4 AM"
+  ],
+  "assumptions_or_gaps": [
+   "Age restriction not stated",
+   "DJ names not listed"
+  ],
+  "sources": [
+   {
+    "url": "https://www.freight38.space/event-details/nye-360-boiler-room-set-after-hours-pt-2",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "ticket_tiers",
+     "fees",
+     "inclusions"
+    ],
+    "note": "Official venue page"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "nye-at-high-dive-w-3manydjs-asher-gray-greyhound-richard-galling-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "allevents.in aggregator: 'Thursday, December 31, 2026 through Friday, January 1, 2027', presale link 'goes live 12/26/26'. Venue site highdivemke.com now redirects to an unrelated Norwegian domain; no primary page found.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "20:00",
+  "end_time": "03:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "High Dive MKE",
+  "address": "701 E Center St",
+  "city": "Milwaukee",
+  "zip": "53212",
+  "price_text": "$10 presale / $15 at the door",
+  "min_price_usd": 10,
+  "max_price_usd": 15,
+  "ticket_tiers": [
+   {
+    "name": "Presale",
+    "price": "$10",
+    "status": "unknown"
+   },
+   {
+    "name": "Door",
+    "price": "$15",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "free champagne toast",
+   "High Dive breakfast in early morning hours",
+   "big sound system"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": "3MANYDJS: Asher Gray, Greyhound, Richard Galling (house/techno/electro/acid); organizer Club Ritual",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": null,
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [],
+  "assumptions_or_gaps": [
+   "Aggregator-only; no venue or promoter primary page reachable",
+   "Age not stated",
+   "Presale link not provided"
+  ],
+  "sources": [
+   {
+    "url": "https://allevents.in/milwaukee/nye-at-high-dive-w-asher-gray-greyhound-richard-galling/200031378224128",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "entertainment",
+     "inclusions"
+    ],
+    "note": "Aggregator"
+   },
+   {
+    "url": "https://www.highdivemke.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "301 redirect to dinannonse.no (domain apparently lapsed)"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "low",
+  "notes": null
+ },
+ {
+  "id": "mad-planet-new-year-s-eve-bash-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official events page and event page: 'Thursday, December 31, 2026 - Friday, January 1, 2027'; 'Ring in 2027 at your favorite local dance club!'; 'closed New Years Day, Friday, Jan 1, 2027'. Note event URL slug contains 2015/12/31 (recurring page reused).",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "21:00",
+  "end_time": "04:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Mad Planet",
+  "address": "533 E Center St",
+  "city": "Milwaukee",
+  "zip": "53212",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "complimentary champagne toast at midnight",
+   "DJ Don Black 90s and dance music"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": "DJ Don Black",
+  "dress_code": null,
+  "age_restriction": "21+",
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.mad-planet.net/events/2015/12/31/new-years-eve-retro-dance-party",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 9 PM-4 AM",
+   "21+",
+   "Free champagne toast",
+   "Closed Jan 1, 2027"
+  ],
+  "assumptions_or_gaps": [
+   "Cover charge not listed",
+   "URL slug dated 2015 - page text is current"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mad-planet.net/events",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "entertainment",
+     "age_restriction",
+     "address"
+    ],
+    "note": "Official events list"
+   },
+   {
+    "url": "https://www.mad-planet.net/events/2015/12/31/new-years-eve-retro-dance-party",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "inclusions"
+    ],
+    "note": "Official event page"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "the-glitter-ball-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official venue page: 'Thursday, December 31, 2026' and 'December 31, 2026 · 9 PM'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "21:00",
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "POP Walker's Point",
+  "address": "124 W National Ave",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "price_text": "No cover",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "DJ Jade Jolie; drag performances by Ramona and the POPstars",
+  "dress_code": "No formal dress code - 'Wear the thing you keep buying and never have anywhere to wear'",
+  "age_restriction": "21+",
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "available (walk-ins welcome; reservations encouraged)",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.popwalkerspoint.com/event/the-glitter-ball/",
+  "ticket_url": "https://www.popwalkerspoint.com/reservations/?item=the-glitter-ball",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 9 PM",
+   "No cover; reservations encouraged never required",
+   "21+",
+   "DJ Jade Jolie + drag"
+  ],
+  "assumptions_or_gaps": [
+   "End time not stated in text (calendar link implies 2:30 AM)",
+   "Champagne mentioned only as 'leave a hand free for the champagne' - not a stated toast"
+  ],
+  "sources": [
+   {
+    "url": "https://www.popwalkerspoint.com/event/the-glitter-ball/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "address",
+     "price_text",
+     "entertainment",
+     "dress_code",
+     "age_restriction"
+    ],
+    "note": "Official venue event page"
+   },
+   {
+    "url": "https://www.popwalkerspoint.com/reservations/?item=the-glitter-ball",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "ticket_url"
+    ],
+    "note": "Reservation request form; text 414-710-9989"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-party-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official site: 'Thursday, December 31' with DJ 8 PM, and 'Friday, January 1' Bloody Mary bar; no year printed but weekday-date pair matches 2026-27.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "20:00 (DJ)",
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Woody's",
+  "address": "1579 S 2nd St",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "price_text": "No cover charge",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "DJ",
+   "balloon drop at midnight",
+   "prizes"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": true,
+  "entertainment": "DJ",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "available",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://woodysmke.com/",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Thursday Dec 31 DJ at 8 PM",
+   "No cover",
+   "Balloon drop at midnight",
+   "Jan 1 Bloody Mary bar 8-11 AM"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed (weekday match)",
+   "Age restriction not stated (bar)"
+  ],
+  "sources": [
+   {
+    "url": "https://woodysmke.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "address",
+     "price_text",
+     "inclusions"
+    ],
+    "note": "Official site Upcoming Events section"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "last-call-new-year-s-eve-at-5-points-art-gallery-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Organizer's Eventbrite listing (Fatima Laster, gallery owner): 'Thursday, December 31, 2026' and text about ending 2026. Gallery website not located (5pointsartgallery.com does not resolve).",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "20:00",
+  "end_time": "01:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "5 Points Art Gallery & Studios",
+  "address": "3514 N Port Washington Ave",
+  "city": "Milwaukee",
+  "zip": "53212",
+  "price_text": "$15 advance / $25 at the door; capacity 150",
+  "min_price_usd": 15,
+  "max_price_usd": 25,
+  "ticket_tiers": [
+   {
+    "name": "Advance",
+    "price": "$15",
+    "status": "unknown"
+   },
+   {
+    "name": "Door",
+    "price": "$25",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "craft cocktails, mocktails and food bites",
+   "DJ Turtle Sooup",
+   "live art, karaoke, games, raffles",
+   "live performances by Von Alexander and Death is a Business",
+   "closing of Destiny Brady's 'Changing the Tides' exhibition"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "DJ Turtle Sooup; Von Alexander; Death is a Business",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.eventbrite.com/e/last-call-new-years-eve-at-5-points-art-gallery-tickets-2006234644829",
+  "ticket_url": "https://www.eventbrite.com/e/last-call-new-years-eve-at-5-points-art-gallery-tickets-2006234644829",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 8 PM-1 AM",
+   "$15/$25",
+   "No refunds",
+   "Co-hosts Cream City Culture Consortium and Ori House"
+  ],
+  "assumptions_or_gaps": [
+   "Age not stated",
+   "Gallery website not found"
+  ],
+  "sources": [
+   {
+    "url": "https://www.eventbrite.com/e/last-call-new-years-eve-at-5-points-art-gallery-tickets-2006234644829",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "inclusions"
+    ],
+    "note": "Organizer listing"
+   },
+   {
+    "url": "https://www.5pointsartgallery.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "DNS not found"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-at-bryant-s-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Official /events page lists New Year's Eve with no year; /nye page is an undated draft containing multiple past versions (only year present is '2/14/19' for Valentine's). Tock page returned 403. Cannot confirm 2026-specific details.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "17:00 (open; walk-in cover begins 22:00)",
+  "end_time": "03:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Bryant's Cocktail Lounge",
+  "address": "1579 S 9th St",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "price_text": "$10 walk-in cover (from 10 PM) incl. holiday punch + midnight toast; reservation packages available (an older version listed $100/person table package + 20% gratuity)",
+  "min_price_usd": 10,
+  "max_price_usd": null,
+  "ticket_tiers": [
+   {
+    "name": "Walk-in cover",
+    "price": "$10",
+    "status": "unknown"
+   },
+   {
+    "name": "Reservation package (table/booth)",
+    "price": "see Toast/Tock reservation page",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "cup of holiday punch",
+   "midnight toast",
+   "Auld Lang Syne performance"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": "21+ with valid ID (general policy)",
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.bryantscocktaillounge.com/events",
+  "ticket_url": "https://tables.toasttab.com/restaurants/2eb72b91-edf3-4d9d-9e9c-f0f2fcc61eb7/findTime",
+  "social_url": null,
+  "contradictions": [
+   "/nye draft has conflicting versions (open 5 PM vs 7 PM; cover from 8 PM vs 10 PM; $100 package details) - cannot tell which is current"
+  ],
+  "confirmed_facts": [
+   "Address 1579 S 9th St",
+   "$10 walk-in cover from 10 PM with punch and midnight toast (events page)",
+   "Reservation link on Toast"
+  ],
+  "assumptions_or_gaps": [
+   "No year printed anywhere for NYE",
+   "Tock 403; Brown Paper Tickets link redirects to corporate page",
+   "Package price for 2026 unconfirmed"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bryantscocktaillounge.com/events",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "price_text",
+     "inclusions",
+     "ticket_url"
+    ],
+    "note": "Official events page (undated)"
+   },
+   {
+    "url": "https://www.bryantscocktaillounge.com/nye",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "contradictions"
+    ],
+    "note": "Hidden draft with multiple years' versions"
+   },
+   {
+    "url": "https://www.exploretock.com/bryantscocktaillounge",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "HTTP 403"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "low",
+  "notes": null
+ },
+ {
+  "id": "upper-bar-new-year-s-eve-party-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Official site happenings page: 'Thursday, December 31', 4 PM until close; no year printed (footer (c) 2026; weekday matches 2026). Visit Milwaukee listing renders title only.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "16:00",
+  "end_time": "close",
+  "end_date_if_past_midnight": null,
+  "venue": "Upper Bar",
+  "address": "111 E Kilbourn Ave, Suite 210 (2nd floor, Associated Bank River Center)",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "handcrafted cocktails",
+   "festive fare",
+   "live entertainment",
+   "river views during the countdown"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": true,
+  "entertainment": "Live entertainment (unnamed)",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.upperbarmke.com/happenings",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Thursday Dec 31, 4 PM-close",
+   "Address 111 E Kilbourn Ave Ste 210"
+  ],
+  "assumptions_or_gaps": [
+   "No cover/price stated",
+   "No performer named",
+   "Year by weekday match only"
+  ],
+  "sources": [
+   {
+    "url": "https://www.upperbarmke.com/happenings",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "inclusions"
+    ],
+    "note": "Official happenings page"
+   },
+   {
+    "url": "https://www.upperbarmke.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip"
+    ],
+    "note": "Official site"
+   },
+   {
+    "url": "https://www.visitmilwaukee.org/event/upper-bar-new-years-eve-party/20943/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "Title only"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "nye-2027-at-mcgillycuddy-s-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official events page heading 'NYE 2027!' with 'Thursday December 31st' 8 PM-3 AM (Thursday Dec 31 = 2026, i.e., the eve of 2027). LineLeap ticket page returned 403.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "20:00",
+  "end_time": "03:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "McGillycuddy's",
+  "address": "1135 N Water St",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "Not stated on official page; tickets via LineLeap",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "$3 drinks 8-9 PM",
+   "champagne toast at midnight",
+   "guaranteed admission until 10 PM",
+   "complimentary access to Red Rock Saloon after midnight",
+   "limited VIP tables (Events@McGillycuddysMilwaukee.com)"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://mcgillycuddysmilwaukee.com/-events",
+  "ticket_url": "https://tickets.lineleap.com/e/iynjyhlrFNotCFPJdTuH",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Thursday Dec 31, 8 PM-3 AM",
+   "$3 drinks 8-9 PM",
+   "Champagne toast",
+   "Red Rock Saloon access after midnight"
+  ],
+  "assumptions_or_gaps": [
+   "Ticket price not on official page; LineLeap blocked (403)",
+   "Age not stated (bar; likely 21+ but not stated)",
+   "Address from Google Maps link on page, not printed text"
+  ],
+  "sources": [
+   {
+    "url": "https://mcgillycuddysmilwaukee.com/-events",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "inclusions",
+     "ticket_url"
+    ],
+    "note": "Official events page 'NYE 2027!'"
+   },
+   {
+    "url": "https://tickets.lineleap.com/e/iynjyhlrFNotCFPJdTuH",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "HTTP 403"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "nye-karaoke-at-mo-s-irish-pub-downtown-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Mo's own Eventbrite listing says 'Multiple dates' and 'Goodbye 2026' but prints no specific date. Mo's official calendar page is JS-rendered and returned no events.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "18:00 (Irish New Year toast); karaoke 22:00",
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Mo's Irish Pub Downtown",
+  "address": "142 W Wisconsin Ave",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "6 PM Irish New Year's toast",
+   "karaoke from 10 PM with DJ Buncha Coconuts",
+   "midnight toast",
+   "open buffet around 1 AM"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "Karaoke hosted by DJ Buncha Coconuts; 170-inch TV wall",
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://mosirishpub.com/milwaukee/calendar/",
+  "ticket_url": "https://www.eventbrite.com/e/nye-karaoke-at-mos-irish-pub-downtown-tickets-2007938079849",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Address 142 W Wisconsin Ave (official site)",
+   "Listing references 'Goodbye 2026'"
+  ],
+  "assumptions_or_gaps": [
+   "No explicit date printed",
+   "No price shown",
+   "Age: FAQ asks 'Is this 21 and up?' with no visible answer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.eventbrite.com/e/nye-karaoke-at-mos-irish-pub-downtown-tickets-2007938079849",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "inclusions",
+     "entertainment",
+     "address"
+    ],
+    "note": "Venue's Eventbrite listing"
+   },
+   {
+    "url": "https://www.mosirishpub.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip"
+    ],
+    "note": "Official site"
+   },
+   {
+    "url": "https://mosirishpub.com/milwaukee/calendar/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "Calendar JS-rendered; no events readable"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "low",
+  "notes": null
+ },
+ {
+  "id": "milwaukee-new-year-s-eve-bar-crawl-2027-pubcrawls-com-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Organizer page: 'The Milwaukee New Years Eve Bar Crawl on Thursday, December 31, 2026 runs from 6:00 PM to 2:00 AM.' Eventbrite overview: 'December 31st 2026'. Title's '2027' refers to the new year.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "18:00 (check-in 18:00-21:00)",
+  "end_time": "02:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Mo's Irish Pub Downtown (check-in) + participating bars",
+  "address": "142 W Wisconsin Ave",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "price_text": "Not listed on organizer page or Eventbrite",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "wristband for participating venues",
+   "drink specials set by each bar",
+   "live DJs at select stops",
+   "digital venue map",
+   "after party at Mo's with karaoke and midnight champagne toast"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": "21+ with government ID",
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://pubcrawls.com/milwaukee-new-years-eve-bar-crawl/",
+  "ticket_url": "https://www.eventbrite.com/e/milwaukee-new-years-eve-bar-crawl-2027-tickets-2003959068519",
+  "social_url": null,
+  "contradictions": [
+   "Organizer page contains leftover 'Madison' template text",
+   "Only Mo's named as participating bar; others 'may be added'"
+  ],
+  "confirmed_facts": [
+   "Dec 31, 2026 6 PM-2 AM",
+   "Check-in Mo's 6-9 PM",
+   "21+",
+   "No refunds"
+  ],
+  "assumptions_or_gaps": [
+   "Ticket prices not visible on either page",
+   "Participating bar list not published"
+  ],
+  "sources": [
+   {
+    "url": "https://pubcrawls.com/milwaukee-new-years-eve-bar-crawl/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "inclusions",
+     "age_restriction"
+    ],
+    "note": "Organizer page"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/milwaukee-new-years-eve-bar-crawl-2027-tickets-2003959068519",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "age_restriction"
+    ],
+    "note": "Organizer's Eventbrite"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-years-eve-milwaukee-nye-bar-crawl-all-access-party-pass-10-venues-nasstive-2",
+  "result": "PARTIAL",
+  "year_confirmation": "Organizer's Eventbrite listing: 'Thursday, December 31' with 'NYE 2027' references; year not printed (weekday matches 2026).",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "20:00 (check-in 20:00-22:00)",
+  "end_time": "02:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Uncle Buck's (check-in) + Water Street-area bars",
+  "address": "1125 N Dr Martin Luther King Jr Dr",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "entry and drink discounts at 6+ venues",
+   "bar crawl packet/NYE handouts",
+   "countdown celebration 11 PM-12 AM at unnamed venue"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": true,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.eventbrite.com/e/new-years-eve-milwaukee-nye-bar-crawl-all-access-party-pass-tickets-1999800130022",
+  "ticket_url": "https://www.eventbrite.com/e/new-years-eve-milwaukee-nye-bar-crawl-all-access-party-pass-tickets-1999800130022",
+  "social_url": null,
+  "contradictions": [
+   "Item name says '10+ Venues' but listing says '6+ venues'"
+  ],
+  "confirmed_facts": [
+   "Check-in Uncle Buck's 1125 N MLK Dr 8-10 PM",
+   "Refunds up to 1 day before"
+  ],
+  "assumptions_or_gaps": [
+   "Prices/tiers not shown",
+   "Age not stated",
+   "Venue list not published"
+  ],
+  "sources": [
+   {
+    "url": "https://www.eventbrite.com/e/new-years-eve-milwaukee-nye-bar-crawl-all-access-party-pass-tickets-1999800130022",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "inclusions"
+    ],
+    "note": "Organizer listing (Nasstive Entertainment)"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "roll-into-2027-nye-ball-drop-bash-and-daytime-sessions-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official Bowlero Wauwatosa NYE page: 'Thursday, Dec. 31, 2026' and 'The last strikes of 2026. The first cheers of 2027.' Location page lists special hours Thu Dec 31 and Fri Jan 1 11am-1am.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "Daytime Bash 12:00-14:00 or 14:30-16:30; Sunset Bash 17:30-19:30; Ball Drop 21:00-01:00",
+  "end_time": "01:00 (Ball Drop)",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Bowlero Wauwatosa",
+  "address": "11737 W Burleigh St",
+  "city": "Wauwatosa",
+  "zip": "53222",
+  "price_text": "Package prices not listed on page",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "unlimited bowling for time slot",
+   "shoe rental",
+   "special NYE menu",
+   "one pitcher refillable soda per lane",
+   "private lanes",
+   "Ball Drop: 4 hrs bowling, expanded menu (wings, sliders, mozzarella bites, spring rolls), midnight toast (sparkling cider; champagne for 21+)",
+   "Daytime/Sunset: 2 hrs bowling, kid-friendly food"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": true,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": "Ball Drop package and toast 21+; daytime/sunset all ages",
+  "family_friendly_stated": true,
+  "reservation_required": true,
+  "availability_status": "unknown (Ball Drop bookings close 6pm Dec 31; walk-ins not guaranteed)",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.bowlero.com/en/location/bowlero-wauwatosa/nye",
+  "ticket_url": "https://www.bowlero.com/en/booking/rfp?eventType=newYearEve",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 sessions",
+   "Non-cancelable",
+   "Outside food/drink not allowed",
+   "Jan 1 New Year's Day Bash from 11am"
+  ],
+  "assumptions_or_gaps": [
+   "No prices shown",
+   "'Book' buttons were placeholder links; RFP page rendered no content"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bowlero.com/en/location/bowlero-wauwatosa/nye",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "inclusions",
+     "age_restriction",
+     "reservation_required"
+    ],
+    "note": "Official NYE page"
+   },
+   {
+    "url": "https://www.bowlero.com/en/location/bowlero-wauwatosa",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip"
+    ],
+    "note": "Location page with Dec 31/Jan 1 hours"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "pop-a-cork-pop-off-nye-private-karaoke-suites-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official Bars & Rec NYE 2027 page (URL nye2027.html): 'Thursday, December 31'; booking session IDs contain 12312026; copy says 'As you pull the faders down on 2026'; Nine Below note 'Saturday, January 2, 2027'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "22:00 (celebration packages; regular reservations from 19:30)",
+  "end_time": "01:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Amped (Bars & Recreation)",
+  "address": "175 S Water St",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "price_text": "Standard Suite $199 (2-8 guests); Large Suite $299 (9-16 guests)",
+  "min_price_usd": 199,
+  "max_price_usd": 299,
+  "ticket_tiers": [
+   {
+    "name": "Standard Suite (2-8)",
+    "price": "$199",
+    "status": "unknown"
+   },
+   {
+    "name": "Large Suite (9-16)",
+    "price": "$299",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "private karaoke suite 10 PM-1 AM",
+   "NYE party favors",
+   "midnight countdown",
+   "champagne toast (non-alcoholic option)",
+   "housemade pizza (1 standard / 2 large)",
+   "20% off attached garage parking"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": true,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.barsandrecreation.com/nye2027.html",
+  "ticket_url": "https://www.reservebarsandrec.com/barrescard.html?Session_ID=AMPNYE2026STANDARD1231202622&Primary_ID=AMPNYE2026STANDARD&BU=AMP",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Packages 10 PM-1 AM, $199/$299",
+   "Includes countdown, toast, pizza, favors"
+  ],
+  "assumptions_or_gaps": [
+   "Booking page rendered only navigation; availability unknown",
+   "Age not stated",
+   "Address is Bars & Rec's listed address (Amped is in same complex)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.barsandrecreation.com/nye2027.html",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "ticket_tiers",
+     "inclusions",
+     "address"
+    ],
+    "note": "Official organizer NYE page"
+   },
+   {
+    "url": "https://www.reservebarsandrec.com/barrescard.html?Session_ID=AMPNYE2026STANDARD1231202622&Primary_ID=AMPNYE2026STANDARD&BU=AMP",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "Booking page rendered no details"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-at-dave-buster-s-late-night-celebration-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "D&B national NYE site headline 'RING IN 2027 AT D&B' (FAQ still says 'Ring in 2026' - stale). Fever Wauwatosa page (official ticketing partner linked from D&B): 'Thursday, December 31, 2026', 'limited-edition 2027 Power Card'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "Late Night 21:00 (Noon Year's 11:00-14:00; Early 16:00-19:00)",
+  "end_time": "01:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Dave & Buster's Wauwatosa",
+  "address": "2201 N Mayfair Rd",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "price_text": "Late Night shown at $76.19 per person incl. tax and gratuity (terms: late 'start at $59.99', early 'start at $29.99' before tax/fees)",
+  "min_price_usd": 29.99,
+  "max_price_usd": 76.19,
+  "ticket_tiers": [
+   {
+    "name": "Noon Year's Eve Family (11am-2pm)",
+    "price": "from $29.99 + tax/fees",
+    "status": "unknown"
+   },
+   {
+    "name": "Early NYE Family (4-7pm)",
+    "price": "from $29.99 + tax/fees",
+    "status": "unknown"
+   },
+   {
+    "name": "Late Night NYE (9pm-1am)",
+    "price": "$76.19 incl. tax & gratuity",
+    "status": "available (quantity selector shown)"
+   }
+  ],
+  "fees": "Tax, gratuity, processing fees/service charges; late-night displayed price inclusive",
+  "early_bird_note": null,
+  "inclusions": [
+   "Late Night: buffet (nacho/pasta stations, sliders, quesadillas, pretzel dogs, salad, fries, funnel cake fries), unlimited fountain drinks, 2027 Power Card $15 + unlimited blue-game play, champagne toast at midnight (ID), Midnight Madness double tickets, bounce-back offer",
+   "Family sessions: buffet, fountain drinks, $20 Power Card, ginger ale toast"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": true,
+  "entertainment": "Live DJ at select locations",
+  "dress_code": null,
+  "age_restriction": "Late Night 21+; family sessions all ages",
+  "family_friendly_stated": true,
+  "reservation_required": true,
+  "availability_status": "available",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://daveandbustersnye.com/",
+  "ticket_url": "https://feverup.com/m/864890",
+  "social_url": null,
+  "contradictions": [
+   "D&B FAQ says 'Ring in 2026' while headline says 2027 (stale copy)"
+  ],
+  "confirmed_facts": [
+   "Wauwatosa Dec 31, 2026 three sessions",
+   "Late Night 21+ $76.19 all-in",
+   "Non-refundable"
+  ],
+  "assumptions_or_gaps": [
+   "Family-session exact price for Wauwatosa not shown"
+  ],
+  "sources": [
+   {
+    "url": "https://daveandbustersnye.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "start_time",
+     "end_time",
+     "inclusions",
+     "reservation_required"
+    ],
+    "note": "D&B national NYE site"
+   },
+   {
+    "url": "https://feverup.com/m/864890",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "address",
+     "price_text",
+     "ticket_tiers",
+     "age_restriction",
+     "inclusions"
+    ],
+    "note": "Fever Wauwatosa ticket page (official partner)"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "sweat-the-regret-2027-new-year-s-weekend-sauna-party-2027-01-01",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official event page: 'Friday, January 1, 2027 9:00 AM' to 'Saturday, January 2, 2027 6:00 PM'; events list: 'Kick off 2027 at Sweat the Regret, January 1-2'.",
+  "date": "2027-01-01",
+  "day_of_week": "Friday",
+  "doors_time": null,
+  "start_time": "09:00 (Jan 1: 9 AM-9 PM; Jan 2: 9 AM-6 PM)",
+  "end_time": "21:00 Jan 1 / 18:00 Jan 2",
+  "end_date_if_past_midnight": null,
+  "venue": "Heat Haven Sauna Park at Hoyt Park",
+  "address": "1800 N Swan Blvd",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "price_text": "Not listed (book a 75-minute Community Sweat Session)",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "wood-fired sauna 75-min session",
+   "free Rishi tea and s'mores",
+   "$500+ gift card giveaway, one winner per session",
+   "grand prize free month unlimited sauna",
+   "fire for burning 2026 regrets",
+   "Wall of Very Achievable Resolutions"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown (20 guests per slot)",
+  "indoor_outdoor": "outdoor sauna park",
+  "weather_dependent": null,
+  "official_url": "https://heathaven.co/events/sweat-the-regret",
+  "ticket_url": "https://heathaven.as.me/HoytPark",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Jan 1-2, 2027",
+   "1800 N Swan Blvd, Wauwatosa 53226",
+   "20 per slot; reservation guarantees spot"
+  ],
+  "assumptions_or_gaps": [
+   "Session price not listed",
+   "Age not listed",
+   "Weather policy not stated"
+  ],
+  "sources": [
+   {
+    "url": "https://heathaven.co/events/sweat-the-regret",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "inclusions",
+     "ticket_url"
+    ],
+    "note": "Official event page"
+   },
+   {
+    "url": "https://heathaven.co/events",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "Official events list"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "nye-34-hours-of-nonstop-fun-3-am-pasta-bar-late-night-feast-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official events page calendar: 'Thursday, December 31st, 2026'; 'Say goodbye to 2026 and welcome 2027'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": "16:00",
+  "start_time": "16:00",
+  "end_time": null,
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "LaCage Niteclub",
+  "address": "801 S 2nd St",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "price_text": "Standard admission not stated; advance Ultra VIP tickets available (price not shown)",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [
+   {
+    "name": "Ultra VIP (skip line, coat check, one drink)",
+    "price": null,
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "AJ Dubbz",
+   "Tucked & Loaded: New Year's with the Royal Court",
+   "DJ Zae",
+   "midnight champagne toast",
+   "balloon drop",
+   "late-night feast",
+   "3 AM pasta bar (Holiday Hours listing)",
+   "Jan 1: brunch w/ bottomless mimosas & Bloody Marys, HAUNT3D HOUS3, DJ Ricky Sixx, AJ Dubbz, Walker's Point pub crawl"
+  ],
+  "champagne_toast": true,
+  "midnight_countdown": true,
+  "entertainment": "AJ Dubbz, DJ Zae, Royal Court drag show 10:30 PM-12 AM",
+  "dress_code": null,
+  "age_restriction": "21+ with government photo ID",
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://lacage.club/events",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 doors 4 PM",
+   "34 Hours of Nonstop Fun spans NYE + NYD",
+   "3A pasta bar listed",
+   "21+"
+  ],
+  "assumptions_or_gaps": [
+   "Cover price not stated",
+   "Ultra VIP purchase URL not provided",
+   "Events listing shows '4:00 PM to 6:00 PM' which appears to be a calendar artifact"
+  ],
+  "sources": [
+   {
+    "url": "https://lacage.club/events",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "doors_time",
+     "inclusions",
+     "entertainment",
+     "age_restriction"
+    ],
+    "note": "Official events page"
+   },
+   {
+    "url": "https://lacage.club/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip"
+    ],
+    "note": "Official home page"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "the-outsider-turns-into-studio-87-for-nye-live-music-by-ring-of-music-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Eventbrite: 'Thursday, December 31' (no year printed; weekday matches 2026). Journeyman Hotel site returned 403; theoutsidermke.com does not resolve.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "18:00",
+  "end_time": "01:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "The Outsider rooftop, The Journeyman Hotel",
+  "address": "310 E Chicago St",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "General admission complimentary (RSVP encouraged); VIP $65 per person (limited)",
+  "min_price_usd": 0,
+  "max_price_usd": 65,
+  "ticket_tiers": [
+   {
+    "name": "General Admission",
+    "price": "$0",
+    "status": "available (tickets not required)"
+   },
+   {
+    "name": "VIP (Founders Room lounge, food 6-9 PM, private bar)",
+    "price": "$65",
+    "status": "limited"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "live music",
+   "signature cocktails (purchase)",
+   "midnight countdown",
+   "VIP: Founders Room lounge, chef bites and sweets 6-9 PM, private bar"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": true,
+  "entertainment": "Ring of Music (80s hits, new wave)",
+  "dress_code": "Suggested 'Dress to impress'; bring sunglasses",
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "available",
+  "indoor_outdoor": "rooftop (indoor/outdoor not specified)",
+  "weather_dependent": null,
+  "official_url": "https://www.eventbrite.com/e/the-outsider-turns-into-studio-87-for-new-years-eve-tickets-2006347940700",
+  "ticket_url": "https://www.eventbrite.com/e/the-outsider-turns-into-studio-87-for-new-years-eve-tickets-2006347940700",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "6 PM-1 AM",
+   "GA free / VIP $65",
+   "No refunds"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed",
+   "Organizer name not shown",
+   "Hotel site unreachable (403)",
+   "Age not stated"
+  ],
+  "sources": [
+   {
+    "url": "https://www.eventbrite.com/e/the-outsider-turns-into-studio-87-for-new-years-eve-tickets-2006347940700",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "ticket_tiers",
+     "entertainment"
+    ],
+    "note": "Listing"
+   },
+   {
+    "url": "https://www.journeymanhotel.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "HTTP 403"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "let-s-go-dancing-nye-on-the-21st-floor-city-lights-at-the-vue-rooftop-ballroom-2",
+  "result": "PARTIAL",
+  "year_confirmation": "Organizer's spkeasy ticket page: 'December 31' with no year printed; references Deer District fireworks and 'formerly Polaris'. Hyatt site returned 403. WebSearch unavailable.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "19:00 (Fireworks Happy Hour 19:00-20:45); celebration 21:00",
+  "end_time": "01:00",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Vue Rooftop Ballroom, Hyatt Regency Milwaukee (21st floor)",
+  "address": "333 W Kilbourn Ave",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "price_text": "Not shown; General Admission (standing) SOLD OUT; Full-night and Happy-Hour-Only tickets listed without price",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [
+   {
+    "name": "General Admission (standing room)",
+    "price": null,
+    "status": "sold out"
+   },
+   {
+    "name": "Full-night NYE ticket (incl. happy hour)",
+    "price": null,
+    "status": "unknown"
+   },
+   {
+    "name": "Fireworks Happy Hour Only (7:00-8:45 PM, must exit by 8:45)",
+    "price": null,
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "disco-themed dance floor",
+   "house music from Milwaukee DJs",
+   "red carpet and skyline photos",
+   "VIP experiences in Presidential Suite",
+   "midnight countdown",
+   "fireworks viewing weather permitting (Deer District, view not guaranteed)"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": true,
+  "entertainment": "Milwaukee house DJs",
+  "dress_code": "Upscale, fun, flashy encouraged",
+  "age_restriction": "21+ with valid government ID",
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "limited (GA sold out)",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": "Fireworks view only",
+  "official_url": "https://spkeasy.com/event/EVE-ET8V4E",
+  "ticket_url": "https://spkeasy.com/event/EVE-ET8V4E",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Organizer City Lights Entertainment",
+   "GA sold out",
+   "21+",
+   "Sales final; WI refund rules on cancellation"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed",
+   "Prices not visible",
+   "Hotel confirmation unavailable (403)"
+  ],
+  "sources": [
+   {
+    "url": "https://spkeasy.com/event/EVE-ET8V4E",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "start_time",
+     "end_time",
+     "address",
+     "ticket_tiers",
+     "inclusions",
+     "age_restriction",
+     "dress_code"
+    ],
+    "note": "Organizer ticketing page"
+   },
+   {
+    "url": "https://www.hyatt.com/hyatt-regency/en-US/mkerm-hyatt-regency-milwaukee/events",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "HTTP 403"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "heaven-hell-black-sabbath-dio-tribute-potawatomi-nye-free-show-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Potawatomi New Year's page: 'December 30, 2026 to January 2, 2027', 'Ring in 2027', lists Heaven & Hell at Rock & Brews Dec 31 (9 p.m.-1 a.m. entertainment block); free-show page: 'Thursday | December 31 | 9:00 p.m.', 'Price: FREE'.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "21:00",
+  "end_time": "01:00 (entertainment block); Rock & Brews bar until 02:30",
+  "end_date_if_past_midnight": "2027-01-01",
+  "venue": "Rock & Brews at Potawatomi Casino Hotel",
+  "address": "1721 W Canal St",
+  "city": "Milwaukee",
+  "zip": "53233",
+  "price_text": "FREE",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "Heaven & Hell (Chicago) Black Sabbath/Dio tribute",
+   "casino-wide NYE: DJ Whyte Nite (Sportsbook), DJ Bizzon (Bar 360), DJ Goose (ElevenHundred)",
+   "drink specials: Champagne Slushie $16/$10, Chandon split $10",
+   "Dream Dance Steakhouse NYE menu $125 / $150 w/ champagne pairing"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": "Heaven & Hell tribute band",
+  "dress_code": null,
+  "age_restriction": "Not stated for show (website itself is 21+ gated)",
+  "family_friendly_stated": null,
+  "reservation_required": false,
+  "availability_status": "available",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.potawatomi.com/events/free-shows/heaven-and-hell",
+  "ticket_url": null,
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 9 PM free show at Rock & Brews",
+   "Rock & Brews Dec 31 hours 5 PM-2 AM (bar to 2:30 AM)",
+   "Casino bars close 2:30 AM NYE"
+  ],
+  "assumptions_or_gaps": [
+   "Show end time not explicit (9 p.m.-1 a.m. is the casino entertainment window)",
+   "Age for Rock & Brews show not stated"
+  ],
+  "sources": [
+   {
+    "url": "https://www.potawatomi.com/events/free-shows/heaven-and-hell",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "address",
+     "entertainment"
+    ],
+    "note": "Official free-show page"
+   },
+   {
+    "url": "https://www.potawatomi.com/events/new-years-potawatomi-casino-hotel",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "year_confirmation",
+     "end_time",
+     "inclusions"
+    ],
+    "note": "Official New Year's hub page dated Dec 30, 2026-Jan 2, 2027"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-three-course-menu-at-bacchus-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official Bartolotta NYE menu page; date line 'Thursday, December 31' (where shown) without year; header image file 'NYE-2026-Website_Header.png'; footer (c) 2026; weekday matches 2026. Page also lists holiday closures incl. New Year's Day.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "16:00",
+  "end_time": "22:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Bacchus - A Bartolotta Restaurant",
+  "address": "925 E Wells St",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "Three-course menu starting at $130 per person; caviar service a la carte $125/$175; supplements $10-$80",
+  "min_price_usd": 130.0,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "amuse",
+   "first course (apple salad, Rush Creek ravioli, lobster bisque, tuna crudo, duck dumplings)",
+   "second course (filet mignon, wagyu flat iron +$12, soy-glazed salmon, cod, butter-poached lobster tail, mushroom risotto)",
+   "third course desserts",
+   "supplements: white truffle $80, lobster tail +$12/$26, crab & bearnaise $15, sides $10"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.bartolottas.com/bacchus/specials/new-years-eve-menu",
+  "ticket_url": "https://www.bartolottas.com/bacchus/make-a-reservation",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "NYE service 4-10 PM",
+   "Starting at $130",
+   "Closed Christmas Eve, Christmas Day, New Year's Day"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed in body text (image filename + weekday match)",
+   "Wine pairing price not listed",
+   "Dress code not stated",
+   "Availability not shown; reservations via OpenTable/phone 414-765-1166"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bartolottas.com/bacchus/specials/new-years-eve-menu",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "inclusions",
+     "address"
+    ],
+    "note": "Official restaurant NYE menu page; Exec Chef Brent Davis"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-three-course-menu-at-lake-park-bistro-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official Bartolotta NYE menu page; date line 'Thursday, December 31' (where shown) without year; header image file 'NYE-2026-Website_Header.png'; footer (c) 2026; weekday matches 2026. Page also lists holiday closures incl. New Year's Day.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "17:00",
+  "end_time": "22:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Bartolotta's Lake Park Bistro",
+  "address": "3133 E Newberry Blvd",
+  "city": "Milwaukee",
+  "zip": "53211",
+  "price_text": "Three-course menu starting at $130 per person; supplements $8-$20",
+  "min_price_usd": 130.0,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "starter (oeuf mollet, mushroom soup, foie gras +$10, beef tartare, shrimp salad +$8, coquilles St. Jacques +$10)",
+   "main (tournedos au poivre +$15, salmon, stuffed chicken +$10, pork with prunes, duck a l'orange, monkfish, entrecote bordelaise +$20)",
+   "dessert"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.bartolottas.com/lake-park-bistro/specials/new-years-eve-menu",
+  "ticket_url": "https://www.bartolottas.com/lake-park-bistro/make-a-reservation",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Thursday, December 31, 5-10 PM",
+   "Starting at $130"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed in body text (image filename + weekday match)",
+   "Wine pairing price not listed",
+   "Dress code not stated",
+   "Availability not shown; reservations via OpenTable/phone 414-962-6300",
+   "ZIP 53211 is not printed on page (address shows Milwaukee only)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bartolottas.com/lake-park-bistro/specials/new-years-eve-menu",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "inclusions",
+     "address"
+    ],
+    "note": "Official restaurant NYE menu page; Exec Chef Amanda Langler"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-three-course-dinner-at-harbor-house-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official Bartolotta NYE menu page; date line 'Thursday, December 31' (where shown) without year; header image file 'NYE-2026-Website_Header.png'; footer (c) 2026; weekday matches 2026. Page also lists holiday closures incl. New Year's Day.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "16:00",
+  "end_time": "22:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Harbor House - A Bartolotta Restaurant",
+  "address": "550 N Harbor Dr",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "Three-course menu starting at $130 per person; supplements $10-$20",
+  "min_price_usd": 130.0,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "starters (oysters & caviar, shrimp cocktail, tuna tartare, black truffle burrata, lobster bisque +$12 loaded, Caesar, clam chowder, lobster ravioli)",
+   "entrees (filet mignon +$20 Oscar/lobster tail, NY strip, scallops, seafood pappardelle, South African lobster tails, miso salmon, lobster thermidor)",
+   "desserts incl. caviar & gelato +$10"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.bartolottas.com/harbor-house/specials/new-years-eve-menu",
+  "ticket_url": "https://www.bartolottas.com/harbor-house/make-a-reservation",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Thursday, December 31, 4-10 PM",
+   "Starting at $130",
+   "Closed Jan 1 and Jan 4-6"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed in body text (image filename + weekday match)",
+   "Wine pairing price not listed",
+   "Dress code not stated",
+   "Availability not shown; reservations via OpenTable/phone 414-395-4900",
+   "ZIP not printed on page"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bartolottas.com/harbor-house/specials/new-years-eve-menu",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "inclusions",
+     "address"
+    ],
+    "note": "Official restaurant NYE menu page; Exec Chef Michael Genre"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-four-course-dining-experience-at-ristorante-bartolotta-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official Bartolotta NYE menu page; date line 'Thursday, December 31' (where shown) without year; header image file 'NYE-2026-Website_Header.png'; footer (c) 2026; weekday matches 2026. Page also lists holiday closures incl. New Year's Day.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "16:00",
+  "end_time": "22:00",
+  "end_date_if_past_midnight": null,
+  "venue": "Ristorante Bartolotta dal 1993",
+  "address": "7616 W State St",
+  "city": "Wauwatosa",
+  "zip": "53213",
+  "price_text": "Four-course menu starting at $130 per person",
+  "min_price_usd": 130.0,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "antipasto (carpaccio, shellfish soup, insalata di riccia, fritto di calamari)",
+   "primo (tagliatelle w/ shrimp & zucchini, risotto tre formaggi, garganelli bolognese, ricotta-spinach ravioli, farfalle vodka & speck)",
+   "secondo (black truffle chicken, filet al sangiovese, halibut, grilled lobster, venison chop)",
+   "dolce"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.bartolottas.com/ristorante-bartolotta/specials/new-years-eve-menu",
+  "ticket_url": "https://www.bartolottas.com/ristorante-bartolotta/make-a-reservation",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "NYE 4-10 PM",
+   "Four courses starting at $130",
+   "Closed New Year's Day"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed in body text (image filename + weekday match)",
+   "Wine pairing price not listed",
+   "Dress code not stated",
+   "Availability not shown; reservations via OpenTable/phone 414-771-7910",
+   "ZIP not printed on page",
+   "No per-item supplements listed"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bartolottas.com/ristorante-bartolotta/specials/new-years-eve-menu",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "inclusions",
+     "address"
+    ],
+    "note": "Official restaurant NYE menu page; Exec Chef Juan Urbieta"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-three-course-menu-at-the-commodore-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official Bartolotta NYE menu page; date line 'Thursday, December 31' (where shown) without year; header image file 'NYE-2026-Website_Header.png'; footer (c) 2026; weekday matches 2026. Page also lists holiday closures incl. New Year's Day.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "16:00",
+  "end_time": "22:00",
+  "end_date_if_past_midnight": null,
+  "venue": "The Commodore - A Bartolotta Restaurant",
+  "address": "1807 Nagawicka Rd",
+  "city": "Hartland",
+  "zip": "53029",
+  "price_text": "Three-course menu starting at $150 per person; premium add-ons: shellfish tower $125, caviar 1 oz $85, Rush Creek crostini $45; steak add-ons $20-$45",
+  "min_price_usd": 150.0,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "starters (oysters, shrimp cocktail, Caesar, curried shrimp & crab bisque, wagyu tartare, mushroom-artichoke soup, beet salad, crab cake)",
+   "mains (scallops, black truffle ravioli, Iberian pork chop, 7 oz filet, grouper, 12 oz wagyu ribeye, double lamb chops, Maine lobster, Beef Wellington for two)",
+   "desserts (Boston banana cream pie, frozen key lime pie, apple cobbler cake, sweet corn pot de creme, ice creams)"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.bartolottas.com/commodore/specials/new-years-eve-menu",
+  "ticket_url": "https://www.bartolottas.com/commodore/make-a-reservation",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Thursday, December 31, 4-10 PM",
+   "Starting at $150 (higher than other Bartolotta NYE menus)",
+   "Closed New Year's Day"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed in body text (image filename + weekday match)",
+   "Wine pairing price not listed",
+   "Dress code not stated",
+   "Availability not shown; reservations via OpenTable/phone 262-563-8070"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bartolottas.com/commodore/specials/new-years-eve-menu",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "inclusions",
+     "address"
+    ],
+    "note": "Official restaurant NYE menu page; Exec Chef Scott Garthwaite"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-four-course-dinner-at-lupi-iris-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official special-events page: 'Thursday, December 31, 2026'; closure notice 'Fri, Jan 1, 2027' through 'Sun, Jan 3, 2027'. Menu PDF titled 'New Year's Eve Dinner' (file dated Dec 11, 2026).",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "17:00 (dinner seatings 17:00-21:45); lunch 11:30-13:30",
+  "end_time": "21:45 (last dinner seating)",
+  "end_date_if_past_midnight": null,
+  "venue": "Lupi & Iris",
+  "address": "777 N Van Buren St",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "Dinner four-course prix fixe starting at $155 per person plus tax & service charge; lunch three-course starting at $55 plus tax & service charge; (+) items carry upcharges",
+  "min_price_usd": 155,
+  "max_price_usd": null,
+  "ticket_tiers": [
+   {
+    "name": "NYE Dinner (4 courses)",
+    "price": "from $155 + tax & service",
+    "status": "unknown (Tock 403)"
+   },
+   {
+    "name": "NYE Lunch (3 courses)",
+    "price": "from $55 + tax & service",
+    "status": "unknown"
+   }
+  ],
+  "fees": "Tax and service charge added; parking $6+tax with validation (7Seventy7 structure)",
+  "early_bird_note": null,
+  "inclusions": [
+   "First course (lobster bisque +, octopus, scallops +, chevre tart, oeuf mollet, Rush Creek, tartare)",
+   "Second course (mushroom-truffle risotto, beet salad, lobster tagliatelle +, polenta, corzetti, trofie)",
+   "Main (Dover sole +, surf & turf +, branzino, lamb, bavette, duck, short rib, panisse (v))",
+   "Dessert (chocolate caramel tart, Meyer lemon pistachio choux, canele, coppa di sorbetto, pots de creme)",
+   "Add-ons: 1 oz Osetra caviar, Torres potato chips, 375 mL Taittinger Brut"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.lupiandiris.com/special-events",
+  "ticket_url": "https://www.exploretock.com/lupiiris/experience/378039/dining-room-new-years-eve?date=2026-12-31&size=2",
+  "social_url": null,
+  "contradictions": [
+   "Event header shows 5:30 PM-11:59 PM while body says dinner 5:00-9:45 PM"
+  ],
+  "confirmed_facts": [
+   "Dec 31, 2026 four-course dinner from $155 + tax & service",
+   "Closed Jan 1-3, 2027",
+   "Menu courses per PDF"
+  ],
+  "assumptions_or_gaps": [
+   "Tock returned 403; availability unknown",
+   "Upcharge amounts for (+) items not printed in PDF",
+   "No wine pairing offered (only Champagne add-on)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.lupiandiris.com/special-events",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "address",
+     "ticket_url"
+    ],
+    "note": "Official page"
+   },
+   {
+    "url": "https://www.lupiandiris.com/s/2026-NYE-Dinner.pdf",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "inclusions"
+    ],
+    "note": "Official menu PDF (text extracted locally)"
+   },
+   {
+    "url": "https://www.exploretock.com/lupiiris/experience/378039/dining-room-new-years-eve?date=2026-12-31&size=2",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "HTTP 403"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-dinner-in-the-studio-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Official Saint Kate page: 'Thursday, December 31, 2026'. OpenTable experience page timed out twice, so price/courses unavailable.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "17:00",
+  "end_time": "22:00",
+  "end_date_if_past_midnight": null,
+  "venue": "The Studio Kitchen & Cocktails (Saint Kate - The Arts Hotel)",
+  "address": "139 E Kilbourn Ave",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "prix fixe dinner, seasonal cuisine",
+   "toast included (per page description)"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.saintkatearts.com/events/new-years-eve-dinner/?date=2026-12-31",
+  "ticket_url": "https://www.opentable.com/booking/experiences-availability?rid=1043275&restref=1043275&experienceId=783987",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 5-10 PM prix fixe",
+   "Reserve via OpenTable experience"
+  ],
+  "assumptions_or_gaps": [
+   "Price per person not on official page",
+   "Course count/menu not listed",
+   "OpenTable unreachable (timeout)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.saintkatearts.com/events/new-years-eve-dinner/?date=2026-12-31",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "ticket_url"
+    ],
+    "note": "Official page"
+   },
+   {
+    "url": "https://www.opentable.com/booking/experiences-availability?rid=1043275&experienceId=783987",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "Timeout x2"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-omakase-at-the-dark-room-2026-12-31",
+  "result": "CONFIRMED",
+  "year_confirmation": "Official page: 'New Year's Eve | Thursday, December 31, 2026 | 7 PM'; celebrates arrival of 2027. Tock page 403.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "19:00",
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "The Dark Room at Saint Kate - The Arts Hotel",
+  "address": "139 E Kilbourn Ave",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "$175 per guest",
+  "min_price_usd": 175,
+  "max_price_usd": 175,
+  "ticket_tiers": [
+   {
+    "name": "Omakase seat (14 seats only)",
+    "price": "$175",
+    "status": "unknown (Tock 403)"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "multi-course omakase by Sushi Chef Tou Vang",
+   "complimentary sparkling sake toast",
+   "access to live music in The Bar afterward"
+  ],
+  "champagne_toast": "sparkling sake toast",
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "limited (14 seats)",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.saintkatearts.com/events/new-years-eve-omakase/?date=2026-12-31",
+  "ticket_url": "https://www.exploretock.com/saintkate/event/625960/new-years-eve-omakase",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Dec 31, 2026 7 PM",
+   "$175 per guest",
+   "14 seats"
+  ],
+  "assumptions_or_gaps": [
+   "Tock 403; sold-out status unknown",
+   "Course count not stated",
+   "Tax/service not stated"
+  ],
+  "sources": [
+   {
+    "url": "https://www.saintkatearts.com/events/new-years-eve-omakase/?date=2026-12-31",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "inclusions",
+     "address"
+    ],
+    "note": "Official page"
+   },
+   {
+    "url": "https://www.exploretock.com/saintkate/event/625960/new-years-eve-omakase",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "HTTP 403"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "high",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-three-course-prix-fixe-at-il-ponte-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Official site: 'Ring in 2027 with il ponte!' with linked menu PDF named '...NEW-YEARS-EVE-2026' (file modified Nov 27, 2026); PDF header 'NYE'. No explicit calendar date or seating times printed; Tock 403.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "il ponte",
+  "address": "814 E Mason St",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "Three-course prix fixe starting at $95 per person plus tax and service charge; supplements +$5 to +$15; sides $9",
+  "min_price_usd": 95,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": "Tax and service charge added",
+  "early_bird_note": null,
+  "inclusions": [
+   "Antipasti (antipasti board, calamari fritti, chilled lobster +15, piatto di mare +6, beef carpaccio, ricotta ravioli, wedding soup, caprese, Caesar)",
+   "Secondi (lobster ravioli +5, shrimp scampi, fusilli alla vodka, short rib ragu, fra diavolo, filetto di manzo, surf & turf +15, veal marsala +5, cod puttanesca, chicken piccata, parmigiana)",
+   "Dolci (tiramisu, lemon-ricotta cheesecake, affogato, spumoni baked Alaska, torte al cioccolato, sorbet float)",
+   "NYE sparkling list (Prosecco $12/50 up to Laurent-Perrier Rose $210)"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.ilpontemke.com/",
+  "ticket_url": "https://www.exploretock.com/il-ponte-milwaukee",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "'Ring in 2027' headline",
+   "From $95 + tax & service",
+   "Menu items per PDF"
+  ],
+  "assumptions_or_gaps": [
+   "No seating times or explicit date printed",
+   "Tock 403; availability unknown",
+   "ZIP 53202 not printed on page"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ilpontemke.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "price_text",
+     "address",
+     "fees"
+    ],
+    "note": "Official site"
+   },
+   {
+    "url": "https://www.ilpontemke.com/s/2026_il-ponte_menus_Dinner-NEW-YEARS-EVE-2026-1.pdf",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "inclusions"
+    ],
+    "note": "Official menu PDF (text extracted locally)"
+   },
+   {
+    "url": "https://www.exploretock.com/il-ponte-milwaukee",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "HTTP 403"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "bonne-annee-2027-prix-fixe-at-le-reve-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Official menu PDF 'New Year's Menu 2027' (created Dec 12, 2026) headed 'BONNE ANNEE 2027!'; site says 'special prix fixe dinner this New Year's Eve. Reservations are now open.' No calendar date, seating times or holiday hours printed.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Le Reve Patisserie & Cafe",
+  "address": "7610 Harwood Ave",
+  "city": "Wauwatosa",
+  "zip": "53213",
+  "price_text": "Three courses $95 | Four courses $110 | Wine pairings $35",
+  "min_price_usd": 95,
+  "max_price_usd": 110,
+  "ticket_tiers": [
+   {
+    "name": "Three courses",
+    "price": "$95",
+    "status": "unknown"
+   },
+   {
+    "name": "Four courses",
+    "price": "$110",
+    "status": "unknown"
+   },
+   {
+    "name": "Wine pairings",
+    "price": "$35",
+    "status": "unknown"
+   }
+  ],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [
+   "Course one (smoked tomato bisque, salade d'hiver, tarte tatin, crevettes)",
+   "Course two/three (ravioli, boeuf grille, barramundi, joues de porc braisees)",
+   "Course four (assiette de fromages)"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": true,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.lerevecafe.com/",
+  "ticket_url": "https://resy.com/cities/mke/le-reve-patisserie-and-cafe",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "$95 / $110 / $35 pairing per official PDF",
+   "Bonne Annee 2027",
+   "Reservations via Resy or 414-778-3333"
+  ],
+  "assumptions_or_gaps": [
+   "No date/seating times printed (regular Thursday dinner 5-9 PM, not confirmed for NYE)",
+   "Tax/gratuity not stated",
+   "Holiday hours images unreadable"
+  ],
+  "sources": [
+   {
+    "url": "https://www.lerevecafe.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip",
+     "reservation_required"
+    ],
+    "note": "Official site"
+   },
+   {
+    "url": "https://www.lerevecafe.com/s/New-Years-Menu-2027-2.pdf",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "price_text",
+     "ticket_tiers",
+     "inclusions"
+    ],
+    "note": "Official menu PDF (text extracted locally)"
+   },
+   {
+    "url": "https://www.lerevecafe.com/visit",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "ticket_url"
+    ],
+    "note": "Official visit page; no holiday hours"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-three-course-dinner-at-aya-2026-12-31",
+  "result": "PARTIAL",
+  "year_confirmation": "Official menu page shows a New Year's Eve prix fixe 'December 31st' 3:00-10:30 PM but prints no year and no price; reserve page and home page have no NYE text.",
+  "date": "2026-12-31",
+  "day_of_week": "Thursday",
+  "doors_time": null,
+  "start_time": "15:00",
+  "end_time": "22:30",
+  "end_date_if_past_midnight": null,
+  "venue": "aya",
+  "address": "700 E Kilbourn Ave, Suite 100",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": "Not listed",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": "3% credit-card convenience fee (restaurant-wide)",
+  "early_bird_note": null,
+  "inclusions": [
+   "Prelude: lentil soup shooter (shorbat adas)",
+   "Course 1: scallops, Aleppo chicken shish, hummus bil lahme, falafel, or beet & chicory salad",
+   "Course 2: 18 oz bone-in ribeye, turbot, rigatoni all'arrabbiata, za'atar rack of lamb, or Cornish hen",
+   "Course 3: baklava, chocolate mousse, sticky honey cake, or sorbet"
+  ],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": "indoor",
+  "weather_dependent": null,
+  "official_url": "https://www.ayamke.com/menu/",
+  "ticket_url": "https://www.ayamke.com/reserve/",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "NYE prix fixe Dec 31, 3:00-10:30 PM",
+   "Three courses + prelude per menu page",
+   "Address 700 E Kilbourn Ave Ste 100"
+  ],
+  "assumptions_or_gaps": [
+   "Year not printed",
+   "Price per person not shown",
+   "Reservation via OpenTable or 414-231-9995"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ayamke.com/menu/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "inclusions"
+    ],
+    "note": "Official menu page"
+   },
+   {
+    "url": "https://www.ayamke.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip",
+     "fees"
+    ],
+    "note": "Official home page"
+   },
+   {
+    "url": "https://www.ayamke.com/reserve/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "No NYE text"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "medium",
+  "notes": null
+ },
+ {
+  "id": "new-year-s-eve-six-course-tasting-menu-at-birch-2026-12-31",
+  "result": "NOT_CONFIRMED",
+  "year_confirmation": "Official site has no NYE content (regular hours only). OpenTable page timed out twice; /menu returned 404.",
+  "date": null,
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "Birch",
+  "address": "459 E Pleasant St",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://birchonpleasant.com/",
+  "ticket_url": "https://www.opentable.com/r/birch-milwaukee-reservations-milwaukee?restref=1004269",
+  "social_url": null,
+  "contradictions": [],
+  "confirmed_facts": [
+   "Address 459 E Pleasant St 53202",
+   "Regular hours Tue-Thu 5-9, Fri-Sat 5-10"
+  ],
+  "assumptions_or_gaps": [
+   "No six-course NYE menu, price, or date found on official site",
+   "OpenTable unreachable"
+  ],
+  "sources": [
+   {
+    "url": "https://birchonpleasant.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip"
+    ],
+    "note": "Official site; no NYE"
+   },
+   {
+    "url": "https://www.opentable.com/r/birch-milwaukee-reservations-milwaukee?restref=1004269",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "Timeout x2"
+   },
+   {
+    "url": "https://birchonpleasant.com/menu",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "404"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "low",
+  "notes": null
+ },
+ {
+  "id": "holiday-five-course-prix-fixe-at-esterev-dec-30-jan-2-2026-12-31",
+  "result": "NOT_CONFIRMED",
+  "year_confirmation": "Official site has no holiday prix fixe content (regular hours Tue-Sat 5-9, last reservation 8:30). OpenTable experience page timed out twice; /menu 404.",
+  "date": null,
+  "day_of_week": null,
+  "doors_time": null,
+  "start_time": null,
+  "end_time": null,
+  "end_date_if_past_midnight": null,
+  "venue": "EsterEv",
+  "address": "2165 S Kinnickinnic Ave",
+  "city": "Milwaukee",
+  "zip": "53207",
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "ticket_tiers": [],
+  "fees": null,
+  "early_bird_note": null,
+  "inclusions": [],
+  "champagne_toast": null,
+  "midnight_countdown": null,
+  "entertainment": null,
+  "dress_code": null,
+  "age_restriction": null,
+  "family_friendly_stated": null,
+  "reservation_required": null,
+  "availability_status": "unknown",
+  "indoor_outdoor": null,
+  "weather_dependent": null,
+  "official_url": "https://www.esterev.com/",
+  "ticket_url": "https://www.opentable.com/booking/experiences-availability?rid=349300&restref=349300&experienceId=743238",
+  "social_url": null,
+  "contradictions": [
+   "Official site lists both 'Wednesday through Saturday' and 'Tuesday - Saturday' dinner hours"
+  ],
+  "confirmed_facts": [
+   "Address 2165 S Kinnickinnic Ave 53207",
+   "Regular dinner Tue-Sat 5-9 PM"
+  ],
+  "assumptions_or_gaps": [
+   "Dec 30-Jan 2 five-course menu, price and dates not found on official site",
+   "OpenTable unreachable"
+  ],
+  "sources": [
+   {
+    "url": "https://www.esterev.com/",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [
+     "address",
+     "zip"
+    ],
+    "note": "Official site; no holiday menu"
+   },
+   {
+    "url": "https://www.opentable.com/booking/experiences-availability?rid=349300&restref=349300&experienceId=743238",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "Timeout x2"
+   },
+   {
+    "url": "https://www.esterev.com/menu",
+    "retrieved_at": "2026-12-29T22:15:00-06:00",
+    "supports": [],
+    "note": "404"
+   }
+  ],
+  "verified_at": "2026-12-29T22:40:00-06:00",
+  "confidence": "low",
+  "notes": null
+ }
+]
