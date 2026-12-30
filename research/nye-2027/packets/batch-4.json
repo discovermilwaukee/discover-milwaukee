@@ -1,0 +1,567 @@
+[
+ {
+  "id": "riveredge-nature-center-new-year-s-day-excursion-luncheon-ozaukee-washington-bir",
+  "name": "Riveredge Nature Center - New Year's Day Excursion & Luncheon (Ozaukee Washington Birding Coalition)",
+  "venue": "Riveredge Nature Center",
+  "city": "Saukville",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://www.riveredgenaturecenter.org/events/"
+  ]
+ },
+ {
+  "id": "wilson-ice-arena-holiday-public-skate-2027-01-01",
+  "name": "Wilson Ice Arena - Holiday Public Skate",
+  "venue": "Wilson Recreation Center (Milwaukee County Parks)",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://county.milwaukee.gov/EN/Parks/Explore/CommunityCenters/Wilson-Ice-Arena"
+  ]
+ },
+ {
+  "id": "crystal-ridge-formerly-the-rock-snowpark-ski-snowboard-snow-tubing-2027-01-01",
+  "name": "Crystal Ridge (formerly The Rock Snowpark) - ski, snowboard, snow tubing",
+  "venue": "Crystal Ridge",
+  "city": "Franklin",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://www.crystalridge.com/",
+   "https://www.crystalridge.com/tubing/tickets-hours"
+  ]
+ },
+ {
+  "id": "little-switzerland-ski-area-holiday-week-hours-2027-01-01",
+  "name": "Little Switzerland Ski Area - holiday week hours",
+  "venue": "Little Switzerland",
+  "city": "Slinger",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://www.littleswitz.com/mountain-info/hours",
+   "https://www.littleswitz.com/",
+   "https://allevents.in/slinger/new-years-party/200031342222609"
+  ]
+ },
+ {
+  "id": "alpine-valley-resort-holiday-hours-2027-01-01",
+  "name": "Alpine Valley Resort - holiday hours",
+  "venue": "Alpine Valley Resort",
+  "city": "Elkhorn",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://www.alpinevalleyresort.com/the-mountain/hours",
+   "https://www.alpinevalleyresort.com/"
+  ]
+ },
+ {
+  "id": "schlitz-audubon-nature-center-closed-jan-1-open-jan-2-3-winter-sound-waves-conce",
+  "name": "Schlitz Audubon Nature Center (closed Jan 1; open Jan 2-3; Winter Sound Waves concert Jan 3)",
+  "venue": "Schlitz Audubon Nature Center",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-02",
+  "kind": "event",
+  "section": "weekend",
+  "starting_urls": [
+   "https://www.schlitzaudubon.org/"
+  ]
+ },
+ {
+  "id": "milwaukee-county-zoo-closed-jan-1-family-free-day-sat-jan-2-wild-lights-ended-de",
+  "name": "Milwaukee County Zoo - CLOSED Jan 1; Family Free Day Sat Jan 2; Wild Lights ended Dec 31",
+  "venue": "Milwaukee County Zoo",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-02",
+  "kind": "event",
+  "section": "weekend",
+  "starting_urls": [
+   "https://milwaukeezoo.org/?p=4229"
+  ]
+ },
+ {
+  "id": "country-christmas-drive-through-light-display-final-nights-fri-jan-1-and-sat-jan",
+  "name": "Country Christmas drive-through light display - final nights Fri Jan 1 and Sat Jan 2, 2027",
+  "venue": "The Ingleside Hotel",
+  "city": "Pewaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://www.theinglesidehotel.com/specials-events/country-christmas"
+  ]
+ },
+ {
+  "id": "east-troy-new-year-s-eve-ball-drop-kid-drop-8-pm-midnight-party-2026-12-31",
+  "name": "East Troy New Year's Eve Ball Drop (kid drop 8 PM, midnight party)",
+  "venue": "East Troy Village Square Park",
+  "city": "East Troy",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "family",
+  "starting_urls": [
+   "https://www.travelwisconsin.com/events/east-troy-s-new-year-s-eve-ball-drop"
+  ]
+ },
+ {
+  "id": "new-years-brunch-manhattan-meets-milwaukee-the-morning-after-2027-01-01",
+  "name": "New Years Brunch: Manhattan Meets Milwaukee - The Morning After",
+  "venue": "Oak Barrel Public House",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://www.eventbrite.com/e/new-years-brunch-manhattan-meets-milwaukee-the-morning-after-oak-barrel-tickets-2005478996665"
+  ]
+ },
+ {
+  "id": "new-year-s-day-brunch-at-the-studio-kitchen-cocktails-2027-01-01",
+  "name": "New Year's Day Brunch at The Studio Kitchen & Cocktails",
+  "venue": "Saint Kate - The Arts Hotel (The Studio Kitchen & Cocktails)",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://thestudiomke.com/specials",
+   "https://www.opentable.com/r/the-studio-kitchen-cocktails-milwaukee"
+  ]
+ },
+ {
+  "id": "nye-encore-2027-01-01",
+  "name": "NYE Encore",
+  "venue": "The Bar at Saint Kate - The Arts Hotel",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "nyd",
+  "starting_urls": [
+   "https://www.saintkatearts.com/events/saint-kates-nye-encore/?date=2027-01-01"
+  ]
+ },
+ {
+  "id": "new-year-s-day-brunch-buffet-2027-01-01",
+  "name": "New Year's Day Brunch Buffet",
+  "venue": "Canal Street Cafe at Potawatomi Casino Hotel",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://www.potawatomi.com/events/new-years-potawatomi-casino-hotel"
+  ]
+ },
+ {
+  "id": "new-year-s-day-brunch-regular-greek-brunch-menu-2027-01-01",
+  "name": "New Year's Day Brunch (regular Greek brunch menu)",
+  "venue": "Avli Milwaukee",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://avli.us/avli-milwaukee"
+  ]
+ },
+ {
+  "id": "new-year-s-day-extended-brunch-2027-01-01",
+  "name": "New Year's Day Extended Brunch",
+  "venue": "Cafe Benelux",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://lowlandsgroup.com/holiday-hours"
+  ]
+ },
+ {
+  "id": "new-year-s-day-brunch-2027-01-01",
+  "name": "New Year's Day Brunch",
+  "venue": "LuLu Cafe & Bar",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://www.lulubayview.com/"
+  ]
+ },
+ {
+  "id": "new-year-s-day-all-day-brunch-2027-01-01",
+  "name": "New Year's Day All-Day Brunch",
+  "venue": "Don's TV & Repair",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://donsmke.com/",
+   "https://donsmke.com/reservations"
+  ]
+ },
+ {
+  "id": "new-year-s-day-pajama-brunch-2027-01-01",
+  "name": "New Year's Day Pajama Brunch",
+  "venue": "Wonderland Diner (Art*Bar / Wonderlandmke)",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://www.artbarwonderland.com/"
+  ]
+ },
+ {
+  "id": "open-new-year-s-eve-and-new-year-s-day-2027-01-01",
+  "name": "Open New Year's Eve and New Year's Day",
+  "venue": "Comet Cafe",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://www.thecometcafe.com/"
+  ]
+ },
+ {
+  "id": "new-year-s-day-hours-2027-01-01",
+  "name": "New Year's Day Hours",
+  "venue": "The Cafe at the Plaza (Plaza Hotel)",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://plazahotelmilwaukee.com/eat/"
+  ]
+ },
+ {
+  "id": "new-year-s-day-hours-2027-01-01-2",
+  "name": "New Year's Day Hours",
+  "venue": "The Original Pancake House - Brookfield",
+  "city": "Brookfield",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://www.ophbrookfield.com/"
+  ]
+ },
+ {
+  "id": "open-new-year-s-day-2027-01-01",
+  "name": "Open New Year's Day",
+  "venue": "The Breakfast Place",
+  "city": "Brookfield",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://thebfplace.com/"
+  ]
+ },
+ {
+  "id": "new-year-s-day-brunch-with-bottomless-mimosas-bloody-marys-walker-s-point-pub-cr",
+  "name": "New Year's Day Brunch with Bottomless Mimosas & Bloody Marys / Walker's Point Pub Crawl",
+  "venue": "LaCage Niteclub / The Den",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "brunch",
+  "starting_urls": [
+   "https://lacage.club/events"
+  ]
+ },
+ {
+  "id": "new-year-s-eve-party-regular-nyd-hours-2027-01-01",
+  "name": "New Year's Eve Party / regular NYD hours",
+  "venue": "Blue Hour Coffee",
+  "city": "Milwaukee",
+  "intended_date": "2027-01-01",
+  "kind": "event",
+  "section": "budget",
+  "starting_urls": [
+   "https://bluehourcoffee.com/happenings/"
+  ]
+ },
+ {
+  "id": "new-year-s-eve-masquerade-ball-2026-12-31",
+  "name": "New Year's Eve Masquerade Ball",
+  "venue": "Waukesha Elks Lodge Hall / Jolly Cork Pub",
+  "city": "Waukesha",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "parties",
+  "starting_urls": [
+   "https://www.waukeshaevents.com/events/new-years-eve-masquerade-ball-404218"
+  ]
+ },
+ {
+  "id": "a-rock-n-roll-tribute-from-elvis-to-the-beatles-featuring-the-neverly-brothers-2",
+  "name": "A Rock 'n' Roll Tribute - From Elvis to the Beatles featuring The Neverly Brothers",
+  "venue": "Waukesha Civic Theatre",
+  "city": "Waukesha",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "parties",
+  "starting_urls": [
+   "https://www.waukeshaevents.com/events/a-rock-n-roll-tribute-from-elvis-to-the-beatles-featuring-the-neverly-brothers-227406",
+   "https://app.arts-people.com/?show=317918"
+  ]
+ },
+ {
+  "id": "new-year-s-eve-at-house-of-guinness-2026-12-31",
+  "name": "New Year's Eve at House of Guinness",
+  "venue": "House of Guinness",
+  "city": "Waukesha",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "parties",
+  "starting_urls": [
+   "https://www.waukeshaevents.com/events/new-years-2027-538477"
+  ]
+ },
+ {
+  "id": "one-more-spin-a-new-year-s-eve-experience-2026-12-31",
+  "name": "One More Spin | A New Year's Eve Experience",
+  "venue": "Waxed Vinyl Music Lounge",
+  "city": "Waukesha",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "parties",
+  "starting_urls": [
+   "https://www.waukeshaevents.com/events/one-more-spin-a-new-year-s-eve-experience-466883"
+  ]
+ },
+ {
+  "id": "rustbucket-new-year-s-eve-at-maddy-s-2026-12-31",
+  "name": "Rustbucket - New Year's Eve at Maddy's",
+  "venue": "Maddy's Bar & Music Lounge",
+  "city": "Waukesha",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "parties",
+  "starting_urls": [
+   "https://www.waukeshaevents.com/events/rustbucket-maddy-s-bar-music-lounge-new-year-s-eve-123166"
+  ]
+ },
+ {
+  "id": "casino-royale-new-year-s-eve-gala-2026-12-31",
+  "name": "Casino Royale New Year's Eve Gala",
+  "venue": "3 Acres",
+  "city": "Racine",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "parties",
+  "starting_urls": [
+   "https://allevents.in/racine/casino-royale-new-years-eve-gala/100002004428890770"
+  ]
+ },
+ {
+  "id": "new-year-s-eve-masquerade-party-2026-12-31",
+  "name": "New Year's Eve Masquerade Party",
+  "venue": "The Marianne Wedding & Event Venue",
+  "city": "Kenosha",
+  "intended_date": "2026-12-31",
+  "kind": "event",
+  "section": "parties",
+  "starting_urls": [
+   "https://allevents.in/kenosha/new-years-eve-masquerade-party/100002004170385574"
+  ]
+ },
+ {
+  "id": "mcts-molson-coors-miller-lite-new-year-s-eve-free-rides-2026",
+  "name": "MCTS Molson Coors / Miller Lite New Year's Eve Free Rides 2026",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://www.ridemcts.com/millerlitefreerides"
+  ]
+ },
+ {
+  "id": "mcts-service-on-new-year-s-day-fri-jan-1-2027",
+  "name": "MCTS service on New Year's Day (Fri Jan 1, 2027)",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://www.ridemcts.com/Routes-Schedules/35"
+  ]
+ },
+ {
+  "id": "the-hop-streetcar-nye-2026-nyd-2027-hours-and-fares",
+  "name": "The Hop streetcar: NYE 2026 / NYD 2027 hours and fares",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://thehopmke.com/fares-hours"
+  ]
+ },
+ {
+  "id": "rideshare-taxi-designated-pickup-zones-deer-district-and-water-street-nye-2026",
+  "name": "Rideshare / taxi designated pickup zones, Deer District and Water Street, NYE 2026",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": []
+ },
+ {
+  "id": "tavern-league-of-wisconsin-saferide-milwaukee-county-on-nye-2026",
+  "name": "Tavern League of Wisconsin SafeRide (Milwaukee County) on NYE 2026",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://tlw.org/saferide"
+  ]
+ },
+ {
+  "id": "aaa-tow-to-go-christmas-new-year-s-2026-27-wisconsin",
+  "name": "AAA Tow to Go, Christmas-New Year's 2026-27 (Wisconsin)",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://www.acg.aaa.com/drivers-safety/tow-to-go.html"
+  ]
+ },
+ {
+  "id": "drive-sober-or-get-pulled-over-holiday-enforcement-wisdot-wisconsin-state-patrol",
+  "name": "Drive Sober or Get Pulled Over holiday enforcement (WisDOT / Wisconsin State Patrol)",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://wisconsindot.gov/Pages/about-wisdot/newsroom/news-rel/121526-dsogpo.aspx"
+  ]
+ },
+ {
+  "id": "milwaukee-county-sheriff-mpd-new-year-s-eve-owi-task-force-and-safety-advisories",
+  "name": "Milwaukee County Sheriff / MPD New Year's Eve OWI task force and safety advisories (Dec 2026)",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": []
+ },
+ {
+  "id": "city-of-milwaukee-dpw-parking-enforcement-new-year-s-holiday-2026-27",
+  "name": "City of Milwaukee DPW parking enforcement, New Year's holiday 2026-27",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://urbanmilwaukee.com/pressrelease/department-of-public-works-2026-27-new-year-holiday-schedules/"
+  ]
+ },
+ {
+  "id": "deer-district-fiserv-forum-events-and-parking-dec-31-2026-globetrotters-and-jan-",
+  "name": "Deer District / Fiserv Forum events and parking, Dec 31, 2026 (Globetrotters) and Jan 1, 2027 (Bucks)",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://www.fiservforum.com/events"
+  ]
+ },
+ {
+  "id": "milwaukee-downtown-bid-21-where-to-celebrate-new-year-s-eve-2026-in-downtown-mil",
+  "name": "Milwaukee Downtown BID 21 'Where to Celebrate New Year's Eve 2026 in Downtown Milwaukee'",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://www.milwaukeedowntown.com/celebrate-new-years-eve-2026-in-downtown-milwaukee/"
+  ]
+ },
+ {
+  "id": "holiday-closures-milwaukee-public-library",
+  "name": "Holiday closures: Milwaukee Public Library",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://www.mpl.org/hours_locations/"
+  ]
+ },
+ {
+  "id": "holiday-closures-milwaukee-county-parks-facilities-domes-ice-rinks-pools-dec-31-",
+  "name": "Holiday closures: Milwaukee County Parks facilities (Domes, ice rinks, pools) Dec 31 / Jan 1",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": []
+ },
+ {
+  "id": "holiday-closures-dmv-post-office-banks-jan-1-2027",
+  "name": "Holiday closures: DMV, post office, banks (Jan 1, 2027)",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://about.usps.com/newsroom/events/"
+  ]
+ },
+ {
+  "id": "hotel-nye-2026-overnight-packages-downtown-milwaukee-hotels",
+  "name": "Hotel NYE 2026 overnight packages (downtown Milwaukee hotels)",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://www.thepfisterhotel.com/happenings/new-years-eve-in-blu/"
+  ]
+ },
+ {
+  "id": "weather-outlook-dec-31-2026-jan-1-2027-sunset-sunrise-weather-cancellations",
+  "name": "Weather outlook Dec 31, 2026 - Jan 1, 2027; sunset/sunrise; weather cancellations",
+  "venue": null,
+  "city": null,
+  "intended_date": null,
+  "kind": "practical",
+  "section": "practical",
+  "starting_urls": [
+   "https://forecast.weather.gov/MapClick.php?lat=43.0389&lon=-87.9065&unit=0&lg=english&FcstType=text&TextType=1"
+  ]
+ }
+]

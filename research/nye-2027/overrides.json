@@ -1,0 +1,339 @@
+{
+ "_note": "Editor resolutions applied on top of the automatic matrix, Dec 29, 2026 (evening, Central). Each entry says what additional research or reasoning changed the status. A PARTIAL agent result counts as confirming the event when that agent established the 2026-27 date, venue and timing and only optional fields (price, age, printed year) were missing; the published listing is then limited to the supported fields.",
+ "gatsby-nye-at-the-bradley-symphony-center-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Editor opened spkeasy.com/event/EVE-AR8Z53 in a real browser: 'Thu, Dec 31 ... Thursday, December 31, 2026, Doors 9 PM, Bradley Symphony Center, 212 W Wisconsin Ave, 21+, 9 PM-2 AM'. General admission $157.24 incl. $7.24 fees (add button live); Early Bird 1 ($105) and 2 ($125) sold out; Jay & Daisy VIP table for 2 sold out; Tom Buchanan table for 8 $250 per guest; Bacchus dinner package from $255. Agent 1's 'Trade Hotel 2024' finding was the prior edition; the page itself says 'year three ... takes over the iconic Bradley Symphony Center'."
+ },
+ "new-year-s-eve-bond-ball-at-safehouse-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed date, venue, $110, 21+. The only discrepancy is refund wording (listing text vs API), which is not published."
+ },
+ "ring-in-2027-new-year-s-eve-party-for-adults-ages-45-epic-events-by-holly-2026-1": {
+  "status": "GREEN",
+  "resolution": "Organizer's own page and Visit Brookfield list $85 with a live Square checkout; the $95 Eventbrite listing is a separate, closed listing. Published price $85 via the organizer's site, with a note that space is limited."
+ },
+ "nye-rock-n-roll-dance-party-with-the-do-wa-wa-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "$44 online is the $40 advance price plus fees; published as $40 advance ($44 online with fees) / $45 door."
+ },
+ "new-years-eve-toast-around-the-world-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Venue-run Eventbrite listing is the primary source; all three agents read it. Doors 1 p.m. vs 2 p.m. header is doors-vs-start, not a conflict. Price published as displayed ($30.45 incl. fees)."
+ },
+ "manhattan-meets-milwaukee-new-year-s-eve-open-bar-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Open bar is described as 10 p.m. to 12:30 a.m. in the listing body and by VISIT Milwaukee; the 9:30-11:30 header is treated as a listing-form artifact and the body times are published. Current price $74.99 (preview price expired Dec 14)."
+ },
+ "leather-lace-nye-party-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Published labelled SOLD OUT: the hotel's own Eventbrite registration shows sold out even though the hotel page still advertises free admission. Readers are told to call."
+ },
+ "last-call-new-year-s-eve-at-5-points-art-gallery-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Organizer's Eventbrite listing dated Dec 31, 2026 confirmed by all three; $15/$25."
+ },
+ "harlem-nights-in-bronzeville-a-new-year-s-eve-experience-2026-12-31-2": {
+  "status": "GREEN",
+  "resolution": "Free entry confirmed by all three; VISIT Milwaukee (Dec 17, 2026) corroborates the 4 p.m. start. Published 4 p.m. to 2 a.m. with a note that the DJ set is listed from 9 p.m."
+ },
+ "paulie-s-pub-eatery-early-shift-new-year-s-eve-with-brett-the-dandy-s-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Listing is posted by the pub itself (AllEvents organizer field) and the pub's site carries NYE flyers for Dec 30-31; no cover, $30 prime rib, 4-7:30 p.m."
+ },
+ "new-year-s-eve-party-regular-nyd-hours-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "Published only the NYE party (Dec 31, 8 p.m.-1 a.m., free with RSVP, semi-formal) from the shop's own happenings page; Jan 1 hours are not asserted."
+ },
+ "new-year-s-eve-at-dave-buster-s-late-night-celebration-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Stale 'Ring in 2026' FAQ line is the chain's template; the Wauwatosa Fever page is dated Dec 31, 2026 with the $76.19 all-in late-night price."
+ },
+ "nye-34-hours-of-nonstop-fun-3-am-pasta-bar-late-night-feast-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Published only what the venue's events page states: doors 4 p.m. Dec 31, drag show, balloon drop, midnight toast, 3 a.m. pasta bar, no cover stated at The Den and the Nite Club, Ultra VIP tickets exist without a posted price; Jan 1 brunch mentioned without times."
+ },
+ "let-s-go-dancing-nye-on-the-21st-floor-city-lights-at-the-vue-rooftop-ballroom-2": {
+  "status": "GREEN",
+  "resolution": "Editor opened the ticket page: title 'GA SOLD OUT', 'Tickets from $59.55' for remaining tiers (Fireworks Happy Hour Only 7-8:45 p.m.; full-night seated). Published with 'general admission sold out' status."
+ },
+ "new-year-s-eve-in-blu-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Published labelled SOLD OUT per the Pfister's own page; not presented as bookable."
+ },
+ "new-year-s-eve-four-course-dinner-at-lupi-iris-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Body text (5-9:45 p.m. dinner, 11:30-1:30 lunch) and VISIT Milwaukee agree; the 5:30-11:59 header is the event-block default. Tock listing opened in a browser is live."
+ },
+ "new-year-s-eve-dinner-in-the-studio-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Saint Kate's event page is dated 2026-12-31, 5-10 p.m.; price is not posted anywhere readable, so none is published."
+ },
+ "new-year-s-eve-three-course-prix-fixe-at-il-ponte-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Restaurant site headline 'Ring in 2027', NYE PDF (Nov 27, 2026), from $95 plus tax and service; seating times not posted, so readers are sent to Tock."
+ },
+ "bonne-annee-2027-prix-fixe-at-le-reve-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Official PDF titled 'Bonne Annee 2027' with $95/$110/$35 pairings; seating times not posted."
+ },
+ "new-year-s-eve-three-course-dinner-at-aya-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Editor opened ayamke.com/menu in a browser: tab 'New Years Eve - Special 3 Course Menu', 'Dec 31st only - 3 PM to 10:30 PM', prelude plus three courses listed. Price not shown on the menu tab, so none is published. Agents 2 and 3 missed the tab because it is client-rendered."
+ },
+ "new-year-s-eve-prix-fixe-at-il-cervo-deer-district-fireworks-view-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Venue's own event page (slug new-years-eve-2026) with amuse plus four courses; price not posted, so none is published."
+ },
+ "new-year-s-eve-five-course-prix-fixe-at-sanford-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Published only 'open New Year's Eve, phone reservations'; the five-course claim and any price are not published."
+ },
+ "new-year-s-eve-unlimited-tapas-dinner-at-movida-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Venue page headed 'NYE 2026', Thursday Dec 31, 6-10 p.m.; price not posted so none is published."
+ },
+ "new-year-s-eve-4-course-dinner-at-the-diplomat-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Venue site links a Tock experience dated 2026-12-31 'NYE 4 Course'; price not posted."
+ },
+ "a-gatsby-new-year-s-eve-at-shakers-cigar-bar-prix-fixe-champagne-tables-2026-12-": {
+  "status": "GREEN",
+  "resolution": "Venue page dated Dec 31, 2026 7 p.m. to 2 a.m.; prices by email only, stated as such."
+ },
+ "new-year-s-eve-at-the-pasta-tree-a-la-carte-specials-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Published only 'open 4-9 p.m. on NYE, closed Jan 1, reservations via Toast'; no specials or prices are claimed."
+ },
+ "new-year-s-eve-buffet-at-avli-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Editor opened avli.us/avli-milwaukee: 'NEW YEAR'S EVE BUFFET, DEC 31, 2026, 4PM' with seafood, charcuterie, grouper and prime rib carving stations; price not posted. The agents were blocked by avlimke.com, a different domain."
+ },
+ "new-year-s-eve-five-course-menu-at-cassis-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Venue NYE page (menu PDF uploaded Dec 2026) plus VISIT Milwaukee's Dec 17, 2026 listing; from $110, 4-10 p.m., late bar menu 11 p.m.-1 a.m."
+ },
+ "new-year-s-eve-a-la-carte-supper-club-dinner-at-joey-gerard-s-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Page-title typo (Greenfield vs Greendale) is not published; address is Greendale."
+ },
+ "kwik-trip-holiday-face-off-presented-by-toyota-third-place-game-championship-gam": {
+  "status": "GREEN",
+  "resolution": "Dec 30 pairings depend on Dec 29 results; published as third-place game 4 p.m. followed by the championship, Wisconsin in the second game."
+ },
+ "spafford-new-year-s-at-the-vivarium-nye-3-sets-of-spafford-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Pabst Theater Group page dated 2026, doors 8 / show 9, on sale; price behind AXS, not published."
+ },
+ "seven-lions-stellar-spark-new-year-s-eve-with-andrew-bayer-rad-cat-nate-derus-20": {
+  "status": "GREEN",
+  "resolution": "Venue page dated Dec 31, 2026, 7 p.m., all ages; price behind Etix, not published."
+ },
+ "heated-rivalrave-new-year-s-eve-club-90-s-presents-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Venue page dated Dec 31, 2026, 10 p.m., 18+; price behind Etix, not published."
+ },
+ "greg-warren-impulse-buy-comedy-tour-nye-two-shows-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Wrong starting URL was a Jan 2 show; the Dec 31 5 and 7:30 p.m. shows are confirmed on improv.com and TicketWeb at $45.59 incl. fees, 21+."
+ },
+ "new-year-s-eve-with-carmen-morales-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Editor opened laughingtap.com/shows in a browser: Dec 31 shows, doors 6:30 / show 7:30 and doors 9:30 / show 10:30, 'tickets selling fast'. Price not shown, not published."
+ },
+ "when-harry-met-sally-1989-season-s-screenings-nye-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "7 p.m. Dec 31, 2026 confirmed; Phantom Thread 4 p.m. same day mentioned as a second option."
+ },
+ "jp-coletta-s-rock-n-roll-piano-man-milwaukee-rep-final-week-of-run-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Editor opened the Rep's performance list: Wed Dec 30 7:30 p.m., Sat Jan 2 3 and 8 p.m., Sun Jan 3 2 p.m. No Dec 31 performance, so it is listed under Dec 30 and the weekend, not as a NYE show."
+ },
+ "noche-latina-nye-2027-winter-wonderland-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Price published as $15 per WPR's listing of the organizer's event; tiers not readable."
+ },
+ "new-year-s-eve-at-noon-beach-ball-dance-bash-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Name variant on the homepage banner is immaterial; event page details published."
+ },
+ "wild-lights-zoo-year-s-eve-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Zoo event page (2026 season) plus VISIT Milwaukee and Milwaukee Magazine Dec 2026; packages $60/$30 with parking."
+ },
+ "frosty-free-week-free-daytime-zoo-admission-2026-12-26": {
+  "status": "GREEN",
+  "resolution": "Dates printed with 2026 on the zoo page; only Dec 30 falls in the guide window."
+ },
+ "swedish-new-year-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Published labelled SOLD OUT per Lakefront's page; waitlist by email."
+ },
+ "noon-year-s-eve-balloon-drop-jordaan-room-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Lowlands' own 2026 holiday page and events page carry the Tosa Village noon balloon drop (activities from 11 a.m., free sparkling cider, favors). No tickets exist, so the ticketing agent's NOT_CONFIRMED is not a contradiction. The 'Jordaan Room' name is dropped."
+ },
+ "winter-walk-at-wehr-2026-12-31": {
+  "status": "YELLOW",
+  "resolution": "Registration had to be completed two days ahead (by Dec 29); not publishable as bookable."
+ },
+ "noon-year-s-eve-eve-dec-30-2026-12-30": {
+  "status": "YELLOW",
+  "resolution": "Library site promotes it but no time could be read; address is Bayside, not Glendale. Manual: (414) 351-3461."
+ },
+ "family-new-year-s-eve-games-2027-crafts-special-countdown-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Editor opened the LibCal page in a browser: 'Noon Year's Eve Party In-Person, Thursday, December 31, 2026, 11:00am-12:30pm, countdown at 12:00 PM, ages 0-12'. Published under the official title."
+ },
+ "run-into-the-new-year-5k-10k-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Estabrook Park is corroborated by the Milwaukee County Parks events calendar ('Run into the New Year 5K/10K at Estabrook 9-11 AM'), read by Agent 3 for the parks item."
+ },
+ "east-troy-new-year-s-eve-ball-drop-kid-drop-8-pm-midnight-party-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Travel Wisconsin listing dated Dec 31, 2026 plus the chamber's 2027-dated event URL; two agents confirmed."
+ },
+ "milwaukee-polar-bear-plunge-new-year-s-day-dip-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "Treated as a tradition, not an organized event. No organizer exists, so Agents 1 and 2 had no official or ticket page to confirm. Editor read VISIT Milwaukee's 2026-27 guide in a browser ('At noon, join your fellow polar bears for a dip in Lake Michigan' with Who's on Layton breakfast at 9 a.m. and shuttle from 10 a.m.); Milwaukee Downtown's Dec 16, 2026 guide lists 'Polar Plunge Milwaukee, Fri Jan 1, 12 PM, Bradford Beach'; Agent 3 found Fox6 coverage of the Jan 1, 2026 dip. The feature states plainly that nobody runs it, that no lifeguards, warming facilities or supervision are confirmed, and uses NWS cold-water guidance."
+ },
+ "kenosha-polar-bear-swim-diver-dan-s-2027-01-01": {
+  "status": "YELLOW",
+  "resolution": "Third-party listings only; cancelled 4 of 5 recent years. Manual."
+ },
+ "new-year-s-day-brunch-at-the-studio-kitchen-cocktails-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "Restaurant's specials page lists New Year's Day brunch 8 a.m.-1 p.m.; price not posted."
+ },
+ "new-year-s-day-extended-brunch-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "Lowlands '2026 Holiday Hours' page: brunch to 2 p.m. Jan 1 at Benelux, all Cafe Hollanders and Centraal; Buckatabon opens 10 a.m. Label typo on that page is immaterial."
+ },
+ "new-year-s-day-all-day-brunch-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "Jan 1 all-day brunch 11 a.m.-9 p.m. stated explicitly; the NYE time discrepancy concerns a different event and is not published."
+ },
+ "open-new-year-s-eve-and-new-year-s-day-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "The 'open NYE and NYD 9 a.m.-9 p.m.' banner sits on the live homepage beside the current Christmas 2026 closure notice; all three agents read it."
+ },
+ "new-year-s-day-hours-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "Hotel's own live holiday list: New Year's Day 8 a.m.-3 p.m., first come first served."
+ },
+ "new-year-s-day-hours-2027-01-01-2": {
+  "status": "GREEN",
+  "resolution": "Restaurant's own holiday list: New Year's Day 7 a.m.-2:30 p.m."
+ },
+ "open-new-year-s-day-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "Explicit 'Open New Years Day' notice; posted hours 7 a.m.-3 p.m. daily."
+ },
+ "new-year-s-day-brunch-2027-01-01": {
+  "status": "YELLOW",
+  "resolution": "Undated banner; manual call (414) 294-5858."
+ },
+ "new-year-s-day-brunch-with-bottomless-mimosas-bloody-marys-walker-s-point-pub-cr": {
+  "status": "YELLOW",
+  "resolution": "No times or price posted; mentioned inside the LaCage NYE listing only."
+ },
+ "milwaukee-holiday-lights-festival-final-nights-through-jan-1-2026-11-19": {
+  "status": "GREEN",
+  "resolution": "Milwaukee Downtown and the city page both end the festival Jan 1, 2027; Jingle Bus is not published (ended Dec 27)."
+ },
+ "slice-of-ice-outdoor-skating-holiday-hours-2026-12-26": {
+  "status": "GREEN",
+  "resolution": "Agent 1 read the current county page (Experiences/Slice-of-Ice): Dec 26-Jan 2, 10 a.m.-11 p.m., free with own skates, rentals $11/$9. Agent 2's failure was a dead URL variant. Published as weather permitting."
+ },
+ "pettit-national-ice-center-public-skating-olympic-oval-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "All three confirmed; dead starting URL replaced with thepettit.com/public-skating/."
+ },
+ "mitchell-park-domes-holiday-show-through-jan-3-2026-11-21": {
+  "status": "GREEN",
+  "resolution": "Holiday hours 9-4 on Dec 31 and Jan 1 confirmed by all three; theme name from the county page."
+ },
+ "milwaukee-public-museum-final-days-open-dec-31-and-jan-1-last-day-jan-2027-202": {
+  "status": "GREEN",
+  "resolution": "Open 10-5; preorders Dec 30-Jan 2 sold out, walk-up only; last day Jan 3, 2027."
+ },
+ "discovery-world-holiday-break-hours-dec-28-jan-3-2026-12-28": {
+  "status": "GREEN",
+  "resolution": "Holiday banner (open Dec 28-Jan 3, 9-4) plus scheduled Jan 1-3, 2027 programs; the stray 'January 3, 2026 CLOSED' line is a typo. Readers are told admission is dynamic."
+ },
+ "wilson-ice-arena-holiday-public-skate-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "County page lists two Jan 1 sessions; ZIP omitted because the page's 53211 looks wrong for S. 20th St."
+ },
+ "crystal-ridge-formerly-the-rock-snowpark-ski-snowboard-snow-tubing-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "Hill's own holiday-hours banner (10 a.m.-9 p.m. 'all week', live Dec 29) plus $54 online lift / tubing from $34 read by Agent 2; published as holiday-week hours with a 'check conditions' note."
+ },
+ "little-switzerland-ski-area-holiday-week-hours-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "Holiday period Dec 19, 2026-Jan 2, 2027 printed; NYE party with fireworks 10:30 p.m. on the official calendar."
+ },
+ "cool-fool-kite-snow-carving-festival-new-year-s-day-2027-01-01": {
+  "status": "YELLOW",
+  "resolution": "Single listing (Travel Wisconsin); organizer site stale. Manual: Gift of Wings (414) 273-5483."
+ },
+ "new-year-s-eve-pajama-party-noon-balloon-drop-2026-12-31": {
+  "status": "YELLOW",
+  "resolution": "Venue page has no date, hours or price; registration system unreadable. Manual."
+ },
+ "marquette-women-s-basketball-vs-seton-hall-2027-01-03": {
+  "status": "YELLOW",
+  "resolution": "Editor opened gomarquette.com: Jan 3 vs Seton Hall at the Al McGuire Center is listed but the tip time did not render. Manual."
+ },
+ "brew-city-boogie-bash-disco-party-dj-don-black-paul-h-tjk-2027-01-02": {
+  "status": "GREEN",
+  "resolution": "Recycled URL slug; page displays Jan 2, 2027, $7, 21+."
+ },
+ "mcts-service-on-new-year-s-day-fri-jan-1-2027": {
+  "status": "GREEN",
+  "resolution": "Published only 'holiday schedule, check ridemcts.com'."
+ },
+ "the-hop-streetcar-nye-2026-nyd-2027-hours-and-fares": {
+  "status": "GREEN",
+  "resolution": "Published as free with regular hours and no New Year's extension posted as of Dec 29."
+ },
+ "tavern-league-of-wisconsin-saferide-milwaukee-county-on-nye-2026": {
+  "status": "GREEN",
+  "resolution": "Published as a year-round program: ask the bartender whether the bar participates."
+ },
+ "hotel-nye-2026-overnight-packages-downtown-milwaukee-hotels": {
+  "status": "GREEN",
+  "resolution": "Published as a finding in the FAQ: no priced New Year's Eve overnight package was found at the downtown hotels checked; Blu is sold out."
+ },
+ "holiday-closures-milwaukee-county-parks-facilities-domes-ice-rinks-pools-dec-31-": {
+  "status": "GREEN",
+  "resolution": "The premise was wrong: Domes and Slice of Ice are open; used for the listings and FAQ."
+ },
+ "milwaukee-downtown-bid-21-where-to-celebrate-new-year-s-eve-2026-in-do": {
+  "status": "GREEN",
+  "resolution": "Used as a cross-reference only."
+ },
+ "rideshare-taxi-designated-pickup-zones-deer-district-and-water-street-nye-2026": {
+  "status": "YELLOW",
+  "resolution": "Only Fiserv Forum's standing Juneau Avenue rideshare zone is published; no NYE-specific zones exist."
+ },
+ "milwaukee-county-sheriff-mpd-new-year-s-eve-owi-task-force-and-safety-advisories": {
+  "status": "YELLOW",
+  "resolution": "Nothing posted as of Dec 29; not published."
+ },
+ "deer-district-new-year-s-eve-fireworks-cheer-district-finale-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Deer District's own 2026 Cheer District page (7:30 p.m., free) plus VISIT Milwaukee's Dec. 17, 2026 guide; Agents 2 and 3 CONFIRMED, Agent 1 PARTIAL only because the page prints no year. The 2023/2024 pages are documented as wrong-year traps and not used."
+ },
+ "2nd-annual-new-year-s-eve-sobriety-pow-wow-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "Organizer's event page for Dec. 31, 2026 at the Indian Community School in Franklin (feast 5, grand entry 7, ends 12:30). The '2nd annual' label is dropped; 2025 coverage at the old venue is not used. Admission is not stated, and the listing says so."
+ },
+ "milwaukee-public-museum-final-days-open-dec-31-and-jan-1-last-day-jan-3-2027-202": {
+  "status": "GREEN",
+  "resolution": "Two agents CONFIRMED, one PARTIAL. Dec. 31 and Jan. 1 are not on the museum's closed list; 10-5 hours, pre-orders sold out, walk-up tickets sold, last day Jan. 3, 2027 all from mpm.edu."
+ },
+ "new-year-s-eve-at-house-of-guinness-2026-12-31": {
+  "status": "GREEN",
+  "resolution": "The pub's own site states the 3 p.m. opening and 6 p.m. 'Toast with Ireland' on NYE; the Waukesha CVB listing matches. Only those facts are published; the band and the Tullamore shot, which appear only on the CVB listing, are not."
+ }
+}

@@ -1,0 +1,2016 @@
+[
+  {
+    "name": "New Year's Eve Masquerade Ball",
+    "venue": "Waukesha Elks Lodge Hall / Jolly Cork Pub",
+    "address": "2301 Springdale Rd",
+    "city": "Waukesha",
+    "zip": "53186",
+    "neighborhood_or_area": "Waukesha",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "17:00",
+    "end_time": null,
+    "price_text": "$25 per person",
+    "min_price_usd": 25,
+    "max_price_usd": 25,
+    "inclusions": "Cocktails 5 PM, dinner 6 PM (chicken, pork loin, mashed potatoes, garlic parmesan green beans, dinner rolls, New Year's Eve parfait dessert), dancing, midnight champagne toast; masks provided; semi-formal attire requested",
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 25,
+    "official_url": "https://www.waukeshaevents.com/events/new-years-eve-masquerade-ball-404218",
+    "ticket_url": null,
+    "social_url": "https://www.facebook.com/events/1460426232709129/",
+    "sources": [
+      {
+        "url": "https://www.waukeshaevents.com/events/new-years-eve-masquerade-ball-404218",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Listing 'Thu, Dec 31, 2026' with price, menu, address.",
+        "supports": [
+          "date",
+          "start_time",
+          "price_text",
+          "inclusions",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Listing dated Thu, Dec 31, 2026",
+    "confidence": "medium",
+    "notes": "Reservations by phone per listing; number not shown."
+  },
+  {
+    "name": "New Year's Eve Four-Course Dinner with Elvis",
+    "venue": "Chef Pam's Kitchen",
+    "address": "280 W Main St",
+    "city": "Waukesha",
+    "zip": "53186",
+    "neighborhood_or_area": "Downtown Waukesha",
+    "category": "dinner",
+    "date": "2026-12-31",
+    "start_time": "19:00",
+    "end_time": "21:30",
+    "price_text": "$85-$90",
+    "min_price_usd": 85,
+    "max_price_usd": 90,
+    "inclusions": "Four-course dinner; Las Vegas-style Elvis tribute show ('50s-'70s hits), song requests",
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 25,
+    "official_url": "https://www.chefpamskitchen.com/",
+    "ticket_url": "https://book.chefpamskitchen.com/p/n/Lc9F7Z8J",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.waukeshaevents.com/events/new-years-eve-four-course-dinner-with-elvis-854452",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Listing dated Thu, Dec 31, 2026.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "price_text",
+          "address",
+          "ticket_url"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Listing dated Thu, Dec 31, 2026",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "A Rock 'n' Roll Tribute - From Elvis to the Beatles featuring The Neverly Brothers",
+    "venue": "Waukesha Civic Theatre",
+    "address": "264 W Main St",
+    "city": "Waukesha",
+    "zip": "53186",
+    "neighborhood_or_area": "Downtown Waukesha",
+    "category": "other",
+    "date": "2026-12-31",
+    "start_time": "19:30",
+    "end_time": null,
+    "price_text": "Adult $36; Senior (60+)/Military $33; Subscriber/Group (10+) $30; Under 18 $27",
+    "min_price_usd": 27,
+    "max_price_usd": 36,
+    "inclusions": "Chronological tribute set with stories and vintage costume changes",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 25,
+    "official_url": "https://www.waukeshaevents.com/events/a-rock-n-roll-tribute-from-elvis-to-the-beatles-featuring-the-neverly-brothers-227406",
+    "ticket_url": "https://app.arts-people.com/?show=317918",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.waukeshaevents.com/events/a-rock-n-roll-tribute-from-elvis-to-the-beatles-featuring-the-neverly-brothers-227406",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Listing dated Thursday, December 31, 2026 with price tiers.",
+        "supports": [
+          "date",
+          "start_time",
+          "price_text",
+          "ticket_url"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Listing dated Dec 31, 2026",
+    "confidence": "medium",
+    "notes": "Ends before midnight; pair with a downtown Waukesha bar for the countdown."
+  },
+  {
+    "name": "New Year's Eve at House of Guinness",
+    "venue": "House of Guinness",
+    "address": "354 W Main St",
+    "city": "Waukesha",
+    "zip": "53186",
+    "neighborhood_or_area": "Downtown Waukesha",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "15:00",
+    "end_time": null,
+    "price_text": "No cover listed; free champagne at 6 PM Irish toast, free Tullamore Dew shot at midnight",
+    "min_price_usd": 0,
+    "max_price_usd": 0,
+    "inclusions": "Hearthfire live 5 PM; Irish New Year toast 6 PM (free champagne); midnight toast with free Tullamore Dew shot",
+    "age_restriction": "21+ (bar)",
+    "family_friendly": false,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 25,
+    "official_url": "https://www.waukeshaevents.com/events/new-years-2027-538477",
+    "ticket_url": null,
+    "social_url": "https://www.facebook.com/events/2169038754499394/",
+    "sources": [
+      {
+        "url": "https://www.waukeshaevents.com/events/new-years-2027-538477",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'New Years 2027' listing, Thu Dec 31, 2026 3:00 PM.",
+        "supports": [
+          "date",
+          "start_time",
+          "inclusions",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Listing titled 'New Years 2027', dated Dec 31, 2026",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "One More Spin | A New Year's Eve Experience",
+    "venue": "Waxed Vinyl Music Lounge",
+    "address": "122 W Broadway",
+    "city": "Waukesha",
+    "zip": "53186",
+    "neighborhood_or_area": "Downtown Waukesha",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "11:00",
+    "end_time": "02:00",
+    "price_text": "Not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": "Continuous guest DJs and signature cocktails 11 AM-2 AM; complimentary midnight toast; drop-in welcome",
+    "age_restriction": "21+ (bar)",
+    "family_friendly": false,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 25,
+    "official_url": "https://www.waukeshaevents.com/events/one-more-spin-a-new-year-s-eve-experience-466883",
+    "ticket_url": null,
+    "social_url": "https://www.facebook.com/events/1146684094884011/",
+    "sources": [
+      {
+        "url": "https://www.waukeshaevents.com/events/one-more-spin-a-new-year-s-eve-experience-466883",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Listing Thu Dec 31, 2026 11:00 AM to Fri Jan 1, 2027 2:00 AM.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "inclusions"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Listing dated Dec 31, 2026 - Jan 1, 2027",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "New Year's Eve at Travieso Latin Fusion (The Clarke Hotel)",
+    "venue": "Travieso Latin Fusion at the Clarke Hotel",
+    "address": "314 W Main St",
+    "city": "Waukesha",
+    "zip": "53186",
+    "neighborhood_or_area": "Downtown Waukesha",
+    "category": "dinner",
+    "date": "2026-12-31",
+    "start_time": "11:00",
+    "end_time": "21:00",
+    "price_text": "Not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": "'Celebrate the New Year with us and join us on New Year's Eve!' - details not published",
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": null,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 25,
+    "official_url": "https://traviesolatinfusion.com/waukesha-downtown-travieso-events",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.waukeshaevents.com/events/new-year-s-eve-877771",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Listing Thu Dec 31, 2026 11:00 AM-9:00 PM.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Listing dated Dec 31, 2026",
+    "confidence": "low",
+    "notes": "No Clarke Hotel-hosted countdown party or overnight package found."
+  },
+  {
+    "name": "Rustbucket - New Year's Eve at Maddy's",
+    "venue": "Maddy's Bar & Music Lounge",
+    "address": "200 Madison St",
+    "city": "Waukesha",
+    "zip": "53188",
+    "neighborhood_or_area": "Waukesha",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "20:00",
+    "end_time": "23:30",
+    "price_text": "Not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": "Live music by Rustbucket",
+    "age_restriction": "21+ (bar)",
+    "family_friendly": false,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 25,
+    "official_url": "https://www.waukeshaevents.com/events/rustbucket-maddy-s-bar-music-lounge-new-year-s-eve-123166",
+    "ticket_url": null,
+    "social_url": "https://www.facebook.com/events/1648364149973363/",
+    "sources": [
+      {
+        "url": "https://www.waukeshaevents.com/events/rustbucket-maddy-s-bar-music-lounge-new-year-s-eve-123166",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Listing 'Celebrate New Year's Eve 2026 at Maddy's'.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Listing text says 'New Year's Eve 2026'",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "New Year's Eve Wine Dinner",
+    "venue": "Tofte's Table",
+    "address": "331 Riverfront St",
+    "city": "Waukesha",
+    "zip": "53189",
+    "neighborhood_or_area": "Downtown Waukesha",
+    "category": "dinner",
+    "date": "2026-12-31",
+    "start_time": "18:00",
+    "end_time": "21:30",
+    "price_text": "$175 including wine pairings and gratuity",
+    "min_price_usd": 175,
+    "max_price_usd": 175,
+    "inclusions": "Multi-course dinner with wine pairings; arrive by 5:45 p.m.; may share a table; nonrefundable",
+    "age_restriction": "21+ with ID",
+    "family_friendly": false,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 25,
+    "official_url": "https://www.toftestable.com/",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/food-drinks/waukesha-new-year-restaurants",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Page updated Dec 29, 2026: '$175', '6-9:30 p.m.', '21 or older with ID', 'Tickets are nonrefundable'.",
+        "supports": [
+          "price_text",
+          "start_time",
+          "end_time",
+          "age_restriction"
+        ]
+      },
+      {
+        "url": "https://www.toftestable.com/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Homepage banner 'ANNOUNCEMENT OF 2026 nye WINE DINNER' confirms event; details on events page not captured.",
+        "supports": [
+          "date",
+          "official_url"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Restaurant banner says '2026 NYE wine dinner'; secondary guide updated Dec 29, 2026",
+    "confidence": "medium",
+    "notes": "Phone (262) 408-5633."
+  },
+  {
+    "name": "New Year's Eve Three-Course Dinner",
+    "venue": "The Commodore - A Bartolotta Restaurant",
+    "address": "1807 Nagawicka Rd",
+    "city": "Hartland",
+    "zip": "53029",
+    "neighborhood_or_area": "Lake Country (Delafield/Hartland)",
+    "category": "dinner",
+    "date": "2026-12-31",
+    "start_time": "16:00",
+    "end_time": "22:00",
+    "price_text": "Starting at $150 per person (three-course); add-ons: shellfish tower 125, caviar 85, lobster tail 30, truffles 45",
+    "min_price_usd": 150,
+    "max_price_usd": null,
+    "inclusions": "Three courses (starters, mains, desserts); optional add-ons",
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 35,
+    "official_url": "https://www.bartolottas.com/commodore/specials/new-years-eve-menu",
+    "ticket_url": "https://www.bartolottas.com/commodore/make-a-reservation",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.bartolottas.com/commodore/specials/new-years-eve-menu",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'NEW YEAR'S EVE - 4 - 10 PM', 'Starting at $150 per person'.",
+        "supports": [
+          "start_time",
+          "end_time",
+          "price_text",
+          "inclusions",
+          "address"
+        ]
+      },
+      {
+        "url": "https://www.visitdelafield.org/events-festivals",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Visit Delafield lists 'New Year's Eve Dinner' Dec 31st, 2026 at The Commodore 4-10 p.m.",
+        "supports": [
+          "date"
+        ]
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/food-drinks/waukesha-new-year-restaurants",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Closed Jan 1.",
+        "supports": [
+          "notes"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Visit Delafield calendar dated December 31st, 2026; Bartolotta page live",
+    "confidence": "high",
+    "notes": "Closed New Year's Day. Phone 262-563-8070."
+  },
+  {
+    "name": "New Year's Eve at The INN",
+    "venue": "The INN",
+    "address": "110 Cottonwood Ave",
+    "city": "Hartland",
+    "zip": "53029",
+    "neighborhood_or_area": "Lake Country",
+    "category": "dinner",
+    "date": "2026-12-31",
+    "start_time": "16:00",
+    "end_time": "20:00",
+    "price_text": "Not listed (a la carte; caviar and seafood platters, sparkling wine)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 35,
+    "official_url": null,
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/food-drinks/waukesha-new-year-restaurants",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'Dec. 31 seatings reported 4-8 p.m.'; call 262-361-4079; Jan 1 'call first'.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Secondary guide updated Dec 29, 2026 only",
+    "confidence": "low",
+    "notes": "Verify directly."
+  },
+  {
+    "name": "Noon Year's Eve (library countdown)",
+    "venue": "Delafield Public Library",
+    "address": "500 Genesee St",
+    "city": "Delafield",
+    "zip": "53018",
+    "neighborhood_or_area": "Delafield",
+    "category": "family",
+    "date": "2026-12-30",
+    "start_time": "11:00",
+    "end_time": "12:30",
+    "price_text": "Free",
+    "min_price_usd": 0,
+    "max_price_usd": 0,
+    "inclusions": "Early New Year countdown at the library; tagged Children, Tweens, Teens, Adults",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 35,
+    "official_url": "https://delafield.librarycalendar.com/events/month",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://delafield.librarycalendar.com/events/month",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'Wednesday, December 30, 2026 at 11:00am - 12:30pm'.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Library calendar dated Dec 30, 2026",
+    "confidence": "high",
+    "notes": "Note: Dec 30, not Dec 31."
+  },
+  {
+    "name": "Noon Year's Eve Party (library)",
+    "venue": "Pewaukee Public Library",
+    "address": "210 Main St",
+    "city": "Pewaukee",
+    "zip": "53072",
+    "neighborhood_or_area": "Pewaukee",
+    "category": "family",
+    "date": "2026-12-30",
+    "start_time": "11:00",
+    "end_time": null,
+    "price_text": "Free",
+    "min_price_usd": 0,
+    "max_price_usd": 0,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": null,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 25,
+    "official_url": null,
+    "ticket_url": "https://allevents.in/pewaukee/noon-years-eve-party/200031078896716",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://allevents.in/pewaukee/new-year",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'Noon Year's Eve Party', Pewaukee Public Library, 'Wed, 30 Dec - 11:00 AM'.",
+        "supports": [
+          "date",
+          "start_time"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Aggregator listing dated Wed Dec 30 (2026 calendar)",
+    "confidence": "low",
+    "notes": "Address is the library's standard address, not from the listing; confirm with library."
+  },
+  {
+    "name": "First Day Hike - Kettle Moraine State Forest, Lapham Peak Unit",
+    "venue": "Lapham Peak Unit (Mike Fort Shelter, Homestead Hollow)",
+    "address": "W329N846 County Hwy C",
+    "city": "Delafield",
+    "zip": "53018",
+    "neighborhood_or_area": "Lapham Peak",
+    "category": "hike",
+    "date": "2027-01-01",
+    "start_time": "11:00",
+    "end_time": "14:00",
+    "price_text": "Free hike; state park sticker or day pass required",
+    "min_price_usd": 0,
+    "max_price_usd": null,
+    "inclusions": "Three guided loops: 1-mile stroller-friendly paved path, ~3-mile and ~4-mile loops; bonfire, hot chocolate and cookies afterward",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 35,
+    "official_url": "https://dnr.wisconsin.gov/events/132561",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://dnr.wisconsin.gov/events/132561",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "DNR event page: Friday, January 1, 2027, 11:00 am-2:00 pm; 'a park sticker or day pass is required'.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "address",
+          "inclusions",
+          "price_text"
+        ]
+      },
+      {
+        "url": "https://www.fox6now.com/news/wisconsin-first-day-hikes-2027-where-go-hiking-new-years-day",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dec 26, 2026 statewide list; Lapham Peak marked guided.",
+        "supports": [
+          "date"
+        ]
+      }
+    ],
+    "year_confirmed_how": "DNR event page dated Jan 1, 2027",
+    "confidence": "high",
+    "notes": "Host: Waukesha/Milwaukee Chapter, Ice Age Trail Alliance (waukmkectychapter@iceagetrail.org). Weather-dependent; ice cleats suggested."
+  },
+  {
+    "name": "HighWater New Year's Day Polar Plunge",
+    "venue": "HighWater Bar & Grill (Golden Lake)",
+    "address": "34422 Delafield Rd",
+    "city": "Summit",
+    "zip": "53066",
+    "neighborhood_or_area": "Lake Country",
+    "category": "plunge",
+    "date": "2027-01-01",
+    "start_time": "12:00",
+    "end_time": "14:00",
+    "price_text": "Kids $15; adults $30 (per North Shore Family Adventures; not on venue page)",
+    "min_price_usd": 15,
+    "max_price_usd": 30,
+    "inclusions": "Family plunge at noon; adults-only plunge at 2 pm; proceeds to MS Just Keep Moving; registration required",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": true,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 40,
+    "official_url": "https://highwaterbarandgrill.com/",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://highwaterbarandgrill.com/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'2027 Polar Plunge'; 'Family Plunge at noon'; 'Adults Only Plunge will be at 2pm'; 'REGISTRATION REQUIRED'; MS Just Keep Moving.",
+        "supports": [
+          "date",
+          "start_time",
+          "inclusions"
+        ]
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/seasonal-guides/polar-plunge-milwaukee",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Updated Dec 29, 2026: Fri Jan 1, 2027; kids $15, adults $30.",
+        "supports": [
+          "price_text",
+          "date"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Venue page headed '2027 Polar Plunge'",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Noon Year's Eve 5K Run/Ruck, 1.5 Mile Walk, Kiddos 1K and Noon Ball Drop",
+    "venue": "Meadow View Elementary School",
+    "address": "1500 Whalen Dr",
+    "city": "Oconomowoc",
+    "zip": "53066",
+    "neighborhood_or_area": "Oconomowoc",
+    "category": "family",
+    "date": "2026-12-31",
+    "start_time": "09:00",
+    "end_time": "12:30",
+    "price_text": "5K Run / 5K Ruck / 1.5 Mile Walk $40 each (price increases after Dec 29, 2026 11:59pm); Kiddos 1K (12 and under) free with registration",
+    "min_price_usd": 0,
+    "max_price_usd": 40,
+    "inclusions": "Packet pickup 9 AM; 5K/walk 10 AM; activities 11 AM; Kiddos 1K 11:15 AM; noon ball drop; closes 12:30 PM; race-day electronic registration allowed",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": true,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 40,
+    "official_url": "https://runsignup.com/Race/Info/WI/Oconomowoc/NoonYearsEve",
+    "ticket_url": "https://runsignup.com/Race/Info/WI/Oconomowoc/NoonYearsEve",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://runsignup.com/Race/Info/WI/Oconomowoc/NoonYearsEve",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Event date December 31, 2026; schedule and prices quoted; Silver Circle Sports Events with City of Oconomowoc Parks & Rec.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "price_text",
+          "inclusions",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "RunSignup page dated Dec 31, 2026",
+    "confidence": "high",
+    "notes": "Kiddos 1K registration ends Dec 31, 2026 10:30am."
+  },
+  {
+    "name": "New Year's SMOKIN' EVE Gala",
+    "venue": "Smoke on the Water",
+    "address": null,
+    "city": "Okauchee",
+    "zip": "53069",
+    "neighborhood_or_area": "Okauchee Lake",
+    "category": "dinner",
+    "date": "2026-12-31",
+    "start_time": "18:00",
+    "end_time": null,
+    "price_text": "$96.08 including tax and gratuity (three-course dinner); no cover from 9 p.m. for dancing only",
+    "min_price_usd": 0,
+    "max_price_usd": 96.08,
+    "inclusions": "Doors 6 p.m., dinner 7 p.m., dancing after; dancing-only free after 9 p.m.",
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 40,
+    "official_url": null,
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/food-drinks/waukesha-new-year-restaurants",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Updated Dec 29, 2026: doors 6, dinner 7, $96.08, no cover from 9 p.m.",
+        "supports": [
+          "date",
+          "start_time",
+          "price_text",
+          "inclusions"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Secondary guide updated Dec 29, 2026 only (official page not reached; search budget exhausted)",
+    "confidence": "low",
+    "notes": "Verify with venue before publishing."
+  },
+  {
+    "name": "Foolery's New Year's Polar Plunge",
+    "venue": "Foolery's Liquid Therapy",
+    "address": "N52W35091 Lake Dr",
+    "city": "Okauchee",
+    "zip": "53069",
+    "neighborhood_or_area": "Okauchee Lake",
+    "category": "plunge",
+    "date": "2027-01-01",
+    "start_time": "12:00",
+    "end_time": null,
+    "price_text": "Not listed (charity plunge)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": null,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 40,
+    "official_url": null,
+    "ticket_url": null,
+    "social_url": "https://www.facebook.com/events/4276581819299464/",
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/seasonal-guides/polar-plunge-milwaukee",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Updated Dec 29, 2026: Fri Jan 1, 2027 noon; Facebook event link.",
+        "supports": [
+          "date",
+          "start_time",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Secondary guide (updated Dec 29, 2026) citing a Facebook event; FB not fetchable",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "name": "Country Christmas drive-through light show (final nights)",
+    "venue": "The Ingleside Hotel",
+    "address": "2810 Golf Rd",
+    "city": "Pewaukee",
+    "zip": "53072",
+    "neighborhood_or_area": "Pewaukee / I-94",
+    "category": "family",
+    "date": "2026-12-31",
+    "start_time": "17:00",
+    "end_time": "21:00",
+    "price_text": "$30 carload/minivan Sun-Thu; $35 Fri & Sat",
+    "min_price_usd": 30,
+    "max_price_usd": 35,
+    "inclusions": "Drive-through holiday light display; season Nov 27, 2026 - Jan 2, 2027; Sun-Thu 5-9 pm, Fri-Sat 5-10 pm (so Dec 31 Thu 5-9 pm at $30; Jan 1 Fri 5-10 pm at $35)",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 25,
+    "official_url": "https://www.theinglesidehotel.com/specials-events/country-christmas",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.theinglesidehotel.com/specials-events/country-christmas",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'November 27, 2026 - January 2, 2027'; hours and carload prices quoted.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "price_text"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Official page states 2026-27 season dates",
+    "confidence": "high",
+    "notes": "Page does not call out Dec 31/Jan 1 specifically; both fall within the stated season. No NYE hotel package found at Ingleside. No Pewaukee Lake plunge found."
+  },
+  {
+    "name": "Epic Events by Holly's New Year's Eve Party (ages 45+)",
+    "venue": "Sheraton Milwaukee Brookfield Hotel",
+    "address": "375 S Moorland Rd",
+    "city": "Brookfield",
+    "zip": "53005",
+    "neighborhood_or_area": "Brookfield",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "19:00",
+    "end_time": "00:15",
+    "price_text": "$85 (Visit Brookfield / Square checkout); aggregator listings show $92.55-$95 with fees",
+    "min_price_usd": 85,
+    "max_price_usd": 95,
+    "inclusions": "Holiday-inspired appetizers at 7 PM, late-night pizza and desserts, live band at 8 PM, dance floor with party lights, champagne toast at midnight, cash bar; cocktail attire",
+    "age_restriction": "Adults 45+",
+    "family_friendly": false,
+    "reservation_required": true,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 20,
+    "official_url": "https://www.visitbrookfield.com/event/epic-events-by-hollys-new-years-eve-party/",
+    "ticket_url": "https://checkout.square.site/merchant/106JW1XP6JFN7/checkout/GPJABF62TUYVG5I42PQRIQK5",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.visitbrookfield.com/event/epic-events-by-hollys-new-years-eve-party/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dec 31, 2026 - Jan 1, 2027, 7:00 pm-12:15 am, $85, 45+, Sheraton address, inclusions.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "price_text",
+          "inclusions",
+          "age_restriction",
+          "address"
+        ]
+      },
+      {
+        "url": "https://allevents.in/brookfield/ring-in-2027-nye-party-for-adults-ages-45-tickets/80002108528643",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'Ring In 2027 NYE Party for Adults Ages 45+' $95.",
+        "supports": [
+          "price_text"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Visit Brookfield listing 'Ring in 2027'",
+    "confidence": "high",
+    "notes": "Last year's edition was at Embassy Suites Brookfield ($75); 2026 is at the Sheraton."
+  },
+  {
+    "name": "Greg Warren: Impulse Buy Comedy Tour (NYE and NYD shows)",
+    "venue": "Milwaukee Improv",
+    "address": "20110 Lower Union St",
+    "city": "Brookfield",
+    "zip": "53045",
+    "neighborhood_or_area": "The Corners of Brookfield",
+    "category": "other",
+    "date": "2026-12-31",
+    "start_time": "17:00",
+    "end_time": null,
+    "price_text": "Not listed on schedule page",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": "Dec 31 showtimes 5:00pm and 7:30pm (Main Room); Jan 1-2, 2027: 3 shows",
+    "age_restriction": "Typically 21+ (club policy; not stated on listing)",
+    "family_friendly": false,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 20,
+    "official_url": "https://improv.com/milwaukee/",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://improv.com/milwaukee/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'Greg Warren : Impulse Buy Comedy Tour' Thu Dec 31 '5:00pm 7:30pm @ Main Room'; 'Jan 1-2 ... 3 shows'.",
+        "supports": [
+          "date",
+          "start_time",
+          "inclusions"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Schedule weekday labels match 2026-27 calendar (Thu Dec 31, Fri Jan 1)",
+    "confidence": "medium",
+    "notes": "No late countdown show listed; 7:30 show ends before midnight."
+  },
+  {
+    "name": "New Year's Eve a la carte specials",
+    "venue": "Mr. B's - A Bartolotta Steakhouse (Brookfield)",
+    "address": "18380 W Capitol Dr",
+    "city": "Brookfield",
+    "zip": "53045",
+    "neighborhood_or_area": "Brookfield",
+    "category": "dinner",
+    "date": "2026-12-31",
+    "start_time": "16:00",
+    "end_time": null,
+    "price_text": "A la carte specials; prices not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 20,
+    "official_url": "https://www.bartolottas.com/mr-bs-brookfield",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/food-drinks/waukesha-new-year-restaurants",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Updated Dec 29, 2026: 'from 4 p.m.; call for last seating', 262-790-7005; Jan 1 closed.",
+        "supports": [
+          "date",
+          "start_time",
+          "reservation_required"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Secondary guide updated Dec 29, 2026; Bartolotta Brookfield page not fetched",
+    "confidence": "low",
+    "notes": "Closed Jan 1. Mr. B's Mequon URL returned 404; Mequon NYE unconfirmed."
+  },
+  {
+    "name": "New Year's Day brunch",
+    "venue": "Cafe Hollander Brookfield",
+    "address": "20150 Union St",
+    "city": "Brookfield",
+    "zip": "53045",
+    "neighborhood_or_area": "The Corners of Brookfield",
+    "category": "brunch",
+    "date": "2027-01-01",
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "price_text": "A la carte",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 20,
+    "official_url": null,
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/food-drinks/waukesha-new-year-restaurants",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Updated Dec 29, 2026: Dec 31 8 a.m.-10 p.m.; Jan 1 8 a.m.-11 p.m., brunch 8 a.m.-2 p.m.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Secondary guide updated Dec 29, 2026",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "name": "New Year's Eve hours (no special event)",
+    "venue": "Anvil Pub & Grille (Cedar Creek Settlement)",
+    "address": "N70 W6340 Bridge Rd",
+    "city": "Cedarburg",
+    "zip": "53012",
+    "neighborhood_or_area": "Cedar Creek Settlement",
+    "category": "other",
+    "date": "2026-12-31",
+    "start_time": "11:00",
+    "end_time": "15:00",
+    "price_text": "Regular menu",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 30,
+    "official_url": "https://cedarburganvil.com/",
+    "ticket_url": "https://www.exploretock.com/anvilpubgrille",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://cedarburganvil.com/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'New Year's Eve - 11:00- 3:00'; 'New Year's Day- Closed'; 'January 2- Closed'; no year indicated.",
+        "supports": [
+          "start_time",
+          "end_time",
+          "notes"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Not confirmed - holiday-hours block carries no year",
+    "confidence": "low",
+    "notes": "Closes 3 p.m. NYE; closed Jan 1-2. No NYE events found at Rebellion Brewing, Fermentorium, Stilt House or Cedar Creek Winery (search budget exhausted before direct site checks)."
+  },
+  {
+    "name": "New Year's Eve dinner (Chef Connor McNeil)",
+    "venue": "Joey Gerard's - A Bartolotta Supper Club",
+    "address": "5601 Broad St",
+    "city": "Greendale",
+    "zip": "53129",
+    "neighborhood_or_area": "Historic Downtown Greendale",
+    "category": "dinner",
+    "date": "2026-12-31",
+    "start_time": "16:00",
+    "end_time": "22:00",
+    "price_text": "A la carte NYE specials; prices on menu page (not captured)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 20,
+    "official_url": "https://www.bartolottas.com/joey-gerards/specials/new-years-eve-menu",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.bartolottas.com/joey-gerards",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'NEW YEARS EVE - 4 - 10 PM'; 'NEW YEAR'S DAY - CLOSED'; 414-858-1900; address 5601 Broad Street.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Bartolotta page live with 2026 footer; Milwaukee Mag 2026 roundup lists it",
+    "confidence": "medium",
+    "notes": "Closed Jan 1."
+  },
+  {
+    "name": "NYE Rock-N-Roll Dance Party with The Do Wa Wa",
+    "venue": "Clifford's Supper Club",
+    "address": "10418 W Forest Home Ave",
+    "city": "Hales Corners",
+    "zip": "53130",
+    "neighborhood_or_area": "Hales Corners",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "20:30",
+    "end_time": "00:00",
+    "price_text": "Advance $40 ($45 at door); $44 online incl. fees",
+    "min_price_usd": 40,
+    "max_price_usd": 45,
+    "inclusions": "Doors 8:30 PM, dancing 9 PM; live music by The Do Wa Wa; hats, horns, midnight bubbly, late-night smorgasbord; dinner separate (Surf & Turf special, reservations required)",
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": true,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 20,
+    "official_url": "https://allevents.in/hales-corners/nye-rock-n-roll-dance-party-tickets/80001095164929",
+    "ticket_url": "https://allevents.in/hales-corners/nye-rock-n-roll-dance-party-tickets/80001095164929",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://allevents.in/hales-corners/nye-rock-n-roll-dance-party-tickets/80001095164929",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Thu Dec 31, 2026; doors 8:30; $40 adv/$45 door; inclusions; Clifford's 414-425-6226 cash; JimmyPrinceShow.com PayPal.",
+        "supports": [
+          "date",
+          "start_time",
+          "price_text",
+          "inclusions",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Listing dated Dec 31, 2026",
+    "confidence": "medium",
+    "notes": "Tickets limited."
+  },
+  {
+    "name": "NYE 2027 Blacklight Glow Party (Goth Barge, Subspace)",
+    "venue": "X-Ray Arcade",
+    "address": "5036 S Packard Ave",
+    "city": "Cudahy",
+    "zip": "53110",
+    "neighborhood_or_area": "Cudahy",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "21:00",
+    "end_time": "02:00",
+    "price_text": "Not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": null,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 15,
+    "official_url": null,
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeemag.com/close-out-2026-at-these-new-years-eve-events/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'NYE 2027 Blacklight Glow Party', X-Ray Arcade Cudahy, 9:00 p.m.-2:00 a.m., Goth Barge and Subspace perform.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "inclusions"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Milwaukee Magazine 2026 roundup ('Close Out 2026')",
+    "confidence": "medium",
+    "notes": "Address from venue's known location, not the article."
+  },
+  {
+    "name": "Shorewood Polar Plunge and Chili Cook-Off",
+    "venue": "Atwater Beach / Atwater Park",
+    "address": "4000 N Lake Dr",
+    "city": "Shorewood",
+    "zip": "53211",
+    "neighborhood_or_area": "Shorewood",
+    "category": "plunge",
+    "date": "2027-01-01",
+    "start_time": "11:00",
+    "end_time": "13:00",
+    "price_text": "Plunge free; Chili Passport $5 donation to Kinship",
+    "min_price_usd": 0,
+    "max_price_usd": 5,
+    "inclusions": "Gather 11 am, plunge at noon ('It's high noon!'); free coffee/hot chocolate; chili sampling around Shorewood 1-4 pm, winner 4-5 pm",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 12,
+    "official_url": "https://www.thegentlemenofshorewood.com/polar-plunge.html",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.thegentlemenofshorewood.com/polar-plunge.html",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Organizer page: January 1, 2027; 11 am-1 pm; noon plunge; $5 Chili Passport.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "price_text",
+          "inclusions"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Organizer page states 2027",
+    "confidence": "high",
+    "notes": "2027 cook-off details 'pending'."
+  },
+  {
+    "name": "New Year's Eve Party: Tinker Boys, torchlight parade and fireworks",
+    "venue": "Little Switzerland Ski Area",
+    "address": "105 Cedar Creek Rd",
+    "city": "Slinger",
+    "zip": "53086",
+    "neighborhood_or_area": "Slinger",
+    "category": "skiing-tubing",
+    "date": "2026-12-31",
+    "start_time": "19:00",
+    "end_time": "00:30",
+    "price_text": "Party price not listed; lift tickets sold online ('Buy Tickets in Advance and Save!')",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": "Live music Tinker Boys 7:30 PM-12:30 AM; torchlight parade 10:30 PM; fireworks 10:30 PM; skiing/tubing open 9 AM-9:30 PM daily Dec 19-Jan 2 (holiday hours) - applies to both Dec 31 and Jan 1",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 40,
+    "official_url": "https://www.littleswitz.com/",
+    "ticket_url": "https://allevents.in/slinger/new-years-party/200031342222609",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.littleswitz.com/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'Celebrate 2026 & kickoff 2027 with us!' under 'New Year's Eve'; address.",
+        "supports": [
+          "date",
+          "address"
+        ]
+      },
+      {
+        "url": "https://www.littleswitz.com/mountain-info/hours",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Holiday hours 'Saturday, December 19th-Saturday, January 2nd' '9AM - 9:30PM' Mon-Sun.",
+        "supports": [
+          "start_time",
+          "inclusions"
+        ]
+      },
+      {
+        "url": "https://allevents.in/slinger/new-years-party/200031342222609",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Thu Dec 31, 2026 7 PM-12:30 AM; Tinker Boys 7:30; torchlight parade and fireworks 10:30 PM.",
+        "supports": [
+          "start_time",
+          "end_time",
+          "inclusions"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Resort site says 'Celebrate 2026 & kickoff 2027'",
+    "confidence": "high",
+    "notes": "MLK Day (1/18/27) and Presidents' Day (2/15/27) also listed on hours page."
+  },
+  {
+    "name": "New Year's Eve Fireworks",
+    "venue": "Sunburst Ski Area",
+    "address": "8355 Prospect Dr",
+    "city": "Kewaskum",
+    "zip": "53040",
+    "neighborhood_or_area": "Kewaskum (northern Washington County)",
+    "category": "skiing-tubing",
+    "date": "2026-12-31",
+    "start_time": "21:00",
+    "end_time": "22:00",
+    "price_text": "Not listed; lift/tubing prices in My Sunburst account",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": "'Join us new years eve at 9pm for an out of this world experience' - fireworks 9-10 pm; skiing and tubing",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 55,
+    "official_url": "http://skisunburst.com/",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "http://skisunburst.com/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'New Years Eve Fireworks, Dec 31, 9:00 pm to 10:00 pm'; address; hours may be adjusted.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Live site event calendar lists Dec 31 (year implied by current season)",
+    "confidence": "medium",
+    "notes": "Roughly 55 minutes from downtown - slightly outside the 45-minute radius; include as 'worth the drive' or drop."
+  },
+  {
+    "name": "First Day Hike - Kettle Moraine State Forest, Pike Lake Unit",
+    "venue": "Pike Lake Unit amphitheater",
+    "address": "3250 Kettle Moraine Rd",
+    "city": "Hartford",
+    "zip": "53027",
+    "neighborhood_or_area": "Pike Lake / Hartford",
+    "category": "hike",
+    "date": "2027-01-01",
+    "start_time": "12:00",
+    "end_time": "14:00",
+    "price_text": "Free (state park admission normally required; page silent)",
+    "min_price_usd": 0,
+    "max_price_usd": null,
+    "inclusions": "Three guided hikes with DNR staff and Ice Age Trail Alliance: 0.5-mile boardwalk loop, 2-mile green trail, 3-mile orange trail; bonfire after",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 45,
+    "official_url": "https://dnr.wisconsin.gov/events/131521",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://dnr.wisconsin.gov/events/131521",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Friday, January 1, 2027, 12:00-2:00 pm; meet at amphitheater; contact Jessica Fossell 262-670-3400.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "address",
+          "inclusions"
+        ]
+      }
+    ],
+    "year_confirmed_how": "DNR event page dated Jan 1, 2027",
+    "confidence": "high",
+    "notes": "Canceled only for extreme cold or unsafe trails (forecast is mild)."
+  },
+  {
+    "name": "Last Call for 2026! Beek's NYE Bash",
+    "venue": "Beek's Pizza (per address)",
+    "address": "326 Commerce St",
+    "city": "West Bend",
+    "zip": "53095",
+    "neighborhood_or_area": "Downtown West Bend",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "19:00",
+    "end_time": null,
+    "price_text": "Not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": null,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 45,
+    "official_url": null,
+    "ticket_url": "https://allevents.in/west-bend/last-call-for-2026-beeks-nye-bash/200031176756700",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://allevents.in/west-bend-wi/new-year",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'Last Call for 2026! | Beek's NYE Bash' 7:00 PM Dec 31, 326 Commerce St.",
+        "supports": [
+          "date",
+          "start_time",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Listing title 'Last Call for 2026'",
+    "confidence": "low",
+    "notes": "Other West Bend listings same source: 'NYE at the VFW!' 4 PM (260 Sand Dr); 'Random Riot at Blondiepop' 8:30 PM; 'Washington/Ozaukee County New Years Eve Meet Up' 7 PM at Game Over, 226 N 6th Ave. Schauer Arts Center (Hartford): no Dec 31 show found."
+  },
+  {
+    "name": "East Troy New Year's Eve Ball Drop (kid drop 8 PM, midnight party)",
+    "venue": "East Troy Village Square Park",
+    "address": "2096 Church St",
+    "city": "East Troy",
+    "zip": "53120",
+    "neighborhood_or_area": "Downtown East Troy",
+    "category": "family",
+    "date": "2026-12-31",
+    "start_time": "20:00",
+    "end_time": "00:00",
+    "price_text": "Free",
+    "min_price_usd": 0,
+    "max_price_usd": 0,
+    "inclusions": "Kid-friendly 8 PM ball drop; midnight party with DJ JJJ; beverage bar 7-8:30 PM and 11 PM-midnight; final East Troy Lights presentation of the season; presented by Allan Integrated Control Systems",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 40,
+    "official_url": "https://www.travelwisconsin.com/events/east-troy-s-new-year-s-eve-ball-drop",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.travelwisconsin.com/events/east-troy-s-new-year-s-eve-ball-drop",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'Ring in 2027 on Dec. 31'; Dec 31, 2026-Jan 1, 2027; 8 PM-midnight; free; 262-642-3770.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "price_text",
+          "inclusions",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Travel Wisconsin listing says 'Ring in 2027'",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "New Year's Eve live music: The Cheap Shots and Carmyn (free)",
+    "venue": "Alpine Valley Resort - Valley View Lounge",
+    "address": "W2501 County Road D",
+    "city": "Elkhorn",
+    "zip": "53121",
+    "neighborhood_or_area": "Alpine Valley",
+    "category": "skiing-tubing",
+    "date": "2026-12-31",
+    "start_time": null,
+    "end_time": null,
+    "price_text": "Free event (live band); lift tickets separate",
+    "min_price_usd": 0,
+    "max_price_usd": null,
+    "inclusions": "'Join us on NEW YEARS EVE for our live band. This is FREE event'; NYE band The Cheap Shots plus Carmyn; slopes open 9am-10pm during holiday period; Jan 1 live music (Patrick Van Bibber, Jacob Mast)",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 45,
+    "official_url": "https://www.alpinevalleyresort.com/",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.alpinevalleyresort.com/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dec 31 live music listings; 'Hours:9am-10pm during holiday period'; address.",
+        "supports": [
+          "date",
+          "inclusions",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Live site calendar for current season (Dec 31 / Jan 1 entries)",
+    "confidence": "medium",
+    "notes": "No torchlight parade or fireworks mentioned."
+  },
+  {
+    "name": "Casino Royale New Year's Eve Gala",
+    "venue": "3 Acres",
+    "address": "5844 Douglas Ave",
+    "city": "Racine",
+    "zip": "53402",
+    "neighborhood_or_area": "Racine (north side)",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "18:00",
+    "end_time": "01:00",
+    "price_text": "Individual $99; Couples $195; Reserved table of 8 $750; VIP unlimited beverage add-on $50 (online fees push range to $58.24-$846.27)",
+    "min_price_usd": 99,
+    "max_price_usd": 750,
+    "inclusions": "Red carpet arrival 6 PM, dinner buffet 7 PM, DJ & dancing 8:30, casino prize announcements 11, countdown midnight, last call 12:30; $1,000 play money per guest (no real wagering); two bottles of champagne per table of 8; photo wall; cash bar; cocktail/formal attire encouraged",
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": true,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 35,
+    "official_url": "https://allevents.in/racine/casino-royale-new-years-eve-gala/100002004428890770",
+    "ticket_url": "https://allevents.in/racine/casino-royale-new-years-eve-gala/100002004428890770",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://allevents.in/racine/casino-royale-new-years-eve-gala/100002004428890770",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Thu Dec 31, 2026 6 PM-Fri Jan 1, 2027 1 AM; schedule, tiers, inclusions; organizer 3 Acres.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "price_text",
+          "inclusions",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Listing dated Dec 31, 2026 ('Countdown to 2027!')",
+    "confidence": "medium",
+    "notes": "HobNob, Racine Zoo, Roma Lodge, DeKoven, Reefpoint: no 2026 NYE listings found."
+  },
+  {
+    "name": "Racine Splash and Dash New Year's Day plunge (+ optional 5K)",
+    "venue": "North Beach",
+    "address": "100 Kewaunee St",
+    "city": "Racine",
+    "zip": "53402",
+    "neighborhood_or_area": "Racine lakefront",
+    "category": "plunge",
+    "date": "2027-01-01",
+    "start_time": "12:00",
+    "end_time": null,
+    "price_text": "Plunge historically free/donation; 5K historically $25 (DashAndSplash5K.run)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": false,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 35,
+    "official_url": null,
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/seasonal-guides/polar-plunge-milwaukee",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Updated Dec 29, 2026: 'Traditionally noon, Jan 1. 2027 not confirmed'.",
+        "supports": [
+          "date",
+          "start_time",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "NOT confirmed for 2027",
+    "confidence": "low",
+    "notes": "Do not publish as confirmed."
+  },
+  {
+    "name": "New Year's Eve Masquerade Party",
+    "venue": "The Marianne Wedding & Event Venue",
+    "address": "625 57th St",
+    "city": "Kenosha",
+    "zip": "53140",
+    "neighborhood_or_area": "Downtown Kenosha",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "20:00",
+    "end_time": "01:00",
+    "price_text": "Enchanted Admission $70 (one tier sold out); Couples Deluxe $110 (sold out) / $120",
+    "min_price_usd": 70,
+    "max_price_usd": 120,
+    "inclusions": "DJ Mikey Fast Life, midnight champagne toast, mystery key prizes, roaming performers, desserts, tattoo artist; masks mandatory",
+    "age_restriction": "21+",
+    "family_friendly": false,
+    "reservation_required": true,
+    "availability_status": "limited",
+    "drive_minutes_from_downtown": 45,
+    "official_url": "https://allevents.in/kenosha/new-years-eve-masquerade-party/100002004170385574",
+    "ticket_url": "https://allevents.in/kenosha/new-years-eve-masquerade-party/100002004170385574",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://allevents.in/kenosha/new-years-eve-masquerade-party/100002004170385574",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Thu 31 Dec 2026 8 PM-1 AM; tiers and sold-out flags; 21+; masks mandatory.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "price_text",
+          "age_restriction",
+          "inclusions",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Listing dated Dec 31, 2026",
+    "confidence": "medium",
+    "notes": "Also in Kenosha Dec 31: Kenosha Komets NYE Open Skate 1 PM (7727 60th Ave); NYE Dinner at The 1844 Table & Mash 4 PM; Jan 1: Ambassadors Annual New Year Breakfast 9 AM at Mason's Eatery & Pub (allevents.in/kenosha/new-year)."
+  },
+  {
+    "name": "Kenosha January 1st Polar Plunge",
+    "venue": "Simmons Island Beach House",
+    "address": "5001 Simmons Island Rd",
+    "city": "Kenosha",
+    "zip": "53140",
+    "neighborhood_or_area": "Simmons Island",
+    "category": "plunge",
+    "date": "2027-01-01",
+    "start_time": "11:00",
+    "end_time": null,
+    "price_text": "Donations to Kenosha County Scout Leaders Rescue Squad",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 45,
+    "official_url": null,
+    "ticket_url": "https://allevents.in/kenosha/january-1st-polar-plunge/200031388290601",
+    "social_url": "https://www.facebook.com/events/1486280337016935/",
+    "sources": [
+      {
+        "url": "https://allevents.in/kenosha/new-year",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'January 1st Polar Plunge' Fri Jan 1, 2027 11:00 AM, Simmons Island Beach House.",
+        "supports": [
+          "date",
+          "start_time"
+        ]
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/seasonal-guides/polar-plunge-milwaukee",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Updated Dec 29, 2026: 11 a.m.; organizer Diver Dan's Scuba; address.",
+        "supports": [
+          "address",
+          "inclusions"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Aggregator listing dated Jan 1, 2027 plus guide updated Dec 29, 2026",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "Port Washington Polar Bear Plunge",
+    "venue": "South Beach",
+    "address": "South Beach",
+    "city": "Port Washington",
+    "zip": "53074",
+    "neighborhood_or_area": "Port Washington lakefront",
+    "category": "plunge",
+    "date": "2027-01-01",
+    "start_time": "14:00",
+    "end_time": null,
+    "price_text": "Free (historically)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 35,
+    "official_url": null,
+    "ticket_url": null,
+    "social_url": "https://www.facebook.com/PW.PolarBear/",
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/seasonal-guides/polar-plunge-milwaukee",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Updated Dec 29, 2026: 'Past years: 2 p.m., Jan 1. 2027 not confirmed'.",
+        "supports": [
+          "date",
+          "start_time"
+        ]
+      }
+    ],
+    "year_confirmed_how": "NOT confirmed for 2027",
+    "confidence": "low",
+    "notes": "Harry's / downtown Port Washington NYE: nothing found (search budget exhausted)."
+  },
+  {
+    "name": "First Day Hike - Harrington Beach State Park",
+    "venue": "Harrington Beach State Park (campfire ring behind Ansay Welcome Center)",
+    "address": "531 County Highway D",
+    "city": "Belgium",
+    "zip": "53004",
+    "neighborhood_or_area": "Ozaukee County lakeshore",
+    "category": "hike",
+    "date": "2027-01-01",
+    "start_time": "12:00",
+    "end_time": "14:00",
+    "price_text": "Free hike; park admission required",
+    "min_price_usd": 0,
+    "max_price_usd": null,
+    "inclusions": "Guided 2.5-3 mile hike with Harrington Beach Hikers Meetup Group; campfire, hot cocoa and snacks",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 40,
+    "official_url": "https://dnr.wisconsin.gov/events/132516",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://dnr.wisconsin.gov/events/132516",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Friday, January 1, 2027, 12:00-2:00 pm; 'Park admission is required'; Friends of Harrington Beach State Park.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "address",
+          "inclusions",
+          "price_text"
+        ]
+      }
+    ],
+    "year_confirmed_how": "DNR event page dated Jan 1, 2027",
+    "confidence": "high",
+    "notes": "Weather-dependent."
+  },
+  {
+    "name": "First Day Hike - Richard Bong State Recreation Area",
+    "venue": "Shelter 1, Richard Bong State Recreation Area",
+    "address": "26313 Burlington Rd",
+    "city": "Kansasville",
+    "zip": "53139",
+    "neighborhood_or_area": "Kenosha County (west)",
+    "category": "hike",
+    "date": "2027-01-01",
+    "start_time": "12:00",
+    "end_time": "14:00",
+    "price_text": "Free hike (vehicle admission normally required; page silent); hot cocoa/cider/s'mores sold by friends group",
+    "min_price_usd": 0,
+    "max_price_usd": null,
+    "inclusions": "Naturalist send-off 12:30 pm on ~2-mile green trail; fire; leashed dogs OK outdoors",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 45,
+    "official_url": "https://dnr.wisconsin.gov/events/131511",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://dnr.wisconsin.gov/events/131511",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Friday, January 1, 2027, 12:00-2:00 p.m.; details quoted.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "address",
+          "inclusions"
+        ]
+      }
+    ],
+    "year_confirmed_how": "DNR event page dated Jan 1, 2027",
+    "confidence": "high",
+    "notes": "Kettle Moraine Southern Unit also lists a (non-guided) First Day Hike Jan 1, 2027; Havenwoods (city) and Kohler-Andrae (10 a.m., ~60 min) are outside this slice."
+  },
+  {
+    "name": "Enchanted Forest: A Magical New Year's Eve at Maxwell Mansion",
+    "venue": "Maxwell Mansion",
+    "address": "304 S Wells St",
+    "city": "Lake Geneva",
+    "zip": "53147",
+    "neighborhood_or_area": "Lake Geneva",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "19:00",
+    "end_time": "01:00",
+    "price_text": "$130 per person + tax and service charge ($164.58 total)",
+    "min_price_usd": 130,
+    "max_price_usd": 164.58,
+    "inclusions": "Welcome potion, tarot reader, personalized poetry, Enchanted Key Quest, DJ and dancing, heavy hors d'oeuvres, attire contest, midnight champagne toast, party favors; overnight stays Dec 31 include two tickets",
+    "age_restriction": "21+ ('Must be 21 or over, no exceptions')",
+    "family_friendly": false,
+    "reservation_required": true,
+    "availability_status": "sold_out",
+    "drive_minutes_from_downtown": 60,
+    "official_url": "https://staymaxwell.com/nye",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://staymaxwell.com/nye",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Thursday, December 31, 2026; 7pm-1am; $130; 21+; 'our party is officially SOLD OUT!'",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "price_text",
+          "inclusions",
+          "age_restriction",
+          "availability_status",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Venue page dated Dec 31, 2026",
+    "confidence": "high",
+    "notes": "Sold out; hotel booking (staymm.com/book) may still include tickets."
+  },
+  {
+    "name": "New Year's Eve dining and parties at Grand Geneva Resort & Spa",
+    "venue": "Grand Geneva Resort & Spa (Geneva ChopHouse, Ristorante Brissago, Grand Cafe, Lobby Lounge, Evolve, Mountain Top)",
+    "address": "7036 Grand Geneva Way",
+    "city": "Lake Geneva",
+    "zip": "53147",
+    "neighborhood_or_area": "Lake Geneva",
+    "category": "dinner",
+    "date": "2026-12-31",
+    "start_time": "16:00",
+    "end_time": "02:00",
+    "price_text": "Geneva ChopHouse four-course $150 pp; Ristorante Brissago four-course $120 pp; Grand Cafe $64 adults / $25 ages 6-12 / $15 ages 2-5 (plus tax & gratuity); Lobby Lounge and Evolve no reservation, menu pricing",
+    "min_price_usd": 15,
+    "max_price_usd": 150,
+    "inclusions": "Dinners 4-10 pm with champagne toast; Lobby Lounge: Dan Trudell Trio 9 pm-1 am, balloon drop at midnight; Evolve Lounge: DJ Downtown Harrison 8 pm-2 am; Leinenkugel's Mountain Top Lodge food/bev until 10 pm; 'NYE Hills & Thrills' 2-night family package (4 lift tickets, Forum Ballroom family dinner/party, 10 pm balloon drop) valid Dec 30-Jan 1, 2027 - SOLD OUT, price not listed",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": true,
+    "availability_status": "limited",
+    "drive_minutes_from_downtown": 60,
+    "official_url": "https://www.visitlakegeneva.com/blog/post/new-years-eve-celebrations-in-lake-geneva/",
+    "ticket_url": "https://www.grandgeneva.com/nye-hills-and-thrills-package",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.visitlakegeneva.com/blog/post/new-years-eve-celebrations-in-lake-geneva/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "VISIT Lake Geneva blog dated Dec 14, 2026: all venue times and prices; menu PDFs dated 2026-09-29.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "price_text",
+          "inclusions"
+        ]
+      },
+      {
+        "url": "https://www.grandgeneva.com/nye-hills-and-thrills-package",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'Valid December 30-January 1, 2027'; sold out; inclusions; Mountain Top holiday hours 9am-9pm Dec 18, 2026-Jan 3, 2027.",
+        "supports": [
+          "inclusions",
+          "availability_status",
+          "address"
+        ]
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/road-trips/wisconsin-new-year-traditions",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Corroborates $150/$120/$64 dinners 4-10 p.m.",
+        "supports": [
+          "price_text"
+        ]
+      }
+    ],
+    "year_confirmed_how": "VISIT Lake Geneva post dated Dec 14, 2026 ('welcoming 2027'); Grand Geneva package page states 2027",
+    "confidence": "high",
+    "notes": "Dinner reservations (262) 249-4788."
+  },
+  {
+    "name": "Lake Lawn Resort New Year's Eve: 'Midnight at the Lake' package, Full Party Experience, Party-Only Pass, Jan 1 brunch",
+    "venue": "Lake Lawn Resort",
+    "address": "2400 E Geneva St",
+    "city": "Delavan",
+    "zip": "53115",
+    "neighborhood_or_area": "Delavan Lake",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "18:00",
+    "end_time": "01:00",
+    "price_text": "Overnight package 'Starting at $549' (2 adults + 2 kids, Lodge Queen) - SOLD OUT; Full Party Experience and Party-Only Pass (10 PM-1 AM) prices not listed; Jan 1 brunch 9 a.m.-1 p.m. $45 per adult (per NSFA)",
+    "min_price_usd": 45,
+    "max_price_usd": 549,
+    "inclusions": "Package: one night, $50 resort credit, NYE dinner buffet 6:30-8:30 PM, family Glow Party & DJ (Geneva Ballroom 6-10 PM), Geneva Club lounge 6 PM-1 AM, 'Countdown Continues' live band 10 PM-1 AM, sparkling cider toast 10 PM, midnight toast; cash bars; party-only pass: under-18 welcome in two rooms with parent",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": true,
+    "availability_status": "limited",
+    "drive_minutes_from_downtown": 60,
+    "official_url": "https://www.lakelawnresort.com/packages/midnight-at-the-lake-getaway/",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.lakelawnresort.com/packages/midnight-at-the-lake-getaway/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'SOLD OUT'; 'Starting at $549'; stays Dec 29, 2026-Jan 3, 2027; schedule; book by Dec 30, 2026.",
+        "supports": [
+          "date",
+          "price_text",
+          "inclusions",
+          "availability_status",
+          "address"
+        ]
+      },
+      {
+        "url": "https://www.visitlakegeneva.com/blog/post/new-years-eve-celebrations-in-lake-geneva/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dec 14, 2026: Full Party Experience until 1 AM; Party-Only Pass starts 10 PM.",
+        "supports": [
+          "inclusions",
+          "start_time",
+          "end_time"
+        ]
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/road-trips/wisconsin-new-year-traditions",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Jan 1 brunch 9 a.m.-1 p.m., $45 per adult.",
+        "supports": [
+          "price_text"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Resort package page says 'into 2027' with Dec 2026 dates",
+    "confidence": "high",
+    "notes": "Phone 262.728.7950."
+  },
+  {
+    "name": "The Abbey Resort New Year's Eve: Gala Celebration package and Abbeywood Family Party",
+    "venue": "The Abbey Resort & Avani Spa",
+    "address": "269 Fontana Blvd",
+    "city": "Fontana-on-Geneva Lake",
+    "zip": "53125",
+    "neighborhood_or_area": "Fontana",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": "21:00",
+    "end_time": "01:00",
+    "price_text": "Package price not listed (based on occupancy; excludes resort fee and taxes); optional open bar add-on $60 pp + tax/gratuity",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": "Gala package: one night standard room, one Gala ticket per adult, Harbor Ballroom celebration 9 pm-1 am with Rhythm Kings, late-night snacks, midnight champagne toast with balloon drop, party favors; choice of prix fixe dinner at 240 West or Celebration Buffet; Abbeywood Family Party package: family buffet, DJ dance party, magic shows, crafts, scavenger hunts, games, early-bird countdown",
+    "age_restriction": "Gala 21+ ('Guests must be 21 years of age or older to attend the Gala'); family party all ages",
+    "family_friendly": true,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 65,
+    "official_url": "https://www.theabbeyresort.com/lake-geneva-resort-deals/new-years-eve-packages",
+    "ticket_url": "https://be.synxis.com/?Hotel=11112&Chain=32231&promo=NYE2026GALAPF",
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.theabbeyresort.com/lake-geneva-resort-deals/new-years-eve-packages",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "'Ring in 2027 in the style of your choosing!'; inclusions, 9pm-1am, 21+, $60 open bar; promo codes NYE2026GALAPF/NYE2026GALAB.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "inclusions",
+          "age_restriction",
+          "price_text",
+          "address"
+        ]
+      },
+      {
+        "url": "https://www.visitlakegeneva.com/blog/post/new-years-eve-celebrations-in-lake-geneva/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Dec 14, 2026: Gala and Abbeywood Family Party descriptions.",
+        "supports": [
+          "inclusions"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Resort page headline 'Ring in 2027'",
+    "confidence": "high",
+    "notes": "Phone 800-709-1323. Full deposit at booking; 10-day cancellation."
+  },
+  {
+    "name": "Noon Year's Eve Party at Lakeland Park",
+    "venue": "Lakeland Park",
+    "address": "N3181 State Road 67",
+    "city": "Lake Geneva",
+    "zip": "53147",
+    "neighborhood_or_area": "Lake Geneva (Lakeland Park)",
+    "category": "family",
+    "date": "2026-12-31",
+    "start_time": "10:30",
+    "end_time": "12:30",
+    "price_text": "$5 per ticket, required",
+    "min_price_usd": 5,
+    "max_price_usd": 5,
+    "inclusions": "Playtime, music, activities, snacks, balloon drop at noon",
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": true,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 60,
+    "official_url": "https://www.visitlakegeneva.com/event/noon-years-eve-party-%40-lakeland-park/18249/",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.visitlakegeneva.com/event/noon-years-eve-party-%40-lakeland-park/18249/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "December 31, 2026 (Thursday), 10:30 AM-12:30 PM, $5, reservations required.",
+        "supports": [
+          "date",
+          "start_time",
+          "end_time",
+          "price_text",
+          "address"
+        ]
+      }
+    ],
+    "year_confirmed_how": "VISIT Lake Geneva event page dated Dec 31, 2026",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Other Lake Geneva-area NYE 2026 options (VISIT Lake Geneva roundup)",
+    "venue": "Various: Pier 290 (Williams Bay), Thumbs Up, Historic Baker House, 1878 on the Lake, Staller Estate Winery",
+    "address": null,
+    "city": "Lake Geneva / Williams Bay",
+    "zip": null,
+    "neighborhood_or_area": "Geneva Lake",
+    "category": "party",
+    "date": "2026-12-31",
+    "start_time": null,
+    "end_time": null,
+    "price_text": "Not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": "Pier 290 'New York New Year's Eve' four-course dinner, open bar, Brian Mitchell Duo, ball-drop toast at 11 PM (Upper Deck) and separate NYE dinner with D'Lite Duo; Thumbs Up NYE Bash 9 pm-5 am with DJ Jones, free beads/hats/noisemakers, midnight toast; Historic Baker House 'Midnight in the Phantom's Lair' six-course VIP dinner, DJ Illya from 9, champagne at midnight; 1878 on the Lake three-course prix fixe with a bottle of Moet per table; Staller Estate four-course cocktail-pairing dinner",
+    "age_restriction": null,
+    "family_friendly": null,
+    "reservation_required": true,
+    "availability_status": "unknown",
+    "drive_minutes_from_downtown": 60,
+    "official_url": "https://www.visitlakegeneva.com/blog/post/new-years-eve-celebrations-in-lake-geneva/",
+    "ticket_url": null,
+    "social_url": null,
+    "sources": [
+      {
+        "url": "https://www.visitlakegeneva.com/blog/post/new-years-eve-celebrations-in-lake-geneva/",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Blog dated Monday, December 14, 2026 by VISIT Lake Geneva; event links 17955, 18242, 18241, 18243, 18215, 18277.",
+        "supports": [
+          "date",
+          "inclusions"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Post dated Dec 14, 2026, 'welcoming 2027'",
+    "confidence": "medium",
+    "notes": "Fireside Dinner Theater 'Turn it Up to '27' (noon and 6 pm shows) is in Fort Atkinson, ~55 min - excluded as out of radius."
+  },
+  {
+    "name": "Geneva Lake New Year's Day plunges: Dip for Dave (Boat House) and Williams Bay Community Plunge",
+    "venue": "The Boat House (N2062 S Lake Shore Dr, Lake Geneva) and Williams Bay Beach (Geneva St, Williams Bay)",
+    "address": "N2062 S Lake Shore Dr",
+    "city": "Lake Geneva / Williams Bay",
+    "zip": "53147",
+    "neighborhood_or_area": "Geneva Lake",
+    "category": "plunge",
+    "date": "2027-01-01",
+    "start_time": "12:00",
+    "end_time": null,
+    "price_text": "Free; Dip for Dave silent auction 11 a.m. (proceeds to Kisses From Friends); optional Lake Geneva Cruise Line free one-hour viewing tour at Williams Bay",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "inclusions": null,
+    "age_restriction": null,
+    "family_friendly": true,
+    "reservation_required": false,
+    "availability_status": "open",
+    "drive_minutes_from_downtown": 60,
+    "official_url": "https://www.cruiselakegeneva.com/public-tours/",
+    "ticket_url": null,
+    "social_url": "https://www.facebook.com/events/1200921802332644/",
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/seasonal-guides/polar-plunge-milwaukee",
+        "retrieved_at": "2026-12-29T20:45:00-06:00",
+        "note": "Updated Dec 29, 2026: both plunges Fri Jan 1, 2027 at noon.",
+        "supports": [
+          "date",
+          "start_time",
+          "address",
+          "price_text"
+        ]
+      }
+    ],
+    "year_confirmed_how": "Secondary guide updated Dec 29, 2026 (Facebook sources not fetchable)",
+    "confidence": "medium",
+    "notes": null
+  }
+]
