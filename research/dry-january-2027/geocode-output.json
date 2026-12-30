@@ -1,0 +1,1828 @@
+{
+ "lakefront-brewery": {
+  "lat": 43.0546621,
+  "lng": -87.9051747,
+  "display_name": "Lakefront Brewery, 1872, North Commerce Street, Beerline B, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53212, United States",
+  "osm_type": "way",
+  "precision": "craft/craft"
+ },
+ "eagle-park-brewing-company-hamilton": {
+  "lat": 43.0542106,
+  "lng": -87.9014396,
+  "display_name": "Eagle Park Brewing Company, 823, East Hamilton Street, East Village, Lower East Side, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "third-space-brewing": {
+  "lat": 43.0344434,
+  "lng": -87.9316363,
+  "display_name": "1505, West Saint Paul Avenue, Menomonee River Valley, Milwaukee, Milwaukee County, Wisconsin, 53233, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "indeed-brewing-company-milwaukee-taproom": {
+  "lat": 43.025566,
+  "lng": -87.9121882,
+  "display_name": "530, South 2nd Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "mobcraft-beer": {
+  "lat": 43.0260641,
+  "lng": -87.917241,
+  "display_name": "505, South 5th Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "broken-bat-brewing-co": {
+  "lat": 43.029364182321,
+  "lng": -87.909999264529,
+  "display_name": "135 E PITTSBURGH AVE, MILWAUKEE, WI, 53204",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "black-husky-brewing": {
+  "lat": 43.071003,
+  "lng": -87.8999675,
+  "display_name": "Black Husky Brewing, 909, East Locust Street, Riverwest, Milwaukee, Milwaukee County, Wisconsin, 53212, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "amorphic-beer": {
+  "lat": 43.0840791,
+  "lng": -87.9005445,
+  "display_name": "3700, North Fratney Street, Riverwest, Milwaukee, Milwaukee County, Wisconsin, 53212, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "dead-bird-brewing-company": {
+  "lat": 43.0533782,
+  "lng": -87.9166899,
+  "display_name": "1726, North Dr. William Finlayson Street, Halyard Park, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53212, United States",
+  "osm_type": "way",
+  "precision": "place/place"
+ },
+ "pilot-project-brewing-milwaukee": {
+  "lat": 43.044780433164,
+  "lng": -87.92289793757,
+  "display_name": "1128 N 9TH ST, MILWAUKEE, WI, 53233",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "sprecher-brewing-co-taproom-gift-shop": {
+  "lat": 43.0992986,
+  "lng": -87.9196951,
+  "display_name": "Sprecher Brewery, 701, West Glendale Avenue, Glendale, Milwaukee County, Wisconsin, 53209, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "the-explorium-brewpub-third-ward-greendale-wauwatosa": {
+  "lat": 43.034634916402,
+  "lng": -87.919057389326,
+  "display_name": "143 W ST PAUL AVE, MILWAUKEE, WI, 53203",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "water-street-brewery": null,
+ "great-lakes-distillery-tasting-room": {
+  "lat": 43.026805,
+  "lng": -87.9186634,
+  "display_name": "616, West Virginia Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "lion-s-tail-brewing-co-wauwatosa": {
+  "lat": 43.0607455,
+  "lng": -88.0192346,
+  "display_name": "8520, West North Avenue, Ludington Commons, Wauwatosa, Milwaukee County, Wisconsin, 53226, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "draft-vessel-shorewood": {
+  "lat": 43.0960578,
+  "lng": -87.8876392,
+  "display_name": "Draft & Vessel Shorewood, 4417, North Oakland Avenue, Shorewood, Milwaukee County, Wisconsin, 53211, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "ray-s-wine-spirits": {
+  "lat": 43.060727,
+  "lng": -88.0244023,
+  "display_name": "Ray's Wine & Spirits, 8930, West North Avenue, Parkway Estates, Pasadena, Wauwatosa, Milwaukee County, Wisconsin, 53226, United States",
+  "osm_type": "way",
+  "precision": "shop/shop"
+ },
+ "discount-liquor": null,
+ "downer-wine-spirits": null,
+ "thief-wine-shop-bar-milwaukee-public-market": {
+  "lat": 43.0352717,
+  "lng": -87.9076704,
+  "display_name": "St. Paul Fish Company, 400, North Water Street, Historic Third Ward, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "waterford-wine-spirits": null,
+ "honeybee-sage-wellness-apothecary-cafe": {
+  "lat": 43.054122468331,
+  "lng": -87.91434708733,
+  "display_name": "1819 N DR MARTIN LUTHER KING DR, MILWAUKEE, WI, 53212",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "canary-coffee-bar": {
+  "lat": 43.039073288632,
+  "lng": -87.914460933038,
+  "display_name": "720 N OLD WORLD THIRD ST, MILWAUKEE, WI, 53203",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "haven-cafe": {
+  "lat": 43.0458927,
+  "lng": -87.9037596,
+  "display_name": "Haven Cafe, 1201, North Van Buren Street, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "azal-coffee": null,
+ "rochambo-coffee-tea-house": {
+  "lat": 43.052885956598,
+  "lng": -87.894809764943,
+  "display_name": "1317 E BRADY ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "anodyne-coffee-bay-view": {
+  "lat": 42.9918139,
+  "lng": -87.8864601,
+  "display_name": "2920, South Kinnickinnic Avenue, Bay View, Milwaukee, Milwaukee County, Wisconsin, 53207, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "anodyne-coffee-walker-s-point-roastery": {
+  "lat": 43.0255265,
+  "lng": -87.9136305,
+  "display_name": "Anodyne Coffee Roasting Company, 224, West Bruce Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "anodyne-coffee-milwaukee-public-market": {
+  "lat": 43.0352717,
+  "lng": -87.9076704,
+  "display_name": "St. Paul Fish Company, 400, North Water Street, Historic Third Ward, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "colectivo-coffee-lakefront": {
+  "lat": 43.053545,
+  "lng": -87.8868706,
+  "display_name": "Colectivo Coffee, 1701, North Lincoln Memorial Drive, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "stone-creek-coffee-downer-cafe-kitchen": null,
+ "fiddleheads-coffee-roasters-wauwatosa": {
+  "lat": 43.0603764,
+  "lng": -88.0229394,
+  "display_name": "Fiddleheads, 8807, West North Avenue, Parkway Estates, Pasadena, Wauwatosa, Milwaukee County, Wisconsin, 53226, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "vennture-brew-co": {
+  "lat": 43.060474,
+  "lng": -87.9825766,
+  "display_name": "5519, West North Avenue, Washington Heights, Milwaukee, Milwaukee County, Wisconsin, 53208, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "discourse-coffee-workshop-downtown": {
+  "lat": 43.043761520555,
+  "lng": -87.908285223937,
+  "display_name": "1016 N BROADWAY ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "jasher-s-organic-tea-house": null,
+ "indulgence-chocolatiers-walker-s-point-kitchen-shop-pairing-": {
+  "lat": 43.0290653,
+  "lng": -87.9127777,
+  "display_name": "Indulgence Chocolatiers, 211, South 2nd Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "node",
+  "precision": "shop/shop"
+ },
+ "haraz-coffee-house-milwaukee": {
+  "lat": 43.0712748,
+  "lng": -87.8875505,
+  "display_name": "The East Sider, 2900, North Oakland Avenue, Upper East Side, East Side, Milwaukee, Milwaukee County, Wisconsin, 53211, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "valentine-coffee-co-third-ward": null,
+ "pilcrow-coffee-tasting-room": {
+  "lat": 43.0531453,
+  "lng": -87.9163057,
+  "display_name": "Sid Grinker Restoration, 416, West Walnut Street, Halyard Park, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53212, United States",
+  "osm_type": "way",
+  "precision": "craft/craft"
+ },
+ "up-down-mke": {
+  "lat": 43.0527541,
+  "lng": -87.9041937,
+  "display_name": "Up-Down, 615, East Brady Street, Brady Street, Lower East Side, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "summer-of-85": {
+  "lat": 43.059457,
+  "lng": -87.9145422,
+  "display_name": "2213, North Doctor Martin Luther King Junior Drive, Halyard Park, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53212, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "landmark-lanes": {
+  "lat": 43.0596597,
+  "lng": -87.8857012,
+  "display_name": "Landmark Lanes, 2220, North Farwell Avenue, Lower East Side, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "node",
+  "precision": "leisure/leisure"
+ },
+ "bowlero-wauwatosa": {
+  "lat": 43.0722609,
+  "lng": -88.0607357,
+  "display_name": "11737, West Burleigh Street, Mayfair Park, Wauwatosa, Milwaukee County, Wisconsin, 53222, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "dave-buster-s-wauwatosa": {
+  "lat": 43.0579299,
+  "lng": -88.0487382,
+  "display_name": "Dave & Buster's, 2201, North Mayfair Road, Fisher Woods, Wauwatosa, Milwaukee County, Wisconsin, 53226, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "amped-private-suite-karaoke": {
+  "lat": 43.045802047875,
+  "lng": -87.923190726483,
+  "display_name": "910 W JUNEAU AVE, MILWAUKEE, WI, 53233",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "tabletop-bookshelf": {
+  "lat": 43.0295224,
+  "lng": -87.9120513,
+  "display_name": "Tabletop Bookshelf, 134, West Pittsburgh Avenue, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "node",
+  "precision": "shop/shop"
+ },
+ "purple-door-ice-cream-walker-s-point": {
+  "lat": 43.0292316,
+  "lng": -87.9127845,
+  "display_name": "Purple Door Scoop Shop, 205, South 2nd Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "kopp-s-frozen-custard": {
+  "lat": 43.1146725,
+  "lng": -87.9172902,
+  "display_name": "Kopp's Custard, 5373, North Port Washington Road, Glendale, Milwaukee County, Wisconsin, 53217, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "gilles-frozen-custard": {
+  "lat": 43.0349978,
+  "lng": -88.0065479,
+  "display_name": "7515, West Bluemound Road, Bluemound Heights, Milwaukee, Milwaukee County, Wisconsin, 53213, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "real-chili": {
+  "lat": 43.041145645572,
+  "lng": -87.906495297714,
+  "display_name": "419 E WELLS ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "oakland-gyros": {
+  "lat": 43.070671790047,
+  "lng": -87.887999654808,
+  "display_name": "2867 N OAKLAND AVE, MILWAUKEE, WI, 53211",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "ma-fischer-s": {
+  "lat": 43.0594636,
+  "lng": -87.8858183,
+  "display_name": "Ma Fischer's, 2214, North Farwell Avenue, Lower East Side, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "the-laughing-tap": {
+  "lat": 43.040775564622,
+  "lng": -87.905553410784,
+  "display_name": "761 N JEFFERSON ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "cactus-club": {
+  "lat": 42.9990304,
+  "lng": -87.890202,
+  "display_name": "Cactus Club, 2496, South Wentworth Avenue, Bay View, Milwaukee, Milwaukee County, Wisconsin, 53207, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "milwaukee-turners-gym-turner-hall": {
+  "lat": 43.0438103,
+  "lng": -87.9155318,
+  "display_name": "Turner Hall, 1040, Vel R. Phillips Avenue, Theater District, Westown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53203, United States",
+  "osm_type": "way",
+  "precision": "name/historic/building"
+ },
+ "la-gozadera-social-mke-at-the-cooperage": null,
+ "pettit-national-ice-center-public-skating": {
+  "lat": 43.0256622,
+  "lng": -88.0157396,
+  "display_name": "Pettit National Ice Center, 500, South 84th Street, Fair Park, Milwaukee, Milwaukee County, Wisconsin, 53214, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "braise-basics-hands-on-cooking-classes-january-2027": {
+  "lat": 43.0200156,
+  "lng": -87.9128127,
+  "display_name": "braise, 1101, South 2nd Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "kitchen-basics-braise-3-part-saturday-morning-series": {
+  "lat": 43.0200156,
+  "lng": -87.9128127,
+  "display_name": "braise, 1101, South 2nd Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "pop-in-pour-candle-making-session": {
+  "lat": 43.0378104,
+  "lng": -87.9073271,
+  "display_name": "Lawrence Block, 608, North Broadway, Historic Financial District, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "candle-making-workshop-dried-floral-magnet-acrylic-mini-canv": null,
+ "cupping-tasting-the-perfect-cup-public-coffee-class": {
+  "lat": 43.0352427,
+  "lng": -87.9171427,
+  "display_name": "The Stone Creek Coffee Factory, 422, North 5th Street, Menomonee River Valley, Milwaukee, Milwaukee County, Wisconsin, 53203, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "escape-rooms-the-apartment-the-dig-the-agency-the-rec-room": {
+  "lat": 43.031823,
+  "lng": -87.9085086,
+  "display_name": "Gardner Denver, 222, East Erie Street, Historic Third Ward, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "node",
+  "precision": "office/office"
+ },
+ "private-escape-rooms-the-kidnapping-mystery-mansion-bomb-squ": {
+  "lat": 43.092848162149,
+  "lng": -88.066301271219,
+  "display_name": "4125 N 124TH ST, BROOKFIELD, WI, 53005",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "axe-throwing-at-northsouth-club": {
+  "lat": 43.0296193,
+  "lng": -87.9090056,
+  "display_name": "NorthSouth Club, 230, East Pittsburgh Avenue, Harbor District, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "indoor-rock-climbing-day-pass": {
+  "lat": 43.0249148,
+  "lng": -87.9130372,
+  "display_name": "Adventure Rock, 613, South 2nd Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "pickleball-open-play-indoor-fieldhouse": {
+  "lat": 42.8804743,
+  "lng": -87.9861994,
+  "display_name": "Milwaukee County Sports Complex, 6000, West Ryan Road, Franklin, Milwaukee County, Wisconsin, 53132, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "slice-of-ice-outdoor-skating": {
+  "lat": 43.0430123,
+  "lng": -87.909807,
+  "display_name": "Warming House, 920, North Water Street, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "comedysportz-match-improv": {
+  "lat": 43.0266169,
+  "lng": -87.9103994,
+  "display_name": "Comedy Sportz, 420, South 1st Street, Harbor District, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "stand-up-headliners-preacher-lawson-jan-15-17-russell-peters": {
+  "lat": 43.035276691646,
+  "lng": -88.163063240297,
+  "display_name": "20110 UNION ST, BROOKFIELD, WI, 53045",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "john-proctor-is-the-villain": {
+  "lat": 43.0410602,
+  "lng": -87.911321,
+  "display_name": "Patty & Jay Baker Theater Complex, 108, East Wells Street, Theater District, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "dear-evan-hansen": {
+  "lat": 43.0317635,
+  "lng": -87.9066162,
+  "display_name": "Broadway Theatre Center, 158, North Broadway, Commission Row, Historic Third Ward, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "songs-without-words-or-the-mendelssohn-play-locally-grown-ne": {
+  "lat": 43.0317635,
+  "lng": -87.9066162,
+  "display_name": "Broadway Theatre Center, 158, North Broadway, Commission Row, Historic Third Ward, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "the-great-leap-lauren-yee": {
+  "lat": 43.0285624,
+  "lng": -87.9078975,
+  "display_name": "Next Act Theatre, 255, South Water Street, Harbor District, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "winnie-the-pooh-forever-friends-world-premiere-musical": {
+  "lat": 43.0428642,
+  "lng": -87.9116462,
+  "display_name": "Marcus Center for the Performing Arts, 929, North Water Street, Theater District, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "name/amenity/arts_centre"
+ },
+ "buena-vista-social-club-broadway-tour": {
+  "lat": 43.0428642,
+  "lng": -87.9116462,
+  "display_name": "Marcus Center for the Performing Arts, 929, North Water Street, Theater District, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "guitar-celebration-from-rodrigo-to-zappa-mso-classics-cl-7": {
+  "lat": 43.0392485,
+  "lng": -87.9134008,
+  "display_name": "Bradley Symphony Center, 212, West Wisconsin Avenue, Theater District, Westown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53203, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "mke-mix-art-moves": {
+  "lat": 43.0297202,
+  "lng": -87.9028287,
+  "display_name": "Milwaukee Ballet Baumgartner Center for Dance, 128, North Jackson Street, Historic Third Ward, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "cake-and-constellations-pride-night-fly-me-to-the-moon-janua": {
+  "lat": 43.0752102,
+  "lng": -87.8862133,
+  "display_name": "Physics Building, 1900, East Kenwood Boulevard, Downer Woods, East Side, Milwaukee, Milwaukee County, Wisconsin, 53211, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "discovery-world-daytime-science-aquarium": {
+  "lat": 43.0369136,
+  "lng": -87.8961382,
+  "display_name": "Discovery World Science + Technology Center, 500, North Harbor Drive, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "mitchell-park-domes-domes-after-dark-jan-2-2027-train-show": {
+  "lat": 43.026841853162,
+  "lng": -87.94769314788,
+  "display_name": "524 S LAYTON BLVD, MILWAUKEE, WI, 53215",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "harley-davidson-museum-marquette-thursdays-radio-show": {
+  "lat": 43.0313223,
+  "lng": -87.916965,
+  "display_name": "Harley-Davidson Museum, 400, West Canal Street, Menomonee River Valley, Milwaukee, Milwaukee County, Wisconsin, 53203, United States",
+  "osm_type": "relation",
+  "precision": "tourism/tourism"
+ },
+ "social-and-private-sauna-sessions-at-mckinley-marina": null,
+ "doubles-couples-massage-relax-me-or-deep-tissue-yoga-balm": {
+  "lat": 43.0394126,
+  "lng": -87.9057158,
+  "display_name": "The Pfister Hotel, 424, East Wisconsin Avenue, Historic Financial District, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "constellations-mythologies-quadrantids-meteor-shower-night-a": {
+  "lat": 43.176452302659,
+  "lng": -87.891115878686,
+  "display_name": "1111 E BROWN DEER RD, MILWAUKEE, WI, 53217",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "brewery-tour-with-non-alcoholic-option-root-beer-soda": {
+  "lat": 43.0546621,
+  "lng": -87.9051747,
+  "display_name": "Lakefront Brewery, 1872, North Commerce Street, Beerline B, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53212, United States",
+  "osm_type": "way",
+  "precision": "craft/craft"
+ },
+ "n-a-day-2027-a-dry-january-beverage-festival-2027-01-03": {
+  "lat": 43.022655643315,
+  "lng": -87.906728314734,
+  "display_name": "822 S WATER ST, MILWAUKEE, WI, 53204",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "4th-annual-mocktail-dinner-at-onesto-2027-01-20": {
+  "lat": 43.032917757313,
+  "lng": -87.907231666291,
+  "display_name": "221 N BROADWAY ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "na-wines-for-dry-january-wine-101-na-study-of-styles-2027-01-11": {
+  "lat": 43.056882395172,
+  "lng": -87.881719619951,
+  "display_name": "2200 N TERRACE AVE, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "the-annual-spirit-free-dinner-at-lupi-iris-2027-01-23": {
+  "lat": 43.0405876,
+  "lng": -87.9036011,
+  "display_name": "7Seventy7, 777, North Van Buren Street, Historic Financial District, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "zero-proof-maximum-flavor-the-art-of-non-alcoholic-cocktails-2027-01-20": {
+  "lat": 43.0352717,
+  "lng": -87.9076704,
+  "display_name": "St. Paul Fish Company, 400, North Water Street, Historic Third Ward, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "boone-crockett-dry-january-na-drink-specials": null,
+ "boone-crockett": {
+  "lat": 43.02268064283,
+  "lng": -87.906711433815,
+  "display_name": "818 S WATER ST, MILWAUKEE, WI, 53204",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "pufferfish": {
+  "lat": 43.039927213856,
+  "lng": -87.906459271944,
+  "display_name": "411 E MASON ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "central-standard-crafthouse-kitchen": {
+  "lat": 43.036362892741,
+  "lng": -87.907177713536,
+  "display_name": "320 E CLYBOURN ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "centraal-grand-caf-tappery": {
+  "lat": 43.002890283396,
+  "lng": -87.904125183997,
+  "display_name": "2306 S KINNICKINNIC AVE, MILWAUKEE, WI, 53207",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "caf-benelux": {
+  "lat": 43.034410230828,
+  "lng": -87.907249091906,
+  "display_name": "346 N BROADWAY ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "caf-hollander-downer-ave": {
+  "lat": 43.0664965,
+  "lng": -87.8778653,
+  "display_name": "2608, North Downer Avenue, Northpoint, East Side, Milwaukee, Milwaukee County, Wisconsin, 53211, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "lost-whale": null,
+ "foundation": {
+  "lat": 43.067835385762,
+  "lng": -87.900270486154,
+  "display_name": "2718 N BREMEN ST, MILWAUKEE, WI, 53212",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "odd-duck": {
+  "lat": 43.0213267,
+  "lng": -87.9129438,
+  "display_name": "939, South 2nd Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "blu-the-pfister-hotel": {
+  "lat": 43.03880905613,
+  "lng": -87.906185911777,
+  "display_name": "424 E WISCONSIN AVE, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "lobby-lounge-the-pfister-hotel": {
+  "lat": 43.0394126,
+  "lng": -87.9057158,
+  "display_name": "The Pfister Hotel, 424, East Wisconsin Avenue, Historic Financial District, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "the-bar-at-saint-kate": {
+  "lat": 43.0418844,
+  "lng": -87.9105627,
+  "display_name": "Proof Pizza, 139, East Kilbourn Avenue, Theater District, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "palomino": {
+  "lat": 42.9991218,
+  "lng": -87.8900615,
+  "display_name": "Palomino Bar, 2491, South Superior Street, Bay View, Milwaukee, Milwaukee County, Wisconsin, 53207, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "la-merenda": {
+  "lat": 43.0229356,
+  "lng": -87.9103259,
+  "display_name": "125, East National Avenue, Harbor District, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "movida-hotel-madrid": {
+  "lat": 43.0251674,
+  "lng": -87.9178634,
+  "display_name": "600, South 6th Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "onesto": {
+  "lat": 43.032917757313,
+  "lng": -87.907231666291,
+  "display_name": "221 N BROADWAY ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "blue-bat-kitchen-tequilaria": {
+  "lat": 43.033236934332,
+  "lng": -87.909251608905,
+  "display_name": "249 N WATER ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "goodkind": {
+  "lat": 42.9996016,
+  "lng": -87.8916377,
+  "display_name": "Goodkind, 2457, South Wentworth Avenue, Bay View, Milwaukee, Milwaukee County, Wisconsin, 53207, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "sanford": {
+  "lat": 43.0504549,
+  "lng": -87.9049895,
+  "display_name": "Sanford, 1547, North Jackson Street, Brady Street, Lower East Side, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "birch": {
+  "lat": 43.0508994,
+  "lng": -87.9068003,
+  "display_name": "Birch, 459, East Pleasant Street, Park East, Lower East Side, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "third-coast-provisions": {
+  "lat": 43.039293743306,
+  "lng": -87.906506342645,
+  "display_name": "724 N MILWAUKEE ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "the-mothership": {
+  "lat": 43.0027888,
+  "lng": -87.896889,
+  "display_name": "The Mothership, 2301, South Logan Avenue, Bay View, Milwaukee, Milwaukee County, Wisconsin, 53207, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "agency-cocktail-lounge": null,
+ "morel": {
+  "lat": 43.0266482,
+  "lng": -87.9124175,
+  "display_name": "Morel, 430, South 2nd Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "burnhearts": {
+  "lat": 42.9972507,
+  "lng": -87.8970287,
+  "display_name": "2599, South Logan Avenue, Bay View, Milwaukee, Milwaukee County, Wisconsin, 53207, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "the-pasta-tree-restaurant-wine-bar": {
+  "lat": 43.049835896184,
+  "lng": -87.895363503023,
+  "display_name": "1503 N FARWELL AVE, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "bacchus-a-bartolotta-restaurant": null,
+ "the-bridgewater-modern-grill": {
+  "lat": 43.00791539459,
+  "lng": -87.911289551029,
+  "display_name": "2011 S 1ST ST, MILWAUKEE, WI, 53207",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "the-edison-kitchen-cocktails": {
+  "lat": 43.034145045039,
+  "lng": -87.907218072074,
+  "display_name": "322 N BROADWAY ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "buckley-s-restaurant-bar": {
+  "lat": 43.041544703451,
+  "lng": -87.901851228916,
+  "display_name": "801 N CASS ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "zarletti-downtown": null,
+ "caf-coraz-n": {
+  "lat": 43.0754759,
+  "lng": -87.900484,
+  "display_name": "Cafe Corazon, 3129, North Bremen Street, Riverwest, Milwaukee, Milwaukee County, Wisconsin, 53212, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "belair-cantina": null,
+ "la-dama-mexican-kitchen": {
+  "lat": 43.022789732992,
+  "lng": -87.912712023762,
+  "display_name": "839 S 2ND ST, MILWAUKEE, WI, 53204",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "bar-centro-centro-cafe": {
+  "lat": 43.0676579,
+  "lng": -87.901297,
+  "display_name": "804, East Center Street, Riverwest, Milwaukee, Milwaukee County, Wisconsin, 53212, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "caf-hollander-wauwatosa-village": {
+  "lat": 43.0492139,
+  "lng": -88.0080847,
+  "display_name": "Cafe Hollander, 7677, West State Street, Lowell Damon Woods, Wauwatosa, Milwaukee County, Wisconsin, 53213, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "caf-hollander-brookfield-corners": {
+  "lat": 43.0354046,
+  "lng": -88.1634542,
+  "display_name": "Cafe Hollander, 20150, Union Street, The Corners of Brookfield, Goerke's Corners, Town of Brookfield, Waukesha County, Wisconsin, 53045, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "caf-hollander-mequon": {
+  "lat": 43.2218722,
+  "lng": -87.9833003,
+  "display_name": "Cafe Hollander, 5900, West Mequon Road, Mequon, Ozaukee County, Wisconsin, 53092, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "buckatabon-tavern-supper-club": {
+  "lat": 43.049519,
+  "lng": -88.0085403,
+  "display_name": "7700, Harwood Avenue, Tosa Village, Lowell Damon Woods, Wauwatosa, Milwaukee County, Wisconsin, 53213, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "tofte-s-table": {
+  "lat": 43.0121009,
+  "lng": -88.2323462,
+  "display_name": "331, Riverfront Street, Waukesha, Waukesha County, Wisconsin, 53186, United States",
+  "osm_type": "node",
+  "precision": "place/place"
+ },
+ "people-s-park": {
+  "lat": 43.011171741834,
+  "lng": -88.232778831828,
+  "display_name": "337 W MAIN ST, WAUKESHA, WI, 53186",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "parkside-23": {
+  "lat": 43.0612355,
+  "lng": -88.1057753,
+  "display_name": "ParkSide 23, 2300, Pilgrim Square Drive, Brookfield, Waukesha County, Wisconsin, 53005, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "highland-house": {
+  "lat": 43.2500914,
+  "lng": -87.9246976,
+  "display_name": "Highland House, 12741, North Port Washington Road, Mequon, Ozaukee County, Wisconsin, 53092, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "cooper-s-hawk-winery-restaurant-brookfield": {
+  "lat": 43.031253767898,
+  "lng": -88.106988876561,
+  "display_name": "15 S MOORLAND RD, BROOKFIELD, WI, 53005",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "eddie-martini-s": {
+  "lat": 43.0462533,
+  "lng": -88.0200664,
+  "display_name": "8612, West Watertown Plank Road, Glenview Heights, Wauwatosa, Milwaukee County, Wisconsin, 53226, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "joey-gerard-s-a-bartolotta-supper-club": {
+  "lat": 42.9421103,
+  "lng": -87.9964103,
+  "display_name": "Joey Gerard's, 5601, Broad Street, Village Center Historic District & The Originals, Greendale, Milwaukee County, Wisconsin, 53129, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "fleming-s-prime-steakhouse-wine-bar-brookfield": {
+  "lat": 43.0356033,
+  "lng": -88.1074392,
+  "display_name": "Flemming's, 15665, West Bluemound Road, Brookfield, Waukesha County, Wisconsin, 53005, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "jake-s-restaurant": null,
+ "mr-b-s-a-bartolotta-steakhouse-mequon": {
+  "lat": 43.215473604686,
+  "lng": -87.977013078855,
+  "display_name": "11120 N CEDARBURG RD, MEQUON, WI, 53092",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "zarletti-mequon": {
+  "lat": 43.2201056,
+  "lng": -87.9284854,
+  "display_name": "Zarletti, 1515, West Mequon Road, Mequon, Ozaukee County, Wisconsin, 53092, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "jack-pandl-s-whitefish-bay-inn": {
+  "lat": 43.1110103,
+  "lng": -87.8939068,
+  "display_name": "Pandl's Inn, 1319, East Henry Clay Street, Whitefish Bay, Milwaukee County, Wisconsin, 53217, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "five-o-clock-steakhouse": null,
+ "mader-s": null,
+ "cafe-corazon-brown-deer": {
+  "lat": 43.163174187642,
+  "lng": -87.961907263477,
+  "display_name": "4102 W BRADLEY RD, BROWN DEER, WI, 53209",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "the-stillery-grafton": {
+  "lat": 43.318413542159,
+  "lng": -87.951635618403,
+  "display_name": "1304 12TH AVE, GRAFTON, WI, 53024",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "the-explorium-brewpub-greendale-southridge": {
+  "lat": 42.9483789,
+  "lng": -88.0047862,
+  "display_name": "Southridge Mall, 5300, South 76th Street, Southridge Commercial District, Greendale, Milwaukee County, Wisconsin, 53129, United States",
+  "osm_type": "way",
+  "precision": "shop/shop"
+ },
+ "le-r-ve-patisserie-caf": {
+  "lat": 43.0498551,
+  "lng": -88.0078465,
+  "display_name": "7610, Harwood Avenue, Tosa Village, Lowell Damon Woods, Wauwatosa, Milwaukee County, Wisconsin, 53213, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "cubanitas-drexel-town-square": {
+  "lat": 42.900154058607,
+  "lng": -87.917786300444,
+  "display_name": "7973 S MAIN ST, OAK CREEK, WI, 53154",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "artisan-179": {
+  "lat": 43.084281,
+  "lng": -88.2641774,
+  "display_name": "Artisan 179, 179, West Wisconsin Avenue, Village of Pewaukee, Waukesha County, Wisconsin, 53072, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "the-fermentorium-brewery-tasting-room-cedarburg-five-corners": null,
+ "water-street-brewery-delafield": null,
+ "water-street-brewery-grafton": null,
+ "hop-yard-ale-works-the-falls": null,
+ "foxtown-brewing": null,
+ "water-street-brewery-oak-creek": {
+  "lat": 42.9006425,
+  "lng": -87.9121831,
+  "display_name": "Water Street Brewery, 140, West Town Square Way, Drexel Town Square, Oak Creek, Milwaukee County, Wisconsin, 53154, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "reefpoint-brew-house": null,
+ "the-landing-at-hoyt-park-winter-beer-garden-in-the-grand-hal": {
+  "lat": 43.0543646,
+  "lng": -88.0243093,
+  "display_name": "TOSA Pool at Hoyt Park, 1800, North Swan Boulevard, Parkway Estates, Pasadena, Wauwatosa, Milwaukee County, Wisconsin, 53226, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "blue-collar-coffee-co-delafield": {
+  "lat": 43.061879,
+  "lng": -88.4050862,
+  "display_name": "Blue Collar Cafe, 523, Milwaukee Street, Delafield, Waukesha County, Wisconsin, 53018, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "qahwah-house-oak-creek": {
+  "lat": 42.8995774,
+  "lng": -87.9186012,
+  "display_name": "Qawah House, 7981, South 6th Street, Drexel Town Square, Oak Creek, Milwaukee County, Wisconsin, 53154, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "java-dock-cafe": {
+  "lat": 43.387626376887,
+  "lng": -87.871195583478,
+  "display_name": "116 W GRAND AVE, PORT WASHINGTON, WI, 53074",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "fiddleheads-coffee-roasters-thiensville-riverside-cafe": {
+  "lat": 43.2280343,
+  "lng": -87.984182,
+  "display_name": "Fiddleheads Coffee Roasters - Thiensville, 192, South Main Street, Thiensville, Ozaukee County, Wisconsin, 53092, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "cafe-de-arts": {
+  "lat": 43.007705,
+  "lng": -88.24371,
+  "display_name": "830, West Saint Paul Avenue, Waukesha, Waukesha County, Wisconsin, 53188, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "the-steaming-cup": {
+  "lat": 43.011282328014,
+  "lng": -88.23281990188,
+  "display_name": "340 W MAIN ST, WAUKESHA, WI, 53186",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "stone-creek-coffee-whitefish-bay-cafe-and-kitchen": {
+  "lat": 43.118302,
+  "lng": -87.9032517,
+  "display_name": "Stone Creek Coffee, 527, East Silver Spring Drive, Whitefish Bay, Milwaukee County, Wisconsin, 53217, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "cedarburg-cultural-center": {
+  "lat": 43.2955011,
+  "lng": -87.9867264,
+  "display_name": "Cedarburg Cultural Center, W62 N546, Washington Avenue, Cedarburg, Ozaukee County, Wisconsin, 53012, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "circle-b-recreation": {
+  "lat": 43.32270976825,
+  "lng": -87.990615558705,
+  "display_name": "6261 STATE HWY 60, CEDARBURG, WI, 53012",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "crystal-ridge-snow-tubing-skiing-glow-tubing": {
+  "lat": 42.9201377,
+  "lng": -88.0153424,
+  "display_name": "The Rock Snowpark, 7011, South Ballpark Drive, Franklin, Milwaukee County, Wisconsin, 53132, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "luxe-golf-bays": null,
+ "hawaii-fluid-art-glendale-bayshore": {
+  "lat": 43.1204226,
+  "lng": -87.914471,
+  "display_name": "Hawaii Fluid Art, 5681, North Bayshore Drive, Glendale, Milwaukee County, Wisconsin, 53217, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "schauer-arts-center-january-2027-shows-incl-guys-on-ice-2027-01-23": {
+  "lat": 43.3202497,
+  "lng": -88.3819444,
+  "display_name": "Schauer Arts Center, 147, North Rural Street, Hartford, Washington County, Wisconsin, 53027, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "just-kiln-time-paint-your-own-pottery": {
+  "lat": 43.178616615456,
+  "lng": -88.11711832533,
+  "display_name": "N88W16683 APPLETON AVE, MENOMONEE FALLS, WI, 53051",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "wanaki-golf-course-indoor-golf-simulators": {
+  "lat": 43.1109575,
+  "lng": -88.1731278,
+  "display_name": "Wanaki Golf Course, N50 W20830, Lisbon Road, Menomonee Falls, Waukesha County, Wisconsin, 53051, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "oconomowoc-arts-center-january-2027-main-stage-shows-2027-01-09": {
+  "lat": 43.0992343,
+  "lng": -88.489277,
+  "display_name": "Oconomowoc High School, 641, East Forest Street, Oconomowoc, Waukesha County, Wisconsin, 53066, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "art-perspective-gallery-january-2027-workshops": null,
+ "racine-theatre-guild-god-of-carnage": {
+  "lat": 42.7414667,
+  "lng": -87.8125342,
+  "display_name": "Wustum Museum of Fine Arts, 2519, Northwestern Avenue, Lincoln-King, Racine, Racine County, Wisconsin, 53404, United States",
+  "osm_type": "way",
+  "precision": "shop/shop"
+ },
+ "blind-dating-at-happy-hour-waukesha-civic-theatre-mainstage-2027-01-29": {
+  "lat": 43.011841123909,
+  "lng": -88.230832178003,
+  "display_name": "264 W MAIN ST, WAUKESHA, WI, 53186",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "fun-home-outskirts-theatre-co-at-waukesha-civic-theatre-2027-01-08": {
+  "lat": 43.011841123909,
+  "lng": -88.230832178003,
+  "display_name": "264 W MAIN ST, WAUKESHA, WI, 53186",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "slingshot-bar-bars-recreation": {
+  "lat": 43.0156089,
+  "lng": -87.9917587,
+  "display_name": "6325, West National Avenue, Six Points, Liberty Heights Park, West Allis, Milwaukee County, Wisconsin, 53214, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "cedarburg-performing-arts-center-the-boulevards-rock-roll-is-2027-01-09": {
+  "lat": 43.29780064633,
+  "lng": -87.994696240401,
+  "display_name": "W68N611 EVERGREEN BLVD, CEDARBURG, WI, 53012",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "lapham-peak-candlelight-hike-ski-2027": {
+  "lat": 43.0420845,
+  "lng": -88.4030758,
+  "display_name": "W329N846, County Highway C, Delafield, Waukesha County, Wisconsin, 53018, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "sunset-playhouse-lobby-hero-studio-theatre": {
+  "lat": 43.039928,
+  "lng": -88.077805,
+  "display_name": "Sunset Playhouse Community Theater, 700, Wall Street, Elm Grove, Waukesha County, Wisconsin, 53122, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "brews-and-snowshoes-at-wehr-nature-center": {
+  "lat": 42.9250998,
+  "lng": -88.0361037,
+  "display_name": "Wehr Nature Center, 9701, West College Avenue, Parkside, Franklin, Milwaukee County, Wisconsin, 53132, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "adventure-rock-brookfield": {
+  "lat": 43.0845131,
+  "lng": -88.1766618,
+  "display_name": "Adventure Rock, 21250, West Capitol Drive, Brookfield, Waukesha County, Wisconsin, 53072, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "eble-park-ice-arena-public-glow-skating-2027-01-01": {
+  "lat": 43.03749,
+  "lng": -88.1537428,
+  "display_name": "Eble Ice Arena, 19400, West Bluemound Road, Goerke's Corners, Town of Brookfield, Waukesha County, Wisconsin, 53045, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "the-corners-of-brookfield-winter-yoga-series": {
+  "lat": 43.035962851729,
+  "lng": -88.163152049028,
+  "display_name": "20111 W BLUEMOUND RD, BROOKFIELD, WI, 53045",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "lapham-peak-unit-kettle-moraine-state-forest-lighted-xc-ski-": {
+  "lat": 43.0420845,
+  "lng": -88.4030758,
+  "display_name": "W329N846, County Highway C, Delafield, Waukesha County, Wisconsin, 53018, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "naga-waukee-park-ice-arena-public-skating": {
+  "lat": 43.0547506,
+  "lng": -88.374863,
+  "display_name": "Naga-Waukee Ice Arena, 2699, Golf Road, Nagawaukee, Delafield, Waukesha County, Wisconsin, 53018, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "guided-forest-bathing-at-wehr-nature-center-2027-01-10": {
+  "lat": 42.9250998,
+  "lng": -88.0361037,
+  "display_name": "Wehr Nature Center, 9701, West College Avenue, Parkside, Franklin, Milwaukee County, Wisconsin, 53132, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "mullett-ice-center-public-skate": {
+  "lat": 43.1136056,
+  "lng": -88.3473688,
+  "display_name": "AHS South, 700, North Avenue, Hartland, Waukesha County, Wisconsin, 53029, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "peace-yoga-studio-wellness-center": null,
+ "pickleball-kingdom-menomonee-falls": {
+  "lat": 43.1243185,
+  "lng": -88.096503,
+  "display_name": "N58W14900, Shawn Circle, Menomonee Falls, Waukesha County, Wisconsin, 53051, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "retzer-nature-center-winter-programs-snowshoe-rental-2027-01-23": {
+  "lat": 43.0153978,
+  "lng": -88.3115644,
+  "display_name": "Retzer Nature Center, S14W28167, Madison Street, Waukesha, Waukesha County, Wisconsin, 53188, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "harry-rose-samson-family-jewish-community-center-jcc-open-ho-2027-01-03": {
+  "lat": 43.1307261,
+  "lng": -87.9075554,
+  "display_name": "Harry & Rose Samson Family Jewish Community Center, 6255, North Santa Monica Boulevard, Whitefish Bay, Milwaukee County, Wisconsin, 53217, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "brookfield-public-library-january-2027-adult-programs": {
+  "lat": 43.0553085,
+  "lng": -88.1251473,
+  "display_name": "Brookfield Public Library, 1900, North Calhoun Road, Civic Center, Brookfield, Waukesha County, Wisconsin, 53005, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "brown-deer-park-sledding-cross-country-ski-snowshoe-trails": {
+  "lat": 43.1559243,
+  "lng": -87.9546266,
+  "display_name": "7835, North Green Bay Road, Milwaukee, Milwaukee County, Wisconsin, 53209, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "brown-deer-public-library-january-2027-adult-programs-2027-01-12": {
+  "lat": 43.1779684,
+  "lng": -87.964648,
+  "display_name": "Brown Deer Public Library, 4301, West Brown Deer Road, Brown Deer, Milwaukee County, Wisconsin, 53223, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "cedarburg-art-museum": {
+  "lat": 43.3001387,
+  "lng": -87.9892926,
+  "display_name": "Cedarburg Art Museum, W63 N675, Washington Avenue, Cedarburg, Ozaukee County, Wisconsin, 53012, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "cedarburg-public-library-winter-reading-program-2027": {
+  "lat": 43.2970466,
+  "lng": -87.9895613,
+  "display_name": "Cedarburg Public Library, W63 N589, Hanover Avenue, Cedarburg, Ozaukee County, Wisconsin, 53012, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "elm-grove-public-library-january-2027-programs": {
+  "lat": 43.046816,
+  "lng": -88.0828419,
+  "display_name": "Elm Grove Village Hall, 13600, Juneau Boulevard, Elm Grove, Waukesha County, Wisconsin, 53122, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "franklin-public-library-january-2027-programs": {
+  "lat": 42.9010011,
+  "lng": -88.0273748,
+  "display_name": "Franklin Public Library, 9151, West Loomis Road, Franklin, Milwaukee County, Wisconsin, 53132, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "germantown-community-library-winter-reading-program-adult-pr": null,
+ "kletzsch-park-sledding-hill": null,
+ "boerner-botanical-gardens-off-season-whitnall-park": {
+  "lat": 42.9369641,
+  "lng": -88.0321722,
+  "display_name": "Boerner Botanical Gardens, Bog Walk, Whitnall Park District, Hales Corners, Milwaukee County, Wisconsin, 53130, United States",
+  "osm_type": "way",
+  "precision": "name/leisure/park"
+ },
+ "kenosha-harbormarket-indoor-winter-market": {
+  "lat": 42.583641911459,
+  "lng": -87.822214866972,
+  "display_name": "913 57TH ST, KENOSHA, WI, 53140",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "mequon-nature-preserve": {
+  "lat": 43.192602624472,
+  "lng": -88.011804751384,
+  "display_name": "8200 W COUNTY LINE RD, MEQUON, WI, 53097",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "new-berlin-public-library-january-2027-programs": {
+  "lat": 42.9792097,
+  "lng": -88.101434,
+  "display_name": "New Berlin Public Library, 15105, West Library Lane, Moorland Square, New Berlin, Waukesha County, Wisconsin, 53151, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "oconomowoc-public-library-free-january-2027-adult-programs-2027-01-04": {
+  "lat": 43.1107606,
+  "lng": -88.5020918,
+  "display_name": "Oconomowoc Public Library, 200, West South Street, Oconomowoc, Waukesha County, Wisconsin, 53066, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "port-washington-historical-society-resource-center-exhibits": null,
+ "port-washington-winter-market-at-inventors-brewpub-edison-ha": null,
+ "w-j-niederkorn-library-free-january-programs": null,
+ "shorewood-public-library-dungeon-crawl-classics-for-adults-2027-01-07": {
+  "lat": 43.0877011,
+  "lng": -87.8843532,
+  "display_name": "Shorewood Public Library, 3920, North Murray Avenue, Downer Woods, East Side, Shorewood, Milwaukee County, Wisconsin, 53211, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "shorewood-winter-farmers-market-2027-01-03": {
+  "lat": 43.0889446,
+  "lng": -87.8834166,
+  "display_name": "The Atrium, 2107, East Capitol Drive, Shorewood, Milwaukee County, Wisconsin, 53211, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "waukesha-county-museum-museum-days-5-admission-coffee-with-t-2027-01-21": {
+  "lat": 43.0124487,
+  "lng": -88.2271455,
+  "display_name": "Waukesha County Historical Society & Museum, 101, West Main Street, Waukesha, Waukesha County, Wisconsin, 53186, United States",
+  "osm_type": "node",
+  "precision": "tourism/tourism"
+ },
+ "waukesha-public-library-january-2027-programs-incl-jammin-ja-2027-01-30": {
+  "lat": 43.0086369,
+  "lng": -88.232888,
+  "display_name": "321, Wisconsin Avenue, Waukesha, Waukesha County, Wisconsin, 53186, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "wauwatosa-public-library-january-2027-adult-programs": {
+  "lat": 43.060669141017,
+  "lng": -88.00889597993,
+  "display_name": "7635 W NORTH AVE, WAUWATOSA, WI, 53213",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "west-allis-public-library-adult-programs": {
+  "lat": 43.0117901,
+  "lng": -88.0052586,
+  "display_name": "West Allis Public Library, 7421, West National Avenue, City Center, West Allis, Milwaukee County, Wisconsin, 53214, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "heat-haven-sauna-park-at-hoyt-park-community-sweat-sessions-2027-01-01": {
+  "lat": 43.0543646,
+  "lng": -88.0243093,
+  "display_name": "TOSA Pool at Hoyt Park, 1800, North Swan Boulevard, Parkway Estates, Pasadena, Wauwatosa, Milwaukee County, Wisconsin, 53226, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "dry-toasty-fest-dry-january-nonalcoholic-tasting-sauna-2027-01-16": {
+  "lat": 43.0543646,
+  "lng": -88.0243093,
+  "display_name": "TOSA Pool at Hoyt Park, 1800, North Swan Boulevard, Parkway Estates, Pasadena, Wauwatosa, Milwaukee County, Wisconsin, 53226, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "heat-haven-at-blum-coffee-garden-saturday-sauna-socials-2027-01-02": {
+  "lat": 42.9536441,
+  "lng": -87.9773309,
+  "display_name": "Bluemel's Garden and Landscape Center, 4930, West Loomis Road, Greenfield, Milwaukee County, Wisconsin, 53220, United States",
+  "osm_type": "way",
+  "precision": "shop/shop"
+ },
+ "the-hive-wellness-social-bay-view-grand-opening-jan-2-2027-2027-01-02": null,
+ "awell-aesthetically-well-contrast-therapy-infrared-sauna": {
+  "lat": 43.031778500115,
+  "lng": -87.90910232827,
+  "display_name": "222 E ERIE ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "perspire-sauna-studio-brookfield": null,
+ "plunge-pewaukee-cold-plunge-infrared-sauna-winter-lake-plung": null,
+ "the-salt-spot-brookfield-cold-plunge-infrared-sauna": {
+  "lat": 43.090212482278,
+  "lng": -88.122318185816,
+  "display_name": "17000 W CAPITOL DR, BROOKFIELD, WI, 53005",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "float-oasis-infrared-sauna-cold-plunge-room-brookfield": {
+  "lat": 43.088524,
+  "lng": -88.0704376,
+  "display_name": "12745, West Capitol Drive, Brookfield, Waukesha County, Wisconsin, 53005, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "adventure-rock-walker-s-point-day-pass-climbing": {
+  "lat": 43.0249148,
+  "lng": -87.9130372,
+  "display_name": "Adventure Rock, 613, South 2nd Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "pulaski-indoor-pool-lap-swim-and-open-swim-2027-01-01": {
+  "lat": 42.9948685,
+  "lng": -87.9343342,
+  "display_name": "Pulaski Park Swimming Pool, 2701, South 16th Street, Forest Home Hills, Milwaukee, Milwaukee County, Wisconsin, 53215, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "noyes-indoor-pool-lap-swim-and-open-swim-2027-01-01": {
+  "lat": 43.1470012,
+  "lng": -88.0086304,
+  "display_name": "Noyes Park Golf Course, 8235, West Good Hope Road, Menomonee River Hills, Milwaukee, Milwaukee County, Wisconsin, 53223, United States",
+  "osm_type": "way",
+  "precision": "leisure/leisure"
+ },
+ "wisconsin-athletic-club-downtown-daily-membership-day-pass": {
+  "lat": 43.038364,
+  "lng": -87.9060213,
+  "display_name": "411 East Wisconsin Center, 411, East Wisconsin Avenue, Historic Financial District, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "yogasix-milwaukee-intro-offer-3-classes-for-36": {
+  "lat": 43.059355,
+  "lng": -87.8847202,
+  "display_name": "Yoga Squad, 2227, North Prospect Avenue, Lower East Side, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "node",
+  "precision": "leisure/leisure"
+ },
+ "tosa-yoga-center-new-student-intro-4-weeks-unlimited-for-49": {
+  "lat": 43.0609314,
+  "lng": -87.9973256,
+  "display_name": "6734, West North Avenue, Pabst Park, Wauwatosa, Milwaukee County, Wisconsin, 53213, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "healium-hot-yoga-new-student-2-weeks-unlimited-45-yoga-only-": {
+  "lat": 42.9989174,
+  "lng": -87.9003844,
+  "display_name": "King Building, 2534, South Kinnickinnic Avenue, Bay View, Milwaukee, Milwaukee County, Wisconsin, 53207, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "new-year-s-day-mala-108-sun-salutations-2027-01-01": {
+  "lat": 42.9989174,
+  "lng": -87.9003844,
+  "display_name": "King Building, 2534, South Kinnickinnic Avenue, Bay View, Milwaukee, Milwaukee County, Wisconsin, 53207, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "ritual-rest-restorative-yoga-sound-bath-w-sineigh-2027-01-02": {
+  "lat": 43.002856432933,
+  "lng": -87.90340709926,
+  "display_name": "435 E LINCOLN AVE, MILWAUKEE, WI, 53207",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "sound-bath-and-restorative-yoga-w-jordan-sarina-2027-01-17": {
+  "lat": 43.002856432933,
+  "lng": -87.90340709926,
+  "display_name": "435 E LINCOLN AVE, MILWAUKEE, WI, 53207",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "community-meditation-w-kelsey-donation-based-2027-01-24": {
+  "lat": 43.002856432933,
+  "lng": -87.90340709926,
+  "display_name": "435 E LINCOLN AVE, MILWAUKEE, WI, 53207",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "club-pilates-third-ward-free-30-minute-intro-class": {
+  "lat": 43.034424090784,
+  "lng": -87.905946063501,
+  "display_name": "340 N MILWAUKEE ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "milwaukee-zen-center-new-year-s-peace-gathering-and-weekly-z-2027-01-01": {
+  "lat": 43.069740477524,
+  "lng": -87.879355732111,
+  "display_name": "2825 N STOWELL AVE, MILWAUKEE, WI, 53211",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "wednesdays-in-the-ward-free-weekly-group-run": {
+  "lat": 43.0338534,
+  "lng": -87.9057733,
+  "display_name": "InStep Physical Therapy & Running Center, 403, East Buffalo Street, Historic Third Ward, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "node",
+  "precision": "shop/shop"
+ },
+ "samson-stomp-romp-5k-2-mile-1-mile-at-the-zoo-2027-01-17": {
+  "lat": 43.0326801,
+  "lng": -88.0371783,
+  "display_name": "10001, West Bluemound Road, Milwaukee, Milwaukee County, Wisconsin, 53226, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "wilson-park-ice-arena-public-skate-2027-01-01": {
+  "lat": 42.972309933856,
+  "lng": -87.938983586308,
+  "display_name": "4001 S 20TH ST, MILWAUKEE, WI, 53221",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "lapham-peak-lighted-cross-country-ski-trails-snowmaking-loop-2027-01-06": {
+  "lat": 43.0420845,
+  "lng": -88.4030758,
+  "display_name": "W329N846, County Highway C, Delafield, Waukesha County, Wisconsin, 53018, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "havenwoods-state-forest-first-day-hikes-and-january-2027-pro-2027-01-01": {
+  "lat": 43.128938926907,
+  "lng": -87.967531615628,
+  "display_name": "6141 N HOPKINS ST, MILWAUKEE, WI, 53209",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "first-day-hike-harrington-beach-state-park-2027-01-01": {
+  "lat": 43.499400690269,
+  "lng": -87.846213044893,
+  "display_name": "531 CO RD D, BELGIUM, WI, 53004",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "schlitz-audubon-nature-center-winter-trails-and-january-2027-2027-01-02": {
+  "lat": 43.176452302659,
+  "lng": -87.891115878686,
+  "display_name": "1111 E BROWN DEER RD, MILWAUKEE, WI, 53217",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "trails-aglow-night-hikes-at-riveredge-nature-center-2027-01-08": {
+  "lat": 43.440018401646,
+  "lng": -88.020563421101,
+  "display_name": "4458 CO RD Y, SAUKVILLE, WI, 53080",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "retzer-nature-center-snowshoe-rentals-and-trails": null,
+ "sunburst-winter-sports-park-snow-tubing": {
+  "lat": 43.4914089,
+  "lng": -88.2215141,
+  "display_name": "8355, Prospect Drive, Town of Kewaskum, Washington County, Wisconsin, 53040, United States",
+  "osm_type": "way",
+  "precision": "place/place"
+ },
+ "milwaukee-art-museum-thursday-nights-at-mam-pay-what-you-wis-2027-01-07": {
+  "lat": 43.0398098,
+  "lng": -87.8970583,
+  "display_name": "Milwaukee Art Museum, 700, North Art Museum Drive, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "discovery-world-2027-01-01": {
+  "lat": 43.0369136,
+  "lng": -87.8961382,
+  "display_name": "Discovery World Science + Technology Center, 500, North Harbor Drive, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "harley-davidson-museum-incl-free-marquette-thursdays-radio-s-2027-01-14": {
+  "lat": 43.0313223,
+  "lng": -87.916965,
+  "display_name": "Harley-Davidson Museum, 400, West Canal Street, Menomonee River Valley, Milwaukee, Milwaukee County, Wisconsin, 53203, United States",
+  "osm_type": "relation",
+  "precision": "tourism/tourism"
+ },
+ "grohmann-museum-msoe-free-days-in-january-2027-01-15": {
+  "lat": 43.0438191,
+  "lng": -87.907956,
+  "display_name": "Grohmann Museum, 1000, North Broadway, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "haggerty-museum-of-art-marquette-university": {
+  "lat": 43.0369597,
+  "lng": -87.9278005,
+  "display_name": "Haggerty Museum of Art, 1234, West Tory Hill Street, University Hill, Avenues West, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53233, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "jewish-museum-milwaukee-chosen-heroes-the-jewish-comics-expe-2027-01-12": {
+  "lat": 43.047951,
+  "lng": -87.8947464,
+  "display_name": "Evan & Marion Helfaer Community Service Building, 1360, North Prospect Avenue, Lower East Side, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "charles-allis-art-museum-free-first-thursday-jan-7-winter-ga-2027-01-07": {
+  "lat": 43.0538282,
+  "lng": -87.8904894,
+  "display_name": "Charles Allis Art Museum, 1801, North Prospect Avenue, Lower East Side, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "villa-terrace-decorative-arts-museum-2027-01-03": {
+  "lat": 43.0571004,
+  "lng": -87.8800133,
+  "display_name": "Villa Terrace Decorative Arts Museum, 2220, North Terrace Avenue, Historic Water Tower Neighborhood, Northpoint, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "mitchell-park-domes-domes-after-dark-jan-2-2027-train-show-o-2027-01-02": {
+  "lat": 43.026841853162,
+  "lng": -87.94769314788,
+  "display_name": "524 S LAYTON BLVD, MILWAUKEE, WI, 53215",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "milwaukee-county-zoo-family-free-day-sat-jan-2-2027-2027-01-02": {
+  "lat": 43.0326801,
+  "lng": -88.0371783,
+  "display_name": "10001, West Bluemound Road, Milwaukee, Milwaukee County, Wisconsin, 53226, United States",
+  "osm_type": "node",
+  "precision": "amenity/amenity"
+ },
+ "america-s-black-holocaust-museum": {
+  "lat": 43.060231975681,
+  "lng": -87.915704778112,
+  "display_name": "401 W NORTH AVE, MILWAUKEE, WI, 53212",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "milwaukee-county-historical-society-2027-01-21": null,
+ "betty-brinn-children-s-museum-community-access-day-3rd-thurs": {
+  "lat": 43.0386397,
+  "lng": -87.8997134,
+  "display_name": "Betty Brinn Children's Museum, 929, East Wisconsin Avenue, Juneautown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "node",
+  "precision": "tourism/tourism"
+ },
+ "lynden-sculpture-garden-15th-annual-winter-carnival-sat-jan--2027-01-23": {
+  "lat": 43.1758911,
+  "lng": -87.9372795,
+  "display_name": "Lynden Sculpture Garden, 2145, West Brown Deer Road, River Hills, Milwaukee County, Wisconsin, 53217, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "racine-art-museum-ram-downtown-ram-wustum-2027-01-10": {
+  "lat": 42.7282772,
+  "lng": -87.7827206,
+  "display_name": "R|A|M Racine Art Museum, 441, Main Street, Downtown, Racine, Racine County, Wisconsin, 53401, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "milwaukee-public-library-central-library-free-visits-exhibit": {
+  "lat": 43.0395269,
+  "lng": -87.9223791,
+  "display_name": "Milwaukee Public Library Central Library, 814, West Wisconsin Avenue, Westown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53233, United States",
+  "osm_type": "relation",
+  "precision": "amenity/amenity"
+ },
+ "riverwest-winter-indoor-farmers-market-at-amorphic-beer-2027-01-10": {
+  "lat": 43.0840791,
+  "lng": -87.9005445,
+  "display_name": "3700, North Fratney Street, Riverwest, Milwaukee, Milwaukee County, Wisconsin, 53212, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "knit-lynden-free-monthly-knitting-morning-2027-01-12": {
+  "lat": 43.1758911,
+  "lng": -87.9372795,
+  "display_name": "Lynden Sculpture Garden, 2145, West Brown Deer Road, River Hills, Milwaukee County, Wisconsin, 53217, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "lynden-sculpture-garden-dog-days-free-admission-dogs-welcome-2027-01-16": {
+  "lat": 43.1758911,
+  "lng": -87.9372795,
+  "display_name": "Lynden Sculpture Garden, 2145, West Brown Deer Road, River Hills, Milwaukee County, Wisconsin, 53217, United States",
+  "osm_type": "way",
+  "precision": "tourism/tourism"
+ },
+ "urban-ecology-center-screen-free-saturdays-free-adults-2027-01-02": {
+  "lat": 43.06773,
+  "lng": -87.890856,
+  "display_name": "Urban Ecology Center: Riverside Park, 1500, East Park Place, Riverside Park, East Side, Milwaukee, Milwaukee County, Wisconsin, 53211, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "urban-ecology-center-friends-families-game-night-free-2027-01-07": {
+  "lat": 43.0548411,
+  "lng": -87.9668177,
+  "display_name": "Urban Ecology Center: Washington Park, 1859, North 40th Street, Washington Park, Milwaukee, Milwaukee County, Wisconsin, 53208, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "urban-ecology-center-snowshoe-hike-animal-behaviors-in-winte-2027-01-09": {
+  "lat": 43.0237126,
+  "lng": -87.960133,
+  "display_name": "Urban Ecology Center: Menomonee Valley, 3700, West Pierce Street, Silver City, Milwaukee, Milwaukee County, Wisconsin, 53215, United States",
+  "osm_type": "way",
+  "precision": "office/office"
+ },
+ "urban-ecology-center-take-it-outside-day-cross-country-skiin-2027-01-16": {
+  "lat": 43.06773,
+  "lng": -87.890856,
+  "display_name": "Urban Ecology Center: Riverside Park, 1500, East Park Place, Riverside Park, East Side, Milwaukee, Milwaukee County, Wisconsin, 53211, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "wauwatosa-public-library-yoga-at-the-library-2027-01-07": {
+  "lat": 43.060669141017,
+  "lng": -88.00889597993,
+  "display_name": "7635 W NORTH AVE, WAUWATOSA, WI, 53213",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "arts-large-embody-democracy-free-centering-yoga-2027-01-09": {
+  "lat": 43.019986307031,
+  "lng": -87.916759526772,
+  "display_name": "1100 S 5TH ST, MILWAUKEE, WI, 53204",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "arts-large-gallery-night-mke-niki-johnson-embody-democracy-c-2027-01-15": {
+  "lat": 43.019986307031,
+  "lng": -87.916759526772,
+  "display_name": "1100 S 5TH ST, MILWAUKEE, WI, 53204",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "hunger-task-force-volunteer-shifts-warehouse-food-sorting-mo": {
+  "lat": 43.0052282,
+  "lng": -87.9764108,
+  "display_name": "5000, West Electric Avenue, Meadowmere, East Allis, West Milwaukee, Milwaukee County, Wisconsin, 53219, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "feeding-america-eastern-wisconsin-milwaukee-volunteer-shifts": {
+  "lat": 43.0575021,
+  "lng": -87.9329912,
+  "display_name": "Feeding America Eastern Wisconsin Milwaukee Campus, 1700, West Fond du Lac Avenue, Triangle North, Lindsay Heights, Milwaukee, Milwaukee County, Wisconsin, 53205, United States",
+  "osm_type": "way",
+  "precision": "amenity/amenity"
+ },
+ "milwaukee-habitat-for-humanity-restore-volunteer-shifts-wauw": {
+  "lat": 43.0726558,
+  "lng": -88.0559707,
+  "display_name": "Milwaukee Habitat for Humanity ReStore, 3015, North 114th Street, Mayfair Park, Wauwatosa, Milwaukee County, Wisconsin, 53222, United States",
+  "osm_type": "node",
+  "precision": "shop/shop"
+ },
+ "fiserv-forum-public-arena-tours": {
+  "lat": 43.0450096,
+  "lng": -87.9174871,
+  "display_name": "Fiserv Forum, 1111, North Vel R. Phillips Avenue, Park East, Westown, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53203, United States",
+  "osm_type": "relation",
+  "precision": "name/leisure/stadium"
+ },
+ "milwaukee-film-oriental-theatre-january-repertory-special-sc-2027-01-09": {
+  "lat": 43.0594471,
+  "lng": -87.8854721,
+  "display_name": "Oriental Theatre, 2230, North Farwell Avenue, Lower East Side, East Side, Milwaukee, Milwaukee County, Wisconsin, 53202, United States",
+  "osm_type": "relation",
+  "precision": "amenity/amenity"
+ },
+ "untitled-art-flvr-non-alcoholic": null,
+ "stevens-point-brewery-point-na-beers-gourmet-sodas": {
+  "lat": 44.5104786,
+  "lng": -89.5736575,
+  "display_name": "Stevens Point Brewery, 2617, Water Street, Stevens Point, Portage County, Wisconsin, 54881, United States",
+  "osm_type": "way",
+  "precision": "craft/craft"
+ },
+ "potosi-brewing-company-na": {
+  "lat": 42.675021344341,
+  "lng": -90.726066088211,
+  "display_name": "215 S MAIN ST, POTOSI, WI, 53820",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "sans-junipre-boundless-beverages": {
+  "lat": 43.026805,
+  "lng": -87.9186634,
+  "display_name": "616, West Virginia Street, Walker Square, Walker's Point, Milwaukee, Milwaukee County, Wisconsin, 53204, United States",
+  "osm_type": "way",
+  "precision": "building/building"
+ },
+ "aya": {
+  "lat": 43.042780823527,
+  "lng": -87.903094346419,
+  "display_name": "700 E KILBOURN AVE, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "fiddleheads-coffee-roasters-cedarburg-grafton-menomonee-fall": {
+  "lat": 43.296889679632,
+  "lng": -87.987746989508,
+  "display_name": "W62N605 WASHINGTON AVE, CEDARBURG, WI, 53012",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "first-day-hike-lapham-peak-ice-age-trail-alliance-2027-01-01": {
+  "lat": 43.046560149486,
+  "lng": -88.404294502457,
+  "display_name": "W329N846 CO RD C, DELAFIELD, WI, 53018",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "first-day-hike-kettle-moraine-state-forest-pike-lake-unit-2027-01-01": {
+  "lat": 43.307394837152,
+  "lng": -88.321051351686,
+  "display_name": "3250 KETTLE MORAINE RD, HARTFORD, WI, 53027",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "winter-gallery-night-mke-night-day-jan-15-16-2027-2027-01-15": {
+  "lat": 43.032761472729,
+  "lng": -87.904207020511,
+  "display_name": "525 E CHICAGO ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "milwaukee-museum-days-jan-21-31-2027-citywide-free-discount--2027-01-21": null,
+ "early-music-now-tenet-vocal-artists-auld-acquaintances-2027-01-23": {
+  "lat": 43.046972428966,
+  "lng": -87.900743833813,
+  "display_name": "914 E KNAPP ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "festival-city-symphony-saturday-classics-grace-and-grandeur--2027-01-30": {
+  "lat": 43.038794722727,
+  "lng": -87.913298212572,
+  "display_name": "212 W WISCONSIN AVE, MILWAUKEE, WI, 53203",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "wisconsin-conservatory-of-music-january-jazz-jam-session-fre-2027-01-12": {
+  "lat": 43.051137191774,
+  "lng": -87.892267381158,
+  "display_name": "1584 N PROSPECT AVE, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "wisconsin-conservatory-of-music-free-january-student-faculty-2027-01-16": {
+  "lat": 43.051137191774,
+  "lng": -87.892267381158,
+  "display_name": "1584 N PROSPECT AVE, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ },
+ "43rd-annual-dr-martin-luther-king-jr-birthday-celebration-fr-2027-01-18": {
+  "lat": 43.043033361946,
+  "lng": -87.912568287367,
+  "display_name": "121 E STATE ST, MILWAUKEE, WI, 53202",
+  "osm_type": "census",
+  "precision": "census-interpolated"
+ }
+}

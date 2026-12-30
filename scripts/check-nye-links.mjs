@@ -1,10 +1,11 @@
 #!/usr/bin/env node
-// Re-check every outbound link in the New Year's guide data (lib/nye2027.js):
+// Re-check every outbound link in a guide's data file (default lib/nye2027.js; pass another path as the first argument):
 // HTTP status, redirects, and whether the page now says sold out / cancelled /
 // postponed. Read-only; no dependencies. Run before each update pass:
 //
-//   node scripts/check-nye-links.mjs            # all links
-//   node scripts/check-nye-links.mjs --json     # machine-readable
+//   node scripts/check-nye-links.mjs                         # New Year's guide
+//   node scripts/check-nye-links.mjs lib/dryjan2027.js      # Dry January guide
+//   node scripts/check-nye-links.mjs lib/dryjan2027.js --json
 //
 // Exit code 1 when any link fails or trips a status keyword, so it can gate a deploy.
 import { readFileSync } from "node:fs";
@@ -12,7 +13,8 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const src = readFileSync(path.join(here, "..", "lib", "nye2027.js"), "utf8");
+const target = process.argv.slice(2).find((a) => !a.startsWith("--")) || path.join("lib", "nye2027.js");
+const src = readFileSync(path.isAbsolute(target) ? target : path.join(here, "..", target), "utf8");
 const urls = Array.from(new Set((src.match(/https?:\/\/[^\s"'`<>)]+/g) || []).map((u) => u.replace(/[.,;]+$/, ""))))
   .filter((u) => !u.startsWith("https://www.discover-milwaukee.com") && !u.startsWith("https://schema.org"));
 

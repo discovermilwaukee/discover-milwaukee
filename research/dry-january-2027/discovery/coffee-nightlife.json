@@ -1,0 +1,3234 @@
+[
+  {
+    "name": "Canary Coffee Bar",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "720 N Old World 3rd St",
+    "city": "Milwaukee",
+    "zip": "53203",
+    "neighborhood": "Westown / Downtown",
+    "official_url": "https://www.canarycoffeebar.com/",
+    "menu_url": "https://www.canarycoffeebar.com/coffee-menu",
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Fri 7:00am-9:00pm; Sat-Sun 8:00am-9:00pm (official site)",
+    "latest_close_time": "21:00",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Coffee Flight",
+        "description": "'see Barista for list' - multi-roaster flight",
+        "price": "$16.00",
+        "abv_statement": null
+      },
+      {
+        "name": "Pour Over",
+        "description": "single-origin pour over",
+        "price": "$6.00",
+        "abv_statement": null
+      },
+      {
+        "name": "Latte",
+        "description": "12/16/20 oz; +$0.50 flavor or alt milk",
+        "price": "$5.50 / $6.00 / $6.50",
+        "abv_statement": null
+      },
+      {
+        "name": "Hot Chocolate / Chai / Steamer",
+        "description": null,
+        "price": "$4.50 / $5.00 / $5.50",
+        "abv_statement": null
+      },
+      {
+        "name": "House Coffee",
+        "description": "to stay",
+        "price": "$4.00",
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Coffee-only menu (multi-roaster espresso, pour over, coffee flight, chai, hot chocolate). No alcohol appears on the posted menu.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "$4-$16",
+    "min_price_usd": 4.0,
+    "max_price_usd": 16.0,
+    "pricing_basis": "posted coffee menu, per drink",
+    "good_for": [
+      "late-ish downtown coffee meetup",
+      "coffee flight for groups",
+      "pre/post-show downtown"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.canarycoffeebar.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours",
+        "note": null
+      },
+      {
+        "url": "https://www.canarycoffeebar.com/coffee-menu",
+        "retrieved_at": "2026-12-30",
+        "supports": "menu prices",
+        "note": null
+      }
+    ],
+    "currency_evidence": "hours and menu read from official site 2026-12-30",
+    "confidence": "high",
+    "notes": "One of the few downtown specialty cafes open to 9pm daily. Site describes itself as 'A multi-roaster coffee experience in Westown Milwaukee.' Menu page does not mention alcohol either way."
+  },
+  {
+    "name": "Haven Cafe",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [
+      "nightlife"
+    ],
+    "address": "1201 N Van Buren St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Yankee Hill / Lower East Side",
+    "official_url": "https://www.havencafemke.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": "https://www.instagram.com/havencafe.mke",
+    "operating_status": "open",
+    "hours_text": "Mon 8am-2pm; Tue-Wed 8am-8pm; Thu 8am-10pm; Fri-Sat 8am-11pm; Sun 8am-6pm (official site). Shepherd Express (Nov 2025) listed later hours (to midnight/1am) - site is authoritative.",
+    "latest_close_time": "23:00",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Spirit-free cocktails",
+        "description": "site: 'cocktails, wine, cannabis infused and spirit free drinks through the afternoon and evening'; names/prices not posted",
+        "price": null,
+        "abv_statement": "spirit-free"
+      },
+      {
+        "name": "Coffee / espresso / tea",
+        "description": "made with Stone Creek Coffee (Shepherd Express)",
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Coffee shop by day, cocktail bar by night; explicitly lists 'spirit free drinks' alongside coffee, espresso and tea. THC-infused drinks also offered (not alcohol, but not zero-everything).",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": "Breakfast sandwich, Cubano, pastrami, roasted veggie sandwiches (with chips); Shepherd Express: soups, bowls, giant cookies, banana bread",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "late coffee date",
+      "couch lounge",
+      "board game / crafting nights (per Shepherd Express)"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.havencafemke.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, alcohol + spirit-free statement, Instagram",
+        "note": null
+      },
+      {
+        "url": "https://shepherdexpress.com/food/eat-drink/coffee-cocktails-all-day-at-haven-cafe/",
+        "retrieved_at": "2026-12-30",
+        "supports": "vibe, food, events, Stone Creek coffee; older hours (Nov 14 2025)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official site read 2026-12-30; prices not posted",
+    "confidence": "medium-high",
+    "notes": "Hours differ across sources (site vs. Nov 2025 article vs. Milwaukee Mag). Use site hours. Alcohol is served - do not label alcohol-free."
+  },
+  {
+    "name": "Azal Coffee",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [
+      "nightlife"
+    ],
+    "address": "1318 S 1st St (Freshwater Plaza)",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Harbor District",
+    "official_url": null,
+    "menu_url": "https://www.toasttab.com/local/order/azal-coffee-milwaukee",
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Urban Milwaukee (Apr 23 2025): 'currently open daily from 6 a.m. to midnight'. WPR (Jan 5 2026) co-owner: 'closes at midnight every day of the week'. Official site not found; Toast page blocked (403).",
+    "latest_close_time": "00:00",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Qishr",
+        "description": "coffee-husk drink with ginger and cinnamon (UM); WPR describes signature with coffee husks, cinnamon, cardamom, ginger, sesame, cream",
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Adeni tea",
+        "description": "Yemeni milk tea",
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Pistachio / Biscoff / Nutella lattes",
+        "description": "specialty lattes",
+        "price": "Biscoff latte $6.79 (Toast snippet, unverified)",
+        "abv_statement": null
+      },
+      {
+        "name": "Turkish coffee",
+        "description": null,
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Alcohol-free mojitos",
+        "description": "WPR Jan 2026",
+        "price": null,
+        "abv_statement": "alcohol-free"
+      },
+      {
+        "name": "Hot or iced chocolate; hibiscus / mango dragon / strawberry refreshers",
+        "description": null,
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Yemeni coffee house; every listed drink is non-alcoholic (coffee, adeni tea, qishr, refreshers, alcohol-free mojitos). No alcohol mentioned in any source, but the business has not published a formal alcohol-free statement that we could read.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": "Mini pancakes, waffles, honeycomb bread, tres leches, Dubai cheesecake; breakfast sandwich $7.95 (Toast snippet)",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "~$6-8 specialty drinks (third-party snippet)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": "third-party Toast snippet; not verified on official menu",
+    "good_for": [
+      "midnight coffee",
+      "late-night no-alcohol hangout",
+      "booth seating for groups"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/2025/04/23/yemeni-cafe-opens-in-harbor-district/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, drinks, food, seating",
+        "note": null
+      },
+      {
+        "url": "https://www.wpr.org/news/yemeni-coffee-shops-expanding-milwaukee-area",
+        "retrieved_at": "2026-12-30",
+        "supports": "midnight close statement Jan 2026, alcohol-free mojitos, 'not have to drink any alcohol' quote",
+        "note": null
+      }
+    ],
+    "currency_evidence": "WPR Jan 5 2026 is most recent; verify hours by phone (414) 226-6355",
+    "confidence": "medium",
+    "notes": "Best-documented true late-night coffee option in the city. Franchise (first franchised Azal location)."
+  },
+  {
+    "name": "Rochambo Coffee & Tea House",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [
+      "tea-house"
+    ],
+    "address": "1317 E Brady St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Brady Street / Lower East Side",
+    "official_url": "https://rochambomke.com/",
+    "menu_url": "https://rochambomke.com/drink-menu",
+    "reservation_url": null,
+    "instagram_url": "https://www.instagram.com/rochambomke",
+    "operating_status": "open",
+    "hours_text": "Official site: 'Mon- Fri 8 am-8 pm'; 'Sat-Sun 8-12 pm' (ambiguous - midnight vs noon; historically closed at midnight). Confirm by phone (414) 291-0095.",
+    "latest_close_time": "20:00 weekdays; weekend close ambiguous (possibly 00:00)",
+    "open_after_8pm": null,
+    "signature_drinks": [
+      {
+        "name": "Specialty Lattes",
+        "description": null,
+        "price": "$5.30-$6.15",
+        "abv_statement": null
+      },
+      {
+        "name": "Specialty Mochas",
+        "description": null,
+        "price": "$5.75-$6.35",
+        "abv_statement": null
+      },
+      {
+        "name": "Chai",
+        "description": null,
+        "price": "$5.25",
+        "abv_statement": null
+      },
+      {
+        "name": "Bhakti Chai Chocolate",
+        "description": null,
+        "price": "$5.75",
+        "abv_statement": null
+      },
+      {
+        "name": "Hot Chocolate",
+        "description": null,
+        "price": "$3.25-$4.75",
+        "abv_statement": null
+      },
+      {
+        "name": "Health-Ade Pink Lady Apple kombucha",
+        "description": null,
+        "price": "$5.25",
+        "abv_statement": "kombucha"
+      },
+      {
+        "name": "Lemonade",
+        "description": null,
+        "price": "$4.00-$5.00",
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Large tea list, chai, hot chocolate, kombucha, lemonade. Beer also sold (Blue Moon, Heineken, Lakefront IPA $6).",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": "Food menu linked (not read)",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "$2.80-$6.35",
+    "min_price_usd": 2.8,
+    "max_price_usd": 6.35,
+    "pricing_basis": "posted drink menu",
+    "good_for": [
+      "cozy tea date",
+      "Brady Street evening",
+      "board games (reviews)"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://rochambomke.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, Instagram",
+        "note": null
+      },
+      {
+        "url": "https://rochambomke.com/drink-menu",
+        "retrieved_at": "2026-12-30",
+        "supports": "prices, beer",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official site read 2026-12-30",
+    "confidence": "medium",
+    "notes": "rochambo.com redirects to rochambomke.com. Weekend hours string '8-12 pm' unresolved; third-party listings say midnight."
+  },
+  {
+    "name": "Anodyne Coffee - Bay View",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "2920 S Kinnickinnic Ave",
+    "city": "Milwaukee",
+    "zip": "53207",
+    "neighborhood": "Bay View",
+    "official_url": "https://anodynecoffee.com/pages/bay-view",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Fri 7:00AM-7:00PM; Sat-Sun 7:00AM-5:00PM",
+    "latest_close_time": "19:00",
+    "open_after_8pm": false,
+    "signature_drinks": [],
+    "na_options_summary": "Espresso, drip, cafe menu (PDF not read).",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "daytime meetup"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://anodynecoffee.com/pages/bay-view",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, alcohol statement",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official page read 2026-12-30",
+    "confidence": "high",
+    "notes": "Page says 'we no longer serve pizza'. Alcohol not mentioned on Bay View page."
+  },
+  {
+    "name": "Anodyne Coffee - Walker's Point Roastery",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "224 W Bruce St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": "https://anodynecoffee.com/pages/walkers-point-roastery",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Sun-Fri 7:00AM-4:00PM; Sat 7:00AM-3:00PM",
+    "latest_close_time": "16:00",
+    "open_after_8pm": false,
+    "signature_drinks": [],
+    "na_options_summary": "Espresso, drip, cafe menu (PDF not read).",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "daytime meetup"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://anodynecoffee.com/pages/walkers-point-roastery",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, alcohol statement",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official page read 2026-12-30",
+    "confidence": "high",
+    "notes": "Site: 'Our Walker's Point location also serves beer, wine, and canned cocktails.' Hosts live music/events (evening events possible; check events page)."
+  },
+  {
+    "name": "Anodyne Coffee - Milwaukee Public Market",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "400 N Water St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "official_url": "https://milwaukeepublicmarket.org/vendors/anodyne-coffee-roasting-co",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Vendor block: Mon-Sat 10am-8pm; Sun 10am-6pm (page also says 'open daily at 7:00 AM' - conflicting)",
+    "latest_close_time": "20:00",
+    "open_after_8pm": false,
+    "signature_drinks": [],
+    "na_options_summary": "Espresso, drip, cafe menu (PDF not read).",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "daytime meetup"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://milwaukeepublicmarket.org/vendors/anodyne-coffee-roasting-co",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, alcohol statement",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official page read 2026-12-30",
+    "confidence": "high",
+    "notes": "Market stall; closes at 8pm so not an after-8 option. Thief Wine is a separate vendor."
+  },
+  {
+    "name": "Colectivo Coffee - Lakefront",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "1701 N Lincoln Memorial Dr",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Lakefront / Lower East Side",
+    "official_url": "https://colectivo.com/pages/milwaukee-cafes",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Monday-Sunday 6:30 AM-7:00 PM (official). Latest-closing of all 12 Colectivo cafes.",
+    "latest_close_time": "19:00",
+    "open_after_8pm": false,
+    "signature_drinks": [],
+    "na_options_summary": "Espresso, drip, tea; menu prices only in app. Alcohol not mentioned on cafes page.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "lake view coffee",
+      "early-evening walk + coffee"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://colectivo.com/pages/milwaukee-cafes",
+        "retrieved_at": "2026-12-30",
+        "supports": "all 12 cafe hours; Lakefront flagged as only 7pm close",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official cafes page read 2026-12-30",
+    "confidence": "high",
+    "notes": "Other Colectivo cafes (Humboldt, Prospect, Third Ward, Foundry, Bay View, Shorewood 6pm, Tosa x2, US Bank) all close 5-6pm."
+  },
+  {
+    "name": "Stone Creek Coffee - Downer Cafe & Kitchen",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "2650 N Downer Ave",
+    "city": "Milwaukee",
+    "zip": "53211",
+    "neighborhood": "Upper East Side",
+    "official_url": "https://www.stonecreekcoffee.com/pages/downer-cafe",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Monday-Sunday 6:00 AM to 7:00 PM; kitchen 6:00 AM-4:00 PM",
+    "latest_close_time": "19:00",
+    "open_after_8pm": false,
+    "signature_drinks": [],
+    "na_options_summary": "Espresso, drip, Winter 2026 menu PDF (prices not read). Alcohol not mentioned.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": "Scratch sandwiches, bowls, yogurt until 4pm; pastries and Stuff'd Breads after",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "Downer Ave evening stroll"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.stonecreekcoffee.com/pages/downer-cafe",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, food",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official page read 2026-12-30",
+    "confidence": "high",
+    "notes": "Stone Creek Factory (422 N 5th St) closes 5pm daily - fireplace cafe but not evening."
+  },
+  {
+    "name": "Fiddleheads Coffee Roasters - Wauwatosa",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "8807 W North Ave",
+    "city": "Wauwatosa",
+    "zip": "53226",
+    "neighborhood": "Wauwatosa",
+    "official_url": "https://www.fiddleheadscoffee.com/pages/wauwatosa",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Monday-Friday 6:30 am-7:00 pm; Saturday-Sunday 7:00 am-7:00 pm",
+    "latest_close_time": "19:00",
+    "open_after_8pm": false,
+    "signature_drinks": [],
+    "na_options_summary": "Espresso and drip; cafe menu not read. Alcohol not mentioned.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "Tosa evening coffee"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.fiddleheadscoffee.com/pages/wauwatosa",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official page read 2026-12-30",
+    "confidence": "high",
+    "notes": "Other Fiddleheads locations (BMO Tower, Shorewood, Mequon, Thiensville, Cedarburg, Grafton, Menomonee Falls) hours not retrieved."
+  },
+  {
+    "name": "Vennture Brew Co.",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [
+      "nightlife"
+    ],
+    "address": "5519 W North Ave",
+    "city": "Milwaukee",
+    "zip": "53208",
+    "neighborhood": "Washington Heights",
+    "official_url": "https://vennturebrewco.square.site/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Third-party (joe.coffee): Mon 5am-8pm; Tue-Wed 5am-9pm; Thu-Fri 5am-10pm; Sat 6am-10pm; Sun 6am-8pm. Official Square site returned no readable hours.",
+    "latest_close_time": "22:00 (third-party)",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Pour over / cold brew / espresso / tea",
+        "description": "Shepherd Express listing",
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Cuban cortado",
+        "description": "mentioned on joe.coffee",
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Coffee bar upstairs/beer taproom concept; coffee menu served into evening. Beer brewed on site and served on tap.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "coffee-and-beer mixed group",
+      "evening coffee in Washington Heights"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://shepherdexpress.com/locations/vennture-brew",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, coffee + beer description, website",
+        "note": null
+      },
+      {
+        "url": "https://joe.coffee/locations/wi/milwaukee/vennture-brew-co-milwaukee",
+        "retrieved_at": "2026-12-30",
+        "supports": "hours (third-party)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "hours are third-party; official site unreadable 2026-12-30",
+    "confidence": "medium-low",
+    "notes": "Brookfield second location (2970 N Brookfield Rd) exists per 2024 coverage; hours not retrieved."
+  },
+  {
+    "name": "Discourse Coffee Workshop - Downtown",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "1016 N Broadway (Toast lists 1020 N Broadway)",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Town / Downtown",
+    "official_url": "http://discourse.coffee/",
+    "menu_url": "http://discourse.coffee/drinks-2023",
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "7:30 am-4:30 pm, daily (official visit page)",
+    "latest_close_time": "16:30",
+    "open_after_8pm": false,
+    "signature_drinks": [
+      {
+        "name": "Moonwater",
+        "description": "espresso, milk, honey, cinnamon, Tellicherry black pepper, applewood smoked sea salt",
+        "price": "$7.25+ (Toast snippet)",
+        "abv_statement": null
+      },
+      {
+        "name": "Pappy",
+        "description": "espresso, milk, maple syrup, bourbon essence, black lava salt",
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Lana del Fog",
+        "description": "Earl Grey, oat milk, n/a amaretto, vanilla, orange bitters, flamed orange oil",
+        "price": null,
+        "abv_statement": "n/a amaretto"
+      },
+      {
+        "name": "Burnt Lemonade",
+        "description": "slow-drip coffee, charred lemon zest, lemonade, tarragon, thyme, activated charcoal",
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Channel Orange",
+        "description": "espresso, smoked & oaked orange vanilla syrup, blackstrap bitters, black lava salt",
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Flora",
+        "description": "espresso, lavender honey, rosewater, candied lemon powder",
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Cocktail-style craft coffee drinks (the closest thing to a 'zero-proof espresso bar' in Milwaukee). Toast ordering menu also lists beer items (Lakefront IPA, Modelo).",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "craft drinks ~$7.25-$10; classics ~$4-$4.50 (Toast snippets)",
+    "min_price_usd": 4.0,
+    "max_price_usd": 10.0,
+    "pricing_basis": "third-party Toast snippets; official drinks page has no prices",
+    "good_for": [
+      "daytime 'cocktail' coffee experience",
+      "impress-a-friend coffee"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "http://discourse.coffee/visit",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses, hours",
+        "note": null
+      },
+      {
+        "url": "http://discourse.coffee/drinks-2023",
+        "retrieved_at": "2026-12-30",
+        "supports": "drink recipes",
+        "note": null
+      },
+      {
+        "url": "https://www.toasttab.com/local/order/discourse-coffee-downtown-1020-n-broadway",
+        "retrieved_at": "2026-12-30",
+        "supports": "prices and beer items (page 403 on fetch; data from search snippet)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official site read 2026-12-30; prices unverified",
+    "confidence": "medium",
+    "notes": "Daytime only - closes 4:30pm. Sister cocktail lounge Agency (not in this slice). Second cafe at Radio Milwaukee, 158 S Barclay St, same 7:30-4:30 daily hours."
+  },
+  {
+    "name": "Jasher's Organic Tea House",
+    "venue_type": "tea-house",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "2680 S Kinnickinnic Ave (rear of Joyce Skylight Court)",
+    "city": "Milwaukee",
+    "zip": "53207",
+    "neighborhood": "Bay View",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Urban Milwaukee (Dec 12 2025): Tue-Fri 4 p.m.-9 p.m.; Sat 9 a.m.-5 p.m. June 2026 UM piece repeats same hours. No website; Facebook only.",
+    "latest_close_time": "21:00",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Traditional masala chai",
+        "description": "early favorite",
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Ceremonial matcha",
+        "description": null,
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "20+ organic teas",
+        "description": "herbal, yerba mate, pu'er tuo cha",
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Pour-over coffee / hot cocoa",
+        "description": null,
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Tea room with couches and a board-game shelf; all listed drinks non-alcoholic; alcohol not mentioned in coverage.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": "Coconut-oil popcorn; Bundt cake, scones, cookies from Rise and Shine Bakery (GF/DF options)",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "sober evening hang",
+      "board games with tea",
+      "quiet date"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/2025/12/12/tea-shop-opens-in-bay-view/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, menu, vibe",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2026/06/08/two-bay-view-cafes-plan-grand-opening-events/",
+        "retrieved_at": "2026-12-30",
+        "supports": "hours repeated June 2026 (search snippet)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "most recent hours June 2026, third-party press",
+    "confidence": "medium",
+    "notes": "Prices not published. Evening-first hours make it a rare tea-room option after 8pm."
+  },
+  {
+    "name": "HoneyBee Sage Wellness Apothecary & Herbal Beverage Lounge",
+    "venue_type": "tea-house",
+    "category": "coffee-tea",
+    "secondary_categories": [
+      "nightlife"
+    ],
+    "address": "1819 N Dr. Martin Luther King Jr. Dr",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Bronzeville / Halyard Park",
+    "official_url": "https://www.honeybeesage.com/",
+    "menu_url": "https://www.honeybeesage.com/pages/wellness",
+    "reservation_url": null,
+    "instagram_url": "https://www.instagram.com/honeybeesagewellness/",
+    "operating_status": "open",
+    "hours_text": "Mon 9am-5pm; Tue-Fri 9am-7pm; Sat 10am-7pm; Sun 12pm-4pm (official)",
+    "latest_close_time": "19:00",
+    "open_after_8pm": false,
+    "signature_drinks": [
+      {
+        "name": "Herbal tisanes",
+        "description": "e.g., Pressure Release, Sunny Roots, Butterflies & Blue Skies",
+        "price": "$6.50 cup / $16 pot",
+        "abv_statement": null
+      },
+      {
+        "name": "Wisconsin New Fashioned (No.13)",
+        "description": "alcohol-free craft cocktail",
+        "price": "$13",
+        "abv_statement": "alcohol-free"
+      },
+      {
+        "name": "Sweet Bee (No.1)",
+        "description": null,
+        "price": "$12",
+        "abv_statement": "alcohol-free"
+      },
+      {
+        "name": "HoneyBee Toddy (No.15)",
+        "description": null,
+        "price": "$11",
+        "abv_statement": "alcohol-free"
+      },
+      {
+        "name": "Herbal spritzers",
+        "description": null,
+        "price": "$10",
+        "abv_statement": "alcohol-free"
+      },
+      {
+        "name": "Soul Brew Kombucha",
+        "description": null,
+        "price": "$5.25",
+        "abv_statement": "kombucha"
+      },
+      {
+        "name": "Leilo Kava",
+        "description": null,
+        "price": "$6",
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Site: 'Medicinal herbal teas and alcohol-free craft cocktails in a cozy, welcoming space.' Full NA cocktail list priced $11-$14, canned NA cocktails $7.",
+    "alcohol_served": false,
+    "entirely_alcohol_free": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "$2-$16",
+    "min_price_usd": 2.0,
+    "max_price_usd": 16.0,
+    "pricing_basis": "posted wellness cafe menu",
+    "good_for": [
+      "zero-proof cocktails",
+      "tea pot for two",
+      "wellness-minded meetup"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.honeybeesage.com/pages/wellness",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, full priced menu, alcohol-free statement",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official menu read 2026-12-30",
+    "confidence": "high",
+    "notes": "Closes 7pm - a pre-8pm option. 'entirely_alcohol_free' based on site language; WPR 2023 noted it sells NA gin/whiskey/mezcal."
+  },
+  {
+    "name": "Amberlulu Bubble Tea and Dessert MKE",
+    "venue_type": "tea-house",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "1956 N Farwell Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Lower East Side",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Milwaukee Magazine (Oct 5 2026): 'Open daily 11 a.m.-9 p.m.'",
+    "latest_close_time": "21:00",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Milk tea with tapioca",
+        "description": null,
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Frozen Vietnamese coffee",
+        "description": null,
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Zang Zang matcha",
+        "description": "per UM snippet",
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Bubble tea and dessert shop; no alcohol mentioned.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": "Cookies, brownies, tiramisu",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "boba after dinner",
+      "casual sit-down"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeemag.com/12-boba-tea-guide-spots/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours (Oct 2026)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Oct 2026 magazine guide; official site not found",
+    "confidence": "medium",
+    "notes": "Prices not published."
+  },
+  {
+    "name": "TSAoCAA (Tsaocaa)",
+    "venue_type": "tea-house",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "2224 N Farwell Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Lower East Side",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Milwaukee Magazine (Oct 5 2026): 'Open daily noon-9 p.m.'",
+    "latest_close_time": "21:00",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Milk teas / fruit teas / coconut drinks / fresh brewed teas",
+        "description": null,
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Urban Milwaukee (2023): 'tea-focused bar ... none of which contain alcohol.'",
+    "alcohol_served": false,
+    "entirely_alcohol_free": true,
+    "food": "Korean fried chicken, Hong Kong egg waffles",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "boba + fried chicken night",
+      "sit-down group"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeemag.com/12-boba-tea-guide-spots/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours (Oct 2026)",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2023/06/26/tsaocaa-brings-boba-korean-fried-chicken-to-farwell-ave/",
+        "retrieved_at": "2026-12-30",
+        "supports": "no-alcohol statement (2023)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Oct 2026 guide; tsaocaa.com domain now unrelated content",
+    "confidence": "medium",
+    "notes": "Alcohol-free statement is from 2023; recheck."
+  },
+  {
+    "name": "Big Straw Cafe",
+    "venue_type": "tea-house",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "2088 Miller Park Way",
+    "city": "West Milwaukee",
+    "zip": "53219",
+    "neighborhood": "West Milwaukee",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Milwaukee Magazine (Oct 5 2026): 'Open Wed-Mon 11a.m.-9 p.m.'",
+    "latest_close_time": "21:00",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Boba, fruitades, experimental drinks",
+        "description": null,
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Boba cafe; ~15 seats (OnMilwaukee). No alcohol mentioned.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": "Croffles, crepes",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "boba near American Family Field"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeemag.com/12-boba-tea-guide-spots/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Oct 2026 guide",
+    "confidence": "medium-low",
+    "notes": null
+  },
+  {
+    "name": "Taichi Bubble Tea & Ramen",
+    "venue_type": "tea-house",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "2028 E North Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Side",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Milwaukee Magazine (Oct 5 2026): 'Open Tues-Sun noon-9 p.m.'",
+    "latest_close_time": "21:00",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Zang Zang specials",
+        "description": "sweet potato / purple sweet potato / matcha",
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Dalgona coffee / Thai iced tea",
+        "description": null,
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Bubble tea + ramen restaurant; alcohol not mentioned.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": "Ramen, rice bowls, bao",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "boba + ramen"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeemag.com/12-boba-tea-guide-spots/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Oct 2026 guide",
+    "confidence": "medium-low",
+    "notes": null
+  },
+  {
+    "name": "Indulgence Chocolatiers - Walker's Point Kitchen, Shop & Pairing Bar",
+    "venue_type": "dessert",
+    "category": "coffee-tea",
+    "secondary_categories": [
+      "nightlife"
+    ],
+    "address": "211 S 2nd St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": "https://www.indulgencechocolatiers.com/pages/locations",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Thu 10am-6pm; Fri-Sat 10am-10pm; Sun 11am-6pm (official)",
+    "latest_close_time": "22:00",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Chocolate pairing flights",
+        "description": "chocolates paired with wine, cheese, bourbon (pairing bar)",
+        "price": null,
+        "abv_statement": "alcohol pairings"
+      }
+    ],
+    "na_options_summary": "Chocolate shop with pairing bar; pairings are wine/bourbon/cheese. Drinking chocolate not listed on site (hot cocoa mixes sold retail). Ask about cheese-only pairings.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": "Chocolates, confections",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "Fri/Sat dessert date",
+      "chocolate flight"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.indulgencechocolatiers.com/pages/locations",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses, hours, pairing description",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official locations page read 2026-12-30",
+    "confidence": "high",
+    "notes": "Shorewood boutique (4525 N Oakland Ave) is Mon-Thu 11-7, Fri-Sat 11-8, Sun 11-5 with ice cream. Brookfield (320 High St) daily to 8pm."
+  },
+  {
+    "name": "Sprecher Brewery Taproom & Gift Shop",
+    "venue_type": "soda",
+    "category": "coffee-tea",
+    "secondary_categories": [
+      "nightlife"
+    ],
+    "address": "701 W Glendale Ave",
+    "city": "Glendale",
+    "zip": "53209",
+    "neighborhood": "Glendale",
+    "official_url": "https://www.sprecherbrewery.com/pages/taproom",
+    "menu_url": null,
+    "reservation_url": "https://www.sprecherbrewery.com/pages/tours",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Taproom: Mon 11am-7pm; Tue closed; Wed-Thu 11am-8pm; Fri-Sat 11am-9pm; Sun 11am-7pm; kitchen closes 1 hr earlier (official)",
+    "latest_close_time": "21:00",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Sprecher craft sodas on tap",
+        "description": "Root Beer, Cream Soda, Orange Dream etc.; 'rotating selection of Sprecher beer, craft sodas'",
+        "price": null,
+        "abv_statement": "non-alcoholic sodas"
+      },
+      {
+        "name": "Brewery tour",
+        "description": "'Unlimited Soda on tap' + 4 beer/hard-soda samples for 21+",
+        "price": "Adults $16 ($18 Sat); minors $10 ($12 Sat); under 5 free",
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Craft soda flagship; tour includes unlimited soda samples for all ages. Beer, hard root beer (5% ABV), hard seltzer also served.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": "'Family friendly taproom environment' / 'No unaccompanied minors'",
+    "age_restriction": null,
+    "price_text": "tour $10-$18",
+    "min_price_usd": 10.0,
+    "max_price_usd": 18.0,
+    "pricing_basis": "tour admission",
+    "good_for": [
+      "soda flight-style tasting",
+      "family outing",
+      "Fri/Sat evening"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.sprecherbrewery.com/pages/taproom",
+        "retrieved_at": "2026-12-30",
+        "supports": "hours, tour prices, soda/beer statements, family-friendly",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official taproom page read 2026-12-30",
+    "confidence": "high",
+    "notes": "Soda flight pricing in taproom not posted (menu is an image)."
+  },
+  {
+    "name": "MobCraft Beer Taproom (kombucha on tap)",
+    "venue_type": "kombucha",
+    "category": "coffee-tea",
+    "secondary_categories": [
+      "nightlife"
+    ],
+    "address": "505 S 5th St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Urban Milwaukee (Sep 23 2025): Sun-Thu 11am-10pm; Fri-Sat 11am-11pm",
+    "latest_close_time": "23:00",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Kombucha on tap",
+        "description": "listed alongside draft cocktails and ciders",
+        "price": null,
+        "abv_statement": "kombucha"
+      }
+    ],
+    "na_options_summary": "Brewery taproom that explicitly lists kombucha; no dedicated kombucha taproom exists in Milwaukee as of this research.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "mixed group where one person wants kombucha"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/2025/09/23/mobcraft-beer-is-back-in-business/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, kombucha mention",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Sept 2025 press",
+    "confidence": "medium-low",
+    "notes": "Verify kombucha still on tap. Kingsway Kombucha taproom (2210 W Clybourn, planned 2021) - no evidence it ever opened."
+  },
+  {
+    "name": "Dream Lab",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [
+      "nightlife"
+    ],
+    "address": "738 S 3rd St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": "https://www.dreamlabmke.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "unverified",
+    "hours_text": "OnMilwaukee (undated, post-2023 move): Tue-Fri 4 p.m.-midnight; Sat noon-midnight; Sun noon-10 p.m. Official site is a 'Coming Soon' placeholder; order.online shows 4:15pm opening.",
+    "latest_close_time": "00:00 (unverified)",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Matcha latte",
+        "description": null,
+        "price": "$6.50",
+        "abv_statement": null
+      },
+      {
+        "name": "Chai latte",
+        "description": null,
+        "price": "$5.50",
+        "abv_statement": null
+      },
+      {
+        "name": "Latte",
+        "description": null,
+        "price": "$5.50",
+        "abv_statement": null
+      },
+      {
+        "name": "Mushroom Coffee",
+        "description": null,
+        "price": "$7.00",
+        "abv_statement": null
+      },
+      {
+        "name": "Turtle Mocha",
+        "description": null,
+        "price": "$7.00",
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Coffee/espresso, CBD teas; also craft beer and hookah (UM 2023). Art gallery cafe.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": "Palermo's pizza (UM 2023)",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "$5.50-$7",
+    "min_price_usd": 5.5,
+    "max_price_usd": 7.0,
+    "pricing_basis": "order.online snippet",
+    "good_for": [
+      "midnight coffee + art",
+      "late study/hang"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://onmilwaukee.com/articles/dream-lab-new-location",
+        "retrieved_at": "2026-12-30",
+        "supports": "hours (via search snippet)",
+        "note": null
+      },
+      {
+        "url": "https://www.dreamlabmke.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "site placeholder only",
+        "note": null
+      }
+    ],
+    "currency_evidence": "hours not confirmed in 2026",
+    "confidence": "low",
+    "notes": "Call before going; check Facebook DreamLabMKE."
+  },
+  {
+    "name": "Haraz Coffee House - Milwaukee",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "2900 N Oakland Ave",
+    "city": "Milwaukee",
+    "zip": "53211",
+    "neighborhood": "Upper East Side",
+    "official_url": "https://harazcoffeehouse.com/pages/wisconsin-locations",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Not posted on location page. WPR (Jan 5 2026) on Haraz: 'open until midnight on Friday and Saturday' (text references Oak Creek store; photo caption references east side).",
+    "latest_close_time": null,
+    "open_after_8pm": null,
+    "signature_drinks": [
+      {
+        "name": "~50-drink Yemeni coffee menu",
+        "description": "WPR",
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Yemeni coffee chain; no alcohol mentioned.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "late weekend coffee (verify)"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://harazcoffeehouse.com/pages/wisconsin-locations",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses (Milwaukee + Oak Creek 6840 S 27th St)",
+        "note": null
+      },
+      {
+        "url": "https://www.wpr.org/news/yemeni-coffee-shops-expanding-milwaukee-area",
+        "retrieved_at": "2026-12-30",
+        "supports": "midnight Fri/Sat statement",
+        "note": null
+      }
+    ],
+    "currency_evidence": "hours unverified",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "name": "Blue Hour Coffee",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "2410 N Murray Ave",
+    "city": "Milwaukee",
+    "zip": "53211",
+    "neighborhood": "East Side",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Not published in source ('Now open with regular hours', Milwaukee Magazine Aug 21 2026)",
+    "latest_close_time": null,
+    "open_after_8pm": null,
+    "signature_drinks": [
+      {
+        "name": "Specialty espresso and matcha drinks",
+        "description": null,
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Artist-focused 'third space' cafe; alcohol not mentioned.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "creative meetup"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeemag.com/inside-blue-hour-coffee-a-new-home-for-milwaukee-artists/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, concept, Aug 2026",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Aug 2026 feature; no hours",
+    "confidence": "low",
+    "notes": "No official site found."
+  },
+  {
+    "name": "Hawthorne Coffee Roasters",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "4177 S Howell Ave",
+    "city": "Milwaukee",
+    "zip": "53207",
+    "neighborhood": "Bay View / Tippecanoe",
+    "official_url": "https://www.hawthornecoffeeroasters.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Not posted on site (hawthornetogo.com also unreadable)",
+    "latest_close_time": null,
+    "open_after_8pm": null,
+    "signature_drinks": [],
+    "na_options_summary": "Roaster-cafe; beer not mentioned on site.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.hawthornecoffeeroasters.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address",
+        "note": null
+      }
+    ],
+    "currency_evidence": "no hours retrievable",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "name": "Valentine Coffee Co. - Third Ward",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "189 N Milwaukee St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "official_url": "https://www.valentinecoffeeco.com/pages/third-ward",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "6am-6pm Mon-Fri; 7am-6pm Sat-Sun",
+    "latest_close_time": "18:00",
+    "open_after_8pm": false,
+    "signature_drinks": [],
+    "na_options_summary": "Small-batch roaster cafe; menu prices not posted.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "daytime"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.valentinecoffeeco.com/pages/third-ward",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": "Vliet St (5918 W Vliet) 6am-6pm carry-out; Downer (3126 N Downer) 7am-6pm daily."
+  },
+  {
+    "name": "Pilcrow Coffee Tasting Room",
+    "venue_type": "cafe",
+    "category": "coffee-tea",
+    "secondary_categories": [],
+    "address": "416 W Walnut St",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Brewers Hill / Halyard Park",
+    "official_url": "https://www.pilcrowcoffee.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Fri 7am-3pm; Sat-Sun 8am-3pm",
+    "latest_close_time": "15:00",
+    "open_after_8pm": false,
+    "signature_drinks": [
+      {
+        "name": "Cold brew flight",
+        "description": "mentioned; price not posted",
+        "price": null,
+        "abv_statement": null
+      },
+      {
+        "name": "Fa-La-La flight",
+        "description": "seasonal flight",
+        "price": null,
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Coffee flights; alcohol not mentioned.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "coffee flight brunch"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.pilcrowcoffee.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, flights",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Up-Down MKE",
+    "venue_type": "arcade",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "615 E Brady St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Brady Street",
+    "official_url": "https://updownarcadebar.com/milwaukee/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Thu 3pm-2am; Fri 3pm-2:30am; Sat 11am-2:30am; Sun 11am-2am; monthly family hours Sundays 10am-2pm",
+    "latest_close_time": "02:30",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Arcade bar - alcohol served. Non-alcoholic menu exists only on external beermenus link (not read). Games are the draw: 'All games cost just 25 cents.'",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": "18-inch made-to-order pizzas; '$2 Slices Until 8PM' special",
+    "family_friendly_stated": null,
+    "age_restriction": "Must be 21+ to enter (family hours excepted)",
+    "price_text": "games $0.25",
+    "min_price_usd": 0.25,
+    "max_price_usd": 0.25,
+    "pricing_basis": "per game",
+    "good_for": [
+      "cheap arcade night",
+      "skee-ball with friends"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://updownarcadebar.com/milwaukee/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, age, game price, specials",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Summer of '85",
+    "venue_type": "arcade",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "2213 N Martin Luther King Jr Dr",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Bronzeville / Harambee",
+    "official_url": "https://www.so85mke.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon closed; Tue 4:30pm-10pm; Wed 4:30pm-12:30am; Thu 4:30pm-1:30am; Fri-Sat 4:30pm-2am; Sun closed; kitchen closes 1 hr earlier",
+    "latest_close_time": "02:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "80s-themed arcade bar; 'signature cocktails' referenced; NA menu not posted online. Tuesday 'Tacos & Games' (music bingo, trivia, chess, dominoes).",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": "$3 tacos Tue; $1.50 wings Wed; half-off burgers Thu; $5 fish Fri",
+    "family_friendly_stated": null,
+    "age_restriction": "All ages before 7pm; 30+ club after 7pm",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "30+ crowd",
+      "retro games",
+      "trivia/bingo Tuesdays"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.so85mke.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, age policy, food specials",
+        "note": null
+      },
+      {
+        "url": "https://www.replaymag.com/summer-of-85-arcade-bar-opens/",
+        "retrieved_at": "2026-12-30",
+        "supports": "opened spring 2026",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Landmark Lanes",
+    "venue_type": "arcade",
+    "category": "nightlife",
+    "secondary_categories": [
+      "billiards",
+      "karaoke"
+    ],
+    "address": "2220 N Farwell Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Side",
+    "official_url": "https://www.landmarklanes.com/",
+    "menu_url": "https://www.landmarklanes.com/bowling",
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Bowling: Mon-Fri 5pm-11pm, Sat-Sun 12pm-11pm. Bar & arcade: Mon-Fri 5pm-2am, Sat-Sun 12pm-2am. 21+ after 9pm.",
+    "latest_close_time": "02:00 (bar/arcade); 23:00 bowling",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Bowling, retro arcade, free karaoke Tue & Thu 9pm-close in The Moon Room. Alcohol served; NA drinks not listed.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": "21+ after 9pm; all ages before",
+    "price_text": "Bowling $6/person/game Sun-Thu, $7 Fri-Sat; shoes $3; Happy Hour $4 games Mon-Thu 5-7pm; Cosmic Bowling Fri-Sat 8-11pm",
+    "min_price_usd": 4.0,
+    "max_price_usd": 7.0,
+    "pricing_basis": "per game",
+    "good_for": [
+      "cosmic bowling",
+      "karaoke night (Tue/Thu)",
+      "arcade"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.landmarklanes.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, age",
+        "note": null
+      },
+      {
+        "url": "https://www.landmarklanes.com/bowling",
+        "retrieved_at": "2026-12-30",
+        "supports": "prices, cosmic, karaoke",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Bowlero Wauwatosa",
+    "venue_type": "arcade",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "11737 W Burleigh St",
+    "city": "Wauwatosa",
+    "zip": "53222",
+    "neighborhood": "Wauwatosa",
+    "official_url": "https://www.bowlero.com/location/bowlero-wauwatosa",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Week of Dec 30 2026: Wed 11am-12am; Thu-Sat 11am-1am; Sun 11am-11pm; Mon-Tue 4pm-12am",
+    "latest_close_time": "01:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Bowling + arcade; 'family-friendly'. Has Eat & Drink menu/lounge (bar) - alcohol policy not stated on page.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": "'family-friendly ... welcomes guests of all ages'",
+    "age_restriction": null,
+    "price_text": "Night Strike unlimited bowling Sun 6pm/Mon 7pm $17.99 w/ shoes; Final Frames Dec 26-30 7pm-close $25.99; Late-Night Unlimited Jan 2 8pm $23.99 (shoes extra); half-price arcade Wednesdays",
+    "min_price_usd": 17.99,
+    "max_price_usd": 25.99,
+    "pricing_basis": "unlimited-bowling packages per person",
+    "good_for": [
+      "midnight bowling",
+      "big group"
+    ],
+    "january_2027_special": "Late-Night Unlimited Bowling Sat Jan 2, 8pm, $23.99/person",
+    "sources": [
+      {
+        "url": "https://www.bowlero.com/location/bowlero-wauwatosa",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, promos",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Dave & Buster's Wauwatosa",
+    "venue_type": "arcade",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "2201 N Mayfair Rd",
+    "city": "Wauwatosa",
+    "zip": "53226",
+    "neighborhood": "Mayfair",
+    "official_url": "https://www.daveandbusters.com/us/en/about/locations/wauwatosa",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Store hours not shown on page; happy hour 'Sun-Thu 9-11PM' implies open at least to 11pm",
+    "latest_close_time": null,
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Arcade + restaurant; alcohol served ('Must be at least 21 years old to consume alcohol').",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "Eat & Play combo from $19.99 (entree + $10 Power Card); Play & Eat $4.99 entrees with $25+ Power Card",
+    "min_price_usd": 19.99,
+    "max_price_usd": null,
+    "pricing_basis": "combo",
+    "good_for": [
+      "arcade with food"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.daveandbusters.com/us/en/about/locations/wauwatosa",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, promos, alcohol statement",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30; hours missing",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "Amped Private Suite Karaoke",
+    "venue_type": "karaoke",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "910 W Juneau Ave",
+    "city": "Milwaukee",
+    "zip": "53233",
+    "neighborhood": "Brewery District",
+    "official_url": "https://www.ampedmke.com/",
+    "menu_url": null,
+    "reservation_url": "https://barsandrecmke.com/",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Public hours (barsandrecmke.com): Mon-Wed closed to public; Thu 5:30pm-9:30pm; Fri 3:30pm-12am; Sat 3:30pm-1:30am; Sun closed to public; 'subject to change due to private events'",
+    "latest_close_time": "01:30",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "Sun-Kissed Tonic",
+        "description": "zero-proof (Bars & Rec base NA menu, Jan 2026)",
+        "price": null,
+        "abv_statement": "zero-proof"
+      },
+      {
+        "name": "Paradise Cran-Apple Mule",
+        "description": null,
+        "price": null,
+        "abv_statement": "zero-proof"
+      },
+      {
+        "name": "Island Breeze Punch",
+        "description": null,
+        "price": null,
+        "abv_statement": "zero-proof"
+      },
+      {
+        "name": "Sprecher craft sodas",
+        "description": "Cream Soda, Orange Dream, Root Beer",
+        "price": null,
+        "abv_statement": "non-alcoholic"
+      }
+    ],
+    "na_options_summary": "Bars & Recreation (Jan 5 2026 release) says a base zero-proof cocktail menu 'crafted with premium non-alcoholic spirits' is available at Amped. Full bar also.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": "Under 16 allowed before 9pm only; 16-17 must be with adult after 9pm",
+    "price_text": "Suite pricing not posted (third-party: ~$80/person for 2 hrs; NYE packages $199/$299)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": "unverified third-party",
+    "good_for": [
+      "private karaoke room",
+      "birthday group"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.ampedmke.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, capacity, age policy",
+        "note": null
+      },
+      {
+        "url": "https://barsandrecmke.com/bar-hours.html",
+        "retrieved_at": "2026-12-30",
+        "supports": "hours",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/pressrelease/bars-recreation-celebrate-dry-january-with-flavor-forward-n-a-cocktails-sodas/",
+        "retrieved_at": "2026-12-30",
+        "supports": "zero-proof menu Jan 2026",
+        "note": null
+      }
+    ],
+    "currency_evidence": "hours page read 2026-12-30; NA menu is Jan 2026 (check for 2027 refresh)",
+    "confidence": "medium-high",
+    "notes": null
+  },
+  {
+    "name": "Tabletop Bookshelf",
+    "venue_type": "game-cafe",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "134 W Pittsburgh Ave",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": "https://tabletopbookshelf.com/pages/visit-tabletop-bookshelf",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": "https://www.instagram.com/tabletopbookshelf",
+    "operating_status": "open",
+    "hours_text": "Mon-Fri 12pm-8pm; Sat 10am-8pm; Sun 10am-6pm",
+    "latest_close_time": "20:00",
+    "open_after_8pm": false,
+    "signature_drinks": [],
+    "na_options_summary": "Gaming bookstore & lounge (opened Mar 2026); tables for drop-in play or reservation; 500+ game library (BoxKing listing). Drinks/alcohol not mentioned on site.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "board games early evening",
+      "RPG night"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://tabletopbookshelf.com/pages/visit-tabletop-bookshelf",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, drop-in/reservation",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2026/03/26/game-and-book-store-opens-in-walkers-point/",
+        "retrieved_at": "2026-12-30",
+        "supports": "opening Mar 2026 (snippet)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": "Closes at 8pm - fails the after-8 test but is the only dedicated game cafe/lounge found."
+  },
+  {
+    "name": "The Familiar Place",
+    "venue_type": "game-cafe",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "2856 N Oakland Ave",
+    "city": "Milwaukee",
+    "zip": "53211",
+    "neighborhood": "Upper East Side",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open (per Milwaukee Record grand-opening piece); hours unverified",
+    "hours_text": "Search summary of Milwaukee Record: 'Wednesdays through Sundays, 3-10 p.m.' (article itself returned 403)",
+    "latest_close_time": "22:00 (unverified)",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Gaming bar described as all-ages with alcoholic and non-alcoholic drinks, free board/card game space, in-house library, player sign-up board.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": "all ages (per coverage)",
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "board games after 8pm",
+      "find-a-player board"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/business/the-familiar-place/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address",
+        "note": null
+      },
+      {
+        "url": "https://milwaukeerecord.com/food-drink/east-side-gaming-bar-the-familiar-place-will-celebrate-grand-opening-this-saturday/",
+        "retrieved_at": "2026-12-30",
+        "supports": "open + hours (via search snippet; fetch blocked)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "hours from search snippet only",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "name": "The Hub by Magik4 Gaming",
+    "venue_type": "game-cafe",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "2222 N Farwell Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Side",
+    "official_url": "https://www.magik4gaming.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Not posted",
+    "latest_close_time": null,
+    "open_after_8pm": null,
+    "signature_drinks": [],
+    "na_options_summary": "Esports/console lounge: '20 gaming setups ranging from PS5s, Nintendo Switches to PC setups'. No bar mentioned.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "console/PC gaming with friends"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.magik4gaming.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, stations",
+        "note": null
+      }
+    ],
+    "currency_evidence": "no hours",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "name": "Purple Door Ice Cream - Walker's Point",
+    "venue_type": "dessert",
+    "category": "nightlife",
+    "secondary_categories": [
+      "coffee-tea"
+    ],
+    "address": "205 S 2nd St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": "https://www.purpledooricecream.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Winter Scoop Shop Hours: Sun 12-9pm; Mon-Thu 12-8pm; Fri-Sat 12-9pm",
+    "latest_close_time": "21:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Scoops, shakes, sundaes; 20 flavors incl. Brandy Old Fashioned, Whiskey, Orange Bloody Mary (alcohol content not stated).",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "late dessert Fri-Sun",
+      "post-dinner walk"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.purpledooricecream.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, winter hours, flavors",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": "Mequon Public Market shop (6300 W Mequon Rd) daily 12-8pm."
+  },
+  {
+    "name": "Kopp's Frozen Custard",
+    "venue_type": "dessert",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "5373 N Port Washington Rd (Glendale); also 7631 W Layton Ave, Greenfield; 18880 W Bluemound Rd, Brookfield",
+    "city": "Glendale",
+    "zip": "53217",
+    "neighborhood": "Glendale",
+    "official_url": "https://www.kopps.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "All locations: open 10:30am daily; close 10:00pm Sun-Thu, 11:00pm Fri-Sat",
+    "latest_close_time": "23:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Frozen custard stand (flavor of the day), burgers; no alcohol mentioned.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": "Jumbo burgers, fries",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "11pm custard run",
+      "family"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.kopps.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses, hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Gilles Frozen Custard",
+    "venue_type": "dessert",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "7515 W Bluemound Rd",
+    "city": "Milwaukee",
+    "zip": "53213",
+    "neighborhood": "Bluemound Heights",
+    "official_url": "https://www.gillesfrozencustard.com/",
+    "menu_url": "https://www.gillesfrozencustard.com/food-menu",
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Hours posted only as an image (winter hours graphic) - unreadable. Third-party roundup: 11am-midnight daily (unverified).",
+    "latest_close_time": null,
+    "open_after_8pm": null,
+    "signature_drinks": [],
+    "na_options_summary": "Custard stand since 1938; no alcohol.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "Cones 1 scoop $3.25 / 2 $5.25 / 3 $7.25; sundaes $5.50-$12.25",
+    "min_price_usd": 2.0,
+    "max_price_usd": 12.25,
+    "pricing_basis": "posted menu",
+    "good_for": [
+      "classic custard"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.gillesfrozencustard.com/food-menu",
+        "retrieved_at": "2026-12-30",
+        "supports": "prices",
+        "note": null
+      },
+      {
+        "url": "https://www.gillesfrozencustard.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address",
+        "note": null
+      }
+    ],
+    "currency_evidence": "prices official; hours unreadable",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "Real Chili",
+    "venue_type": "late-restaurant",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "419 E Wells St (East Town); 1625 W Wells St (Marquette)",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Town / Marquette",
+    "official_url": "https://www.realchilimilwaukee.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "East Town: Mon-Wed 11am-10pm; Thu 11am-2:30am; Fri-Sat 11am-3am; Sun closed. Marquette: Mon-Wed 11am-12am; Thu 11am-2:30am; Fri-Sat 11am-3am; Sun 11am-10pm",
+    "latest_close_time": "03:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Chili counter; alcohol not stated on site.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": "Chili (three-way etc.)",
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "2am food"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.realchilimilwaukee.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses, hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Oakland Gyros",
+    "venue_type": "late-restaurant",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "2867 N Oakland Ave (also 530 W Layton Ave)",
+    "city": "Milwaukee",
+    "zip": "53211",
+    "neighborhood": "Upper East Side",
+    "official_url": "https://www.oaklandgyros.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Oakland: Sun-Thu 10:30am-1am; Fri-Sat 10:30am-2:30am (NYE closes 9pm). Layton: daily 11am-11pm",
+    "latest_close_time": "02:30",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Counter-service gyros; alcohol not stated.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "late-night gyro"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.oaklandgyros.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses, hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Ma Fischer's",
+    "venue_type": "late-restaurant",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "2214 N Farwell Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Side",
+    "official_url": "https://www.mafischers.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Site header 'Open 7am-9pm' but also 'Full Menu 24/7' - conflicting; treat 9pm as confirmed minimum",
+    "latest_close_time": "21:00 (possibly 24h)",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Family diner; alcohol not stated.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "diner breakfast at night"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.mafischers.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours conflict",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official but contradictory",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "Xankia",
+    "venue_type": "late-restaurant",
+    "category": "nightlife",
+    "secondary_categories": [
+      "tea-house"
+    ],
+    "address": "222 W Wells St",
+    "city": "Milwaukee",
+    "zip": "53203",
+    "neighborhood": "Westown",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Milwaukee Magazine (Oct 2026): Mon-Wed 11am-9pm; Thu-Fri 11am-midnight; Sat 3pm-midnight",
+    "latest_close_time": "00:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Boba (avocado, mango, watermelon, passion fruit) with pho and banh mi; alcohol not stated.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "midnight pho + boba"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeemag.com/12-boba-tea-guide-spots/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Oct 2026 guide",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "Ian's Pizza - Milwaukee",
+    "venue_type": "late-restaurant",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": null,
+    "city": "Milwaukee",
+    "zip": null,
+    "neighborhood": "Juneau Ave / Story Hill / North Ave / Harbor District (4 MKE locations)",
+    "official_url": "https://ianspizza.com/locations/milwaukee/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Not posted on locations page; 2021 third-party: open to 3am Fri-Sat (unverified)",
+    "latest_close_time": null,
+    "open_after_8pm": null,
+    "signature_drinks": [],
+    "na_options_summary": "Drinks listed are all non-alcoholic (soda, Gatorade, San Pellegrino, boxed water); alcohol not stated.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "Slices: cheese/pepperoni $4.50; specialty $5.50; vegan $6.50",
+    "min_price_usd": 4.5,
+    "max_price_usd": 6.5,
+    "pricing_basis": "posted slice prices",
+    "good_for": [],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://ianspizza.com/locations/milwaukee/",
+        "retrieved_at": "2026-12-30",
+        "supports": "locations list, slice prices",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official prices; hours missing",
+    "confidence": "low",
+    "notes": null
+  },
+  {
+    "name": "George Webb Restaurants",
+    "venue_type": "late-restaurant",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": null,
+    "city": "Milwaukee",
+    "zip": null,
+    "neighborhood": null,
+    "official_url": "https://www.georgewebb.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Chain banner: 'Open 23 hours, 59 minutes, 7 days a week, including Sunday' - per-location hours require address search (not retrievable)",
+    "latest_close_time": null,
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "24-hour diner chain; no alcohol.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.georgewebb.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "hours banner",
+        "note": null
+      }
+    ],
+    "currency_evidence": "banner only",
+    "confidence": "low",
+    "notes": "Verify specific 24-hour Milwaukee stores via georgewebb.com/locations."
+  },
+  {
+    "name": "The Laughing Tap",
+    "venue_type": "comedy",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "761 N Jefferson St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Town",
+    "official_url": "https://www.laughingtap.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Box office: Wed 6pm-10pm (open mic 'Laughs on Tap' 7pm, doors/bar 6pm); Thu see listings; Fri 6:30pm-12am; Sat 6:30pm-1am; Sun-Tue closed",
+    "latest_close_time": "01:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Site: 'Live stand up comedy with no drink minimum.' Full bar; a posted review says 'they had actual non alcoholic options, not just soda or juice.' Pre-move press promised 'a range of non-alcoholic options'. Drink menu not readable.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "Ticket prices vary by show",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": "per ticket",
+    "good_for": [
+      "comedy without buying drinks",
+      "Wed free-ish open mic"
+    ],
+    "january_2027_special": "Jan 2 Carmen Morales; Jan 7 Nate Craig; Jan 8-9 Lara Beitz (listed)",
+    "sources": [
+      {
+        "url": "https://www.laughingtap.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, no-minimum statement, lineup",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Cactus Club",
+    "venue_type": "music-venue",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "2496 S Wentworth Ave",
+    "city": "Milwaukee",
+    "zip": "53207",
+    "neighborhood": "Bay View",
+    "official_url": "https://www.cactusclubmilwaukee.com/",
+    "menu_url": "https://www.cactusclubmilwaukee.com/menus/",
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Tue 6pm-12am; Wed-Thu 4pm-12am; Fri 4pm-2:30am; Sat 1pm-2:30am; Sun 11am-10pm",
+    "latest_close_time": "02:30",
+    "open_after_8pm": true,
+    "signature_drinks": [
+      {
+        "name": "St Agrestis Phony Espresso Negroni",
+        "description": null,
+        "price": "$12",
+        "abv_statement": "non-alcoholic"
+      },
+      {
+        "name": "Seedlip Service",
+        "description": "Seedlip Garden 108, lemon, sage syrup",
+        "price": "$11",
+        "abv_statement": "non-alcoholic"
+      },
+      {
+        "name": "Coconut Chorus",
+        "description": "cold brew, coconut milk, orgeat",
+        "price": "$8",
+        "abv_statement": "non-alcoholic"
+      },
+      {
+        "name": "Hibiscus Beat",
+        "description": "hibiscus iced tea, sumac, cinnamon, lemon, mint",
+        "price": "$6",
+        "abv_statement": "non-alcoholic"
+      },
+      {
+        "name": "NA beer list",
+        "description": "Best Day Kolsch $4, Lakefront Riverwest Stein NA $4, Lagunitas Hop Water $4, NA Old Milwaukee $3, Years NA Pilsner $7, Central Waters NA Mudpuppy Porter $7, rotating NA IPA $8",
+        "price": "$3-$8",
+        "abv_statement": "non-alcoholic"
+      },
+      {
+        "name": "Leitz Eins Zwei Zero NA riesling / sparkling rose (can)",
+        "description": null,
+        "price": "$8",
+        "abv_statement": "non-alcoholic wine"
+      },
+      {
+        "name": "Vegan Hot Cocoa",
+        "description": null,
+        "price": "$5",
+        "abv_statement": null
+      }
+    ],
+    "na_options_summary": "Most complete NA bar menu found at any Milwaukee music venue: 7 NA beers, 2 NA wines, 7 mocktails, kombucha, Anodyne cold brew, Rishi tea.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": "varies by show (All Ages / 18+ / 21+)",
+    "price_text": "NA drinks $2-$12; tickets free-$35",
+    "min_price_usd": 2.0,
+    "max_price_usd": 12.0,
+    "pricing_basis": "posted drink menu",
+    "good_for": [
+      "sober show-going",
+      "NA beer selection"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.cactusclubmilwaukee.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, ticket ranges",
+        "note": null
+      },
+      {
+        "url": "https://www.cactusclubmilwaukee.com/menus/",
+        "retrieved_at": "2026-12-30",
+        "supports": "NA menu with prices",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official menu read 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Shank Hall",
+    "venue_type": "music-venue",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "1434 N Farwell Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Lower East Side",
+    "official_url": "https://www.shankhall.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Show nights only; most shows 8pm (some 7:30); 'Doors, as well as the bar, always open an hour before show time'",
+    "latest_close_time": null,
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Bar opens with doors; NA options not stated. 'No outside beverages are allowed.' Capacity ~300.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.shankhall.com/contact",
+        "retrieved_at": "2026-12-30",
+        "supports": "address",
+        "note": null
+      },
+      {
+        "url": "https://shankhall.com/faq/",
+        "retrieved_at": "2026-12-30",
+        "supports": "doors/bar, no outside beverages, capacity",
+        "note": null
+      },
+      {
+        "url": "https://www.shankhall.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "show times",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "The Rave / Eagles Club",
+    "venue_type": "music-venue",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "2401 W Wisconsin Ave",
+    "city": "Milwaukee",
+    "zip": "53233",
+    "neighborhood": "Avenues West",
+    "official_url": "https://www.therave.com/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Show nights; listed starts 6:30pm-10pm, most 8-8:30pm",
+    "latest_close_time": null,
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Multiple bars (Rave Bar, Craft Beer Lounge, Penthouse Lounge, Rockstar Lounge); NA options not stated on site.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.therave.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, bars, show times",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "Turner Hall Ballroom (Pabst Theater Group)",
+    "venue_type": "music-venue",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "1040 Vel R. Phillips Ave",
+    "city": "Milwaukee",
+    "zip": "53203",
+    "neighborhood": "Westown / Deer District",
+    "official_url": "https://www.pabsttheatergroup.com/venues/turner-hall-ballroom",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Event nights only",
+    "latest_close_time": null,
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Bar details and NA options not on venue page (Molson Coors 'Official Brewery Partner').",
+    "alcohol_served": true,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.pabsttheatergroup.com/venues/turner-hall-ballroom",
+        "retrieved_at": "2026-12-30",
+        "supports": "address",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "Vivarium (Pabst Theater Group)",
+    "venue_type": "music-venue",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "1818 N Farwell Ave",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Lower East Side",
+    "official_url": "https://www.pabsttheatergroup.com/venues/vivarium",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Event nights only",
+    "latest_close_time": null,
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Bar/NA options not on venue page.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.pabsttheatergroup.com/venues/vivarium",
+        "retrieved_at": "2026-12-30",
+        "supports": "address",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "medium-low",
+    "notes": null
+  },
+  {
+    "name": "Milwaukee Turners Gym (Turner Hall)",
+    "venue_type": "social-club",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "1034 N Vel R. Phillips Ave",
+    "city": "Milwaukee",
+    "zip": "53203",
+    "neighborhood": "Westown / Deer District",
+    "official_url": "https://milwaukeeturners.org/gym-hours",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Gym: Mon-Fri 5PM-9PM; Sat-Sun 9AM-5PM",
+    "latest_close_time": "21:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Historic gymnasium: rock climbing, ice climbing/dry tooling, gymnastics, weights, community wellness classes. No bar mentioned (ballroom is separate, run by Pabst Theater Group).",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "Weight room day pass $10; climbing priced separately; free with Turners Society membership",
+    "min_price_usd": 10.0,
+    "max_price_usd": null,
+    "pricing_basis": "day pass",
+    "good_for": [
+      "weeknight climbing",
+      "active meetup"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://milwaukeeturners.org/gym-hours",
+        "retrieved_at": "2026-12-30",
+        "supports": "hours, day pass",
+        "note": null
+      },
+      {
+        "url": "https://milwaukeeturners.org/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, programs",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Falcon Bowl - Cream City Swing (Mon) & Traditional Tuesdays swing",
+    "venue_type": "social-club",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": null,
+    "city": "Milwaukee",
+    "zip": null,
+    "neighborhood": "Riverwest",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Riverwest Currents (Feb 2026 calendar): Mondays 'Cream City Swing - Lindy Hop lessons at 7pm and 8:15, open social dancing at 9:15'; Tuesdays 'Traditional Tuesdays - Swing Dance lesson, 7-8pm' + live swing band 8-10pm",
+    "latest_close_time": "~22:00 (event end)",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Weekly beginner swing lessons + social dancing; Falcon Bowl is a tavern/bowling club (alcohol presumably sold; not stated in source). Costs not listed.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [
+      "learn to swing dance",
+      "no-partner-needed social"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://riverwestcurrents.org/2026/02/rw-currents-calendar-feb-2026.html",
+        "retrieved_at": "2026-12-30",
+        "supports": "weekly schedule",
+        "note": null
+      },
+      {
+        "url": "https://www.eventbrite.com/e/2004740336312",
+        "retrieved_at": "2026-12-30",
+        "supports": "Argo Swing Jazz Wednesdays, 334 E Silver Spring, doors 6:30 music 7pm $5 (search snippet)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Feb 2026 calendar; creamcityswing.com and falconbowl.com unreachable",
+    "confidence": "medium-low",
+    "notes": "Also: The Argo (334 E Silver Spring Dr, Whitefish Bay) 'Swing Jazz Wednesdays' free lesson 6pm, $5 live band 7pm."
+  },
+  {
+    "name": "La Gozadera Social MKE at The Cooperage",
+    "venue_type": "social-club",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "822 S Water St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Harbor District / Walker's Point",
+    "official_url": "https://www.wpr.org/event/la-gozadera-social-mke-new-years-eve-at-the-cooperage/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Monthly salsa/bachata/cumbia social with beginner class (~9pm) then DJ; NYE edition Dec 31 2026 8pm-2am",
+    "latest_close_time": "02:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Dance social; venue has a bar (alcohol not stated in source). Listed 21+ on salsavida.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": "21+ (salsavida listing)",
+    "price_text": "General admission $20",
+    "min_price_usd": 20.0,
+    "max_price_usd": 20.0,
+    "pricing_basis": "per event",
+    "good_for": [
+      "salsa night",
+      "dance-first nightlife"
+    ],
+    "january_2027_special": "NYE Dec 31 8pm-2am $20; next regular monthly date TBD",
+    "sources": [
+      {
+        "url": "https://www.wpr.org/event/la-gozadera-social-mke-new-years-eve-at-the-cooperage/",
+        "retrieved_at": "2026-12-30",
+        "supports": "venue, time, price",
+        "note": null
+      },
+      {
+        "url": "https://www.salsavida.com/guides/wisconsin/milwaukee/lessons/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Gustavo Krystal salsa lessons Tue/Wed 7-8:45pm West Allis; First Friday Salsa Socials 8pm-12am",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Dec 2026 listings",
+    "confidence": "medium",
+    "notes": "Weekly lessons: Gustavo Krystal Dance Studio (West Allis) Tue & Wed 7:00-8:45pm; First Friday Salsa Socials (Delaware House) 8pm-midnight."
+  },
+  {
+    "name": "Pomeroy - Tuesday Chess Night",
+    "venue_type": "social-club",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "723 S 2nd St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "unverified (pomeroymke.com domain expired)",
+    "hours_text": "TMJ4 (undated): 'Every Tuesday evening from 6 pm - 11 pm'",
+    "latest_close_time": "23:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Cocktail bar chess night; TMJ4 notes 'non-alcoholic drinks' offered alongside craft beer, cocktails, wine, THC.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.tmj4.com/news/milwaukee-tonight/chess-community-and-cocktails-at-pomeroy-every-tuesday-night",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, schedule, NA mention",
+        "note": null
+      }
+    ],
+    "currency_evidence": "undated; domain lapsed",
+    "confidence": "low",
+    "notes": "Milwaukee Chess club meets Sundays 9am-2pm at Colectivo Riverwest (search snippet) - daytime."
+  },
+  {
+    "name": "Performance Running Outfitters Run Club (Mon at Lakefront Brewery)",
+    "venue_type": "social-club",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": null,
+    "city": "Milwaukee",
+    "zip": null,
+    "neighborhood": "Brewers Hill (Lakefront Brewery)",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "'Every Monday night at 6 p.m.' from Lakefront Brewery; also Wednesday 6pm from PRO Milwaukee (Milwaukee Magazine Jul 2025; sweatpals listings into Oct-Nov 2026)",
+    "latest_close_time": "~19:30",
+    "open_after_8pm": false,
+    "signature_drinks": [],
+    "na_options_summary": "Free run club; Monday run 'ends back at the brewery' (alcohol venue). Buena Tierra Run Club Wed 6pm is another free option.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "free",
+    "min_price_usd": 0.0,
+    "max_price_usd": 0.0,
+    "pricing_basis": "free",
+    "good_for": [],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeemag.com/milwaukee-running-clubs/",
+        "retrieved_at": "2026-12-30",
+        "supports": "schedule, free",
+        "note": null
+      },
+      {
+        "url": "https://sweatpals.com/event/weekly-run-lakefront-brewery/2026-10-26",
+        "retrieved_at": "2026-12-30",
+        "supports": "2026 recurrence (search snippet)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2025 article + 2026 listings",
+    "confidence": "medium-low",
+    "notes": null
+  },
+  {
+    "name": "Slice of Ice at Red Arrow Park",
+    "venue_type": "social-club",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "920 N Water St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Town / Downtown",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Sun-Thu 11am-9pm; Fri-Sat to 11pm; Dec 26-Jan 6 10am-11pm; weather dependent (Urban Milwaukee Dec 18 2026)",
+    "latest_close_time": "23:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Free outdoor skating; 'Warm hot chocolate and coffee will be available for purchase'; alcoholic beverages also sold at concessions.",
+    "alcohol_served": true,
+    "entirely_alcohol_free": false,
+    "food": null,
+    "family_friendly_stated": "public park rink",
+    "age_restriction": null,
+    "price_text": "Skating free; rentals $9 child / $11 adult",
+    "min_price_usd": 0.0,
+    "max_price_usd": 11.0,
+    "pricing_basis": "rental",
+    "good_for": [
+      "free date night",
+      "late skate Fri/Sat",
+      "hot chocolate"
+    ],
+    "january_2027_special": "Extended 10am-11pm hours through Jan 6",
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/2026/12/18/downtown-ice-skating-rink-opens-friday/",
+        "retrieved_at": "2026-12-30",
+        "supports": "hours, prices, concessions",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Dec 18 2026",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Pettit National Ice Center - Public Skating",
+    "venue_type": "social-club",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "500 S 84th St",
+    "city": "Milwaukee",
+    "zip": "53214",
+    "neighborhood": "West Milwaukee / State Fair Park",
+    "official_url": "https://thepettit.com/public-skating/",
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Holiday-week public sessions Dec 30-31: 12pm-9pm; last admission 45 min before close; regular schedule varies",
+    "latest_close_time": "21:00",
+    "open_after_8pm": true,
+    "signature_drinks": [],
+    "na_options_summary": "Indoor Olympic oval skating; no alcohol mentioned.",
+    "alcohol_served": null,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": "Adult $10; teen/senior $9; youth $8; skate rental $5",
+    "min_price_usd": 8.0,
+    "max_price_usd": 10.0,
+    "pricing_basis": "admission",
+    "good_for": [
+      "indoor skating date",
+      "group activity"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://thepettit.com/public-skating/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, sessions, prices",
+        "note": null
+      }
+    ],
+    "currency_evidence": "official 2026-12-30",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Bob-E-Lanes & Still",
+    "venue_type": "arcade",
+    "category": "nightlife",
+    "secondary_categories": [],
+    "address": "2932 S 13th St",
+    "city": "Milwaukee",
+    "zip": "53215",
+    "neighborhood": "South Side",
+    "official_url": null,
+    "menu_url": null,
+    "reservation_url": null,
+    "instagram_url": null,
+    "operating_status": "reopened Jan 1 2026 under new local ownership (press release)",
+    "hours_text": "Not published; open bowling daily",
+    "latest_close_time": null,
+    "open_after_8pm": null,
+    "signature_drinks": [],
+    "na_options_summary": "USBC Gold-certified lanes, tavern atmosphere (alcohol served).",
+    "alcohol_served": true,
+    "entirely_alcohol_free": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "age_restriction": null,
+    "price_text": null,
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "good_for": [],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/pressrelease/historic-milwaukee-landmark-reopens-as-bob-e-lanes-still-under-new-local-ownership/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, reopening",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Dec 2025 release",
+    "confidence": "low",
+    "notes": null
+  }
+]

@@ -1,0 +1,391 @@
+[
+ {
+  "id": "zero-proof-pass-milwaukee-2027",
+  "name": "Zero Proof Pass",
+  "venue": null,
+  "categoryLabel": "Discount pass",
+  "dateLabel": null,
+  "time": null,
+  "hours": null,
+  "description": "Zero Proof Pass is a physical booklet, not a place: pay $20 and redeem it once at each of 22 participating Milwaukee bars and restaurants for an offer such as a discounted signature mocktail, NA spirit or NA beer. The organizer's FAQ says passes run Jan. 1 to Dec. 31, so a January start carries the rest of the year. The 2027 list includes Dead Bird, Haven, HoneyBee Sage, Lion's Tail, MobCraft and Pilot Project.",
+  "featured": null,
+  "price": "$20 per pass",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Buy online at the organizer's Square shop",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Bar hopping",
+   "Budget",
+   "Year-round"
+  ],
+  "tip": "The pass is sold only through the Square shop, and the specific offer at each venue is not published, so ask what the pass covers before you order.",
+  "statusLabel": null,
+  "special": {
+   "text": "Milwaukee 2027 pass: a physical booklet redeemed once per participating venue for offers such as a discounted signature mocktail, NA spirit or NA beer; 22 venues listed."
+  },
+  "ctaLabels": {
+   "official": "Details",
+   "booking": "Shop"
+  }
+ },
+ {
+  "id": "n-a-day-2027-a-dry-january-beverage-festival-2027-01-03",
+  "name": "N/A Day 2027",
+  "venue": "The Cooperage",
+  "categoryLabel": "NA beverage festival",
+  "dateLabel": "Sun., Jan. 3 · noon to 4 p.m.",
+  "time": "Noon to 4 p.m.",
+  "hours": null,
+  "description": "N/A Day is Milwaukee Record's annual non-alcoholic beverage festival, now in its sixth Milwaukee edition, and it lands on the first Sunday of the month, when a dry January still feels new. On Sunday, Jan. 3, noon to 4 p.m., The Cooperage at 822 S. Water St. fills with local and national NA brands, and the ticket covers unlimited samples, with free parking. Tickets are $20 in advance and $30 at the door.",
+  "featured": "Work the room: the ticket covers unlimited samples of NA beer and seltzer, kombucha, mocktails, NA spirits and craft soda.",
+  "price": "$20 advance, $30 at the door",
+  "duration": null,
+  "age": null,
+  "included": [
+   "Unlimited NA samples",
+   "NA beer, seltzer, kombucha, mocktails, NA spirits",
+   "Free parking",
+   "Free Healium Hot Yoga class pass while supplies last"
+  ],
+  "reservations": "Tickets on Eventbrite",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Groups",
+   "Sampling",
+   "Sunday afternoon"
+  ],
+  "tip": "Buy in advance: tickets are $10 cheaper than at the door, and sales are final with no refunds.",
+  "statusLabel": null,
+  "special": {
+   "text": "Sixth annual Milwaukee edition of N/A Day, the Dry January beverage festival hosted by Milwaukee Record at The Cooperage, Sunday, Jan. 3, noon to 4 p.m."
+  },
+  "ctaLabels": {
+   "official": "Event page",
+   "booking": "Tickets"
+  }
+ },
+ {
+  "id": "4th-annual-mocktail-dinner-at-onesto-2027-01-20",
+  "name": "4th Annual Mocktail Dinner",
+  "venue": "Onesto",
+  "categoryLabel": "Mocktail dinner",
+  "dateLabel": "Wed., Jan. 20 · 6:30 p.m.",
+  "time": "6:30 p.m.",
+  "hours": null,
+  "description": "Onesto's fourth annual Mocktail Dinner turns a Wednesday in the Third Ward into a four-course meal where every pairing is spirit-free. On Jan. 20 at 6:30 p.m., the menu runs shaved Brussels sprout salad with a Spiced Pear Margarita, potato pancetta soup with a Chamomile Bee's Knees, short rib with a Dirty Soda, and chocolate spiced biscotti with a Chai No-Spresso Martini, built on Seedlip and Lyre's. Onesto is a full-bar restaurant, so alcohol is available in the room.",
+  "featured": "Stay for the fourth course: a Chai No-Spresso Martini built on Lyre's Espresso and Lyre's White Cane, served with chocolate spiced biscotti.",
+  "price": null,
+  "duration": null,
+  "age": null,
+  "included": [
+   "Four courses, each with a spirit-free pairing",
+   "Brussels sprout salad; potato pancetta soup",
+   "Short rib; chocolate spiced biscotti",
+   "Seedlip and Lyre's cocktail pairings"
+  ],
+  "reservations": "Reserve on OpenTable",
+  "alcoholNote": "Full bar; the dinner pairings are spirit-free, but alcohol is served on premises.",
+  "naOptions": [
+   {
+    "name": "Spiced Pear Margarita",
+    "price": null,
+    "note": "First course pairing; Seedlip 42 base",
+    "abv": "unknown"
+   },
+   {
+    "name": "Chamomile Bee's Knees",
+    "price": null,
+    "note": "Second course pairing; Seedlip base",
+    "abv": "unknown"
+   },
+   {
+    "name": "Dirty Soda",
+    "price": null,
+    "note": "Third course pairing; Seedlip base",
+    "abv": "unknown"
+   },
+   {
+    "name": "Chai No-Spresso Martini",
+    "price": null,
+    "note": "Fourth course pairing; Lyre's Espresso and White Cane",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": null,
+  "goodFor": [
+   "Date night",
+   "Dinner pairing",
+   "Third Ward"
+  ],
+  "tip": "The per-person price is not posted on Onesto's pages; check the OpenTable experience page or call 414-308-1600 before you book.",
+  "statusLabel": null,
+  "special": {
+   "text": "Onesto's 4th Annual Mocktail Dinner: four courses, each paired with a spirit-free cocktail, Wednesday, Jan. 20 at 6:30 p.m."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Reserve"
+  }
+ },
+ {
+  "id": "na-wines-for-dry-january-wine-101-na-study-of-styles-2027-01-11",
+  "name": "NA Wines for Dry January",
+  "venue": "Villa Terrace Museum & Gardens",
+  "categoryLabel": "NA wine class",
+  "dateLabel": "Mon., Jan. 11 · 6 to 8 p.m.",
+  "time": "6 to 8 p.m.",
+  "hours": null,
+  "description": "Milwaukee Wine Academy brings its Wine 101 format to the non-alcoholic shelf with a guided tasting of six NA wines at Villa Terrace on Monday, Jan. 11, 6 to 8 p.m. The class covers the techniques used to remove or limit alcohol and how each affects flavor, aroma, texture and balance. It is $45 per person, and because the page describes wines where alcohol is removed or limited, some pours may be low-alcohol rather than zero.",
+  "featured": null,
+  "price": "$45 per person",
+  "duration": null,
+  "age": null,
+  "included": [
+   "Guided tasting of six NA wine selections",
+   "Discussion of dealcoholization techniques and their effect on flavor"
+  ],
+  "reservations": "Register online",
+  "alcoholNote": "Whether any alcoholic wine is poured for comparison is not stated.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Wine drinkers",
+   "Weeknight",
+   "Learning"
+  ],
+  "tip": "The six wines are not named in advance, and the organizer's page does not say whether any alcoholic wine is poured for comparison; ask when you register.",
+  "statusLabel": null,
+  "special": {
+   "text": "NA Wines for Dry January: a guided tasting of six non-alcoholic wines covering the techniques used to remove or limit alcohol, Monday, Jan. 11, 6 to 8 p.m."
+  },
+  "ctaLabels": {
+   "official": "Event page",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "the-annual-spirit-free-dinner-at-lupi-iris-2027-01-23",
+  "name": "The Annual Spirit-Free Dinner",
+  "venue": "Lupi & Iris",
+  "categoryLabel": "Zero-proof dinner",
+  "dateLabel": "Sat., Jan. 23 · 6:30 p.m. arrival, dinner 7 to 10 p.m.",
+  "time": "6:30 p.m. arrival; dinner 7 to 10 p.m.",
+  "hours": null,
+  "description": "Lupi & Iris's Spirit-Free Dinner, back for a second year, is the dressed-up option for the month: five courses, each paired with a zero-proof libation, served Saturday, Jan. 23 at 777 N. Van Buren St. Arrive at 6:30 p.m. for a 7 p.m. seating that runs to 10 p.m. Tickets are $110 per person plus tax and service charge, and a portion of sales goes to Meta House, the dinner's partner.",
+  "featured": null,
+  "price": "$110 per person plus tax and service charge",
+  "duration": null,
+  "age": null,
+  "included": [
+   "Five-course dinner",
+   "A zero-proof pairing with each course",
+   "A portion of ticket sales donated to Meta House"
+  ],
+  "reservations": "Tickets on Tock",
+  "alcoholNote": "Full-bar restaurant; the dinner pairings are zero-proof.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Date night",
+   "Special occasion",
+   "Giving back"
+  ],
+  "tip": "Tickets are final and non-refundable; Meta House listed tickets as available, but seat counts are not posted, so book early.",
+  "statusLabel": null,
+  "special": {
+   "text": "The Annual Spirit-Free Dinner, presented in partnership with Meta House: five courses with zero-proof pairings, Saturday, Jan. 23, $110 per person."
+  },
+  "ctaLabels": {
+   "official": "Event page",
+   "booking": "Tickets"
+  }
+ },
+ {
+  "id": "zero-proof-maximum-flavor-the-art-of-non-alcoholic-cocktails-2027-01-20",
+  "name": "Zero Proof, Maximum Flavor",
+  "venue": "Milwaukee Public Market",
+  "categoryLabel": "Mocktail demo",
+  "dateLabel": "Wed., Jan. 20 · 5:30 p.m.",
+  "time": "5:30 p.m.",
+  "hours": null,
+  "description": "Pour Inc., a Milwaukee mobile bartending company, runs this demo in the Public Market's demonstration kitchen on Wednesday, Jan. 20 at 5:30 p.m., working through warm citrus and winter fruit, botanical spritz styles, spiced and herbaceous syrups and fruit-forward builds. The $59 seat includes a welcome mocktail and samples of four zero-proof creations, and parking in the Market lot is free with validation. The class is limited to 35 people, and beer, wine and cocktails are sold in the room during class.",
+  "featured": "The welcome mocktail, then four demo pours that run from warm citrus and winter fruit to botanical spritz styles.",
+  "price": "$59 per person",
+  "duration": null,
+  "age": null,
+  "included": [
+   "Welcome mocktail",
+   "Samples of four zero-proof creations",
+   "Free parking in the Market lot with validation",
+   "Demo led by Pour Inc."
+  ],
+  "reservations": "Register online or call",
+  "alcoholNote": "Beer, wine and cocktails are sold during the class; the demo itself is zero-proof.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Home bartenders",
+   "Weeknight",
+   "Learning"
+  ],
+  "tip": "Capacity is 35 and one Market page showed the class as sold out; confirm availability online or by phone before you make the trip.",
+  "statusLabel": "Limited seats",
+  "special": {
+   "text": "Zero Proof, Maximum Flavor: a non-alcoholic cocktail demo with Pour Inc. in the Public Market's demonstration kitchen, Wednesday, Jan. 20 at 5:30 p.m., $59."
+  },
+  "ctaLabels": {
+   "official": "Event page",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "cedarburg-performing-arts-center-the-boulevards-rock-roll-is-2027-01-09",
+  "name": "The Boulevards: Rock & Roll Is Here to Stay",
+  "venue": "Cedarburg Performing Arts Center",
+  "categoryLabel": "Tribute concert",
+  "dateLabel": "Sat., Jan. 9 · 7:30 p.m.",
+  "time": "7:30 p.m.",
+  "hours": null,
+  "description": "A concert makes an easy dry Saturday night, and this one is The Boulevards playing their 'Rock & Roll Is Here to Stay' show at the Cedarburg Performing Arts Center on Jan. 9 at 7:30 p.m. It is part of the center's 2026-27 Visiting Artists Series, underwritten by Landmark Feed Seed & Supply. Tickets are a single $60 price with processing and delivery fees included, sold through ThunderTix.",
+  "featured": null,
+  "price": "$60, processing and delivery fees included",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Tickets on ThunderTix",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Date night",
+   "Live music",
+   "Tribute band"
+  ],
+  "tip": "The hall is the PAC at Cedarburg High School, W68 N611 Evergreen Blvd.; concessions and bar policy are not posted, so plan on the show itself.",
+  "statusLabel": null,
+  "special": {
+   "text": "The Boulevards 'Rock & Roll Is Here to Stay', Saturday, Jan. 9 at 7:30 p.m., $60, underwritten by Landmark Feed Seed & Supply."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Tickets"
+  }
+ },
+ {
+  "id": "lapham-peak-candlelight-hike-ski-2027",
+  "name": "Lapham Peak Candlelight Hike & Ski",
+  "venue": null,
+  "categoryLabel": "Candlelight hike",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Sat., Jan. 30, 5 to 8:30 p.m.; rentals until 8 p.m.; park open daily 6 a.m. to 9 p.m.",
+  "description": "Friends of Lapham Peak light a 1.8-mile loop at Homestead Hollow on Saturday, Jan. 30, 5 to 8:30 p.m.; arrive any time in that window. Walk, ski or snowshoe the trail, with rentals at the Nordic Specialist building by the Evergreen lot until 8 p.m., then warm up at the bonfire and grill area, where hot beverages and treats at Trecker Lodge are by donation. The event is free with a state park vehicle sticker, no registration, and the lit trail runs even without snow.",
+  "featured": "Warm up with a hot beverage at Trecker Lodge, offered by donation, after the 1.8-mile lit loop.",
+  "price": "Free; Wisconsin State Park vehicle sticker required ($13 daily for Wisconsin plates, $16 out of state)",
+  "duration": "3.5-hour window; 1.8-mile lit loop",
+  "age": "All ages; kid-friendly; dogs on a leash no longer than 8 feet",
+  "included": null,
+  "reservations": "Drop-in; no registration (park sticker sold online)",
+  "alcoholNote": "No alcohol is served; hot drinks at Trecker Lodge are by donation.",
+  "naOptions": [
+   {
+    "name": "Hot beverages at Trecker Lodge",
+    "price": "donation",
+    "note": "Hot drinks and other refreshments; donations requested",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": null,
+  "goodFor": [
+   "Families",
+   "Date night outdoors",
+   "Sober Saturday",
+   "Dogs on leash"
+  ],
+  "tip": "Park inside the park; cars left outside get ticketed or towed. The hike happens regardless, but skiing and sledding depend on snow, so bring food to grill either way.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Event page",
+   "booking": "Shop"
+  }
+ },
+ {
+  "id": "sunset-playhouse-lobby-hero-studio-theatre",
+  "name": "Lobby Hero at Sunset Playhouse",
+  "venue": null,
+  "categoryLabel": "Community theater",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Fri. and Sat., Jan. 8, 9, 15 and 16 at 7:30 p.m.; Sun., Jan. 10 at 2 p.m.",
+  "description": "Sunset Playhouse stages Kenneth Lonergan's drama Lobby Hero in its Marla Eichmann Studio Theater in Elm Grove for five performances, Jan. 8 to 16, as part of the After Sunset Studio Series. Evening shows on Fridays and Saturdays, Jan. 8, 9, 15 and 16, start at 7:30 p.m., with a 2 p.m. matinee Sunday, Jan. 10. Tickets are $16 general admission plus a per-ticket fee, a budget night out, and the play is suggested for mature audiences because of language and themes.",
+  "featured": null,
+  "price": "$16 general admission, plus $1.50 per ticket by phone or $3.50 per ticket online",
+  "duration": null,
+  "age": "Suggested for mature audiences only due to language and themes",
+  "included": null,
+  "reservations": "Tickets online or by phone; general admission seating",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Date night",
+   "Drama fans",
+   "Budget ticket"
+  ],
+  "tip": "Seating is general admission and all sales are final; ordering by phone costs $2 less per ticket than ordering online.",
+  "statusLabel": null,
+  "special": {
+   "text": "Lobby Hero, part of the After Sunset Studio Series in the Marla Eichmann Studio Theater, runs Jan. 8 to 16."
+  },
+  "ctaLabels": {
+   "official": "Details",
+   "booking": "Tickets"
+  }
+ },
+ {
+  "id": "brews-and-snowshoes-at-wehr-nature-center",
+  "name": "Brews and Snowshoes at Wehr Nature Center",
+  "venue": null,
+  "categoryLabel": "Guided night walk",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Fri., Jan. 22, 5:30 to 7:30 p.m.",
+  "description": "Wehr Nature Center's Brews and Snowshoes pairs a naturalist-guided night walk through Whitnall Park with a fire and free samples from the Beer Barons of Milwaukee on Friday, Jan. 22, 5:30 to 7:30 p.m. This is a beer-tasting event with a non-alcoholic option rather than an alcohol-free one, so it suits a dry January participant walking with a drinking partner. Fees are $15, $13 for Milwaukee County residents and $10 for Friends of Wehr members, plus $5 for optional snowshoes.",
+  "featured": "Ask for the non-alcoholic brews from the Beer Barons of Milwaukee; they are poured alongside the beer samples.",
+  "price": "$15; $13 Milwaukee County residents; $10 Friends of Wehr members; optional snowshoe rental $5",
+  "duration": "2 hours",
+  "age": "Geared toward adults, teens welcome; 21+ to consume alcohol",
+  "included": null,
+  "reservations": "Register on WebTrac; walk-ins as space allows",
+  "alcoholNote": "Beer samples are served alongside non-alcoholic brews; 21+ to drink alcohol.",
+  "naOptions": [
+   {
+    "name": "Non-alcoholic homebrew samples",
+    "price": "included in fee",
+    "note": "From the Beer Barons of Milwaukee; brews not named",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": null,
+  "goodFor": [
+   "Date night",
+   "Groups",
+   "Snowshoeing",
+   "Winter"
+  ],
+  "tip": "Snowshoes are provided for $5 only with 4 inches of snow; register ahead, since walk-ins get in only as space allows.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Event page",
+   "booking": "Register"
+  }
+ }
+]

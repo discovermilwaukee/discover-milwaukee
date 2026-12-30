@@ -1,0 +1,1217 @@
+[
+ {
+  "id": "caf-coraz-n",
+  "name": "Café Corazón",
+  "venue": null,
+  "address": "3129 N Bremen St. (Riverwest); 4102 W Bradley Rd (Brown Deer)",
+  "city": "Milwaukee / Brown Deer",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.corazonmilwaukee.com/",
+   "https://www.corazonmilwaukee.com/milwaukee-bay-view-cafe-corazon-bay-view-drink-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "belair-cantina",
+  "name": "BelAir Cantina",
+  "venue": null,
+  "address": "1935 N Water St (Water St); 6817 W North Ave (Wauwatosa); 2625 N Downer Ave; 410 W Town Square Way (Oak Creek); 250 High St (Brookfield)",
+  "city": "Milwaukee / Wauwatosa / Oak Creek / Brookfield",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://belaircantina.com/",
+   "https://belaircantina.com/brookfield-belair-cantina-food-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "la-dama-mexican-kitchen",
+  "name": "La Dama Mexican Kitchen",
+  "venue": null,
+  "address": "839 South 2nd Street",
+  "city": "Milwaukee",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.ladamamke.com/",
+   "https://www.ladamamke.com/menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "bar-centro-centro-cafe",
+  "name": "Bar Centro (Centro Cafe)",
+  "venue": null,
+  "address": "804 E. Center St.",
+  "city": "Milwaukee",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://barcentromilwaukee.com/",
+   "https://barcentromilwaukee.com/wp-content/uploads/2025/10/bar-centro_Menu_web.pdf"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "caf-hollander-wauwatosa-village",
+  "name": "Café Hollander – Wauwatosa Village",
+  "venue": null,
+  "address": "7677 W State St",
+  "city": "Wauwatosa",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.cafehollander.com/",
+   "https://cafehollander.com/menus/wauwatosa"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "caf-hollander-brookfield-corners",
+  "name": "Café Hollander – Brookfield Corners",
+  "venue": null,
+  "address": "20150 Union Street",
+  "city": "Brookfield",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.cafehollander.com/",
+   "https://cafehollander.com/menus/brookfield"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "caf-hollander-mequon",
+  "name": "Café Hollander – Mequon",
+  "venue": null,
+  "address": "5900 W Mequon Rd",
+  "city": "Mequon",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.cafehollander.com/",
+   "https://cafehollander.com/menus/mequon"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "buckatabon-tavern-supper-club",
+  "name": "Buckatabon Tavern & Supper Club",
+  "venue": null,
+  "address": "7700 Harwood Ave",
+  "city": "Wauwatosa",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://thebuckatabon.com/",
+   "https://thebuckatabon.com/menus/#cocktails"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "tofte-s-table",
+  "name": "Tofte's Table",
+  "venue": null,
+  "address": "331 Riverfront Street",
+  "city": "Waukesha",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://toftestable.com/",
+   "https://toftestable.com/waukesha-downtown-waukesha-tofte-s-table-drink-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "people-s-park",
+  "name": "People's Park",
+  "venue": null,
+  "address": "337 W Main Street",
+  "city": "Waukesha",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.peoplesparkwaukesha.com/",
+   "https://www.peoplesparkwaukesha.com/waukesha-cocktails"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "parkside-23",
+  "name": "ParkSide 23",
+  "venue": null,
+  "address": "2300 Pilgrim Square Dr",
+  "city": "Brookfield",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.parkside23.com/",
+   "https://www.parkside23.com/Menus/DrinksMenu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "highland-house",
+  "name": "Highland House",
+  "venue": null,
+  "address": "12741 North Port Washington Road",
+  "city": "Mequon",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://highlandhouse.com/",
+   "https://highlandhouse.com/drink-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "cooper-s-hawk-winery-restaurant-brookfield",
+  "name": "Cooper's Hawk Winery & Restaurant – Brookfield",
+  "venue": null,
+  "address": "15 S Moorland Rd",
+  "city": "Brookfield",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://chwinery.com/locations/brookfield",
+   "https://chwinery.com/menus/dine-in-carryout"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "eddie-martini-s",
+  "name": "Eddie Martini's",
+  "venue": null,
+  "address": "8612 W Watertown Plank Rd",
+  "city": "Wauwatosa",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://eddiemartinis.com/",
+   "https://eddiemartinis.com/wine/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "joey-gerard-s-a-bartolotta-supper-club",
+  "name": "Joey Gerard's – A Bartolotta Supper Club",
+  "venue": null,
+  "address": "5601 Broad Street",
+  "city": "Greendale",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.bartolottas.com/joey-gerards",
+   "https://www.bartolottas.com/application/files/1617/8050/0078/JG-Drink_Menu_Pages-2026-0605.pdf"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "fleming-s-prime-steakhouse-wine-bar-brookfield",
+  "name": "Fleming's Prime Steakhouse & Wine Bar – Brookfield",
+  "venue": null,
+  "address": "15665 West Bluemound Road",
+  "city": "Brookfield",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.flemingssteakhouse.com/locations/wi/milwaukee-brookfield",
+   "https://www.flemingssteakhouse.com/menus/wines-and-cocktails"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "jake-s-restaurant",
+  "name": "Jake's Restaurant",
+  "venue": null,
+  "address": "21445 Gumina Road",
+  "city": "Pewaukee (site says Brookfield)",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://jakes-restaurant-archive.getbento.com/",
+   "https://jakes-restaurant-archive.getbento.com/menu/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "mr-b-s-a-bartolotta-steakhouse-mequon",
+  "name": "Mr. B's – A Bartolotta Steakhouse (Mequon)",
+  "venue": null,
+  "address": "11120 N Cedarburg Road",
+  "city": "Mequon",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.bartolottas.com/mr-b-s-steakhouse/mequon",
+   "https://www.bartolottas.com/mr-b-s-steakhouse/mequon/specials/happy-hour"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "zarletti-mequon",
+  "name": "Zarletti Mequon",
+  "venue": null,
+  "address": "1515 W Mequon Rd.",
+  "city": "Mequon",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.zarlettimequon.com/",
+   "https://www.zarlettimequon.com/drinks"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "jack-pandl-s-whitefish-bay-inn",
+  "name": "Jack Pandl's Whitefish Bay Inn",
+  "venue": null,
+  "address": "1319 East Henry Clay Street",
+  "city": "Whitefish Bay",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.jackpandls.com/",
+   "https://jackpandls.com/milwaukee-whitefish-bay-jack-pandl-s-whitefish-bay-inn-drink-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "five-o-clock-steakhouse",
+  "name": "Five O'Clock Steakhouse",
+  "venue": null,
+  "address": "2416 West State Street",
+  "city": "Milwaukee",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://fiveoclocksteakhouse.com/",
+   "https://fiveoclocksteakhouse.com/menus/beer/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "mader-s",
+  "name": "Mader's",
+  "venue": null,
+  "address": "1041 N Old World 3rd St",
+  "city": "Milwaukee",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://madersrestaurant.com/",
+   "https://cdn.shopify.com/s/files/1/0697/6821/6791/files/Current_Drink_Menu_10.1.24.pdf?v=1727727239"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "cafe-corazon-brown-deer",
+  "name": "Cafe Corazon (Brown Deer)",
+  "venue": null,
+  "address": "4102 W. Bradley Rd.",
+  "city": "Brown Deer",
+  "section": "mocktails",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.corazonmilwaukee.com/",
+   "https://www.corazonmilwaukee.com/milwaukee-bay-view-cafe-corazon-bay-view-drink-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "the-stillery-grafton",
+  "name": "The Stillery – Grafton",
+  "venue": null,
+  "address": "1304 12th Ave",
+  "city": "Grafton",
+  "section": "mocktails",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.thestillerywi.com/",
+   "https://www.thestillerywi.com/menu/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "the-explorium-brewpub-greendale-southridge",
+  "name": "The Explorium Brewpub - Greendale (Southridge)",
+  "venue": null,
+  "address": "5300 S 76th St, Unit 1450A",
+  "city": "Greendale",
+  "section": "mocktails",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.exploriumbrew.com/",
+   "https://www.exploriumbrew.com/_files/ugd/1f9a66_2fc251fd0fb345f7a2eea6741c91d0d2.pdf",
+   "https://www.opentable.com/r/the-explorium-brewpub-greendale"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "le-r-ve-patisserie-caf",
+  "name": "Le Rêve Patisserie & Café",
+  "venue": null,
+  "address": "7610 Harwood Ave",
+  "city": "Wauwatosa",
+  "section": "mocktails",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.lerevecafe.com/",
+   "https://www.lerevecafe.com/s/Wine-List-Winter-2026-3.pdf",
+   "https://www.lerevecafe.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "cubanitas-drexel-town-square",
+  "name": "Cubanitas - Drexel Town Square",
+  "venue": null,
+  "address": "7973 S Main St",
+  "city": "Oak Creek",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.getbianchini.com/cubanitas-dts",
+   "https://www.getbianchini.com/s/Cubanitas_Drink_Menu_2026.pdf"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "artisan-179",
+  "name": "Artisan 179",
+  "venue": null,
+  "address": "179 W. Wisconsin Ave",
+  "city": "Pewaukee",
+  "section": "restaurant",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.artisan179.com/",
+   "https://artisan179.com/pewaukee-pewaukee-artisan-179-drink-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "the-fermentorium-brewery-tasting-room-cedarburg-five-corners",
+  "name": "The Fermentorium Brewery & Tasting Room – Cedarburg (Five Corners)",
+  "venue": null,
+  "address": "7481 WI-60 Trunk",
+  "city": "Cedarburg",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.thefermentorium.com/",
+   "https://www.thefermentorium.com/cedarburg-five-corners-the-fermentorium-brewery-and-tasting-room-drink-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "water-street-brewery-delafield",
+  "name": "Water Street Brewery - Delafield",
+  "venue": null,
+  "address": "3191 Golf Road",
+  "city": "Delafield",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.waterstreetbrewery.com/",
+   "https://waterstreetbrewery.com/beer"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "water-street-brewery-grafton",
+  "name": "Water Street Brewery – Grafton",
+  "venue": null,
+  "address": "1251 Gateway Dr",
+  "city": "Grafton",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://waterstreetbrewery.com/",
+   "https://waterstreetbrewery.com/beer"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "hop-yard-ale-works-the-falls",
+  "name": "Hop Yard Ale Works – The Falls",
+  "venue": null,
+  "address": "N88W16521 Main Street (address inferred from gift-card URL slug; not printed on page)",
+  "city": "Menomonee Falls",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://hopyardaleworks.com/the-falls/",
+   "https://hopyardaleworks.com/the-falls-beer-menu/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "foxtown-brewing",
+  "name": "Foxtown Brewing",
+  "venue": null,
+  "address": "6411 W Mequon Rd",
+  "city": "Mequon",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.foxtownhospitalitygroup.com/foxtown-brewing/",
+   "https://order.toasttab.com/online/foxtown-brewing",
+   "https://www.foxtownhospitalitygroup.com/events/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "water-street-brewery-oak-creek",
+  "name": "Water Street Brewery - Oak Creek",
+  "venue": null,
+  "address": "140 W Town Square Way",
+  "city": "Oak Creek",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.waterstreetbrewery.com/",
+   "https://www.waterstreetbrewery.com/beer"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "reefpoint-brew-house",
+  "name": "Reefpoint Brew House",
+  "venue": null,
+  "address": "2 Christopher Columbus Causeway",
+  "city": "Racine",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.reefpointbrewhouse.com/",
+   "https://www.reefpointbrewhouse.com/racine-reefpoint-brew-house-drink-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "the-landing-at-hoyt-park-winter-beer-garden-in-the-grand-hal",
+  "name": "The Landing at Hoyt Park (winter beer garden in the Grand Hall)",
+  "venue": null,
+  "address": "1800 Swan Blvd",
+  "city": "Wauwatosa",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://friendsofhoytpark.org/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "fiddleheads-coffee-roasters-cedarburg-grafton-menomonee-fall",
+  "name": "Fiddleheads Coffee Roasters (Cedarburg, Grafton, Menomonee Falls)",
+  "venue": null,
+  "address": "Cedarburg: W62 N605 Washington Ave; Grafton: 1505 Wisconsin Ave; Menomonee Falls: N88 W16621 Appleton Ave",
+  "city": "Cedarburg / Grafton / Menomonee Falls",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.fiddleheadscoffee.com/",
+   "https://www.fiddleheadscoffee.com/cafe-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "blue-collar-coffee-co-delafield",
+  "name": "Blue Collar Coffee Co. - Delafield",
+  "venue": null,
+  "address": "523 Milwaukee St.",
+  "city": "Delafield",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.bluecollarcoffee.net/",
+   "https://order.incentivio.com/c/GeronimoHospitalityGroup/locations/bluecollarcoffeecodelafield"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "qahwah-house-oak-creek",
+  "name": "Qahwah House - Oak Creek",
+  "venue": null,
+  "address": "7981 S 6th St",
+  "city": "Oak Creek",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://qahwahhouse.com/",
+   "https://qahwahhouse.com/menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "java-dock-cafe",
+  "name": "Java Dock Cafe",
+  "venue": null,
+  "address": "116 West Grand Avenue",
+  "city": "Port Washington",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.javadockcafe.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "fiddleheads-coffee-roasters-thiensville-riverside-cafe",
+  "name": "Fiddleheads Coffee Roasters - Thiensville (Riverside cafe)",
+  "venue": null,
+  "address": "192 S Main St",
+  "city": "Thiensville",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.fiddleheadscoffee.com/pages/thiensville",
+   "https://www.fiddleheadscoffee.com/pages/cafe-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "cafe-de-arts",
+  "name": "Cafe De Arts",
+  "venue": null,
+  "address": "830 W. St. Paul Ave.",
+  "city": "Waukesha",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.cafedearts.com/",
+   "https://cafedearts.com/drinks/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "the-steaming-cup",
+  "name": "The Steaming Cup",
+  "venue": null,
+  "address": "340 W Main St",
+  "city": "Waukesha",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.thesteamingcup.com/",
+   "https://www.thesteamingcup.com/waukesha-the-steaming-cup-drink-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "stone-creek-coffee-whitefish-bay-cafe-and-kitchen",
+  "name": "Stone Creek Coffee - Whitefish Bay Cafe and Kitchen",
+  "venue": null,
+  "address": "527 E Silver Spring Dr",
+  "city": "Whitefish Bay",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.stonecreekcoffee.com/pages/whitefish-bay-cafe"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "cedarburg-cultural-center",
+  "name": "Cedarburg Cultural Center",
+  "venue": null,
+  "address": "W62 N546 Washington Ave",
+  "city": "Cedarburg",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.cedarburgculturalcenter.org/",
+   "https://www.cedarburgculturalcenter.org/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ }
+]

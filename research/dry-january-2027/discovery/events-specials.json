@@ -1,0 +1,527 @@
+[
+  {
+    "name": "N/A Day 2027: A Dry January Beverage Festival",
+    "event_or_promo": "event",
+    "venue": "The Cooperage",
+    "address": "822 S. Water St.",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Harbor District / Walker's Point",
+    "organizer": "Milwaukee Record (venue listed as organizer on Eventbrite: The Cooperage)",
+    "official_url": "https://www.cooperagemke.com/upcoming-events/na-day-2027-a-dry-january-beverage-festival",
+    "ticket_url": "https://www.eventbrite.com/e/na-day-2027-a-dry-january-beverage-festival-tickets-2005737351411",
+    "instagram_url": null,
+    "facebook_url": null,
+    "event_date": "2027-01-03",
+    "dates": null,
+    "start_time": "12:00 PM",
+    "end_time": "4:00 PM",
+    "promo_start": null,
+    "promo_end": null,
+    "price_text": "Tickets cost $20 in advance and $30 at the door. (Eventbrite checkout shows $25.50, apparently fee-inclusive, per a third-party listing; organizer pages say $20 advance.)",
+    "min_price_usd": 20,
+    "max_price_usd": 30,
+    "pricing_basis": "per person; advance vs door; no refunds",
+    "included": [
+      "unlimited samples from local and national non-alcoholic brands",
+      "NA beer and seltzer, kombucha, mocktails, NA spirits, craft soda, energy drinks (per search snippet of Milwaukee Record article)",
+      "free parking (Eventbrite)",
+      "free Healium Hot Yoga class pass at sponsor table while supplies last"
+    ],
+    "age_restriction": "Not stated on Cooperage or Eventbrite page",
+    "alcohol_served_on_premises": null,
+    "entirely_alcohol_free_event": null,
+    "family_friendly_stated": null,
+    "registration_required": true,
+    "availability_status": "On sale (Get tickets button active 2026-12-30); not marked sold out",
+    "indoor_outdoor": "indoor",
+    "january_2027_evidence": "\"N/A DAY 2027: A Dry January Beverage Festival\" ... \"Sunday, January 3, 2027\" ... \"host the sixth annual Milwaukee edition of N/A Day at The Cooperage\"",
+    "sources": [
+      {
+        "url": "https://www.cooperagemke.com/upcoming-events/na-day-2027-a-dry-january-beverage-festival",
+        "retrieved_at": "2026-12-30",
+        "supports": "date, time, price, venue, 2027 text",
+        "note": null
+      },
+      {
+        "url": "https://www.eventbrite.com/e/na-day-2027-a-dry-january-beverage-festival-tickets-2005737351411",
+        "retrieved_at": "2026-12-30",
+        "supports": "date, time, address, price, no refunds, free parking",
+        "note": null
+      },
+      {
+        "url": "https://www.healiumhotyoga.com/happenings/naday2027",
+        "retrieved_at": "2026-12-30",
+        "supports": "sponsor; free yoga class pass at table; date/price corroboration",
+        "note": null
+      },
+      {
+        "url": "https://milwaukeerecord.com/food-drink/n-a-day-is-coming-to-the-cooperage-on-january-3/",
+        "retrieved_at": "2026-12-30",
+        "supports": "organizer announcement",
+        "note": "returned HTTP 403 to fetch; content known only from search snippet"
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2025/12/31/non-alcoholic-beverage-festival-returns/",
+        "retrieved_at": "2026-12-30",
+        "supports": "2026 edition comparison: same price, ~30 vendors; NOT 2027",
+        "note": null
+      }
+    ],
+    "confidence": "high",
+    "notes": "Sixth annual Milwaukee edition. Sponsors per search snippet: Beechwood Sales & Service, Healium Yoga + HIIT. Madison edition reportedly Jan 9, 2027 (snippet only). Age/alcohol policy not stated anywhere fetched; 2026 coverage called it a 'booze-free festival' but The Cooperage is a licensed venue. Vendor lineup for 2027 is published on milwaukeerecord.com (URL ends '-2/') but the site blocks fetches."
+  },
+  {
+    "name": "4th Annual Mocktail Dinner at Onesto",
+    "event_or_promo": "event",
+    "venue": "Onesto",
+    "address": "221 N. Broadway",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "organizer": "Onesto / Bensons Restaurant Group",
+    "official_url": "https://www.bensonsrestaurantgroup.com/blog/annual-mocktail-dinner",
+    "ticket_url": "https://www.opentable.com/restref/client/?restref=149209&experienceId=880742",
+    "instagram_url": null,
+    "facebook_url": null,
+    "event_date": "2027-01-20",
+    "dates": null,
+    "start_time": "6:30 PM",
+    "end_time": null,
+    "promo_start": null,
+    "promo_end": null,
+    "price_text": "Not listed on Bensons blog or onestomke.com; OpenTable experience page timed out",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": "per person (presumed; reservation via OpenTable Experience)",
+    "included": [
+      "Four courses each paired with a spirit-free cocktail",
+      "1st: Shaved Brussels Sprout Salad + Spiced Pear Margarita",
+      "2nd: Potato Pancetta Soup + Chamomile Bee's Knees",
+      "3rd: Short Rib + Dirty Soda",
+      "4th: Chocolate Spiced Biscotti + Chai No-Spresso Martini"
+    ],
+    "age_restriction": "Not stated",
+    "alcohol_served_on_premises": true,
+    "entirely_alcohol_free_event": null,
+    "family_friendly_stated": null,
+    "registration_required": true,
+    "availability_status": "Reservations open via OpenTable ('Save Me a Sip!' button) as of 2026-12-30",
+    "indoor_outdoor": "indoor",
+    "january_2027_evidence": "\"4th Annual Mocktail Dinner\" ... \"Wednesday, January 20, 2027\" ... \"6:30 PM\"; onestomke.com: \"Annual Mocktail Dinner ... Wednesday, January 20, 2027 | 6:30 PM\"",
+    "sources": [
+      {
+        "url": "https://www.bensonsrestaurantgroup.com/blog/annual-mocktail-dinner",
+        "retrieved_at": "2026-12-30",
+        "supports": "date, time, menu, pairings, OpenTable link; tagged Dry January",
+        "note": null
+      },
+      {
+        "url": "https://www.onestomke.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, phone 414-308-1600, date/time corroboration",
+        "note": null
+      }
+    ],
+    "confidence": "high",
+    "notes": "Onesto is a full bar restaurant; the dinner pairings are spirit-free but alcohol is available on premises. Search snippet mentions Seedlip 42 / Lyre's as pairing bases. Price must be confirmed via OpenTable or 414-308-1600."
+  },
+  {
+    "name": "NA Wines for Dry January (Wine 101: NA Study of Styles)",
+    "event_or_promo": "event",
+    "venue": "Villa Terrace Museum & Gardens",
+    "address": "2200 N. Terrace Ave.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Side / North Point",
+    "organizer": "Milwaukee Wine Academy (MKE Wine Academy)",
+    "official_url": "https://www.mkewineacademy.com/classes/wine-101-na-study-of-styles-59wns",
+    "ticket_url": "https://mkewineacademy.as.me/dry-january",
+    "instagram_url": null,
+    "facebook_url": null,
+    "event_date": "2027-01-11",
+    "dates": null,
+    "start_time": "6:00 PM",
+    "end_time": "8:00 PM",
+    "promo_start": null,
+    "promo_end": null,
+    "price_text": "$45",
+    "min_price_usd": 45,
+    "max_price_usd": 45,
+    "pricing_basis": "per person",
+    "included": [
+      "Guided tasting of six non-alcoholic wine selections",
+      "Discussion of dealcoholization techniques and their effect on flavor, aroma, texture, balance"
+    ],
+    "age_restriction": "Not stated",
+    "alcohol_served_on_premises": null,
+    "entirely_alcohol_free_event": null,
+    "family_friendly_stated": null,
+    "registration_required": true,
+    "availability_status": "Listed; booking via Acuity scheduler (page not machine-readable, availability unknown)",
+    "indoor_outdoor": "indoor",
+    "january_2027_evidence": "\"NA Wines for Dry January\" ... \"Monday, January 11, 2027\" 6:00 PM–8:00 PM (organizer class page); also listed on Patch Milwaukee calendar for Jan 11, 2027 6 pm",
+    "sources": [
+      {
+        "url": "https://www.mkewineacademy.com/classes/wine-101-na-study-of-styles-59wns",
+        "retrieved_at": "2026-12-30",
+        "supports": "name, date, time, venue, address, price, description, registration link",
+        "note": null
+      },
+      {
+        "url": "https://patch.com/wisconsin/milwaukee/calendar",
+        "retrieved_at": "2026-12-30",
+        "supports": "third-party calendar corroboration of date/time/venue",
+        "note": null
+      }
+    ],
+    "confidence": "high",
+    "notes": "Tagline: 'Who says Dry January means giving up the wine experience?' Whether any alcoholic wine is poured for comparison is not stated."
+  },
+  {
+    "name": "The Annual Spirit-Free Dinner at Lupi & Iris",
+    "event_or_promo": "event",
+    "venue": "Lupi & Iris",
+    "address": "777 N. Van Buren St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Town / Downtown",
+    "organizer": "Lupi & Iris, presented in partnership with Meta House",
+    "official_url": "https://www.lupiandiris.com/special-events/the-anuual-spirit-free-dinner",
+    "ticket_url": "https://www.exploretock.com/lupiiris/event/632656/the-lupi-iris-annual-spirit-free-dinner",
+    "instagram_url": null,
+    "facebook_url": null,
+    "event_date": "2027-01-23",
+    "dates": null,
+    "start_time": "6:30 PM arrival; 7:00 PM dinner",
+    "end_time": "10:00 PM",
+    "promo_start": null,
+    "promo_end": null,
+    "price_text": "$110 per person, plus tax & service charge",
+    "min_price_usd": 110,
+    "max_price_usd": 110,
+    "pricing_basis": "per person plus tax and service charge; all special-event ticket sales final & non-refundable; tickets transferable",
+    "included": [
+      "Five-course dinner",
+      "Each course paired with a 'thoughtfully crafted zero-proof libation'",
+      "A portion of ticket sales donated to Meta House"
+    ],
+    "age_restriction": "Not stated",
+    "alcohol_served_on_premises": true,
+    "entirely_alcohol_free_event": null,
+    "family_friendly_stated": null,
+    "registration_required": true,
+    "availability_status": "On sale via Tock (Tock page returned 403; sold-out status unknown)",
+    "indoor_outdoor": "indoor",
+    "january_2027_evidence": "\"Saturday, January 23, 2027\" ... \"6:30 PM Arrival | 7:00 PM Dinner\" ... \"$110 per person, plus tax & service charge\"; special-events index lists \"Jan 23, 2027 — The Annual Spirit-Free Dinner — $110\"",
+    "sources": [
+      {
+        "url": "https://www.lupiandiris.com/special-events/the-anuual-spirit-free-dinner",
+        "retrieved_at": "2026-12-30",
+        "supports": "date, time, price, format, Meta House partnership, address, Tock link",
+        "note": null
+      },
+      {
+        "url": "https://www.lupiandiris.com/special-events",
+        "retrieved_at": "2026-12-30",
+        "supports": "date/price corroboration among 2027 events",
+        "note": null
+      },
+      {
+        "url": "https://www.metahouse.org/dryjanuary",
+        "retrieved_at": "2026-12-30",
+        "supports": "Meta House Dry January page links to this dinner ('Tickets Available!')",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2026/01/11/now-serving-restaurants-offer-dry-january-fundraiser-events/",
+        "retrieved_at": "2026-12-30",
+        "supports": "2026 precedent: five-course NA pairing dinner Jan 24, 2026, $10 of each $100 ticket donated; NOT 2027",
+        "note": null
+      }
+    ],
+    "confidence": "high",
+    "notes": "Second consecutive year. 2026 edition was $100 with $10 donated; 2027 is $110 with donation amount unstated. Full bar restaurant."
+  },
+  {
+    "name": "Zero Proof, Maximum Flavor: The Art of Non-Alcoholic Cocktails (Demo) with Pour Inc.",
+    "event_or_promo": "event",
+    "venue": "Milwaukee Public Market (demonstration kitchen)",
+    "address": "400 N. Water St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "organizer": "Milwaukee Public Market; presented by Pour Inc. (Milwaukee mobile bartending company)",
+    "official_url": "https://milwaukeepublicmarket.org/classes/zero-proof-maximum-flavor-the-art-of-non-alcoholic-cocktails-demo",
+    "ticket_url": "https://milwaukeepublicmarket.org/class/cooking-classes",
+    "instagram_url": null,
+    "facebook_url": null,
+    "event_date": "2027-01-20",
+    "dates": null,
+    "start_time": "5:30 PM",
+    "end_time": null,
+    "promo_start": null,
+    "promo_end": null,
+    "price_text": "Class listing shows '$ 45' and 'Sold Out!'; the class detail page shows $59. Discrepancy unresolved.",
+    "min_price_usd": 45,
+    "max_price_usd": 59,
+    "pricing_basis": "per person; non-refundable, transferable; full refund if cancelled for low enrollment",
+    "included": [
+      "Welcome mocktail",
+      "Samples of four zero-proof creations",
+      "Topics: zero-proof movement, warm citrus & winter fruit, botanical spritz styles, spiced/herbaceous syrups, fruit-forward profiles",
+      "Free parking in Market lot with validation"
+    ],
+    "age_restriction": "None stated",
+    "alcohol_served_on_premises": true,
+    "entirely_alcohol_free_event": false,
+    "family_friendly_stated": null,
+    "registration_required": true,
+    "availability_status": "Listing page marks it 'Sold Out!' as of 2026-12-30 (detail page silent); call 414-336-1111 to confirm/waitlist",
+    "indoor_outdoor": "indoor",
+    "january_2027_evidence": "Class listing: \"Zero Proof, Maximum Flavor: The Art of Non-Alcoholic Cocktails (Demo)\" ... \"Jan 20, 2027\" ... \"5:30 pm\" ... \"Sold Out!\"; detail page: \"January 20, 2027\"",
+    "sources": [
+      {
+        "url": "https://milwaukeepublicmarket.org/class/cooking-classes",
+        "retrieved_at": "2026-12-30",
+        "supports": "date, time, $45, Sold Out label, link slug",
+        "note": null
+      },
+      {
+        "url": "https://milwaukeepublicmarket.org/classes/zero-proof-maximum-flavor-the-art-of-non-alcoholic-cocktails-demo",
+        "retrieved_at": "2026-12-30",
+        "supports": "date 2027, $59, inclusions, cap 35, alcohol-for-purchase policy",
+        "note": null
+      },
+      {
+        "url": "https://milwaukeepublicmarket.org/classes/zero-proof-maximum-flavor-the-art-of-non-alcoholic-cocktails",
+        "retrieved_at": "2026-12-30",
+        "supports": "2026 edition (Jan 14, 2026, $45) — separate URL; NOT 2027",
+        "note": null
+      }
+    ],
+    "confidence": "high",
+    "notes": "Class page says beer, wine, cocktails and soda are available for purchase during class and 'Outside alcohol is not permitted', so the room is not alcohol-free even though the demo is. Capacity 35. Same presenter ran the Jan 14, 2026 edition; a 'Growing NA' demo ran Jan 13, 2025."
+  },
+  {
+    "name": "Meta House Dry January campaign (featured non-alcoholic cocktails at partner bars/restaurants)",
+    "event_or_promo": "promotion",
+    "venue": "23 partner bars, restaurants and cafés (see notes)",
+    "address": null,
+    "city": "Milwaukee metro",
+    "zip": null,
+    "neighborhood": null,
+    "organizer": "Meta House (women's recovery nonprofit), 414-962-1200",
+    "official_url": "https://www.metahouse.org/dryjanuary",
+    "ticket_url": null,
+    "instagram_url": "https://www.instagram.com/metahouse1963/",
+    "facebook_url": "https://www.facebook.com/metahouse",
+    "event_date": null,
+    "dates": null,
+    "start_time": null,
+    "end_time": null,
+    "promo_start": null,
+    "promo_end": null,
+    "price_text": "Varies by venue; in 2026 most partners donated $1 or a portion of each featured mocktail or displayed a donation QR code",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": "per drink at each venue",
+    "included": [
+      "One featured non-alcoholic specialty cocktail per partner venue (2026 model; 2027 drink list not yet published)",
+      "Lupi & Iris Annual Spirit-Free Dinner Jan 23, 2027 (separate entry)"
+    ],
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "entirely_alcohol_free_event": false,
+    "family_friendly_stated": null,
+    "registration_required": false,
+    "availability_status": "Campaign page live; year not displayed; partner drinks/donations not yet posted",
+    "indoor_outdoor": "indoor",
+    "january_2027_evidence": "Page shows NO year. Indirect: its only dated link goes to the Lupi & Iris Spirit-Free Dinner on January 23, 2027, and the 23-business roster differs materially from the January 2026 roster reported by Urban Milwaukee (adds Amilinda, Avli, Blue's Egg + Bakery, Flourchild Pizza, Maxie's, Merriment Social, Riverwest Pizza, Sanford, Saz's State House, Stone Creek Coffee, Story Hill BKC, WELA; drops Bavette, Bremen Cafe, Fork & Tap, Nessun Dorma, Red Lion Pub, Station 1846, The Trade, Cafe Corazon, The Fitz, Boone & Crockett).",
+    "sources": [
+      {
+        "url": "https://www.metahouse.org/dryjanuary",
+        "retrieved_at": "2026-12-30",
+        "supports": "current roster of 23 businesses; Lupi & Iris link; no year text",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2026/01/11/now-serving-restaurants-offer-dry-january-fundraiser-events/",
+        "retrieved_at": "2026-12-30",
+        "supports": "2026 roster, mechanics, 2026 events; NOT 2027",
+        "note": null
+      },
+      {
+        "url": "https://www.tmj4.com/news/milwaukee-county/milwaukee-area-bars-team-up-with-meta-house-for-dry-january-fundraising-campaign",
+        "retrieved_at": "2026-12-30",
+        "supports": "2026 mechanics ($1/mocktail or QR code), Cloud Red lavender haze; year unconfirmed on page",
+        "note": null
+      }
+    ],
+    "confidence": "medium",
+    "notes": "2027 roster as displayed 2026-12-30: Agency Cocktail Lounge, Amilinda, Avli Milwaukee, Blue's Egg + Bakery, Cloud Red, Flour Girl & Flame, Flourchild Pizza, Gin Rickey, Great Lakes Distillery, LuLu Cafe & Bar, Lupi & Iris, Maxie's, Merriment Social, Odd Duck, Riverwest Pizza, Sanford Restaurant, Saz's State House, Shaker's Cigar Bar, Stone Creek Coffee, Story Hill BKC, Third Coast Provisions, Three Lions Pub, WELA. Treat as 2027 only after Meta House posts drinks or local press confirms; 2026 campaign funded Project Horizon. Businesses can join by emailing Meta House."
+  },
+  {
+    "name": "Zero Proof Pass — Milwaukee 2027 non-alcoholic drink passport",
+    "event_or_promo": "promotion",
+    "venue": "22 participating Milwaukee-area venues (see notes)",
+    "address": null,
+    "city": "Milwaukee metro",
+    "zip": null,
+    "neighborhood": null,
+    "organizer": "Zero Proof Pass",
+    "official_url": "https://www.zeroproofpass.com/milwaukee-2027",
+    "ticket_url": "https://zeroproofpass.square.site/",
+    "instagram_url": "https://www.instagram.com/zeroproofpass",
+    "facebook_url": "https://www.facebook.com/zeroproofpasscompany",
+    "event_date": null,
+    "dates": null,
+    "start_time": null,
+    "end_time": null,
+    "promo_start": "2027-01-01",
+    "promo_end": "2027-12-31",
+    "price_text": "Not shown on site (Square shop not machine-readable)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": "one physical passport booklet, valid one calendar year",
+    "included": [
+      "Per-venue NA specials: 'a discounted signature mocktail, non-alcoholic spirit, or NA beer' when the physical pass is shown"
+    ],
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "entirely_alcohol_free_event": false,
+    "family_friendly_stated": null,
+    "registration_required": true,
+    "availability_status": "'Buy Today' button live; 2027 venue list posted",
+    "indoor_outdoor": null,
+    "january_2027_evidence": "Nav: \"Milwaukee 2027\"; page headings \"2027 Milwaukee Locations\" and \"2027 Participating Businesses\"; FAQ: \"Each pass is valid for one full calendar year, January 1-December 31.\"",
+    "sources": [
+      {
+        "url": "https://www.zeroproofpass.com/milwaukee-2027",
+        "retrieved_at": "2026-12-30",
+        "supports": "2027 venue roster",
+        "note": null
+      },
+      {
+        "url": "https://www.zeroproofpass.com/faq",
+        "retrieved_at": "2026-12-30",
+        "supports": "validity Jan 1–Dec 31; show physical pass",
+        "note": null
+      },
+      {
+        "url": "https://www.zeroproofpass.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "program description; Madison 2027 edition; links",
+        "note": null
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Not Dry-January-specific but a year-long NA promotion that starts Jan 1, 2027. 2027 roster: Agency, Arté Wine and Painting Studio, Boone and Crockett, Canni Cafe, Cavelier Wine Bar, Cork, Dead Bird Brewing Company, Dream Lounge Social, Fat Daddy's, Haven Café, Hill Valley Dairy Cheese & Cocktail Bar, HoneyBee Sage, Lion's Tail Brewing Company, Lowlands Hospitality, Mobcraft Beer, Pilot Project, Pop, Sugar Maple, The Brass Tap, The Elbow Room, Your Office, Erv's Mug. Individual offers not listed. Zero Proof Pass was also an N/A Day 2026 vendor."
+  },
+  {
+    "name": "Boone & Crockett Dry January NA drink specials",
+    "event_or_promo": "promotion",
+    "venue": "Boone & Crockett",
+    "address": "818 S. Water St.",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Harbor District / Walker's Point",
+    "organizer": "Boone & Crockett",
+    "official_url": "https://www.boonemilwaukee.com/",
+    "ticket_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "event_date": null,
+    "dates": null,
+    "start_time": null,
+    "end_time": null,
+    "promo_start": "2027-01-01",
+    "promo_end": "2027-01-31",
+    "price_text": "Not published",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "included": [
+      "NA drink specials 'all month long' (per Milwaukee Magazine); house mocktails include Cardinal Punch (Luxardo cherry juice) and Orange Care Bear"
+    ],
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "entirely_alcohol_free_event": false,
+    "family_friendly_stated": null,
+    "registration_required": false,
+    "availability_status": "Reported by press 2026-12-28; nothing on venue website as of 2026-12-30",
+    "indoor_outdoor": "indoor (patio bar seasonal)",
+    "january_2027_evidence": "Milwaukee Magazine, dated December 28, 2026: \"Boone plans to run Dry January NA drink specials all month long.\"",
+    "sources": [
+      {
+        "url": "https://www.milwaukeemag.com/a-guide-on-the-best-mocktails-and-whats-new-with-drinking-culture/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Dec 28, 2026 article stating the plan; mocktail names",
+        "note": null
+      },
+      {
+        "url": "https://www.boonemilwaukee.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours (Wed–Thu 4pm–2am, Fri–Sun 3pm–2am, closed Mon–Tue); no Dry January text",
+        "note": null
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Press-only; not on organizer page. Boone & Crockett is also a Zero Proof Pass 2027 venue and was a 2026 Meta House partner (not on 2027 Meta House roster). Confirm specials/prices with venue."
+  },
+  {
+    "name": "January Alcohol-Free Challenge (FREE!) — Happy.Sober.Free",
+    "event_or_promo": "event",
+    "venue": "Online",
+    "address": null,
+    "city": "Online (group based in Madison, WI)",
+    "zip": null,
+    "neighborhood": null,
+    "organizer": "Happy.Sober.Free: Alcohol-Free Events & Meet-Ups (Meetup group, organizer Emily Killeen)",
+    "official_url": "https://www.meetup.com/happy-sober-free-alcohol-free-events-meet-ups/events/317838810/",
+    "ticket_url": "https://mailchi.mp/emilykilleen/january-challenge",
+    "instagram_url": null,
+    "facebook_url": null,
+    "event_date": "2027-01-01",
+    "dates": [
+      "2027-01-01 through 2027-01-31 (31-day program)"
+    ],
+    "start_time": "7:00 AM CST (Jan 1 kickoff)",
+    "end_time": null,
+    "promo_start": null,
+    "promo_end": null,
+    "price_text": "100% FREE!",
+    "min_price_usd": 0,
+    "max_price_usd": 0,
+    "pricing_basis": "free",
+    "included": [
+      "Daily email with short video and journal prompt/assignment",
+      "Three live community calls (welcome, mid-month, celebration)",
+      "Private WhatsApp accountability community"
+    ],
+    "age_restriction": "Group says most events are 18+",
+    "alcohol_served_on_premises": false,
+    "entirely_alcohol_free_event": true,
+    "family_friendly_stated": null,
+    "registration_required": true,
+    "availability_status": "Open; 'MUST SIGN UP WITH THIS LINK'",
+    "indoor_outdoor": "online",
+    "january_2027_evidence": "\"Fri, Jan 1, 2027, 7:00 AM\" ... \"Online event\"",
+    "sources": [
+      {
+        "url": "https://www.meetup.com/happy-sober-free-alcohol-free-events-meet-ups/events/317838810/",
+        "retrieved_at": "2026-12-30",
+        "supports": "date, time, free, format, sign-up link",
+        "note": null
+      },
+      {
+        "url": "https://www.meetup.com/happy-sober-free-alcohol-free-events-meet-ups/",
+        "retrieved_at": "2026-12-30",
+        "supports": "group is Madison-based, 1,215 members, sober/sober-curious, 18+",
+        "note": null
+      }
+    ],
+    "confidence": "high",
+    "notes": "Surfaced by Meetup's 'within 18 miles of Milwaukee' search but the group is Madison-based and this program is online; only other upcoming event is a Sedona, AZ retreat. Include only as an online option."
+  }
+]

@@ -1,0 +1,1635 @@
+[
+ {
+  "id": "cake-and-constellations-pride-night-fly-me-to-the-moon-janua",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Cake and Constellations / Pride Night / Fly Me to the Moon (January shows)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "UWM / Upper East Side",
+  "address": "1900 E. Kenwood Blvd.",
+  "city": "Milwaukee",
+  "zip": "53211",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Cake and Constellations: Sat Jan 23, 2027, 1:00-3:00 p.m. (shows every half hour); Pride Night: Wed Jan 27, 2027, 7:00-7:30 and 7:30-8:00 p.m.; Fly Me to the Moon: Fri Jan 29, 2027, 7:00-8:00 p.m. (also Fridays in Feb)",
+   "Cake and Constellations: Sat Jan 23, 2027, 1:00-3:00 p.m. (shows every half hour; cake 1:30-3:00). Pride Night: Wed Jan 27, 2027, free shows 7:00 and 7:30 p.m. (arrive 15 min early). Fly Me to the Moon: Fri Jan 29, 2027, 7:00-8:00 p.m."
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM (Pride Night / Fly Me to the Moon)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Cake and Constellations: Free ('No advance registration is required', first come first serve); Pride Night: Free; Fly Me to the Moon: price not shown on month page (event page unreachable)",
+   "Cake and Constellations: free ('free, live, indoor 20-minute stargazing show'); Pride Night: free; Fly Me to the Moon: price not stated",
+   "Cake and Constellations: free; Pride Night: free shows at 7:00 and 7:30pm; Fly Me to the Moon: price not shown"
+  ],
+  "min_price": 0.0,
+  "max_price": null,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "Cake and Constellations 'Not recommended for children under 4'",
+   "Cake and Constellations: 'Not recommended for children under 4'",
+   "Not stated ('All are welcome' for Pride Night)"
+  ],
+  "reservations": false,
+  "date": "2027-01-23",
+  "dates": null,
+  "start": "13:00",
+  "end": "15:00",
+  "special": "Cake and Constellations Sat Jan 23 1-3pm (free, 'Ring in the New Year with cake and constellations!'); Pride Night Wed Jan 27 7pm & 7:30pm (free); Fly Me to the Moon Fri Jan 29 7-8pm",
+  "promo_start": "2027-01-23",
+  "promo_end": "2027-01-29",
+  "official_url": "https://uwm.edu/planetarium/events/month/2027-01/",
+  "menu_url": null,
+  "booking_url": "https://uwmplanetarium.vbotickets.com/events",
+  "confirmed_facts": [
+   "UWM Manfred Olson Planetarium (1900 E Kenwood Blvd) lists Cake and Constellations Sat Jan 23, Pride Night Wed Jan 27 and Fly Me to the Moon Fri Jan 29, 2027 on its own calendar; the first two are free.",
+   "UWM Manfred Olson Planetarium's own calendar lists Cake and Constellations (Jan 23, free), Pride Night (Jan 27, free) and Fly Me to the Moon (Jan 29) in January 2027 at 1900 E Kenwood Blvd.",
+   "UWM Planetarium's own January 2027 calendar lists Cake and Constellations (Jan 23, free), Pride Night (Jan 27, free) and Fly Me to the Moon (Jan 29)."
+  ],
+  "gaps": [
+   "Fly Me to the Moon price and ticketing details not readable (vbotickets JS); Physics Building not named in page text; event page fetch failed (connection reset).",
+   "Fly Me to the Moon price/ticketing not retrievable; vbotickets page unreadable.",
+   "Fly Me to the Moon admission price not read; ticket platform did not render."
+  ],
+  "agent_notes": [
+   "All events end by 8pm.",
+   "Pricing basis 'free' applies to the two free events; Jan 29 may be ticketed."
+  ],
+  "discovery_notes": "Campus venue; no alcohol. Ticketed shows historically $7 GA per older calendar data (unverified for 2027).",
+  "good_for_seed": [
+   "cheap-date",
+   "family",
+   "groups",
+   "stargazing"
+  ],
+  "food": null,
+  "venue_type": "show",
+  "duration": "20-minute shows (Cake & Constellations); 30-min (Pride Night); 60-min (Fly Me to the Moon)",
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "indoor",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "discovery-world-daytime-science-aquarium",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Discovery World (daytime science & aquarium)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Lakefront",
+  "address": "500 N. Harbor Dr.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.0369136,
+  "lng": -87.8961382,
+  "hours_variants": [
+   "Fall & Winter: Wednesday-Sunday 9:00am-4:00pm (closed Mon-Tue); Holiday hours Dec 28-Jan 3 9:00am-4:00pm; 'Open January 18, 2027, 9:00am-4:00pm'",
+   "Fall & Winter: Wednesday-Sunday 9:00am-4:00pm, closed Mondays and Tuesdays; banner 'HOLIDAY HOURS (DEC 28-JAN 3) Open Hours: 9:00am-4:00pm'; 'Open January 18, 2027, 9:00am-4:00pm'",
+   "Fall & Winter: Wednesday-Sunday, 9:00am-4:00pm; closed Mondays-Tuesdays; Holiday hours Dec 28-Jan 3 9:00am-4:00pm; Open January 18, 2027, 9:00am-4:00pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "4:00 PM",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "General admission prices shown only as an image ('26_WinterDynamic_Web Prices'); dynamic pricing on high-demand days; Access Admission $7 per person (up to 5, EBT); online purchase discounted",
+   "General pricing (image): DW Member Free; Adult $25; Child (3-17) $21; Child 2 & Under Free; Senior (60+) $21; Military (with ID) $19; College Student (with ID) $19. Winter Break (Dec 19-Jan 3): Adult $27; Child $23; Senior $23; Military $21; College $21. Access Admission $7 per person (qualifying WI residents, in person). Dynamic pricing on high-demand days; tickets non-refundable.",
+   "General: Adult $25, Child 3-17 $21, Senior 60+ $21, Military/College Student (with ID) $19, 2 & under free, members free; Winter Break (Dec 19-Jan 3): Adult $27, Child/Senior $23, Military/College $21; dynamic pricing on high-demand days; Access Admission $7"
+  ],
+  "min_price": 7.0,
+  "max_price": 27,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "All children must be accompanied by a chaperone age 16 or older"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Special open day Monday January 18, 2027 (MLK Day), 9:00am-4:00pm",
+  "promo_start": "2027-01-18",
+  "promo_end": "2027-01-18",
+  "official_url": "https://discoveryworld.org/visit/buy-tickets/",
+  "menu_url": null,
+  "booking_url": "https://discoveryworld.ticketapp.org/portal/product/2",
+  "confirmed_facts": [
+   "Discovery World (500 N Harbor Dr) is open Wed-Sun 9am-4pm in winter, plus Mon Jan 18, 2027; online tickets via its ticketapp portal.",
+   "Discovery World (500 N Harbor Dr) posts winter Wed-Sun 9-4 hours, a Jan 18, 2027 special opening, and a price table ($25 adult general / $27 winter break through Jan 3).",
+   "Discovery World open Wed-Sun 9-4 in winter (daily through Jan 3 and on Jan 18, 2027); admission $25 adult / $21 child, $27/$23 through Jan 3."
+  ],
+  "gaps": [
+   "General admission prices are published only as an image and could not be read; alcohol not mentioned.",
+   "Online ticket portal unreadable (dynamic pricing may differ); Jan 3 open/closed conflict.",
+   "Cafe/alcohol not addressed. Daytime only."
+  ],
+  "agent_notes": [
+   "Daytime only (closes 4pm). Editor should read the price image by hand.",
+   "Daytime only (closes 4pm)."
+  ],
+  "discovery_notes": "Admission prices are in an image/portal, not text.",
+  "good_for_seed": [
+   "family",
+   "daytime-date",
+   "rainy-day"
+  ],
+  "food": null,
+  "venue_type": "attraction",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "indoor",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "mitchell-park-domes-domes-after-dark-jan-2-2027-train-show",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Mitchell Park Domes – Domes After Dark (Jan 2) & 2027 Train Show",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Mitchell Park / Clarke Square",
+  "address": "524 S. Layton Blvd.",
+  "city": "Milwaukee",
+  "zip": "53215",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Mon-Fri 9 AM - 5 PM (last admission 4 PM); Sat, Sun & holidays 9 AM - 4 PM (last admission 3 PM); New Year's Day hours per Sat/Sun schedule; Domes After Dark Sat Jan 2: 9 AM - 8 PM (last admission 7 PM)",
+   "Mon-Fri 9 AM-5 PM (last admission 4 PM); Sat, Sun & holidays (incl. New Year's Eve and New Year's Day) 9 AM-4 PM (last admission 3 PM). Domes After Dark holiday late hours 9 AM-8 PM (last admission 7 PM) on Sat. Jan. 2.",
+   "Mon-Fri 9 AM-5 PM (last admission 4 PM); Sat, Sun & holidays 9 AM-4 PM (last admission 3 PM); Closed Thanksgiving and Christmas Day. Jan 2, 2027: Domes After Dark, open until 8:00 PM (last admission 7 PM)."
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM on Domes After Dark (Sat Jan 2, 2027); otherwise 5 PM weekdays / 4 PM weekends",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Adults $10 ($9 Milwaukee County residents); Seniors 60+ $10 ($6.50 residents); Juniors 3-12, students, military, adults with disabilities $6.50; children 2 and under free; Domes After Dark evening entertainment included with admission",
+   "Adults $10 ($9 Milwaukee County residents); seniors 60+ $10 ($6.50 residents); juniors 3-12, students, military, adults with disabilities $6.50; 2 & under free. Tickets sold at the door, not online.",
+   "Adults $10.00 ($9.00 Milwaukee County residents w/ ID); Seniors 60+ $10.00 ($6.50 residents); Juniors 3-12 $6.50; Students/Military/Adults with disabilities $6.50; Children 2 & under free. Domes After Dark 'Included with admission'."
+  ],
+  "min_price": 0,
+  "max_price": 10,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "none stated",
+   "none stated (all ages)"
+  ],
+  "reservations": false,
+  "date": "2027-01-02",
+  "dates": null,
+  "start": "09:00",
+  "end": "20:00",
+  "special": "Domes After Dark: Open Until 8 PM - Sat., Jan. 2, 2027, with live evening entertainment (Latin Sound System 6:30-7:45 pm) included with admission; Holiday Show runs through Jan 3, 2027; Train Show Member Preview Fri Jan 15 6-8 pm; 2027 Train Show Jan 16 (events list) or Jan 17 (feature box) through May 31",
+  "promo_start": "2027-01-02",
+  "promo_end": "2027-01-02",
+  "official_url": "https://www.milwaukeedomes.org/plan-your-visit",
+  "menu_url": null,
+  "booking_url": "https://milwaukeedomes.org/event/open-late/2027-01-02/",
+  "confirmed_facts": [
+   "Official page lists 524 S. Layton Blvd., Milwaukee, WI 53215, daily hours, admission prices, and a January 2, 2027 'Domes After Dark: Open Until 8 PM' late night plus the 2027 Train Show starting mid-January.",
+   "Domes operating with posted hours and door admission; Domes After Dark Jan 2, 2027 until 8 PM included with admission; 2027 Train Show runs mid-January to May 31.",
+   "Domes' own page lists 524 S. Layton Blvd., Milwaukee, WI 53215, regular hours, admission prices, and a Domes After Dark late-night on Saturday Jan. 2 (calendar entry explicitly dated January 2, 2027, 9 am-8 pm) plus a 2027 Train Show starting mid-January."
+  ],
+  "gaps": [
+   "No food/beverage, bar or alcohol information appears anywhere on the page, so alcohol_served is unknown. Show Dome closes for about 10 days during show changes (between Holiday Show ending Jan 3 and Train Show opening Jan 16/17).",
+   "No food/beverage, bar or non-alcoholic drink information on any page read; alcohol service unknown. Train Show start date (Jan 16 vs 17) unresolved.",
+   "No food/drink or cafe information on the page; no alcohol statement; Show Dome closes ~10 days between shows with no 2027 dates given."
+  ],
+  "agent_notes": [
+   "Not a drinks listing; activity verified. Long-term 27th Street Viaduct closure affects driving directions (page gives detour).",
+   "Not a drink listing; activity verified. Editor: pick Jan 16 vs 17 by phone or the 2027-train-show event page.",
+   "Date-night listing, not a drink listing. Jan 2 late night ends at 8 PM, so it is not 'open after 8 pm'."
+  ],
+  "discovery_notes": "No alcohol statement on pages fetched.",
+  "good_for_seed": [
+   "date-night",
+   "family",
+   "budget",
+   "winter-warmth"
+  ],
+  "food": null,
+  "venue_type": "attraction",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "free-budget",
+   "indoor",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "harley-davidson-museum-marquette-thursdays-radio-show",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Harley-Davidson Museum + Marquette Thursdays radio show",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Menomonee Valley",
+  "address": "400 W. Canal St.",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "lat": 43.0313223,
+  "lng": -87.916965,
+  "hours_variants": [
+   "Museum open daily 10:00 a.m. to 5:00 p.m.; hours may vary on select holidays. Marquette Thursdays Radio Show 6:00-7:00 PM at MOTOR Restaurant.",
+   "Museum open daily 10:00 a.m.-5:00 p.m.; hours may vary on select holidays. Marquette Thursdays Radio Show at 6:00 PM on listed Thursdays.",
+   "Museum: open daily 10:00 a.m. to 5:00 p.m. MOTOR Restaurant: 11 a.m. to 5 p.m. Sun-Wed, 11 a.m. to 8 p.m. Thu-Sat; Daily Happy Hour 2-5 PM (2-6 PM on Marquette Thursdays)"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM Thu-Sat (MOTOR Restaurant); museum 5 PM daily",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Marquette Thursdays Radio Show: Free. Museum admission price not shown; 'Discover and Dine Bundle' $72 (two admissions, two audio tours, $40 MOTOR dining voucher)",
+   "Marquette Thursdays Radio Show: Free. Museum admission prices not listed on pages read (Discover and Dine bundle $72).",
+   "Marquette Thursdays Radio Show: free, family-friendly, food and beverage available. Museum admission price not shown on page; Discover and Dine Bundle $72 (two admissions, two audio tours, $40 MOTOR voucher)."
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "none stated; event tagged 'Family-Friendly'",
+   "none stated; tagged 'Family-Friendly'",
+   "none; family-friendly"
+  ],
+  "reservations": false,
+  "date": "2027-01-14",
+  "dates": null,
+  "start": "18:00",
+  "end": "19:00",
+  "special": "Marquette Thursdays Radio Show at MOTOR Restaurant: January 14, 21 and 28, 2027 (also Feb 4, 11, 18, 25), 6:00-7:00 PM, free, hosted by 94.5 ESPN Milwaukee with coach Shaka Smart; Happy Hour extended 2-6 PM on Marquette Thursdays",
+  "promo_start": "2027-01-14",
+  "promo_end": "2027-01-28",
+  "official_url": "https://www.harley-davidson.com/us/en/museum.html",
+  "menu_url": "https://www.harley-davidson.com/us/en/experiences/motorrestaurant/menus.html",
+  "booking_url": "https://tables.toasttab.com/restaurants/a862e997-0924-4309-bc09-1f73708ffbe9/reserve?partySize=2",
+  "confirmed_facts": [
+   "Museum page and the event page both show Marquette Thursdays Radio Show dates in January 2027 (14, 21, 28) at 6-7 PM, free, at MOTOR Restaurant; MOTOR serves cocktails, beer and wine and is open until 8 PM Thu-Sat.",
+   "Museum open daily 10-5 at 400 W. Canal St.; free Marquette Thursdays radio show at MOTOR on Jan 14, 21, 28, 2027 at 6 PM.",
+   "H-D Museum page gives 400 W. Canal St., Milwaukee, WI 53203, daily 10-5 hours, and a free Marquette Thursdays Radio Show at 6 PM on Jan 14, 21, 28, 2027 with food and beverage available."
+  ],
+  "gaps": [
+   "No non-alcoholic drink names or prices could be read from MOTOR's bar menu (tab content not in fetched text). Standard museum admission price not on page. WebSearch (1) used to find the MOTOR page.",
+   "MOTOR Bar & Restaurant page (/museum/motor-bar-restaurant.html) returned 404; no MOTOR hours, drink menu, NA drinks or alcohol statement seen. Museum admission price not shown.",
+   "Whether alcohol is served at MOTOR / during the show was not stated on the page; show end time not stated; general admission price not on this page."
+  ],
+  "agent_notes": [
+   "Campus goes cashless January 4, 2027. Guide should describe this as a free radio-show night at a full-service bar/restaurant, not as an NA-menu venue.",
+   "Date field holds the first January show; the series repeats Jan 21 and 28.",
+   "Date-night listing. Museum closes at 5 PM; the Thursday show is an evening event on campus."
+  ],
+  "discovery_notes": "MOTOR Bar & Restaurant serves alcohol; museum galleries themselves are not a drinking venue.",
+  "good_for_seed": [
+   "date-night",
+   "out-of-towners",
+   "groups"
+  ],
+  "food": null,
+  "venue_type": "attraction",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "free",
+   "indoor",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "doubles-couples-massage-relax-me-or-deep-tissue-yoga-balm",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Doubles (couples) massage – Relax Me or Deep Tissue + Yoga Balm",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "East Town / Downtown",
+  "address": "424 E. Wisconsin Ave.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.0394126,
+  "lng": -87.9057158,
+  "hours_variants": [
+   "WELL Spa + Salon: Mon 9 AM-9 PM; Tue-Wed 9 AM-7:30 PM; Thu 9 AM-9 PM; Fri-Sat 9 AM-9 PM; Sun 9 AM-5 PM",
+   "WELL Spa + Salon: Monday 9 AM - 9 PM; Tuesday & Wednesday 9 AM - 7:30 PM; Thursday 9 AM - 9 PM; Friday & Saturday 9 AM - 9 PM; Sunday 9 AM - 5 PM"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "9:00 PM Mon, Thu, Fri, Sat",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Not listed. 'Doubles Relax Me' and 'Doubles Deep Tissue + Yoga Balm' offered as 50-minute or 80-minute massage, both marked 'Call to Book'; 'Final pricing will be confirmed upon selecting your desired services and date in our online booking portal.'",
+   "Not published: 'Call to Book'; 'Final pricing will be confirmed upon selecting your desired services and date in our online booking portal'",
+   "Prices not listed on page; Doubles services are 'Call to Book' (50- or 80-minute). Weekend rates apply Fri-Sun and holidays; final pricing shown in booking portal."
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "none stated"
+  ],
+  "reservations": true,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.thepfisterhotel.com/wellness/well-spa-and-salon/spa-treatments",
+  "menu_url": null,
+  "booking_url": "https://na.spatime.com/ph53202/5521726/home",
+  "confirmed_facts": [
+   "The Pfister's own spa pages list both Doubles couples massages (50/80 min) and spa hours to 9 PM on four nights; booking requires a card hold.",
+   "Both Doubles couples massages are on the Pfister WELL Spa page in 50- and 80-minute options; spa hours posted; couples bookings by phone.",
+   "WELL Spa + Salon at The Pfister (424 E. Wisconsin Ave., Milwaukee 53202) lists both Doubles couples massages in 50- and 80-minute versions, booked by phone."
+  ],
+  "gaps": [
+   "Prices are not published on the site (shown only in the booking portal, which I did not enter). No January 2027 special seen. No mention of alcohol served at the spa.",
+   "No prices shown anywhere on the public pages; no January 2027 promotion; no beverage information.",
+   "No prices, no spa hours, no age policy on the page; no January 2027 special."
+  ],
+  "agent_notes": [
+   "Hotel bars (Blu, Lobby Lounge) are separate rows.",
+   "24-hour cancellation policy with 100% charge; credit card required to hold.",
+   "Date-night listing; no drink component."
+  ],
+  "discovery_notes": "Hotel has bars, but spa page has no alcohol statement.",
+  "good_for_seed": [
+   "date-night",
+   "anniversary",
+   "wellness"
+  ],
+  "food": null,
+  "venue_type": "spa",
+  "duration": "50 or 80 minutes (Doubles); singles 30–120 min",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "indoor",
+   "open-late",
+   "wellness"
+  ]
+ },
+ {
+  "id": "constellations-mythologies-quadrantids-meteor-shower-night-a",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Constellations & Mythologies: Quadrantids Meteor Shower night (adults) + winter wellness series",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "North Shore",
+  "address": "1111 E. Brown Deer Rd.",
+  "city": "Milwaukee",
+  "zip": "53217",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Center 8:30am-5:00pm daily (closed Thanksgiving, Christmas Eve, Christmas, New Year's Day; Jan 1, 2027 trails and building closed)",
+   "Center open 8:30 am-5:00 pm daily; closed New Year's Day (Fri Jan 1, 2027); Dec 31, 2026 trails/building close 3 pm; normal hours resume Sat Jan 2.",
+   "Nature center 8:30am - 5:00pm daily; closed New Year's Day; program Sun Jan 3 2027 5:00-7:00 pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "7:00 PM (program end); center 5 PM",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Constellations and Mythologies of the Cosmos: Quadrantids Meteor Shower $24-$34 (range basis not stated; likely member/non-member). Winter wellness series: Mindfulness Meditation with Crystal Bowls $70-$85 (Jan 5-26), Tai Chi $72-$90 (Jan 6-Feb 10), Pilates $80-$100 (Jan 9-30), Yoga $72-$90 (Jan 11-Feb 15). General admission adult $12.",
+   "Constellations and Mythologies of the Cosmos: Quadrantids Meteor Shower - Members $24 | Non-members $34. Winter wellness: Mindfulness Meditation with Crystal Bowls (Jan 5) $70-$85; Tai Chi (Jan 6) $72-$90; Pilates (Jan 9) $80-$100; Yoga (Jan 11) $72-$90 (series pricing)",
+   "Constellations and Mythologies of the Cosmos: Quadrantids Meteor Shower: Members $24.00, Non-members $34.00. Winter wellness series: Mindfulness Meditation with Crystal Bowls $70-$85 (Tue Jan 5-26, 6:00-7:30 pm); Tai Chi $72-$90 (Wed Jan 6-Feb 10, 5-6 pm); Pilates $80-$100 (Sat Jan 9-30, 9:30-10:30 am); Yoga $72-$90 (Mon Jan 11-Feb 15, 5:30-6:30 pm)."
+  ],
+  "min_price": 24,
+  "max_price": 34,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "Event tagged 'Adults'",
+   "Listed under 'Adults' category; no 21+ stated",
+   "Program category 'Adults'; no 21+ or age limit stated"
+  ],
+  "reservations": true,
+  "date": "2027-01-03",
+  "dates": null,
+  "start": "17:00",
+  "end": "19:00",
+  "special": "Sunday, January 3, 2027 5-7 pm meteor-shower night hike/presentation; January wellness series (meditation Jan 5, tai chi Jan 6, pilates Jan 9, yoga Jan 11)",
+  "promo_start": "2027-01-03",
+  "promo_end": "2027-01-03",
+  "official_url": "https://www.schlitzaudubon.org/calendar/",
+  "menu_url": null,
+  "booking_url": "https://www.schlitzaudubon.org/event/constellations-and-mythologies-of-the-cosmos-quadrantids-meteor-shower/",
+  "confirmed_facts": [
+   "Organizer's own event page shows Sunday, January 3, 2027, 5-7 pm, $24/$34, with only a few tickets left; calendar shows 2027 dates for the wellness series.",
+   "Meteor-shower program confirmed for Sunday Jan 3, 2027, 5-7 pm, $24 member/$34 non-member, nearly sold out; center closed Jan 1.",
+   "Schlitz Audubon's own calendar shows the Quadrantids meteor-shower program on Sunday Jan 3, 2027, 5-7 pm, $24-$34, adults, nearly sold out, plus January wellness series; center closed Jan 1, 2027."
+  ],
+  "gaps": [
+   "Packet says Bayside; the center's own pages print Milwaukee, WI 53217. No refreshments or alcohol mentioned. Ticket counts change quickly.",
+   "Ticket counts differed between calendar (1 left) and event page (3 available) within minutes; no beverage or alcohol info.",
+   "Only 1 ticket remained at check time; may be sold out by publication. Price-range basis not stated."
+  ],
+  "agent_notes": [
+   "Jan 3, 2027 is a Sunday, matching the page's weekday.",
+   "Row is kind=place in packet but is effectively a dated event; treat as event with limited availability.",
+   "Not a drink listing. Editor: availability is effectively sold out; consider the wellness series or Illuminated Hike alternatives (Jan 2 hike already sold out)."
+  ],
+  "discovery_notes": "Calendar page only showed Jan 2–12; later January lantern hikes may exist.",
+  "good_for_seed": [
+   "date-night",
+   "wellness",
+   "winter-walk",
+   "stargazing"
+  ],
+  "food": null,
+  "venue_type": "activity",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "special",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "brewery-tour-with-non-alcoholic-option-root-beer-soda",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Brewery tour with non-alcoholic option (root beer / soda)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Brewers Hill / Riverwest",
+  "address": "1872 N. Commerce St.",
+  "city": "Milwaukee",
+  "zip": "53212",
+  "lat": 43.0546621,
+  "lng": -87.9051747,
+  "hours_variants": [
+   "Beer Hall: Mon-Thu 3pm-9pm; Fri-Sat 11am-9pm; Sun 11am-5pm. Holiday: Thu NYE limited menu 11am-2pm; Fri 1/1 CLOSED. Tours: Mon-Thu 5PM, 6:30PM; Fri 12-3PM hourly, 5, 5:30, 6:30, 7PM; Sat 12PM-6PM every 30 min; Sun 12PM, 2PM.",
+   "Tours (vary by season): Mon-Thu 5PM, 6:30PM; Fri 12PM-7PM (multiple); Sat 12PM-6PM (multiple); Sun 12PM, 2PM. 'Friday 1/1 CLOSED'.",
+   "Tours: Mon-Thu 5PM, 6:30PM; Fri 12, 1, 2, 3 (Environmental), 5, 5:30, 6:30, 7PM; Sat 12-6PM every 30-60 min; Sun 12PM, 2PM; 'Friday 1/1 CLOSED'"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "last tour 7:00 PM Fri (taproom hours not captured)",
+  "drinks": [
+   {
+    "name": "Golden Maple Root Beer",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "For non-beer drinkers, we offer our Golden Maple Root Beer as well as Coke products"
+   },
+   {
+    "name": "Coke products",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "For non-beer drinkers, we offer our Golden Maple Root Beer as well as Coke products"
+   },
+   {
+    "name": "Golden Maple Root Beer (for non-beer drinkers on the tour)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "For non-beer drinkers, we offer our Golden Maple Root Beer as well as Coke products."
+   },
+   {
+    "name": "Golden Maple Root Beer / Coke products for non-beer drinkers on the tour",
+    "abv": "unknown",
+    "price": "included in tour price",
+    "statement": null,
+    "label": "FAQ: non-beer drinkers"
+   }
+  ],
+  "na_beer_variants": [
+   [
+    "Extended Play NA",
+    "Eastside Dark NA",
+    "Riverwest Stein NA",
+    "Box of Cans NA"
+   ],
+   [
+    "Lakefront Extended Play NA",
+    "Lakefront Eastside Dark NA",
+    "Lakefront Riverwest Stein NA (on site menu, not stated as tour pours)"
+   ]
+  ],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Daily Tour (50 min): Monday-Thursday $15, Friday-Sunday $18; Kids Under 13 FREE; includes four 8oz pours and a Lakefront souvenir",
+   "Tour $15 Mon-Thu, $18 Fri-Sun; kids under 13 free; includes four 8 oz pours and a souvenir; 50 minutes.",
+   "Tour: Monday-Thursday $15; Friday-Sunday $18; Kids Under 13 FREE. Includes 'FOUR 8oz. POURS' and a Lakefront souvenir."
+  ],
+  "min_price": 15,
+  "max_price": 18,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "'All patrons on the premise must be 21 with a valid ID or under the supervision of a parent or legal guardian.'",
+   "All patrons must be 21 with valid ID or under the supervision of a parent or legal guardian",
+   "All patrons on the premise must be 21 with a valid ID or under the supervision of a parent or legal guardian; tour is PG-13; kids 12 and under free but must stay with family"
+  ],
+  "reservations": true,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://lakefrontbrewery.com/brewery-tours/",
+  "menu_url": "https://lakefrontbrewery.com/brewery-tours/",
+  "booking_url": "https://www.etix.com/ticket/e/1019907/the-tour-milwaukee-lakefront-brewery",
+  "confirmed_facts": [
+   "Lakefront's tour page states the NA option (Golden Maple Root Beer and Coke products) for non-beer drinkers, tour prices $15/$18, schedule, 21+/guardian rule and online ticketing.",
+   "Lakefront tours run daily ($15 Mon-Thu / $18 Fri-Sun), root beer and Coke offered to non-drinkers, four NA beers named; closed Jan 1.",
+   "Lakefront's tour page confirms address, prices, schedule, 21+/guardian rule, eTix booking, and the FAQ offers Golden Maple Root Beer and Coke products to non-beer drinkers."
+  ],
+  "gaps": [
+   "No separate price for the NA option (appears included in tour price but not stated). Beer hall hours and whether tours run on all January dates not shown; schedule varies by season.",
+   "No price for a non-drinker/designated-driver ticket (none listed); NA beer ABVs not stated; Etix availability unverified.",
+   "Page does not say NA beers are poured on tours; whether Jan 1 closure affects tours is not stated; no ABV statements."
+  ],
+  "agent_notes": [
+   "Jan 1 closure shown without year; consistent with Fri Jan 1, 2027.",
+   "Alcohol is the premise's core offering; NA option is a substitute within the paid tour.",
+   "Closed Fri Jan 1 (2027 fits: Jan 1, 2027 is a Friday)."
+  ],
+  "discovery_notes": "Alcohol-centric by design; included because the FAQ explicitly offers root beer/soda for non-drinkers. Not a Dry January headline pick.",
+  "good_for_seed": [
+   "groups",
+   "out-of-towners"
+  ],
+  "food": null,
+  "venue_type": "attraction",
+  "duration": "50 minutes",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "indoor",
+   "na-beer",
+   "open-late",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "circle-b-recreation",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Circle B Recreation",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Cedarburg (Hwy 60 west of downtown)",
+  "address": "6261 Hwy. 60",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Bowling page: Mon 5:00pm-Close; Tue-Thu 3:00pm-Close; Fri 12:00pm-2:30am; Sat 11:00pm-2:30am [sic, likely 11:00am]; Sun 1:00pm-12:00am. 'These are not Open Bowling Hours - Please Call for Lane Availability.' Homepage: 'Open late.'",
+   "Bowling: M 5:00pm-Close; T/W/TH 3:00pm-Close; F 12:00pm-2:30am; SAT 11:00pm-2:30am (as published); SUN 1:00pm-12:00am. 'These are not Open Bowling Hours - Please Call for Lane Availability.' Glow Bowling Saturdays 9:00 PM-close; live music Fridays 8:00 PM-close.",
+   "Business hours (bowling page): Mon 5:00pm-Close; Tue-Thu 3:00pm-Close; Fri 12:00pm-2:30am; Sat 11:00pm-2:30am (as published; likely a typo for 11:00am); Sun 1:00pm-12:00am. 'These are not Open Bowling Hours - Please Call for Lane Availability.'"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "2:30 AM Fri-Sat",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Lane rental $21.95/hr (M-Th), $24.95/hr (Fri-Sun); per game $3.50 till 5pm M-F, $3.75 after 5pm M-Th, $4.25 Fri-Sun; shoes $2.00; Thunder Alley $11/person incl. shoes (min 4 per lane)",
+   "Rent a Lane $21.95/hour Mon-Thu, $24.95/hour Fri-Sun; By the Game $3.50/game till 5pm Mon-Fri, $3.75/game after 5pm Mon-Thu, $4.25/game Fri-Sun; Shoe Rental $2.00; Thunder Alley $11.00 per person incl. shoes (min. 4 people per lane)",
+   "Rent a Lane $21.95/hr (M-Th), $24.95/hr (Fri-Sun); by the game $3.50 till 5pm M-F, $3.75 after 5pm M-Th, $4.25 Fri-Sun; shoes $2.00; Thunder Alley $11.00/person incl. shoes (min 4 per lane)"
+  ],
+  "min_price": 3.5,
+  "max_price": 24.95,
+  "pricing_basis": "per lane per hour (also per game and per person options)",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.circlebrecreation.com/",
+  "menu_url": "https://www.circlebrecreation.com/bar/bar-grill-menu",
+  "booking_url": "https://www.circlebrecreation.com/bowling",
+  "confirmed_facts": [
+   "Operating bowling center with full bar & grill at 6261 Highway 60, Cedarburg 53012; lane rental $21.95-$24.95/hr, games $3.50-$4.25, shoes $2; Saturday Glow Bowling 9pm-close; (c) 2026 site.",
+   "Bowling alley with full bar & grill at 6261 Hwy 60, Cedarburg 53012; lane rental $21.95-$24.95/hr, games $3.50-$4.25, shoes $2; Sat Glow Bowling 9pm-close; business hours posted on bowling page.",
+   "Business site is current ((c) 2026), lists address 6261 Highway 60, Cedarburg, WI 53012, bowling hours and lane pricing, a full bar & grill, Saturday glow bowling 9 PM-close."
+  ],
+  "gaps": [
+   "No non-alcoholic drink menu published anywhere on the site (only 'drink specials' and 'full grill menu' mentioned). No January 2027 dated content. Saturday opening time reads '11:00pm', an apparent typo. 'Specials' page 404s.",
+   "No drink menu online, so no non-alcoholic drink names/prices/ABV seen. No age rule stated. No January 2027 dated specials. Open-bowling availability is by phone.",
+   "No drink menu online, so no non-alcoholic drink names/prices; no January 2027 special found; no age restriction stated; no closure notices seen. Thursday-Mania page 404."
+  ],
+  "agent_notes": [
+   "Date-night activity row: the activity, address and prices are on the business's own pages; NA offering could not be verified because no drink menu is published. Hours are 'not open bowling hours'; call ahead.",
+   "No online lane booking system found; 'Book a Lane' just links to the bowling page and the page says to call for lane availability. Pricing basis recorded exactly as published.",
+   "Activity (bowling) confirmed on own site; drinks unverifiable. No Instagram/Facebook links on site."
+  ],
+  "discovery_notes": "Alcohol-centric late night (bar, live bands). No NA drink list published. Saturday open time printed as '11:00pm' on the site – likely a typo for 11:00am.",
+  "good_for_seed": [
+   "bowling",
+   "groups",
+   "late-night",
+   "live-music"
+  ],
+  "food": "Grill",
+  "venue_type": "bowling center with bar & grill, live music",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "family",
+   "nightlife",
+   "open-late",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "crystal-ridge-snow-tubing-skiing-glow-tubing",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Crystal Ridge (snow tubing, skiing, glow tubing)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Ballpark Commons / The Rock",
+  "address": "7011 S. Ballpark Dr.",
+  "city": "Franklin",
+  "zip": "53132",
+  "lat": 42.9201377,
+  "lng": -88.0153424,
+  "hours_variants": [
+   "'OPEN DAILY 10AM-9PM' / 'Holiday Hours 10AM-9PM everyday!' (home page, Dec 30). Shop calendar for Jan 2027: Mon-Thu tubing 4PM-8PM, lift 4p-9p; Fri 1PM-9PM; Sat 10AM-9PM; Sun 10AM-8PM. Glow tubing select Saturdays in January 9:15-11:00pm.",
+   "'OPEN DAILY 10AM-9PM' / 'Open 7 days a week' (homepage notes 'On holiday hours this week'). Lift ticket calendar: Mon-Thu Jan 4-7 4p-9p; Fri Jan 8 1p-9p; Sat 10a-9p; Sun 10a-8p. Weeknight tubing tickets valid 4PM-8PM Mon-Thu; weekend/holiday tubing 2-hour slots 10AM-9PM. Glow tubing 9:15-11:00pm select Saturdays starting in January.",
+   "Tubing: Mon-Thu 4-8PM; Fri 1-9PM; Sat & holidays 10AM-9PM; Sun 10AM-8PM; Glow tubing Saturday nights in January 9:15-11PM. Holiday hours Dec 26, 2026-Jan 2, 2027 10AM-9PM; Jan 18, 2027 (MLK) 10AM-9PM. Lift tickets calendar: Mon-Thu Jan 4-7 OPEN 4p-9p; Fri Jan 8 1p-9p; Sat Jan 9 10a-9p; Sun Jan 10 10a-8p."
+  ],
+  "open_after_8pm": true,
+  "latest_close": "11:00 PM glow tubing (select Saturdays); 9:00 PM regular",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Tubing 'Starting Price' by date: $20 (Tue/Thu Jan 5, 7), $24 (Mon/Wed Jan 4, 6), $29 (Fri-Sun Jan 2-3, 8-10), $34 (Dec 31, Jan 1). Lift tickets: $29 Mon-Thu Jan 4-7 (4p-9p), $39 Fri-Sun Jan 8-10, $54 Dec 31-Jan 3.",
+   "Tubing: Weeknight (Mon-Thu, 4-8PM) $30 window / from $20 online; Weekend 2-hour ticket $49 window / from $29 online; Glow Tubing $55 window (if inventory) / $45 online. Shop calendar Jan 1-10, 2027 tubing 'from' prices: $34 (Jan 1), $29 (weekends), $20-$24 (weeknights). Lift tickets: 4-Hour Flex Adult (13+) $65 window/$39 online, 12&under/65+ $55/$29; Weeknight Adult $40/$29, 12&under/65+ $30/$25; All Day Adult $75/$49, 12&under/65+ $65/$39; shop calendar Jan 2027 lift 'from' $29-$54; children 6 and under FREE with paid ticket; 4-Hour Flex rental add-on $35.",
+   "Tubing: weeknight $20 online/$30 window; 2-hour weekend/holiday $29 online/$49 window; Glow Tubing $45 online/$55 window; online calendar shows $20-$34 for Dec 30-Jan 10. Lift tickets $29 (Mon-Thu Jan 4-7) to $60 (Dec 30); $54 Dec 31-Jan 3; $39 Jan 8-10."
+  ],
+  "min_price": 20,
+  "max_price": 75,
+  "pricing_basis": "per ticket ('Everyone participating in tubing must have a valid ticket'); per-date pricing",
+  "free": false,
+  "age_variants": [
+   "36\" minimum height; everyone rides own tube; tot lift passes (6 & under) with adult lift ticket",
+   "Tubing: minimum height 36\", everyone rides own tube; Tot passes (6 & under) free with adult lift ticket (skiing)",
+   "Tubing: riders must be at least 36\" tall; everyone rides in own tube. Lift tickets: Adult 13+, 12 & under/65+ tier, children 6 and under free with paid ticket."
+  ],
+  "reservations": true,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Glow tubing 9:15-11:00pm on 'Select Saturdays starting in January'; tickets released the Tuesday before each night",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://crystalridge.com/",
+  "menu_url": null,
+  "booking_url": "https://shop.crystalridge.com/tubingtickets",
+  "confirmed_facts": [
+   "Crystal Ridge is open daily 10AM-9PM for the 2026-27 season at 7011 S Ballpark Dr, Franklin 53132; tubing tickets $20-$34 and lift tickets $29-$54 by date through Jan 10, 2027; glow tubing 9:15-11pm on select January Saturdays.",
+   "Crystal Ridge, 7011 S Ballpark Dr, Franklin 53132, is selling dated tubing and lift tickets for January 2027 online (Jan 1-10 visible), open daily 10AM-9PM over the holidays, weeknights 4-8/9PM in January; Glow Tubing select January Saturdays 9:15-11PM.",
+   "Open 7 days for the 2026-27 season at 7011 S Ballpark Dr, Franklin, WI 53132; tubing/lift ticket calendars show dates through Jan 10, 2027 with prices; glow tubing Saturdays in January 9:15-11 PM."
+  ],
+  "gaps": [
+   "Calendar shows only through Jan 10 (weekdays match 2027). Advance purchase not stated as mandatory but is the only flow shown. Whether alcohol or any drinks are sold on site is not stated on the pages read. Homepage says 'On holiday hours this week' so regular January weekday hours may be shorter (lift calendar shows 4p-9p Mon-Thu).",
+   "No food/drink or bar information on any page fetched, so alcohol/NA status unknown. Specific Glow Tubing dates for 2027 not published yet. Jan 11-31 calendar not viewed.",
+   "No food/bar info on site (alcohol on premises unknown); glow tubing dates listed as 'Saturdays in January' without year on the hours page (shop calendar is 2027-consistent)."
+  ],
+  "agent_notes": [
+   "Pricing basis 'per person' is inferred only from 'Everyone participating ... must have a valid ticket'; the shop page does not literally say per person.",
+   "Ticketing is Crystal Ridge's own shop (shop.crystalridge.com) with per-date pricing and live slot counts; sold-out slots visible for Dec 30.",
+   "Dec 30 afternoon tubing slots already sold out, showing the shop is live."
+  ],
+  "discovery_notes": "The URL rocksnowpark.com now redirects to crystalridge.com (the Franklin hill has been rebranded Crystal Ridge). Food/bar service and whether alcohol is sold on site were not stated on fetched pages. Rental pricing not found.",
+  "good_for_seed": [
+   "date-night",
+   "families",
+   "groups",
+   "winter"
+  ],
+  "food": null,
+  "venue_type": "snow park",
+  "duration": "2 hours (weekend tubing); 4PM-8PM window (weeknight tubing); 9:15-11:00PM (glow tubing)",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "open-late",
+   "special",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "hawaii-fluid-art-glendale-bayshore",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Hawaii Fluid Art - Glendale (Bayshore)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Bayshore",
+  "address": "5681 N. Bayshore Dr.",
+  "city": "Glendale",
+  "zip": "53217",
+  "lat": 43.1204226,
+  "lng": -87.914471,
+  "hours_variants": [
+   "Mon: Closed; Tue-Thurs: 11AM-7PM; Fri-Sat: 10AM-7PM; Sun: 11AM-6PM",
+   "Monday closed; Tuesday-Thursday 11 AM-7 PM; Friday-Saturday 10 AM-7 PM; Sunday 11 AM-6 PM",
+   "Monday: Closed; Tuesday-Thursday: 11AM-7PM; Friday-Saturday: 10AM-7PM; Sunday: 11AM-6PM"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "7:00 PM Tue-Sat",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Fluid Art Extra Small $35 / Adult $52; Resin Tumblers $50-$65; Resin Beach Scene $85-$150; Glass Painting $65; Charcuterie Board & Wine Glasses $70+; Hat Patch Party $25+",
+   "Fluid Art: Extra Small $35, Adult $52 (1-1.5 hour classes); Resin Tumblers Small $50/Adult $65; Resin Beach Scene Small $85/Large $150; Glass Painting $65; Charcuterie Board & Wine Glasses $70+; Fluid Art Bear + Keychain $45+; Hat Patch Party $25+",
+   "Fluid Art: Extra Small $35, Adult $52; Resin Tumblers: Small $50, Adult $65; Resin Beach Scene: Small $85, Large $150; Glass Painting $65; Charcuterie Board & Wine Glasses $70+; Fluid Art Bear Experience + Keychain $45+; Hat Patch Party $25+"
+  ],
+  "min_price": 25,
+  "max_price": 150,
+  "pricing_basis": "per experience (per canvas/piece; basis not stated as per person)",
+  "free": false,
+  "age_variants": [
+   "'We recommend children being at least 3 before participating'; 'Children under 13 must be supervised by a parent or guardian'",
+   "Children should be at least 3 to take part with a parent or guardian; children under 13 must be supervised by a parent or guardian",
+   "Recommend children at least 3; children under 13 must be supervised by a parent or guardian"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.hawaiifluidart.com/glendale",
+  "menu_url": null,
+  "booking_url": "https://hfa-glendale.tripworks.com/widgets/tripBuilder?showDetail=1&defaultView=gallery",
+  "confirmed_facts": [
+   "Hawaii Fluid Art Glendale at 5681 N Bayshore Dr, Glendale 53217 posts hours (Tue-Thu 11-7, Fri-Sat 10-7, Sun 11-6, closed Mon), fluid art classes $35-$52 and other experiences up to $150, walk-ins welcome, date-night page present.",
+   "Hawaii Fluid Art Glendale (Bayshore), 5681 N Bayshore Dr, Glendale 53217, posts hours (closes 7 PM Tue-Sat, 6 PM Sun) and experience prices $25-$150; walk-ins welcome, online booking via TripWorks.",
+   "Location page lists 5681 N Bayshore Dr, Glendale, WI 53217, hours, class prices and walk-in policy."
+  ],
+  "gaps": [
+   "Site footer says (c) 2024, so currency of hours relies on the page being maintained; no dated 2026/2027 content found. No BYOB/alcohol statement either way. Booking widget could not be read for January availability.",
+   "Booking widget unreadable, so January 2027 class availability and sold-out status unknown. No alcohol/BYOB statement either way. Page copyright says 2024, so recency rests on the posted hours only.",
+   "No content dated later than a 2024 copyright; booking widget unreadable, so I could not see any 2027 session dates; BYOB/alcohol policy not stated; no January 2027 special."
+  ],
+  "agent_notes": [
+   "Closes 7pm; not an after-8pm option.",
+   "'Charcuterie Board & Wine Glasses' is a painting project name, not a drink offering.",
+   "Recency risk: nothing on the page proves it is open in December 2026. Editor should check the studio's Instagram or call 414-248-0517."
+  ],
+  "discovery_notes": "Closes 7pm, so it is an early-evening date rather than a late one.",
+  "good_for_seed": [
+   "date night",
+   "friends outing",
+   "families",
+   "alcohol-free activity"
+  ],
+  "food": null,
+  "venue_type": "art studio / paint experience",
+  "duration": "1 to 1.5 hours",
+  "family_friendly_stated": "Children 3+ with a parent/guardian; under 13 must be supervised",
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "under50"
+  ]
+ },
+ {
+  "id": "schauer-arts-center-january-2027-shows-incl-guys-on-ice-2027-01-23",
+  "section": "date-night",
+  "kind": "event",
+  "name": "Schauer Arts Center - January 2027 shows (incl. Guys on Ice)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Hartford (Washington County)",
+  "address": "147 N. Rural St.",
+  "city": "Hartford",
+  "zip": "53027",
+  "lat": 43.3202497,
+  "lng": -88.3819444,
+  "hours_variants": [
+   "Box office hours not shown on pages fetched; phone 262-670-0560"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "7:00 PM curtain for evening shows",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$57 | $47 | $37 | $27",
+   "Guys on Ice tickets $57, $47, $37, $27",
+   "Guys on Ice: $57, $47, $37, $27 (price tiers)"
+  ],
+  "min_price": 27,
+  "max_price": 57,
+  "pricing_basis": "per ticket",
+  "free": false,
+  "age_variants": [],
+  "reservations": true,
+  "date": "2027-01-23",
+  "dates": null,
+  "start": "14:00",
+  "end": null,
+  "special": "Other January 2027 shows at Ruth A. Knoll Theater: Cantus Thu Jan 7 7PM; Rok Brigade Sat Jan 9 7PM; 52nd Street (Billy Joel) Sun Jan 10 3PM; Disney's Newsies JR. Jan 15 7PM, Jan 16 2PM, Jan 17 2PM; Guys on Ice Sat Jan 23 2PM & 7PM",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.schauercenter.org/",
+  "menu_url": null,
+  "booking_url": "https://purchase.schauercenter.org/EventAvailability?EventId=48202",
+  "confirmed_facts": [
+   "Guys on Ice: An Ice Fishing Musical plays Saturday 01/23/27 at 2:00 PM and 7:00 PM in the Ruth A. Knoll Theater, Schauer Arts Center, 147 N. Rural Street, Hartford 53027; tickets $27-$57; on sale.",
+   "Guys on Ice at the Schauer Center's Ruth A. Knoll Theater, 147 N. Rural Street, Hartford 53027, Saturday January 23, 2027 at 2:00 PM and 7:00 PM, tickets $27-$57; seven other January 2027 shows listed.",
+   "Guys on Ice: An Ice Fishing Musical, Saturday 01/23/27 at 2:00 PM and 7:00 PM, Ruth A. Knoll Theater, Schauer Arts Center, 147 N. Rural Street, Hartford, WI 53027; tickets $27-$57."
+  ],
+  "gaps": [
+   "Availability 'open' means a Buy Tickets link with no sold-out flag; seat counts not visible. Bar/concessions not mentioned. Second performance is 19:00 (schema holds one start_time).",
+   "Sold-out/limited status not visible (ticket system is JS). No concessions/bar statement found. Runtime and age guidance not stated.",
+   "Availability/sold-out status and run time not readable; no bar/concessions statement; no age guidance."
+  ],
+  "agent_notes": [
+   "Other January 2027 Schauer shows confirmed on the homepage calendar: Jan 7, 9, 10, 15-17.",
+   "Both performances carry the 2027 year on the organizer's own event page. Second performance 19:00.",
+   "Second performance at 19:00 same day."
+  ],
+  "discovery_notes": "Further out than core Lake Country (Hartford). Prices unverified.",
+  "good_for_seed": [
+   "Wisconsin-themed musical (Guys on Ice)",
+   "tribute concerts",
+   "Hartford day trip"
+  ],
+  "food": null,
+  "venue_type": "performing arts center",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "open-late",
+   "special",
+   "under50"
+  ]
+ },
+ {
+  "id": "just-kiln-time-paint-your-own-pottery",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Just Kiln' Time Paint Your Own Pottery",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Menomonee Falls",
+  "address": "N88W16683 Appleton Ave.",
+  "city": "Menomonee Falls",
+  "zip": "53051",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Mon-Sat 10AM-9PM, Sun 10AM-6PM",
+   "Mon-Sat 10AM-9PM; Sun 10AM-6PM",
+   "Monday-Saturday 10AM-9PM; Sunday 10AM-6PM"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "9:00 PM Mon-Sat",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "'$8 Studio fee per painter. Covers glazes, tools and firing.' 'Pottery runs $21-$200 plus the studio fee.' Glass Fusing $8 studio fee + base (most $25-$100); Canvas Painting 12x12 $25, 16x20 $40; Wheel Lessons $60 per person + $10 studio fee; Clay Sculpting $8 studio fee + $60 per 2 lbs; Custom Painting $25 per hour plus pottery",
+   "Studio fee $8 per painter ('Covers glazes, tools and firing'); 'Pottery runs $21-$200 plus the studio fee'",
+   "Studio fee $8 per painter + pottery $21-$200; canvas $25/$40; glass fusing $8 + $25-$100; wheel lessons $60 + $10 studio fee"
+  ],
+  "min_price": 8,
+  "max_price": 208,
+  "pricing_basis": "per person studio fee plus per piece",
+  "free": false,
+  "age_variants": [
+   "'Anyone and everyone is welcome' for painting; Glass Fusing and Wheel 12+, Clay Sculpting 8+, Wooden Boards adults only",
+   "'Is there an age limit? No. Anyone and everyone is welcome.' Glass Fusing and Wheel Lessons ages 12+; Clay Sculpting ages 8+; Wooden Boards adults only",
+   "Anyone welcome; glass fusing and wheel 12+, clay sculpting 8+, wooden boards adults only"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.justkilntimepottery.com/",
+  "menu_url": null,
+  "booking_url": "https://www.justkilntimepottery.com/calendar",
+  "confirmed_facts": [
+   "Just Kiln' Time at N88W16683 Appleton Ave, Menomonee Falls 53051 is open Mon-Sat 10-9 and Sun 10-6; paint-your-own pottery is $8 studio fee per painter plus $21-$200 per piece; walk-ins welcome.",
+   "Just Kiln' Time, N88W16683 Appleton Ave, Menomonee Falls 53051: walk-in paint-your-own pottery, Mon-Sat 10AM-9PM, Sun 10AM-6PM; $8 studio fee per painter plus pottery $21-$200; no reservations needed except parties/groups of 8+.",
+   "Open Mon-Sat 10-9, Sun 10-6 at N88W16683 Appleton Ave, Menomonee Falls, WI 53051; walk-in pottery painting $8 studio fee plus piece price."
+  ],
+  "gaps": [
+   "Alcohol: not served; the site invites guests to 'Bring a bottle of wine' for classes/events (BYO), so this is not an alcohol-free venue policy. No January 2027 events readable (widget). min/max price computed as studio fee + cheapest/most expensive piece.",
+   "January 2027 class dates not readable (dynamic calendar). Studio does not sell drinks; BYO wine is invited for classes/events, so not strictly alcohol-free.",
+   "Studio does not list drinks for sale; BYO wine is invited at classes/events (not alcohol-free). No January 2027 calendar readable; no closure notices seen."
+  ],
+  "agent_notes": [
+   "Good after-8pm option Mon-Sat (open until 9).",
+   "Pricing basis recorded verbatim: $8 studio fee per painter + piece price.",
+   "alcohol_served=false means not sold; BYOB allowed at events."
+  ],
+  "discovery_notes": "Open until 9 pm Mon–Sat – a true evening alcohol-free activity. Private events/ladies' nights say 'Bring a bottle of wine' so BYOB appears allowed for groups; confirm policy. Pieces fired and picked up ~a week later.",
+  "good_for_seed": [
+   "date-night",
+   "creative",
+   "families",
+   "walk-in"
+  ],
+  "food": null,
+  "venue_type": "paint-your-own pottery / glass fusing studio",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "family",
+   "open-late",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "wanaki-golf-course-indoor-golf-simulators",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Wanaki Golf Course – Indoor Golf Simulators",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Menomonee Falls / Lisbon border",
+  "address": "N50 W20830 Lisbon Rd.",
+  "city": "Menomonee Falls",
+  "zip": "53051",
+  "lat": 43.1109575,
+  "lng": -88.1731278,
+  "hours_variants": [
+   "Simulator hours not published; The Turn Bar & Grill 'Open Daily Starting at 11am'",
+   "Simulator hours not published; The Turn Bar & Grill 'Open Daily Starting at 11am' (no close time). Simulator pricing windows: weekday before 3pm, weekday after 3pm, weekend all day."
+  ],
+  "open_after_8pm": null,
+  "latest_close": null,
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "$60 for 75 minutes of simulator time (per simulator, not per person), weekday before 3pm includes $5 Turn Bar & Grill coupon; club rental $15/set",
+   "$60 per 75-minute booking ('Our simulator pricing is not per person, but per 75 minutes booked'); weekday before-3pm rate includes a $5 coupon for The Turn Bar & Grill; 'Simulator packages and bookings must be paid in advance before golfing'",
+   "'$60/75 Minutes' simulator time (weekday before 3pm includes $5 coupon for The Turn Bar & Grill); 'Our simulator pricing is not per person, but per 75 minutes booked'; club rental $15 per set"
+  ],
+  "min_price": 60,
+  "max_price": 60,
+  "pricing_basis": "per 75-minute booking (not per person)",
+  "free": false,
+  "age_variants": [
+   "'Adults must be present for individuals 13 years and under'",
+   "'Adults must be present for individuals 13 years and under.'",
+   "Adults must be present for individuals 13 years and under"
+  ],
+  "reservations": true,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://golfwanaki.com/simulators/",
+  "menu_url": null,
+  "booking_url": "https://foreupsoftware.com/index.php/booking/20739/5594#/teetimes",
+  "confirmed_facts": [
+   "Wanaki Golf Course (N50 W20830 Lisbon Road, Menomonee Falls 53051) sells indoor simulator time at $60 per 75 minutes, paid in advance via foreUP; bar & grill on site open daily from 11am; January 2027-dated events on the homepage.",
+   "Wanaki Golf Course, N50 W20830 Lisbon Road, Menomonee Falls 53051, sells indoor simulator time at $60 per 75-minute booking, prepaid via foreUP; bar on site.",
+   "Simulator page live with $60/75-min pricing, prepaid booking through foreUp, and an on-site bar; address N50 W20830 Lisbon Road, Menomonee Falls, WI 53051 on home page."
+  ],
+  "gaps": [
+   "Simulator operating hours and latest booking time are not published (visible only inside the booking system, not read). No NA drink menu. No January 2027 special.",
+   "Simulator hours and per-window price differences not readable; foreUP booking blocked (403). No non-alcoholic drink list.",
+   "Simulator operating hours and latest booking time not published; booking site blocked; no NA drink list; no explicit season dates."
+  ],
+  "agent_notes": [
+   "foreUP booking page not fetched to avoid interacting with a booking system.",
+   "Pricing basis is explicitly per 75 minutes booked, not per person; verify tiered rates by phone before publishing."
+  ],
+  "discovery_notes": "Winter hours not posted. Bar on site; NA options unknown.",
+  "good_for_seed": [
+   "group-date",
+   "golf",
+   "winter"
+  ],
+  "food": "The Turn Bar & Grill on site",
+  "venue_type": "golf simulator bays (at public golf course)",
+  "duration": "75 minutes",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Agent 1 CONFIRMED; agent 2 confirmed $60 per 75-minute simulator booking on the course's own page. Simulator hours unpublished (omitted); booking via foreUP link.",
+  "tags": [
+   "date-night"
+  ]
+ },
+ {
+  "id": "oconomowoc-arts-center-january-2027-main-stage-shows-2027-01-09",
+  "section": "date-night",
+  "kind": "event",
+  "name": "Oconomowoc Arts Center - January 2027 Main Stage shows",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Oconomowoc (OHS campus)",
+  "address": "641 E. Forest St.",
+  "city": "Oconomowoc",
+  "zip": "53066",
+  "lat": 43.0992343,
+  "lng": -88.489277,
+  "hours_variants": [
+   "Box Office: Mon 9-2PM | TWF 12-5PM | Thurs 4-7PM",
+   "Box Office: Mon 9-2PM | TWF 12-5PM | Thurs 4-7PM; OAC closed for winter break Jan 1-3"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "7 PM curtain (DURAN DECADE Jan 9)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "DURAN DECADE (Sat Jan 9, 2027, 7 PM): $39 Regular; $34 Senior (60+); $34 Military; $33 Group (10+); $18 Youth (19 and under). Dinosaur Dimensions: Expedition! (Fri Jan 8, 2027, 6 PM, 'NEW TIME'): $21 Regular; $18 Senior/Military; $15 Group (10+); $15 Youth (19 and under). Studio One Winter Showcase (Sun Jan 10, 12 PM): $20. OHS Players 'The Butler Did It' (Jan 28-30): $21 Regular; $18 Group/Youth. Reserved seating; everyone needs a ticket including infants."
+  ],
+  "min_price": 15,
+  "max_price": 39,
+  "pricing_basis": "per ticket",
+  "free": false,
+  "age_variants": [
+   "Everyone needs a ticket, including infants and toddlers"
+  ],
+  "reservations": true,
+  "date": "2027-01-09",
+  "dates": null,
+  "start": "19:00",
+  "end": null,
+  "special": "Main Stage: Dinosaur Dimensions Fri Jan 8, 2027 6 PM; DURAN DECADE Sat Jan 9, 2027 7 PM; Community Partners: Studio One Winter Showcase Sun Jan 10 12 PM; OHS Players Jan 28-30",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.oasd.k12.wi.us/artscenter/",
+  "menu_url": null,
+  "booking_url": "https://purchase.theoac.net/Events",
+  "confirmed_facts": [
+   "The Oconomowoc Arts Center's own page lists Main Stage shows 'Dinosaur Dimensions: Expedition!' Fri Jan 8, 2027 6 PM and 'DURAN DECADE' Sat Jan 9, 2027 7 PM at 641 E. Forest Street, Oconomowoc 53066.",
+   "Oconomowoc Arts Center, 641 E. Forest Street, Oconomowoc 53066: DURAN DECADE Saturday Jan 9, 2027 at 7 PM ($18-$39) and Dinosaur Dimensions Friday Jan 8, 2027 at 6 PM ($15-$21), both with the 2027 year on the venue's own events page.",
+   "Organizer page lists Main Stage shows DURAN DECADE Sat Jan 9, 2027 7 PM and Dinosaur Dimensions Fri Jan 8, 2027 6 PM at 641 E. Forest Street, Oconomowoc."
+  ],
+  "gaps": [
+   "Ticket prices and availability not readable (purchase.theoac.net is JS-only). No bar/concessions info; page links 'Restaurant & Tavern Partners'.",
+   "Ticket availability not visible (purchase site is JS-only). No concessions/bar statement.",
+   "Ticket prices and availability not readable (ticket site is JS-only); no alcohol/concessions statement; OAC closed through Jan 3 for winter break."
+  ],
+  "agent_notes": [
+   "Date confirmed with printed year 2027 on the organizer's page.",
+   "Studio One listing has an on-sale date typo ('Dec 10, 2027').",
+   "Dinosaur Dimensions time changed to 6 PM ('NEW TIME') - watch for other changes."
+  ],
+  "discovery_notes": "Prices could not be read (JS ticketing page). School-district venue; alcohol policy not stated.",
+  "good_for_seed": [
+   "80s tribute concert night",
+   "family show (dinosaurs)",
+   "Oconomowoc date night"
+  ],
+  "food": null,
+  "venue_type": "performing arts center",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "open-late",
+   "special",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "racine-theatre-guild-god-of-carnage",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Racine Theatre Guild - God of Carnage",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Racine (Wustum campus)",
+  "address": "2519 Northwestern Ave.",
+  "city": "Racine",
+  "zip": "53404",
+  "lat": 42.7414667,
+  "lng": -87.8125342,
+  "hours_variants": [
+   "Box Office Mon-Fri 12 p.m.-6 p.m. and 90 minutes prior to each performance",
+   "Box Office Mon-Fri 12-6 p.m. and 90 minutes before each performance",
+   "Box Office Monday-Friday 12-6 p.m.; opens 90 minutes before each performance"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "7 p.m. curtain on Value Nights (other showtimes not listed)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$20 adults, $18 seniors (62+), $15 students (21 & under); Value Nights Thu Jan 21 & Jan 28 @ 7 p.m.: $18/$16/$13",
+   "Adults $20; Seniors (62+) $18; Students (21 & under) $15; Value Nights (Thu Jan 21 & Thu Jan 28 @ 7 p.m.) $18 adults, $16 seniors, $13 students; subscriber/group (12+) discounts; Flex Passes until Dec 31, 2026; 'All sales are final'",
+   "Adults $20; Seniors (62+) $18; Students (21 & under) $15; Value Nights Jan 21 & 28: $18/$16/$13"
+  ],
+  "min_price": 13,
+  "max_price": 20,
+  "pricing_basis": "per ticket",
+  "free": false,
+  "age_variants": [
+   "'Some adult material and language may not be suitable for younger patrons'; includes a moment of simulated vomiting",
+   "'Some adult material and language may not be suitable for younger patrons. The show includes a moment of simulated vomiting.'",
+   "Some adult material and language may not be suitable for younger patrons"
+  ],
+  "reservations": true,
+  "date": "2027-01-15",
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "God of Carnage runs Jan 15-Jan 31, 2027; Value Nights Thu Jan 21 and Thu Jan 28 at 7 p.m.; also Golden Girls 10th Anniversary Special Jan 2 and Walking Bird Trio & StanDard Jazz Project Jan 9, 2027",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://racinetheatre.org/event/god-of-carnage/",
+  "menu_url": null,
+  "booking_url": "https://racinetheatre.org/season/",
+  "confirmed_facts": [
+   "Racine Theatre Guild's God of Carnage runs Jan 15-31, 2027 at 2519 Northwestern Ave., Racine 53404; tickets $15-$20 ($13-$18 Value Nights Jan 21 and 28 at 7 p.m.).",
+   "Racine Theatre Guild, 2519 Northwestern Ave., Racine 53404, stages God of Carnage Jan 15-31, 2027; tickets $13-$20; Value Nights Thu Jan 21 & 28 at 7 p.m.",
+   "God of Carnage runs Jan 15-31, 2027 at Racine Theatre Guild, 2519 Northwestern Ave., Racine, WI 53404; adult $20, value nights $18."
+  ],
+  "gaps": [
+   "Individual performance dates/times (other than the two 7 p.m. Value Nights) and seat availability are not on the pages read. Bar/concessions not mentioned.",
+   "Individual performance times other than Value Nights not listed on the pages read; seat availability not visible; no bar/concessions statement.",
+   "Individual performance times other than Value Nights not listed; no direct ticket link; bar/concessions not mentioned; availability unknown."
+  ],
+  "agent_notes": [
+   "Packet kind=place; date field holds the opening night of the run.",
+   "Packet kind is 'place' but this is a dated production; date field holds opening night.",
+   "Packet kind=place; treated as a show run with opening date 2027-01-15."
+  ],
+  "discovery_notes": "Regular performance showtimes beyond Value Nights were not listed on the fetched pages; no direct single-ticket purchase link found (season page/box office).",
+  "good_for_seed": [
+   "date-night",
+   "theatre",
+   "drive-worthy"
+  ],
+  "food": null,
+  "venue_type": "community theatre production",
+  "duration": null,
+  "family_friendly_stated": false,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "open-late",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "blind-dating-at-happy-hour-waukesha-civic-theatre-mainstage-2027-01-29",
+  "section": "date-night",
+  "kind": "event",
+  "name": "Blind Dating at Happy Hour (Waukesha Civic Theatre Mainstage)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Waukesha",
+  "address": "264 W. Main St.",
+  "city": "Waukesha",
+  "zip": "53186",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Box Office Wed-Fri noon-5:00 pm; show days 2 hours before curtain through intermission",
+   "Box office Wed-Fri noon-5:00 PM; show Fridays noon to intermission; show weekends two hours before curtain through intermission"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "7:30 pm curtain Fri/Sat",
+  "drinks": [
+   {
+    "name": "Water, soda",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "bar: 'Water, soda, beer, wine, snacks, both sweet and savory are available'"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Adult $36; Senior (60+)/Military $33; Subscriber/Group (10+) $30; Under 18 $27",
+   "Adult $36; Senior (60+)/Military $33; Subscriber/Group (10+) $30; Under 18 $27; Educational Group (10+) $21; Pay What You Choose performance = second-weekend Saturday 2 p.m.",
+   "Adult (18+) $36; Senior (60+)/Military $33; Subscriber/Group (10+) $30; Under 18 $27; Educational Group (10+) $21; Pay What You Choose second-weekend Saturday 2 p.m."
+  ],
+  "min_price": 21,
+  "max_price": 36,
+  "pricing_basis": "per ticket",
+  "free": false,
+  "age_variants": [],
+  "reservations": true,
+  "date": "2027-01-29",
+  "dates": null,
+  "start": "19:30",
+  "end": null,
+  "special": "Performances Fri Jan 29 7:30 pm, Sat Jan 30 7:30 pm, Sun Jan 31 2:00 pm (2027), continuing through Feb 14",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshacivictheatre.org/production/blinddatingathappyhour/",
+  "menu_url": null,
+  "booking_url": "https://app.arts-people.com/index.php?performance=879242",
+  "confirmed_facts": [
+   "Blind Dating at Happy Hour opens Friday 1/29/27 at 7:30 pm at Waukesha Civic Theatre, 264 W Main St., Waukesha 53186; tickets $27-$36; seats shown available on the ticketing page.",
+   "Blind Dating at Happy Hour opens Friday Jan 29, 2027 at 7:30 pm at Waukesha Civic Theatre, 264 W Main St., Waukesha 53186; tickets $21-$36 on Arts People; theatre bar sells water, soda, beer and wine.",
+   "Opening performance Friday 1/29/27 7:30 pm at Waukesha Civic Theatre, 264 W Main St., Waukesha, WI 53186; $27-$36; theatre bar sells beer and wine as well as water and soda."
+  ],
+  "gaps": [
+   "No content advisory printed. Alcohol is served at the theatre bar (soda and water also available); no NA drink prices.",
+   "Seat-level availability not visible. No NA drink prices.",
+   "Sold-out status not readable; no content advisory posted."
+  ],
+  "agent_notes": [
+   "Run continues Jan 30, Jan 31 and Feb 5-14, 2027.",
+   "Ticketing platform (Arts People) shows the 2027 date and prices on its public page."
+  ],
+  "discovery_notes": "Ironically a comedy set in a tavern ('love, laughs, and lager') - fine for a sober night out but editors may want to flag the theme.",
+  "good_for_seed": [
+   "comedy date night",
+   "local playwright (Shaun Kempf)"
+  ],
+  "food": null,
+  "venue_type": "theatre production",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "na-beer",
+   "na-wine",
+   "open-late",
+   "special",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "fun-home-outskirts-theatre-co-at-waukesha-civic-theatre-2027-01-08",
+  "section": "date-night",
+  "kind": "event",
+  "name": "Fun Home (Outskirts Theatre Co. at Waukesha Civic Theatre)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Waukesha",
+  "address": "264 W. Main St.",
+  "city": "Waukesha",
+  "zip": "53186",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Box Office Wed-Fri noon-5:00 pm; show days 2 hours before curtain through intermission",
+   "Box office Wed-Fri noon-5:00 PM; show Fridays noon to intermission; show weekends two hours before curtain through intermission"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "7:30 pm curtain Fri/Sat",
+  "drinks": [
+   {
+    "name": "Water, soda",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "bar: water, soda, beer, wine, snacks"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Adult $36; Senior (60+)/Military $33; Subscriber/Group (10+) $30; Under 18 $27",
+   "Adult $36; Senior (60+)/Military $33; Subscriber/Group (10+) $30; Under 18 $27; Four Ticket Flex Pass $132",
+   "Adult $36; Senior (60+)/Military $33; Subscriber/Group (10+) $30; Under 18 $27; Four Ticket Flex Pass $132; Festive Flex Pass $120 (Nov 1-Dec 31, 2026)"
+  ],
+  "min_price": 27,
+  "max_price": 36,
+  "pricing_basis": "per ticket",
+  "free": false,
+  "age_variants": [
+   "'Contains adult themes and language'",
+   "'Contains adult themes and language.'",
+   "Contains adult themes and language"
+  ],
+  "reservations": true,
+  "date": "2027-01-08",
+  "dates": null,
+  "start": "19:30",
+  "end": null,
+  "special": "Fun Home (Outskirts Theatre Co.): Fri Jan 8 7:30 PM, Sat Jan 9 7:30 PM, Sun Jan 10 2:00 PM, Fri Jan 15 7:30 PM, Sat Jan 16 7:30 PM, Sun Jan 17 2:00 PM (2027)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshacivictheatre.org/production/outskirts-theatre-co-presents-funhome/",
+  "menu_url": null,
+  "booking_url": "https://app.arts-people.com/index.php?performance=879302",
+  "confirmed_facts": [
+   "Outskirts Theatre Co.'s Fun Home opens Friday 1/8/27 at 7:30 pm at Waukesha Civic Theatre, 264 W Main St., Waukesha 53186, running through Jan 17, 2027; tickets $27-$36.",
+   "Fun Home by Outskirts Theatre Co. opens Friday Jan 8, 2027, 7:30 PM at Waukesha Civic Theatre, 264 W Main St., Waukesha 53186, running through Jan 17; tickets $27-$36.",
+   "Outskirts Theatre Co. presents Fun Home Jan 8-17, 2027 at Waukesha Civic Theatre, 264 W Main St.; opening Fri 1/8/27 7:30 pm; $27-$36."
+  ],
+  "gaps": [
+   "Seat counts not visible; 'open' = seat map shows Available and no sold-out flag.",
+   "Seat availability not visible; NA drink prices not published.",
+   "Availability not readable."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Tony-winning musical (Alison Bechdel). Whether the lobby bar serves alcohol was not stated.",
+  "good_for_seed": [
+   "musical theatre date night",
+   "downtown Waukesha dinner + show"
+  ],
+  "food": null,
+  "venue_type": "theatre production",
+  "duration": null,
+  "family_friendly_stated": false,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "na-beer",
+   "na-wine",
+   "open-late",
+   "special",
+   "under50"
+  ]
+ },
+ {
+  "id": "slingshot-bar-bars-recreation",
+  "section": "date-night",
+  "kind": "place",
+  "name": "Slingshot Bar (Bars & Recreation)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "West Allis",
+  "address": "6325 W. National Ave.",
+  "city": "West Allis",
+  "zip": "53214",
+  "lat": 43.0156089,
+  "lng": -87.9917587,
+  "hours_variants": [
+   "Mon-Tue closed to the public; Wed-Thu 3:30pm-9:00pm; Fri 3:30pm-11:00pm; Sat 11:30am-11:00pm; Sun 11:30am-7:00pm ('subject to change due to private events, holidays')",
+   "Monday & Tuesday closed to the public; Wednesday & Thursday 3:30pm-9:00pm; Friday 3:30pm-11:00pm; Saturday 11:30am-11:00pm; Sunday 11:30am-7:00pm ('All open hours are subject to change due to private events, holidays, etc.')",
+   "Slingshot Bar: Mon-Tue closed to the public; Wed-Thu 3:30pm-9:00pm; Fri 3:30pm-11:00pm; Sat 11:30am-11:00pm; Sun 11:30am-7:00pm (hours may change for private events)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "11:00 PM Fri-Sat",
+  "drinks": [
+   {
+    "name": "Golden Pineapple Margarita",
+    "abv": "unknown",
+    "price": "$9",
+    "statement": null,
+    "label": "N/A COCKTAILS & SODAS"
+   },
+   {
+    "name": "Strawberry Breeze",
+    "abv": "unknown",
+    "price": "$9",
+    "statement": null,
+    "label": "N/A COCKTAILS & SODAS"
+   },
+   {
+    "name": "Berry Wild",
+    "abv": "unknown",
+    "price": "$9",
+    "statement": null,
+    "label": "N/A COCKTAILS & SODAS"
+   },
+   {
+    "name": "Sprecher Sodas (Root Beer, Orange Dream & Cherry Cola)",
+    "abv": "unknown",
+    "price": "$5",
+    "statement": null,
+    "label": "N/A COCKTAILS & SODAS"
+   },
+   {
+    "name": "Strawberry Safari",
+    "abv": "unknown",
+    "price": "$7.5",
+    "statement": null,
+    "label": "FROZEN N/A COCKTAILS"
+   },
+   {
+    "name": "Tiki Tango",
+    "abv": "unknown",
+    "price": "$7.5",
+    "statement": null,
+    "label": "FROZEN N/A COCKTAILS"
+   },
+   {
+    "name": "Luau Swirl",
+    "abv": "unknown",
+    "price": "$7.5",
+    "statement": null,
+    "label": "FROZEN N/A COCKTAILS"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Open Range reservations per person: 1-3 guests $25, 4-5 guests $22, 6+ guests $20 (75 minutes); walk-ins $25/person for 60 minutes. NA cocktails $9, frozen NA cocktails $7.50, Sprecher sodas $5.",
+   "Public reservation (75 minutes on a bay): 1-3 guests $25 per person; 4-5 guests $22 per person; 6+ guests $20 per person. Walk-in: $25/person for 60 minutes on the Range when available. Custom events from $450 (2 bays, 12 people) to $5,500. Kids' parties $499/$699. NYE Dec 31, 2026: $25 per person, 3-10 PM.",
+   "Public reservations $25/person (1-3), $22 (4-5), $20 (6+) for 75 minutes; walk-ins $25/person for 60 minutes; NA cocktails $9, frozen NA $7.50, sodas $5"
+  ],
+  "min_price": 20,
+  "max_price": 25,
+  "pricing_basis": "per person (range session); per drink for NA cocktails",
+  "free": false,
+  "age_variants": [
+   "'All ages are welcome but participants must be at least 48\" tall'; anyone under 18 needs a guardian-signed Under 18 Liability Waiver; no 21+ rule listed",
+   "'All ages are welcome but participants must be at least 48\" tall'; under 18 needs guardian-signed waiver; alcohol 21+",
+   "All ages welcome; 48\" minimum height; under-18 waiver signed by guardian"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Banner 'Sling, Sing & Party into 2027!' (NYE 2027 event) only; no January-long special",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://slingshotbarmke.com/",
+  "menu_url": "https://cdn.prod.website-files.com/68769b7b6cc32d0ce1f68ad3/694ad3c2784db25ede0c64a4_2025.11.13-Menus-SSB-web.pdf",
+  "booking_url": "https://www.reservebarsandrec.com/calendar.html?BAR2_Activity_Table_Facility=SSB",
+  "confirmed_facts": [
+   "Slingshot Bar (6325 W. National Ave., West Allis 53214) is open Wed-Sun with range sessions $20-$25 per person; its table menu PDF lists three Ritual spirit-alternative N/A cocktails at $9, three frozen N/A cocktails at $7.50 and Sprecher sodas at $5 alongside a full alcoholic bar.",
+   "Slingshot Bar, 6325 W. National Ave., West Allis 53214; 75-minute bay reservations $20-$25 per person by group size; current menu PDF lists three Ritual-based N/A cocktails ($9), Sprecher sodas ($5) and three frozen N/A cocktails ($7.50); hours Wed-Sun, until 11 PM Fri-Sat.",
+   "Slingshot Bar, 6325 W. National Ave., West Allis, WI 53214, open Wed-Sun; current linked menu lists seven N/A drinks ($5-$9) made with Ritual spirit alternatives and frozen NA blends; full bar also served."
+  ],
+  "gaps": [
+   "The menu PDF is dated November 2025 (over a year old); no ABV statements are printed for any drink, so 0.0% is not confirmed. Site footer still says (c) 2025. Weekday evening close is 9pm Wed-Thu.",
+   "No ABV statement on any N/A drink (Ritual products are labeled 'Spirit Alternative' only). Reservation availability for January 2027 opens 30 days out and was not viewable.",
+   "No ABV statement for any N/A drink (Ritual products are not labeled on the menu); no January 2027 special; hours page undated."
+  ],
+  "agent_notes": [
+   "Ritual 'Spirit Alternative' products are presented as non-alcoholic bases; no ingredient is alcoholic on its face (ginger beer, purees, juices). Bitters not used in the N/A drinks.",
+   "pypdf extraction interleaves the N/A section with the adjacent 'SHOTS & BOMBS' column; Slingshot Bomb, Cherry Bomb, Hot Tropic etc. belong to the shots section, not the N/A section.",
+   "Packet lists the home URL twice. NYE 2027 banner shows the site is current."
+  ],
+  "discovery_notes": "Menu PDF is image/outlined text; could not extract N/A section or prices. Watch for a 2027 Bars & Rec Dry January release (they issued one Jan 2, 2025 and Jan 5, 2026).",
+  "good_for_seed": [
+   "group date night",
+   "activity bar",
+   "all-ages outing"
+  ],
+  "food": "snacks (site: 'beer, wine, cocktails, and snacks')",
+  "venue_type": "activity bar (slingshot range) with bar",
+  "duration": null,
+  "family_friendly_stated": "All ages welcome; participants must be at least 48 in. tall for the slingshot range; under 18 needs guardian waiver",
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "mocktails",
+   "na-beer",
+   "nightlife",
+   "open-late",
+   "special",
+   "under25",
+   "under50"
+  ]
+ }
+]

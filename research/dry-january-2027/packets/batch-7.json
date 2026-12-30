@@ -1,0 +1,1097 @@
+[
+ {
+  "id": "milwaukee-art-museum-thursday-nights-at-mam-pay-what-you-wis-2027-01-07",
+  "name": "Milwaukee Art Museum — Thursday Nights at MAM (pay-what-you-wish)",
+  "venue": "Milwaukee Art Museum",
+  "address": "700 N. Art Museum Drive",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-07",
+  "starting_urls": [
+   "https://mam.org/visit/",
+   "https://mam.org/events/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "discovery-world-2027-01-01",
+  "name": "Discovery World",
+  "venue": "Discovery World Science + Technology Center",
+  "address": "500 N. Harbor Dr.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-01",
+  "starting_urls": [
+   "https://discoveryworld.org/visit/",
+   "https://discoveryworld.ticketapp.org/portal/product/2"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "harley-davidson-museum-incl-free-marquette-thursdays-radio-s-2027-01-14",
+  "name": "Harley-Davidson Museum (incl. free Marquette Thursdays radio show at MOTOR)",
+  "venue": "Harley-Davidson Museum",
+  "address": "400 W. Canal St.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-14",
+  "starting_urls": [
+   "https://www.harley-davidson.com/us/en/museum.html",
+   "https://purchase.h-dmuseum.com/webstore/shop/viewitems.aspx?cg=hdwebcg&c=hdtkt"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "grohmann-museum-msoe-free-days-in-january-2027-01-15",
+  "name": "Grohmann Museum (MSOE) — free days in January",
+  "venue": "Grohmann Museum, Milwaukee School of Engineering",
+  "address": "1000 N. Broadway",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-15",
+  "starting_urls": [
+   "https://www.msoe.edu/grohmann-museum/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "haggerty-museum-of-art-marquette-university",
+  "name": "Haggerty Museum of Art (Marquette University)",
+  "venue": "Haggerty Museum of Art, Marquette University",
+  "address": "1234 W. Tory Hill St.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.marquette.edu/haggerty-museum/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "jewish-museum-milwaukee-chosen-heroes-the-jewish-comics-expe-2027-01-12",
+  "name": "Jewish Museum Milwaukee — 'Chosen Heroes: The Jewish Comics Experience'",
+  "venue": "Jewish Museum Milwaukee",
+  "address": "1360 N. Prospect Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-12",
+  "starting_urls": [
+   "https://jewishmuseummilwaukee.org/visit/",
+   "https://jewishmuseummilwaukee.org/events/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "charles-allis-art-museum-free-first-thursday-jan-7-winter-ga-2027-01-07",
+  "name": "Charles Allis Art Museum — Free First Thursday (Jan 7) + Winter Gallery Night",
+  "venue": "Charles Allis Art Museum (Charles Allis & Villa Terrace Art Museums)",
+  "address": "1801 N. Prospect Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-07",
+  "starting_urls": [
+   "https://www.charlesallis.org/",
+   "https://www.charlesallis.org/events/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "villa-terrace-decorative-arts-museum-2027-01-03",
+  "name": "Villa Terrace Decorative Arts Museum",
+  "venue": "Villa Terrace Decorative Arts Museum (Charles Allis & Villa Terrace Art Museums)",
+  "address": "2220 N. Terrace Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-03",
+  "starting_urls": [
+   "https://www.villaterrace.org/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "mitchell-park-domes-domes-after-dark-jan-2-2027-train-show-o-2027-01-02",
+  "name": "Mitchell Park Domes — Domes After Dark (Jan 2) & 2027 Train Show (opens Jan 16)",
+  "venue": "Milwaukee County Parks / Milwaukee Domes Alliance",
+  "address": "524 S. Layton Blvd.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-02",
+  "starting_urls": [
+   "https://milwaukeedomes.org/about-the-domes/plan-your-visit/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "milwaukee-county-zoo-family-free-day-sat-jan-2-2027-2027-01-02",
+  "name": "Milwaukee County Zoo — Family Free Day (Sat Jan 2, 2027)",
+  "venue": "Milwaukee County Zoo (sponsored by Tri City National Bank & FOX6)",
+  "address": "10001 W. Bluemound Rd.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-02",
+  "starting_urls": [
+   "https://milwaukeezoo.org/contact/faqs/",
+   "https://milwaukeezoo.org/visit/tickets/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "america-s-black-holocaust-museum",
+  "name": "America's Black Holocaust Museum",
+  "venue": "America's Black Holocaust Museum (ABHM)",
+  "address": "401 W. North Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.abhmuseum.org/visit/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "milwaukee-county-historical-society-2027-01-21",
+  "name": "Milwaukee County Historical Society",
+  "venue": "Milwaukee County Historical Society",
+  "address": "910 N. Dr. Martin Luther King Jr. Drive",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-21",
+  "starting_urls": [
+   "https://milwaukeehistory.net/visit/visitor-information/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "betty-brinn-children-s-museum-community-access-day-3rd-thurs",
+  "name": "Betty Brinn Children's Museum — Community Access Day (3rd Thursday free)",
+  "venue": "Betty Brinn Children's Museum",
+  "address": "929 E. Wisconsin Ave. (Miller Pavilion, Museum Center Park, 2nd level)",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://bbcmkids.org/discounts-community/",
+   "https://ecom.roller.app/bettybrinnchildrensmuseum/onlinecheckout/en-us/home"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "lynden-sculpture-garden-15th-annual-winter-carnival-sat-jan--2027-01-23",
+  "name": "Lynden Sculpture Garden — 15th Annual Winter Carnival (Sat Jan 23) & free admission",
+  "venue": "Lynden Sculpture Garden",
+  "address": "2145 W. Brown Deer Rd.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-23",
+  "starting_urls": [
+   "https://www.lyndensculpturegarden.org/",
+   "https://www.lyndensculpturegarden.org/calendar"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "racine-art-museum-ram-downtown-ram-wustum-2027-01-10",
+  "name": "Racine Art Museum (RAM Downtown) & RAM Wustum",
+  "venue": "Racine Art Museum",
+  "address": "441 Main St. (RAM Downtown); 2519 Northwestern Ave. (RAM Wustum)",
+  "city": "Racine",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-10",
+  "starting_urls": [
+   "https://www.ramart.org/",
+   "https://www.ramart.org/calendar/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "winter-gallery-night-mke-night-day-jan-15-16-2027-2027-01-15",
+  "name": "Winter Gallery Night MKE — Night & Day (Jan 15-16, 2027)",
+  "venue": "Gallery Night MKE / Historic Third Ward Association",
+  "address": "Multiple venues: Historic Third Ward, East Town, Walker's Point, Around Town",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-15",
+  "starting_urls": [
+   "https://www.gallerynightmke.com/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "milwaukee-museum-days-jan-21-31-2027-citywide-free-discount--2027-01-21",
+  "name": "Milwaukee Museum Days (Jan 21-31, 2027) — citywide free/discount admission",
+  "venue": "VISIT Milwaukee (with participating museums)",
+  "address": "Various participating museums",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-21",
+  "starting_urls": [
+   "https://www.visitmilwaukee.org/museum-days/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "milwaukee-public-library-central-library-free-visits-exhibit",
+  "name": "Milwaukee Public Library – Central Library (free visits, exhibits, historic building)",
+  "venue": "Milwaukee Public Library",
+  "address": "814 W. Wisconsin Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.mpl.org",
+   "https://mpl.libnet.info/events"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "milwaukee-winter-farmers-market-fondy-at-sherman-phoenix-2027-01-16",
+  "name": "Milwaukee Winter Farmers Market (Fondy) at Sherman Phoenix",
+  "venue": "Fondy Food Center",
+  "address": "Sherman Phoenix Marketplace, 3536 W. Fond du Lac Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-16",
+  "starting_urls": [
+   "https://www.fondymke.org/milwaukee-winter-farmers-market"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "riverwest-winter-indoor-farmers-market-at-amorphic-beer-2027-01-10",
+  "name": "Riverwest Winter Indoor Farmers Market at Amorphic Beer",
+  "venue": "Riverwest Farmers Market (Riverworks Development Corporation) / hosted at Amorphic Beer",
+  "address": "3700 N. Fratney St.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-10",
+  "starting_urls": [
+   "https://riverwestmarket.com/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "oak-creek-winter-farmers-market-2027-01-02",
+  "name": "Oak Creek Winter Farmers Market",
+  "venue": "City of Oak Creek (Oak Creek Community Center)",
+  "address": "Oak Creek Community Center, 8580 S. Howell Ave.",
+  "city": "Oak Creek",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-02",
+  "starting_urls": [
+   "https://www.oakcreekwi.gov/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "early-music-now-tenet-vocal-artists-auld-acquaintances-2027-01-23",
+  "name": "Early Music Now: Tenet Vocal Artists – 'Auld Acquaintances'",
+  "venue": "Early Music Now",
+  "address": "St. Paul's Episcopal Church, 914 E. Knapp St.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-23",
+  "starting_urls": [
+   "https://earlymusicnow.org/",
+   "https://us.patronbase.com/_EarlyMusicNow/Productions/4003/Performances"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "frankly-music-bows-and-bellows-frank-almond-stas-venglevski--2027-01-25",
+  "name": "Frankly Music: 'Bows and Bellows' (Frank Almond, Stas Venglevski, Roza Borisova)",
+  "venue": "Frankly Music",
+  "address": "Schwan Concert Hall, Wisconsin Lutheran College, 8815 W. Wisconsin Ave.",
+  "city": "Wauwatosa",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-25",
+  "starting_urls": [
+   "https://www.franklymusic.org/",
+   "https://wlc.vbotickets.com/event/frankly_music/216183"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "festival-city-symphony-saturday-classics-grace-and-grandeur--2027-01-30",
+  "name": "Festival City Symphony – Saturday Classics: 'Grace and Grandeur' (FREE)",
+  "venue": "Festival City Symphony",
+  "address": "Bradley Symphony Center, 212 W. Wisconsin Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-30",
+  "starting_urls": [
+   "https://festivalcitysymphony.org/orchestra-concert-schedule/",
+   "https://festivalcitysymphony.org/order-saturday-classics-tickets/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "mso-guitar-festival-coffee-break-at-colectivo-prospect-caf-2027-01-19",
+  "name": "MSO Guitar Festival – Coffee Break at Colectivo Prospect Café",
+  "venue": "Milwaukee Symphony Orchestra (with Colectivo Coffee Roasters)",
+  "address": null,
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-19",
+  "starting_urls": [
+   "https://www.mso.org/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "wisconsin-conservatory-of-music-january-jazz-jam-session-fre-2027-01-12",
+  "name": "Wisconsin Conservatory of Music – January Jazz Jam Session (FREE)",
+  "venue": "Wisconsin Conservatory of Music",
+  "address": "McIntosh/Goodrich Mansion, 1584 N. Prospect Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-12",
+  "starting_urls": [
+   "https://wcmusic.org/events/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "wisconsin-conservatory-of-music-free-january-student-faculty-2027-01-16",
+  "name": "Wisconsin Conservatory of Music – free January student/faculty recitals",
+  "venue": "Wisconsin Conservatory of Music",
+  "address": "McIntosh/Goodrich Mansion (Helen Bader Recital Hall), 1584 N. Prospect Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-16",
+  "starting_urls": [
+   "https://wcmusic.org/events/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "43rd-annual-dr-martin-luther-king-jr-birthday-celebration-fr-2027-01-18",
+  "name": "43rd Annual Dr. Martin Luther King Jr. Birthday Celebration (FREE)",
+  "venue": "Marcus Performing Arts Center (MPAC Presents / Culture Collective)",
+  "address": "Wilson Theater at Vogel Hall, Marcus Performing Arts Center, 121 E. State St.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-18",
+  "starting_urls": [
+   "https://www.marcuscenter.org/event/43rd-annual-mlk-celebration/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "knit-lynden-free-monthly-knitting-morning-2027-01-12",
+  "name": "Knit @ Lynden (FREE monthly knitting morning)",
+  "venue": "Lynden Sculpture Garden",
+  "address": "2145 W. Brown Deer Rd.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-12",
+  "starting_urls": [
+   "https://www.lyndensculpturegarden.org/calendar/knit-at-lynden",
+   "https://www.lyndensculpturegarden.org/calendar/knit-at-lynden"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "lynden-sculpture-garden-dog-days-free-admission-dogs-welcome-2027-01-16",
+  "name": "Lynden Sculpture Garden Dog Days (free admission, dogs welcome)",
+  "venue": "Lynden Sculpture Garden",
+  "address": "2145 W. Brown Deer Rd.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-16",
+  "starting_urls": [
+   "https://www.lyndensculpturegarden.org/visit"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "urban-ecology-center-screen-free-saturdays-free-adults-2027-01-02",
+  "name": "Urban Ecology Center – Screen Free Saturdays (FREE, adults)",
+  "venue": "Urban Ecology Center (Riverside Park branch)",
+  "address": "1500 E. Park Pl.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-02",
+  "starting_urls": [
+   "https://urbanecologycenter.org/calendar"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "urban-ecology-center-friends-families-game-night-free-2027-01-07",
+  "name": "Urban Ecology Center – Friends & Families Game Night (FREE)",
+  "venue": "Urban Ecology Center (Washington Park branch)",
+  "address": "1859 N. 40th St.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-07",
+  "starting_urls": [
+   "https://urbanecologycenter.org/calendar"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "urban-ecology-center-snowshoe-hike-animal-behaviors-in-winte-2027-01-09",
+  "name": "Urban Ecology Center – Snowshoe Hike: Animal Behaviors in Winter ($7-$10)",
+  "venue": "Urban Ecology Center (Menomonee Valley branch)",
+  "address": "3700 W. Pierce St.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-09",
+  "starting_urls": [
+   "https://urbanecologycenter.org/calendar",
+   "https://30781a.blackbaudhosting.com/30781a/Snowshoe-Hike-Animal-Behaviors-in-Winter"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "urban-ecology-center-take-it-outside-day-cross-country-skiin-2027-01-16",
+  "name": "Urban Ecology Center – Take It Outside Day: Cross-Country Skiing & Sledding (FREE)",
+  "venue": "Urban Ecology Center (Riverside Park branch)",
+  "address": "1500 E. Park Pl.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-16",
+  "starting_urls": [
+   "https://urbanecologycenter.org/calendar"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "wauwatosa-public-library-yoga-at-the-library-2027-01-07",
+  "name": "Wauwatosa Public Library – Yoga at the Library",
+  "venue": "Wauwatosa Public Library (instructor Caitlin Moyer)",
+  "address": "7635 W. North Ave.",
+  "city": "Wauwatosa",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-07",
+  "starting_urls": [
+   "https://wauwatosa.librarycalendar.com/events/upcoming"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "arts-large-embody-democracy-free-centering-yoga-2027-01-09",
+  "name": "Arts @ Large – Embody Democracy: Free Centering Yoga",
+  "venue": "Arts @ Large",
+  "address": "1100 S. 5th St.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-09",
+  "starting_urls": [
+   "https://artsatlargeinc.org/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "arts-large-gallery-night-mke-niki-johnson-embody-democracy-c-2027-01-15",
+  "name": "Arts @ Large – Gallery Night MKE: Niki Johnson 'Embody Democracy' Closing Celebration (FREE)",
+  "venue": "Arts @ Large",
+  "address": "1100 S. 5th St.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-15",
+  "starting_urls": [
+   "https://artsatlargeinc.org/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "hunger-task-force-volunteer-shifts-warehouse-food-sorting-mo",
+  "name": "Hunger Task Force – volunteer shifts (warehouse, food sorting, Mobile Market, The Farm)",
+  "venue": "Hunger Task Force",
+  "address": "5000 W. Electric Ave.",
+  "city": "West Milwaukee",
+  "section": "free-budget",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.hungertaskforce.org/volunteer/",
+   "https://www.hungertaskforce.org/volunteer/individual-application-form/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "feeding-america-eastern-wisconsin-milwaukee-volunteer-shifts",
+  "name": "Feeding America Eastern Wisconsin – Milwaukee volunteer shifts",
+  "venue": "Feeding America Eastern Wisconsin",
+  "address": "1700 W. Fond du Lac Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://feedingamericawi.org/get-involved/volunteer",
+   "https://feedingamericawi.givepulse.com/group/3439-Feeding-America-Eastern-Wisconsin"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "milwaukee-habitat-for-humanity-restore-volunteer-shifts-wauw",
+  "name": "Milwaukee Habitat for Humanity ReStore – volunteer shifts (Wauwatosa & Franklin)",
+  "venue": "Milwaukee Habitat for Humanity ReStore",
+  "address": "3015 N. 114th St. (Wauwatosa) and 6939 S. Riverwood Blvd. (Franklin)",
+  "city": "Wauwatosa / Franklin",
+  "section": "free-budget",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://milwaukeerestore.org/volunteer/",
+   "https://milwaukeerestore.org/volunteer/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "fiserv-forum-public-arena-tours",
+  "name": "Fiserv Forum public arena tours",
+  "venue": "Fiserv Forum / Milwaukee Bucks",
+  "address": "1111 Vel R. Phillips Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.fiservforum.com/plan-your-visit/tours",
+   "https://fevo-enterprise.com/group/Fiservforum7"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "milwaukee-admirals-january-2027-home-games-at-uwm-panther-ar-2027-01-02",
+  "name": "Milwaukee Admirals – January 2027 home games at UWM Panther Arena",
+  "venue": "Milwaukee Admirals (AHL)",
+  "address": "UWM Panther Arena, 400 W. Kilbourn Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-02",
+  "starting_urls": [
+   "https://www.milwaukeeadmirals.com/promotions/",
+   "https://www.gofevo.com/group/202627ADS?ref=single"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "milwaukee-film-oriental-theatre-january-repertory-special-sc-2027-01-09",
+  "name": "Milwaukee Film – Oriental Theatre January repertory & special screenings",
+  "venue": "Milwaukee Film",
+  "address": "2230 N. Farwell Ave.",
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "event",
+  "intended_date": "2027-01-09",
+  "starting_urls": [
+   "https://mkefilm.org/whats-playing/",
+   "https://mkefilm.org/whats-playing/"
+  ],
+  "fields_to_verify": [
+   "date is in January 2027",
+   "start/end time",
+   "venue + street address",
+   "price and inclusions",
+   "age restriction",
+   "registration/ticket URL",
+   "whether alcohol is served at the event",
+   "availability",
+   "organizer's official URL"
+  ]
+ },
+ {
+  "id": "cathedral-of-st-john-the-evangelist-wednesday-concert-series",
+  "name": "Cathedral of St. John the Evangelist – Wednesday Concert Series (free, lunchtime)",
+  "venue": "Cathedral of St. John the Evangelist (Cathedral Fine Arts Series)",
+  "address": null,
+  "city": "Milwaukee",
+  "section": "free-budget",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.stjohncathedral.org/wednesday-concert-series"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ }
+]

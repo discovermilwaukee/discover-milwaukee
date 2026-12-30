@@ -1,0 +1,2208 @@
+[
+ {
+  "id": "brookfield-public-library-january-2027-adult-programs",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "Brookfield Public Library – January 2027 Adult Programs",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Brookfield (civic center)",
+  "address": "1900 N. Calhoun Rd.",
+  "city": "Brookfield",
+  "zip": "53005",
+  "lat": 43.0553085,
+  "lng": -88.1251473,
+  "hours_variants": [
+   "Calendar footer: Sun 1:00-4:00pm; Mon-Thu 9:00am-9:00pm; Fri closed; Sat 9:00am-5:00pm (the 'Fri closed' entry likely reflects the Jan 1 closure; building closed Fri Jan 1, 2027)",
+   "Monday-Thursday 9:00 am-9:00 pm; Friday-Saturday 9:00 am-5:00 pm; Sunday 1:00-4:00 pm (Labor Day-Memorial Day); closed Fri Jan 1, 2027",
+   "Sun 1:00pm-4:00pm; Mon-Thu 9:00am-9:00pm; Fri Closed; Sat 9:00am-5:00pm; closed Jan 1, 2027; closes 5 pm Dec 31"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "9:00 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "price_variants": [
+   "Cost not stated (library programs); registration not indicated for adult programs",
+   "No cost shown for adult programs; Magazine Sale Jan 16 $2/bundle",
+   "No fees listed for adult programs"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "Adult-tagged programs listed; 'Cocoa and Mini Canvases: Sip & Paint' Jan 15 is ages 10-17 (hot cocoa, no alcohol)",
+   "Adults"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Adult programs: At Knit's End Tue Jan 5 12-3pm; Digital Downloads Mon Jan 11 2-3pm; It's All Elementary Book Group Mon Jan 11 7-8pm; Talking About Books Tue Jan 12 7-8pm; Fiber Arts Fanatics Tue Jan 12 7-8:30pm; Short and Sweet Book Group Thu Jan 14 1-2pm; Annual Magazine Sale Sat Jan 16 9am-5pm",
+  "promo_start": "2027-01-05",
+  "promo_end": "2027-01-14",
+  "official_url": "https://www.ci.brookfield.wi.us/38/Library",
+  "menu_url": null,
+  "booking_url": "https://brookfieldpl.librarycalendar.com/events/upcoming",
+  "confirmed_facts": [
+   "Brookfield Public Library (1900 N. Calhoun Road, 53005; Mon-Thu 9-9, Fri-Sat 9-5, Sun 1-4) lists January 2027 adult programs including book groups, knitting, fiber arts and a Libby class, all without fees.",
+   "Brookfield Public Library, 1900 N. Calhoun Road, Brookfield 53005, lists a dozen adult programs in January 2027 (book groups, fiber arts, Brain Club Jan 21, Seed Swap Jan 23) on its LibraryCalendar; open to 9 PM Mon-Thu.",
+   "Brookfield Public Library, 1900 N. Calhoun Road, open Mon-Thu to 9 pm; calendar lists six adult programs Jan 5-14, 2027."
+  ],
+  "gaps": [
+   "'Free' is not explicitly stated; no fee is listed. Calendar list is paginated; only the first page was read.",
+   "Costs not printed per event (library did not state 'free'); regular Friday hours uncertain from the footer; Jan 29-31 not viewed.",
+   "Programs after Jan 14 are on later pages; cost not stated (assumed free as library programs - not asserted)."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "The 'Sip & Paint' on Jan 15 is a tween/teen hot-cocoa program (ages 10–17), not an adult event.",
+  "good_for_seed": [
+   "free evenings",
+   "book clubs",
+   "fiber arts",
+   "seed swap",
+   "budget"
+  ],
+  "food": null,
+  "venue_type": "public library",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "alcohol-free",
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "open-late",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "brown-deer-public-library-january-2027-adult-programs-2027-01-12",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Brown Deer Public Library - January 2027 Adult Programs",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Brown Deer",
+  "address": "4301 W. Brown Deer Rd.",
+  "city": "Brown Deer",
+  "zip": "53223",
+  "lat": 43.1779684,
+  "lng": -87.964648,
+  "hours_variants": [
+   "Building: Mon-Thu 10am-7pm; Fri 10am-5pm; Sat 10am-2pm; Sunday not listed",
+   "Building: Mon-Thu 10am-7pm; Fri 10am-5pm; Sat 10am-2pm; no Sunday hours listed",
+   "Mon-Thu 10am-7pm; Fri 10am-5pm; Sat 10am-2pm (drive-thru from 9am)"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "7:00 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Cost not stated",
+   "Cost not stated (library programs)",
+   "No fees listed"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "Not stated ('The Book Club for Introverts')"
+  ],
+  "reservations": false,
+  "date": "2027-01-12",
+  "dates": null,
+  "start": "17:30",
+  "end": "18:30",
+  "special": "Silent Book Club Tue Jan 12, 2027 5:30-6:30 PM; Get Organized! Thu Jan 7 5:30-6:30 PM (RSVP); Thrive at the Library: Wellness Workshops Thu Jan 14 5:30-6:30 PM (RSVP); Relax and Refresh Kits Fri Jan 8",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.browndeerpubliclibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://www.browndeerpubliclibrary.org/calendar-of-events",
+  "confirmed_facts": [
+   "Brown Deer Public Library (4301 W Brown Deer Rd, 53223) lists Silent Book Club on Tuesday, Jan 12, 2027, 5:30-6:30 PM plus January wellness and organizing workshops (RSVP) on its homepage.",
+   "Brown Deer Public Library, 4301 W Brown Deer Rd, Brown Deer 53223, hosts Silent Book Club Tuesday Jan 12, 2027, 5:30-6:30 PM.",
+   "Brown Deer Public Library, 4301 W Brown Deer Rd, lists Silent Book Club Tue Jan 12 5:30-6:30 PM and other January programs; open to 7 pm weekdays."
+  ],
+  "gaps": [
+   "Fees not stated (none listed); RSVP needed for Jan 7 and Jan 14 workshops but not Silent Book Club.",
+   "Cost and registration not stated (not labeled free); audience not labeled adult; other January adult programs not readable.",
+   "Audience tags, cost and registration for the Jan 12 programs not stated on the home page; holiday closures not listed."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Silent Book Club (Jan 12) and Thrive wellness workshop (Jan 14) are the most on-theme for a Dry January guide.",
+  "good_for_seed": [
+   "silent book club",
+   "wellness workshop",
+   "free evening program"
+  ],
+  "food": null,
+  "venue_type": "public library",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "free",
+   "free-budget",
+   "special",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "cedarburg-art-museum",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "Cedarburg Art Museum",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Cedarburg",
+  "address": "W63 N675 Washington Ave.",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "lat": 43.3001387,
+  "lng": -87.9892926,
+  "hours_variants": [
+   "Wednesday-Saturday 10 AM-4 PM; Sunday 12 PM-4 PM; closed Monday and Tuesday; closed New Year's Eve and Day; closed January 6-17 for exhibition transitions and building maintenance (year not printed; sequence implies 2027)",
+   "Wednesday-Saturday 10am-4pm; Sunday 12pm-4pm; closed Mon-Tue, holidays incl. New Year's Eve & Day; CLOSED Jan 6-17 for exhibition transitions and building maintenance",
+   "Wednesday-Saturday 10am-4pm; Sunday 12pm-4pm; closed Mondays, Tuesdays, holidays and special events; closed New Year's Eve & Day; 'Closed January 6-17 for exhibition transitions and building maintenance'"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "4:00 PM",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "'Admission is free during regular exhibitions'; '$10 donation per person is greatly appreciated'",
+   "'free during our regular exhibitions, but a $10 donation per person is greatly appreciated'; 'Twas the Night Before Christmas (Nov 20-Jan 3) uses ticketed 'Admission Reservations'",
+   "Free during regular exhibitions; $10 donation per person requested"
+  ],
+  "min_price": 0,
+  "max_price": 10,
+  "pricing_basis": "free (suggested $10 donation per person)",
+  "free": true,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "'Twas the Night Before Christmas exhibition through January 3; museum closed Jan 6-17; 2027 juried exhibition 'Alternate Angles' submissions Mar 1-26, 2027",
+  "promo_start": null,
+  "promo_end": "2027-01-03",
+  "official_url": "https://www.cedarburgartmuseum.org/",
+  "menu_url": null,
+  "booking_url": null,
+  "confirmed_facts": [
+   "Cedarburg Art Museum (W63 N675 Washington Ave, 53012) is open Wed-Sat 10-4 and Sun 12-4, free during regular exhibitions with a $10 suggested donation; its site lists a Jan 6-17 closure for exhibition transitions.",
+   "Cedarburg Art Museum, W63 N675 Washington Ave, Cedarburg 53012: free admission ($10 suggested donation), open Wed-Sat 10-4 and Sun 12-4; closed Jan 1 and Jan 6-17 for exhibition changeover.",
+   "Cedarburg Art Museum, W63 N675 Washington Ave, open Wed-Sat 10-4 and Sun 12-4, free with $10 suggested donation; closed Jan 1 and Jan 6-17 for exhibition changeover, so January 2027 open days are Jan 2-3 and Jan 20-31."
+  ],
+  "gaps": [
+   "Year of the Jan 6-17 closure not printed; ticket price for the holiday exhibit not read. Usable free January window appears to be Jan 20-31 only.",
+   "The Jan 6-17 closure has no year printed; it sits after Nov 2026 entries so it almost certainly means 2027. Few open January days (Jan 2-3 and Jan 20-31).",
+   "Closure list does not print a year for Jan 6-17 (the list runs in 2026 order; verify it applies to 2027); what exhibition opens after Jan 17 not stated."
+  ],
+  "agent_notes": [
+   "Editor: verify the January closure window by phone.",
+   "Editor: only ~14 open days in January 2027.",
+   "Material for a January guide: closed most of the first half of the month."
+  ],
+  "discovery_notes": "Plan around the Jan 6–17 closure; open Jan 2–3 and from Jan 20. Homepage says 'Admission Reservations Available Now' – a ticket link exists even though admission is free.",
+  "good_for_seed": [
+   "free",
+   "art",
+   "daytime-date",
+   "solo"
+  ],
+  "food": null,
+  "venue_type": "art museum (historic mansion)",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "free",
+   "free-budget",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "cedarburg-public-library-winter-reading-program-2027",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "Cedarburg Public Library – Winter Reading Program 2027",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Cedarburg",
+  "address": "W63 N589 Hanover Ave.",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "lat": 43.2970466,
+  "lng": -87.9895613,
+  "hours_variants": [
+   "Footer (holiday week): Sunday 12pm-4pm; Monday-Wednesday 9:30am-8pm; Thursday 'Closed New Years Eve'; Friday 'Closed New Year's Day'; Saturday 9:30am-4pm",
+   "Mon-Wed 9:30am-8pm; Sat 9:30am-4pm; Sun 12pm-4pm; closed Thu Dec 31 (NYE) and Fri Jan 1 (regular Thu/Fri hours replaced by closure notice in footer)",
+   "Sun 12pm-4pm; Mon-Wed 9:30am-8pm; Sat 9:30am-4pm; Thu/Fri slots displayed holiday closures (NYE/New Year's Day) instead of regular hours"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM Mon-Wed (Thu-Fri regular close not displayed)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "price_variants": [
+   "Cost not stated; adult track requires no registration",
+   "No cost listed; no registration required for adults",
+   "No cost stated; adult track 'No registration required - just read and share!'"
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "All ages (0-5, 6-11, 12-18, adults)",
+   "All ages: tracks for 0-5, 6-11, teens 12-18, adults"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Winter Reading Program 2027 - All Ages: January 2-February 28, 2027; adults return Patron Pick Review Sheets for weekly $5 Fiddleheads gift card drawings (Mondays); grand prize drawing March 1",
+  "promo_start": "2027-01-02",
+  "promo_end": "2027-02-28",
+  "official_url": "https://cedarburglibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://cedarburglibrary.org/events/winter-reading-program.php",
+  "confirmed_facts": [
+   "Cedarburg Public Library (W63 N589 Hanover Ave., 53012) runs its all-ages Winter Reading Program 2027 from January 2 to February 28, 2027; adults need no registration and enter weekly gift-card drawings.",
+   "Cedarburg Public Library, W63 N589 Hanover Ave., Cedarburg 53012, runs an all-ages Winter Reading Program Jan 2-Feb 28, 2027 with no registration for adults and weekly coffee gift-card drawings.",
+   "Cedarburg Public Library's Winter Reading Program 2027 runs Jan 2-Feb 28 for all ages; adults need no registration; library at W63 N589 Hanover Ave."
+  ],
+  "gaps": [
+   "Regular Thursday/Friday hours not displayed this week. Cost not stated (library program).",
+   "Regular Thursday/Friday hours not visible (holiday closures shown); program not explicitly labeled free.",
+   "Regular Thursday/Friday hours not visible (footer shows holiday closures in those slots)."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Friends of the Library Cribbage Tournament ($50 per team of two, adults) has date 'To Be Determined' – watch. Cedarburg Memory Cafe is quarterly (Mondays 1–2:30) for people with MCI/dementia and care partners – no January date posted.",
+  "good_for_seed": [
+   "free",
+   "reading",
+   "solo",
+   "clubs"
+  ],
+  "food": null,
+  "venue_type": "public library",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "alcohol-free",
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "elm-grove-public-library-january-2027-programs",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "Elm Grove Public Library – January 2027 Programs",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Elm Grove",
+  "address": "13600 Juneau Blvd.",
+  "city": "Elm Grove",
+  "zip": "53122",
+  "lat": 43.046816,
+  "lng": -88.0828419,
+  "hours_variants": [
+   "Calendar footer: Mon-Thu 10:00am-8:30pm; Fri-Sat closed; Sun closed (appears to reflect the Jan 1-2 holiday closure; regular Fri/Sat hours not confirmed)",
+   "Calendar hours box (week of Dec 27): Sun closed; Mon-Thu 10:00am-8:30pm; Fri-Sat closed (Jan 1-2 holiday closure; reopens Mon Jan 4 10am)",
+   "Monday-Thursday 10:00am-8:30pm; closed Friday, Saturday, Sunday (per calendar site)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "8:30 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "price_variants": [
+   "First Friday Films: 'Free admission', 'no RSVP needed', 'Popcorn and water provided'; other programs show no cost",
+   "No fees listed"
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "Adult-tagged: First Friday Films, Bruegel talk; Winter Reading Program all ages"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Winter Reading Program 2027 (all ages) Jan 11-Mar 5, 2027: teens/adults goal 32 hours, paper trackers at circulation desk from Jan 11, grand prize drawings; First Friday Films: Pressure Fri Jan 8 1-3pm (adults); 'Bruegel's Seasonal Portrayals of Life' art talk Tue Jan 12 6:30-7:30pm (adults)",
+  "promo_start": "2027-01-11",
+  "promo_end": "2027-03-05",
+  "official_url": "https://elmgrovewi.org/468/Library",
+  "menu_url": null,
+  "booking_url": "https://elmgrove.librarycalendar.com/",
+  "confirmed_facts": [
+   "Elm Grove Public Library (13600 Juneau Boulevard, 53122) runs its all-ages 2027 Winter Reading Program Jan 11-Mar 5 and lists adult January events including First Friday Films (Jan 8) and an art-history talk (Jan 12, 6:30 pm).",
+   "Elm Grove Public Library, 13600 Juneau Blvd, Elm Grove 53122: free adult film Fri Jan 8, 2027 1-3pm, Bruegel art talk Tue Jan 12 6:30pm, and an all-ages Winter Reading Program Jan 11-Mar 5, 2027.",
+   "Elm Grove Public Library, 13600 Juneau Blvd, open Mon-Thu 10-8:30; a Winter Reading Program 2027 is advertised."
+  ],
+  "gaps": [
+   "Regular Friday/Saturday hours not shown (holiday week display). Fees not stated.",
+   "Regular weekend hours not confirmed (footer shows holiday-week closures).",
+   "No January 2027 program titles, dates or times readable; Winter Reading Program dates not shown; weekend closure seems unusual - confirm."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Hours shown on the calendar footer looked abbreviated (Fri–Sun closed); verify regular hours before publishing. Phone (262) 782-6717.",
+  "good_for_seed": [
+   "free matinee",
+   "evening art talk",
+   "winter reading challenge",
+   "budget"
+  ],
+  "food": "Popcorn and water provided at First Friday Films",
+  "venue_type": "public library",
+  "duration": "Film 100 minutes",
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "alcohol-free",
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "open-late",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "franklin-public-library-january-2027-programs",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "Franklin Public Library - January 2027 programs",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Franklin",
+  "address": "9151 W. Loomis Rd.",
+  "city": "Franklin",
+  "zip": "53132",
+  "lat": 42.9010011,
+  "lng": -88.0273748,
+  "hours_variants": [
+   "Mon-Thu 9 a.m.-8 p.m.; Fri 9 a.m.-5 p.m.; Sat 9 a.m.-4 p.m.; Sun 1-4 p.m.; closed Dec 31, 2026 and Jan 1, 2027",
+   "Mon-Thu 9am-8pm; Fri 9am-5pm; Sat 9am-4pm; Sun 1pm-4pm; closes 5pm Dec 30; closed Dec 31 and Jan 1",
+   "Monday-Thursday 9am-8pm; Friday 9am-5pm; Saturday 9am-4pm; Sunday 1pm-4pm; closed Fri Jan 1, 2027"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "price_variants": [
+   "'Franklin Public Library events are free and open to the public, though registration is sometimes requested'",
+   "'Franklin Public Library events are free and open to the public, though registration is sometimes requested.'"
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "Mixed; Teen Nerf Wars grades 6-12"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Color Club Tue Jan 5 6-7:30pm (CreateSpace); Classic Movie Matinee 'Gaslight' Thu Jan 7 1-3pm; Sewing with Barb Thu Jan 7 1:30-4pm; Meditation - Keys to Cultivating a Meditation Practice Fri Jan 8 2-3pm is marked CANCELLED; English Conversation Club Sat Jan 9 10-11:30am",
+  "promo_start": "2027-01-05",
+  "promo_end": "2027-01-09",
+  "official_url": "https://www.franklinpubliclibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://www.franklinpubliclibrary.org/en-us/events/default.aspx",
+  "confirmed_facts": [
+   "Franklin Public Library (9151 W Loomis Rd, 53132; Mon-Thu 9-8) lists free January 2027 programs including Color Club (Jan 5, 6 pm), a classic movie matinee (Jan 7) and English Conversation Club (Jan 9); the Jan 8 meditation program is cancelled.",
+   "Franklin Public Library, 9151 W Loomis Rd, Franklin 53132, lists free January 2027 programs (Color Club Jan 5, Gaslight matinee Jan 7, conversation club Jan 9); open to 8 PM Mon-Thu.",
+   "Franklin Public Library, 9151 W Loomis Rd, events are free; January 2027 list (through Jan 9) includes Color Club, movie matinee, sewing and conversation club; Jan 8 meditation program is cancelled."
+  ],
+  "gaps": [
+   "Events page shows only through Jan 9; the January PDF calendar was not read. Audience not labeled for most programs.",
+   "Calendar only visible through Jan 9; audience labels mostly absent; Jan 8 meditation program is cancelled.",
+   "Events after Jan 9 are in a January PDF calendar not read; audience labels missing."
+  ],
+  "agent_notes": [
+   "Do not list the Jan 8 meditation session.",
+   "Do not list the Jan 8 meditation program."
+  ],
+  "discovery_notes": "Other south-suburb libraries (Oak Creek, Greendale, Greenfield, Hales Corners, Muskego) returned hours but no readable January 2027 program lists; see notes file.",
+  "good_for_seed": [
+   "free-budget",
+   "weeknight",
+   "crafts",
+   "teens"
+  ],
+  "food": null,
+  "venue_type": "public library",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "alcohol-free",
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "boerner-botanical-gardens-off-season-whitnall-park",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "Boerner Botanical Gardens (off-season) / Whitnall Park",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Whitnall Park",
+  "address": "9400 Boerner Dr.",
+  "city": "Hales Corners",
+  "zip": "53130",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "'Nov. 1 through April 30: Garden Off-Season' - Monday through Friday 9 a.m. to 3 p.m.; Saturday and Sunday: Closed; Garden House locked one hour before closing",
+   "Garden Off-Season (Nov 1-April 30): Monday-Friday 9 a.m.-3 p.m.; Saturday and Sunday closed; Garden House locked one hour before closing. Whitnall Park: sledding hill near the clubhouse (6751 S. 92nd St.), daytime only; XC ski/snowshoe rentals at Whitnall Park Clubhouse Sat-Sun 10 a.m.-5 p.m. when trails open (fire and hot chocolate)",
+   "Garden Off-Season Nov. 1-April 30: Monday-Friday 9 a.m.-3 p.m.; Saturday and Sunday Closed. Whitnall Park clubhouse ski/snowshoe rentals Sat-Sun 10 a.m.-5 p.m. when trails open (6751 S. 92nd St.)"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "3:00 PM Mon-Fri",
+  "drinks": [
+   {
+    "name": "Hot chocolate at Whitnall Park Clubhouse (weekends when trails open)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": null
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Admission fees listed only for May 1-Oct 31; off-season admission not stated",
+   "Admission prices are listed only for May 1-Oct 31 (adult $9 resident/$10 non-resident etc.); no off-season admission stated; Whitnall sledding/trails no fee stated; rental prices not listed",
+   "Off-season admission not stated (seasonal admission May-Oct $9/$10 adult); 'Free Admission Thursdays' mentioned without dates; Whitnall Park XC trails free, rental prices not listed"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://county.milwaukee.gov/EN/Parks/Explore/Boerner-Botanical-Gardens",
+  "menu_url": null,
+  "booking_url": null,
+  "confirmed_facts": [
+   "Boerner Botanical Gardens (9400 Boerner Dr, Hales Corners 53130) is in its Nov 1-Apr 30 off-season: open Mon-Fri 9 a.m.-3 p.m., closed weekends; adjacent Whitnall Park offers a sledding hill and weekend clubhouse rentals when trails are open.",
+   "Boerner Botanical Gardens (9400 Boerner Dr, Hales Corners 53130) is in off-season through April 30: open Mon-Fri 9-3, closed weekends; adjacent Whitnall Park offers a daytime sledding hill and weekend ski/snowshoe rentals with hot chocolate at the clubhouse when trails are open.",
+   "Boerner Botanical Gardens, 9400 Boerner Dr, Hales Corners, is on off-season hours (Mon-Fri 9-3, closed weekends) through April 30; adjacent Whitnall Park has XC ski/snowshoe trails with weekend rentals at the clubhouse."
+  ],
+  "gaps": [
+   "Whether off-season admission is free is not stated on the county page. Weekday-only hours limit date-night/weekend use.",
+   "Off-season admission (free or not) is not stated; rental prices not listed; conditions-dependent.",
+   "Whether gardens charge admission in the off-season, rental prices and current trail status not stated; no January 2027 events."
+  ],
+  "agent_notes": [
+   "Weekend visitors cannot enter the gardens in January."
+  ],
+  "discovery_notes": "Winter admission policy not stated on the page (do not claim 'free'). Whitnall Park sledding/trail details not verified.",
+  "good_for_seed": [
+   "winter-walk",
+   "free-budget",
+   "quiet"
+  ],
+  "food": null,
+  "venue_type": "botanical garden in county park",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "free-budget",
+   "wellness"
+  ]
+ },
+ {
+  "id": "kenosha-harbormarket-indoor-winter-market",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "Kenosha HarborMarket - Indoor Winter Market",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Kenosha",
+  "address": "Reuther High School Gymnasium, 913-57th St.",
+  "city": "Kenosha",
+  "zip": "53140",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "'2026-27 Kenosha HarborMarket Indoor Season': Saturdays 9am-1pm, Jan 9-April 17",
+   "2026-27 Indoor Season Jan 9-April 17, Saturdays 9am-1pm",
+   "Indoor season 2026-27: 'Jan 9 - April 17', Saturdays 9am-1pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "1:00 PM Saturdays",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Admission not stated"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [],
+  "reservations": false,
+  "date": "2027-01-09",
+  "dates": null,
+  "start": "09:00",
+  "end": "13:00",
+  "special": "Indoor market Saturdays Jan 9, 16, 23, 30 (season Jan 9-Apr 17); check Facebook on inclement-weather days",
+  "promo_start": "2027-01-09",
+  "promo_end": "2027-04-17",
+  "official_url": "https://www.kenoshaharbormarket.com/",
+  "menu_url": null,
+  "booking_url": null,
+  "confirmed_facts": [
+   "Kenosha HarborMarket's site lists the 2026-27 Indoor Season at Reuther High School Gymnasium (913 57th St, Kenosha) on Saturdays 9am-1pm from Jan 9 through April 17 (Jan 9, 2027 is a Saturday).",
+   "Kenosha HarborMarket's 2026-27 indoor season runs Saturdays 9am-1pm from Jan 9 to April 17 at Reuther High School gym, 913 57th St, Kenosha.",
+   "Kenosha HarborMarket's 2026-27 indoor season runs Saturdays 9 am-1 pm, Jan 9-April 17 (2027 by season label and weekday), in the Reuther High School gym, 913 57th St, Kenosha."
+  ],
+  "gaps": [
+   "Year of 'Jan 9 - April 17' is inferred from the '2026-27 season' label and weekday match. Admission not stated. Zip not printed.",
+   "Year not printed beside the dates, but the '2026-27 season' label and Saturday weekdays (Jan 9 and Apr 17, 2027) match. Admission and ZIP not stated.",
+   "Admission not stated (farmers markets are typically free - not asserted); ZIP not shown; calendar year inferred from the '2026-27' label."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "January dates derived from the stated Jan 9-Apr 17 Saturday range; individual dates not enumerated on the site.",
+  "good_for_seed": [
+   "saturday-morning",
+   "families",
+   "local-food",
+   "drive-worthy"
+  ],
+  "food": "Vendors (food/produce/artisans) - not itemized on page",
+  "venue_type": "indoor farmers/artisan market",
+  "duration": "4 hours per Saturday",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "free",
+   "free-budget",
+   "retail",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "mequon-nature-preserve",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "Mequon Nature Preserve",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Mequon",
+  "address": "8200 W. County Line Rd.",
+  "city": "Mequon",
+  "zip": "53097",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Trails 'Sunup to sundown, 365 days a year'; Education Center Mon-Fri 10am-2pm November-March",
+   "Trails: 'Sunup to sundown, 365 days a year'; Education Center Mon-Fri 10am-2pm (Nov-Mar)",
+   "Trails: sunup to sundown, 365 days a year; Education Center Mon-Fri 10am-2pm (Nov-Mar)"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "sundown",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "'FREE' / 'Free admission'",
+   "FREE Admission",
+   "Free admission"
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "Dogs welcome on leash"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "No January 2027 programs listed; Craft and Storytime 'one Friday a month at 10:00am' (no dates); free all-terrain wheelchairs incl. winter ski attachments",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://mequonnaturepreserve.org/",
+  "menu_url": null,
+  "booking_url": "https://mequonnaturepreserve.org/nature-programs/nature-events-mequon/",
+  "confirmed_facts": [
+   "Mequon Nature Preserve (8200 W. County Line Road, Mequon 53097) is free, with trails open sunup to sundown year-round and the Education Center open Mon-Fri 10-2 in winter.",
+   "Mequon Nature Preserve, 8200 W. County Line Rd, Mequon 53097: free trails open sunup to sundown year-round; Education Center weekdays 10-2 in winter.",
+   "Mequon Nature Preserve, 8200 W County Line Rd, Mequon, WI 53097: free, trails open dawn to dusk daily, 6 miles of trails from three lots."
+  ],
+  "gaps": [
+   "No January 2027 programs are posted; trail conditions/snowshoe availability not stated.",
+   "No snowshoe rental offering and no January 2027 dated programs on the site.",
+   "No snowshoe rental mentioned; no January 2027 programs; no closure notices."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "No snowshoe rental mentioned.",
+  "good_for_seed": [
+   "free winter hike",
+   "accessible trails",
+   "families"
+  ],
+  "food": null,
+  "venue_type": "nature preserve / trails",
+  "duration": null,
+  "family_friendly_stated": "Monthly Craft and Storytime; events 'free and open to the community'",
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "free",
+   "free-budget",
+   "special",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "new-berlin-public-library-january-2027-programs",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "New Berlin Public Library – January 2027 Programs",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "New Berlin",
+  "address": "15105 Library Lane",
+  "city": "New Berlin",
+  "zip": "53151",
+  "lat": 42.9792097,
+  "lng": -88.101434,
+  "hours_variants": [
+   "Sun 1:00pm-4:00pm; Mon-Wed 9:00am-9:00pm; Thu Closed; Fri Closed; Sat 9:00am-5:00pm",
+   "Sun 1:00pm-4:00pm; Mon-Wed 9:00am-9:00pm; Thu-Fri Closed; Sat 9:00am-5:00pm (as shown on homepage weekly hours widget). Closed Dec 31 & Jan 1.",
+   "Sunday 1:00pm-4:00pm; Monday 9:00am-9:00pm; Tuesday 9:00am-9:00pm; Wednesday 9:00am-9:00pm; Thursday Closed; Friday Closed; Saturday 9:00am-5:00pm (as rendered on 2026-12-30; Thu/Fri 'Closed' may reflect the Dec 31/Jan 1 holiday closure rather than the regular week)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "9:00 PM Mon-Wed",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "price_variants": [
+   "No cost listed for programs",
+   "No cost listed on event pages (library programs)"
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "Adults (Novel Suspects book club)",
+   "Novel Suspects: Adults; Jeff Kinney virtual talk: Children through Adults",
+   "Program-specific (Novel Suspects: Adults)"
+  ],
+  "reservations": null,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Novel Suspects: A True Crime Book Club, Thu Jan 7, 2027 6:30-7:30pm, Heritage Room (no discussion this month; bring a dish to share); Virtual Author Talk Jeff Kinney Thu Jan 7 3-4pm",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.newberlinlibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://www.newberlinlibrary.org/event/novel-suspects-true-crime-book-club-20508",
+  "confirmed_facts": [
+   "Library's own site shows 15105 Library Lane, New Berlin, WI 53151, weekly hours, closure Dec 31 2026-Jan 1 2027, and adult program Novel Suspects on Thu Jan 7, 2027 6:30-7:30pm.",
+   "Library's own site shows 15105 Library Lane, New Berlin 53151, weekly hours (Mon-Wed to 9pm; Thu-Fri closed per widget), closure Dec 31-Jan 1, and dated January 2027 adult programs including Novel Suspects True Crime Book Club on Thu Jan 7, 2027 6:30-7:30pm.",
+   "Library site is live with Dec 2026 holiday notices and January 2027 calendar entries; Novel Suspects book club is dated Thursday, January 7, 2027, 6:30-7:30pm in the Heritage Room; address 15105 Library Lane, New Berlin, WI 53151."
+  ],
+  "gaps": [
+   "No explicit 'free' statement or registration requirement seen for programs; elevator out of service per homepage.",
+   "Hours widget shows Thu-Fri 'Closed', which is unusual for a public library; could be a holiday-week widget state. Editor should confirm regular Thu-Fri hours. No registration/cost statements on event pages; library programs assumed free but not stated.",
+   "Cost not stated on event page (not assumed free). Weekly hours table showed Thu/Fri 'Closed' which likely reflects this holiday week; regular Thu/Fri hours not seen. Elevator currently out of service (Heritage Room access)."
+  ],
+  "agent_notes": [
+   "Library closed Thursdays and Fridays per posted weekly hours; Jan 7 program is on a Thursday, which conflicts with 'Thu: Closed' in the hours block (likely an evening program exception or hours display issue) - editor should check.",
+   "Thu-Fri 'Closed' hours as scraped may reflect the holiday week; verify by hand. Jan 7 book club description: 'No discussion this month! Bring a dish or treat to share.'",
+   "Closed Dec 31, 2026 and Jan 1, 2027. Not a drinks venue; alcohol fields not applicable."
+  ],
+  "discovery_notes": "Only early-January events were visible on the homepage; full month not retrieved.",
+  "good_for_seed": [
+   "free weeknight",
+   "book club",
+   "virtual author talk"
+  ],
+  "food": null,
+  "venue_type": "public library",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "alcohol-free",
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "open-late",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "oconomowoc-public-library-free-january-2027-adult-programs-2027-01-04",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Oconomowoc Public Library - free January 2027 adult programs",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Oconomowoc",
+  "address": "200 W. S. St.",
+  "city": "Oconomowoc",
+  "zip": "53066",
+  "lat": 43.1107606,
+  "lng": -88.5020918,
+  "hours_variants": [
+   "Regular (Labor Day-Memorial Day): Mon-Thu 9am-8pm; Fri 9am-5pm; Sat 9am-5pm; Sun 1-4pm",
+   "Regular Hours (Labor Day-Memorial Day): Monday-Thursday 9 am-8 pm; Friday 9 am-5 pm; Saturday 9 am-5 pm; Sunday 1-4 pm",
+   "Regular hours (Labor Day-Memorial Day): Mon-Thu 9am-8pm; Fri 9am-5pm; Sat 9am-5pm; Sun 1-4pm. Closed Thu Dec 31 and Fri Jan 1, 2027."
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "price_variants": [
+   "'Library programs, events, and activities are free and open to the public.' (calendar disclaimer)",
+   "Library programs, events, and activities are free and open to the public",
+   "Library programs, events, and activities are free and open to the public."
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "Adults (Writing Group)",
+   "Adults (Writing Group); January Reading Challenge open to Children, Tweens, Teens, Adults",
+   "Adults (Writing Group, Hopper lecture, Drawing & Doodles, StrongBodies, Papercraft Party, Diamond Drop-in)"
+  ],
+  "reservations": false,
+  "date": "2027-01-04",
+  "dates": null,
+  "start": "18:00",
+  "end": "20:00",
+  "special": "Writing Group (Adults) Mon Jan 4, 2027 6-8pm Spaulding Conference Room; January Reading Challenge begins Jan 4; later adult programs Jan 5 (Edward Hopper talk, reg required), Jan 6/7 Drawing & Doodles (reg required), Jan 11 Papercraft Party, Jan 12 StrongBodies, Jan 13 Diamond Drop-in",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.oconomowoclibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://oconomowoc.librarycalendar.com/events/list",
+  "confirmed_facts": [
+   "Library calendar shows Monday, January 4, 2027 adult Writing Group 6-8pm plus several free adult programs through Jan 13; hours page confirms address and closure Jan 1, 2027.",
+   "Library calendar shows Monday, January 4, 2027 adult Writing Group 6:00-8:00pm (no registration marked) plus multiple other January 2027 adult programs; calendar states programs are free; hours page confirms address and that the library closes Dec 31-Jan 1.",
+   "Calendar lists Writing Group (Adults) on Monday, January 4, 2027, 6:00-8:00pm in the Spaulding Conference Room, plus additional adult programs through mid-January 2027; all library programs stated free and open to the public."
+  ],
+  "gaps": [
+   "Registration shown as not listed for Writing Group; some other January programs are 'Registration required'. Only calendar page 1 (Jan 4-13) was read.",
+   "Registration state for Jan 4 Writing Group not marked; some other January programs require registration (Hopper lecture, Drawing & Doodles, StrongBodies). Only page 1 of 14 of the calendar was read.",
+   "Only calendar page 1 read (through Jan 13). Registration not stated for Writing Group."
+  ],
+  "agent_notes": [
+   "Dates carry explicit 2027 year and matching weekdays on the organizer's own calendar.",
+   "Closed Dec 31, 2026 - Jan 1, 2027."
+  ],
+  "discovery_notes": "Most robust free evening programming found among the five libraries. Many classes require registration (some already waitlisted).",
+  "good_for_seed": [
+   "free weeknight creative classes",
+   "book clubs",
+   "sober evenings 6-8pm"
+  ],
+  "food": null,
+  "venue_type": "public library",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "alcohol-free",
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "shorewood-public-library-dungeon-crawl-classics-for-adults-2027-01-07",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Shorewood Public Library - Dungeon Crawl Classics for Adults",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Shorewood",
+  "address": "3920 N. Murray Ave.",
+  "city": "Shorewood",
+  "zip": "53211",
+  "lat": 43.0877011,
+  "lng": -87.8843532,
+  "hours_variants": [
+   "Mon-Thu 9:30 am-8:00 pm; Fri 9:30 am-6:30 pm; Sat 10:00 am-3:30 pm; Sun 11:00 am-3:30 pm",
+   "Mon-Thu 9:30 am-8:00 pm; Fri 9:30 am-6:30 pm; Sat 10:00 am-3:30 pm; Sun 11:00 am-3:30 pm. Closed Dec 31, 2026 and Jan 1, 2027.",
+   "Monday-Thursday 9:30 am - 8:00 pm; Friday 9:30 am - 6:30 pm; Saturday 10:00 am - 3:30 pm; Sunday 11:00 am - 3:30 pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "price_variants": [
+   "No cost listed",
+   "Not listed"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": null,
+  "free": false,
+  "age_variants": [
+   "Adults ('welcomes all adult enthusiasts' on Jan 14 session)",
+   "Adults (per program title 'Dungeon Crawl Classics for Adults')",
+   "for Adults (per home page listing)"
+  ],
+  "reservations": null,
+  "date": "2027-01-07",
+  "dates": null,
+  "start": "18:00",
+  "end": "19:45",
+  "special": "Intro to Dungeon Crawl Classics Thu Jan 7, 2027 6:00-7:45 pm; follow-up Jan 14 6:00 PM on running your own campaign",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.shorewoodlibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://www.shorewoodlibrary.org/connect/events/?eid=5098",
+  "confirmed_facts": [
+   "Library's event page shows Intro to Dungeon Crawl Classics on Thursday, January 7 (2027 calendar context) 6:00-7:45 pm in the Library Program Room; homepage labels it 'for Adults'.",
+   "Library's own event page shows Intro to Dungeon Crawl Classics on Thursday, January 7 (January 2027 calendar), 6:00-7:45 pm in the Library Program Room, with a follow-up Jan 14, 2027 session for adults.",
+   "Library's own event page lists Intro to Dungeon Crawl Classics on Thursday, January 7 (2027 calendar), 6:00-7:45 pm in the Library Program Room; home page labels it 'for Adults' with a second session Jan 14."
+  ],
+  "gaps": [
+   "Cost (presumably free) and registration requirement not stated; ZIP not printed.",
+   "Registration requirement, cost, and capacity not displayed. Zip not shown on site (packet lacks it too). shorewood.librarycalendar.com did not resolve; the /connect/events/ listing page rendered only template placeholders.",
+   "Cost and registration requirement not stated on the event page (not assumed free). ZIP not on page."
+  ],
+  "agent_notes": [
+   "Packet title 'Dungeon Crawl Classics for Adults' matches the home-page label; event detail is titled 'Intro to Dungeon Crawl Classics'."
+  ],
+  "discovery_notes": "Full January calendar could not be read (template placeholders / 403).",
+  "good_for_seed": [
+   "tabletop RPG night",
+   "free adult program"
+  ],
+  "food": null,
+  "venue_type": "public library",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "alcohol-free",
+   "event",
+   "free-budget",
+   "special"
+  ]
+ },
+ {
+  "id": "shorewood-winter-farmers-market-2027-01-03",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Shorewood Winter Farmers Market",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Shorewood",
+  "address": "2107 E. Capitol Dr.",
+  "city": "Shorewood",
+  "zip": "53211",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Sundays 10am - 2pm, January 3 - March 21 (2027 winter season)",
+   "Sundays 10am-2pm, January 3 - March 21 (2027 Winter season)",
+   "Sundays 10am-2pm, January 3 - March 21, 2027"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "2:00 PM Sun",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Admission not stated",
+   "No admission price listed"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": null,
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": "2027-01-03",
+  "dates": null,
+  "start": "10:00",
+  "end": "14:00",
+  "special": "2027 Winter Shorewood Farmers Market: Sundays Jan 3 - Mar 21, 10am-2pm at The Atrium",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.shorewoodfarmersmarket.com/",
+  "menu_url": null,
+  "booking_url": null,
+  "confirmed_facts": [
+   "Organizer's site prints the 2027 winter season: Sundays Jan 3-Mar 21, 10am-2pm, The Atrium, 2107 E. Capitol Dr.",
+   "Organizer's own site lists the 2027 winter market at The Atrium, 2107 E. Capitol Dr., Sundays 10am-2pm from January 3 through March 21, 2027.",
+   "Organizer's site states the 2027 winter market runs Sundays 10am-2pm, January 3 - March 21, at The Atrium, 2107 E. Capitol Dr., Shorewood 53211. Jan 3, 2027 is a Sunday."
+  ],
+  "gaps": [
+   "Admission cost not stated (not inferred); vendor list not posted; alcohol not addressed.",
+   "Admission presumably free but not stated; alcohol at the winter venue not stated.",
+   "Admission cost not stated (not assumed free). Vendor list and NA drink vendors not seen. Alcohol not mentioned."
+  ],
+  "agent_notes": [
+   "January 3, 2027 is a Sunday, matching the stated weekday."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "Sunday outing",
+   "budget",
+   "local food",
+   "live music (weekly musician updates per newsletter)"
+  ],
+  "food": "Farmers market vendors (list not posted yet for 2027)",
+  "venue_type": "indoor farmers market",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "free-budget",
+   "retail",
+   "special"
+  ]
+ },
+ {
+  "id": "waukesha-county-museum-museum-days-5-admission-coffee-with-t-2027-01-21",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Waukesha County Museum - Museum Days ($5 admission) & Coffee with the Curator",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Waukesha",
+  "address": "101 W. Main St.",
+  "city": "Waukesha",
+  "zip": "53186",
+  "lat": 43.0124487,
+  "lng": -88.2271455,
+  "hours_variants": [
+   "Museum: Wed-Fri 1 p.m.-4 p.m.; Sat 10 a.m.-4 p.m. (closed Dec 23, 2026 through Jan 6, 2027)",
+   "Wed 1-4 p.m.; Thu 1-4 p.m.; Fri 1-4 p.m.; Sat 10 a.m.-4 p.m.",
+   "Wednesday, Thursday & Friday 1:00 p.m. - 4:00 p.m.; Saturday 10:00 a.m. - 4:00 p.m. Closed for holidays: 'closed on Wednesday, December 23rd and will reopen Wednesday, January 6th 2027'"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "4:00 PM",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Enjoy admission for just $5 per person between January 21-January 30",
+   "Museum Days: 'Enjoy admission for just $5 per person between January 21-January 30'. Coffee with the Curator (Jan 9, 10:30 am): 'For the price of regular museum admission' (regular admission price not shown).",
+   "Museum Days: admission just $5 per person between January 21-January 30. Regular admission Adult $10, Students $7, Child 6-12 $5, 5 & under free. Coffee with the Curator: 'For the price of regular museum admission'"
+  ],
+  "min_price": 5,
+  "max_price": 10,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": "2027-01-21",
+  "dates": null,
+  "start": "13:00",
+  "end": "16:00",
+  "special": "Museum Days $5 admission Thu Jan 21 - Sat Jan 30, 2027; Coffee with the Curator Sat Jan 9, 2027 10:30-11:30 am; Janboree Sat Jan 30, 2027 10am-4pm free admission",
+  "promo_start": "2027-01-21",
+  "promo_end": "2027-01-30",
+  "official_url": "https://www.waukeshacountymuseum.org/",
+  "menu_url": null,
+  "booking_url": "https://waukeshacountymuseum.org/event/museum-days/",
+  "confirmed_facts": [
+   "Museum's own calendar shows Museum Days (admission $5 per person) Thu Jan 21 - Sat Jan 30, 2027 and Coffee with the Curator Sat Jan 9, 2027 10:30 am; museum closed until it reopens Wed Jan 6, 2027.",
+   "Museum homepage carries 2027 years for both Museum Days (Jan 21, 2027; $5 per person Jan 21-30) and Coffee with the Curator (Jan 9, 2027, 10:30 a.m.); address and Wed-Sat hours confirmed.",
+   "Museum Days $5 admission runs January 21-30, 2027 (museum home page carries the 2027 year); Coffee with the Curator is January 9, 2027 at 10:30 am for regular admission; museum reopens from holiday closure on Wednesday, January 6, 2027. Jan 21, 2027 is a Thursday, open 1-4 pm."
+  ],
+  "gaps": [
+   "Regular admission price, Coffee with the Curator cost, and whether coffee is included were not stated.",
+   "Start/end time for Museum Days inferred from museum hours (Thu 1-4 p.m. on Jan 21); event pages themselves omit the year. Regular admission price not published on pages read.",
+   "The individual event pages do not print the year; the year came from the home page listing. Coffee with the Curator registration not stated."
+  ],
+  "agent_notes": [
+   "Jan 30 falls inside Museum Days ($5) but Janboree that day lists free admission; editor should clarify which applies.",
+   "Jan 21, 2027 is a Thursday (museum open 1-4 p.m.).",
+   "Guide should list Coffee with the Curator under Jan 9, not Jan 21."
+  ],
+  "discovery_notes": "Coffee with the Curator price/registration not stated. Regular admission not captured.",
+  "good_for_seed": [
+   "rainy/cold-day date",
+   "Les Paul exhibit",
+   "cheap culture"
+  ],
+  "food": null,
+  "venue_type": "history museum",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "free-budget",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "waukesha-public-library-january-2027-programs-incl-jammin-ja-2027-01-30",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Waukesha Public Library - January 2027 programs incl. Jammin' JanBoree",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Waukesha",
+  "address": "321 Wisconsin Ave.",
+  "city": "Waukesha",
+  "zip": "53186",
+  "lat": 43.0086369,
+  "lng": -88.232888,
+  "hours_variants": [
+   "Mon-Thu 9:00 AM-8:30 PM; Fri 9:00 AM-6:00 PM; Sat 9:00 AM-5:00 PM; Sun 1:00 PM-5:00 PM (closed Dec 31, 2026 and Jan 1, 2027)",
+   "Mon-Thu 9:00 AM-8:30 PM; Fri 9:00 AM-6:00 PM; Sat 9:00 AM-5:00 PM; Sun 1:00 PM-5:00 PM. Closed Dec 31 and Jan 1; regular hours resume Jan 2.",
+   "Monday - Thursday 9:00 AM - 8:30 PM; Friday 9:00 AM - 6:00 PM; Saturday 9:00 AM - 5:00 PM; Sunday 1:00 PM - 5:00 PM (Holiday hours may differ)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "8:30 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "price_variants": [
+   "Cost not listed",
+   "No cost listed on calendar entries"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": null,
+  "free": false,
+  "age_variants": [
+   "Jammin' JanBoree programs are listed for Children; 'Caregivers are required to attend programming with their participating children under age 11'",
+   "Jammin' JanBoree programs are tagged Children; 'Makers under age 11 must be accompanied by an adult' (DIY Instruments). Adult programs Jan 12-14 (book clubs, Mental Health Matters).",
+   "Jammin' JanBoree: Children (caregivers must attend with children under 11)"
+  ],
+  "reservations": null,
+  "date": "2027-01-30",
+  "dates": null,
+  "start": "10:00",
+  "end": "15:30",
+  "special": "Jammin' JanBoree Sat Jan 30, 2027: Pint-Sized Polka 10-11am (Program Room A/B), DIY Musical Instruments 1-3pm (Studio 321), JanBoree Activities 1:30-3:30pm. Adult programs: Monday Movie Matinee Jan 4, Mental Health Matters Jan 12, Lunch and Learn Book Club Jan 12, Flirty Fiction Jan 13, Thursday Night Thrills Jan 14, Quiet Book Club Jan 19, Tabletop Gaming Night (18+) Jan 20 reg req, Chef-in-Residence Jan 25 (Full)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshapubliclibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://waukesha.librarycalendar.com/",
+  "confirmed_facts": [
+   "Library calendar lists Jammin' JanBoree on Saturday, January 30, 2027 (three children's sessions 10am-3:30pm) plus multiple adult programs through January 2027; address and hours on the library homepage.",
+   "Library calendar lists three Jammin' JanBoree programs on Saturday, January 30, 2027 (10am-3:30pm span), plus several January 2027 adult programs; homepage confirms address and hours.",
+   "Library calendar dates the Jammin' JanBoree programs to Saturday, January 30, 2027 (10am-3:30pm across three sessions); library open and address confirmed."
+  ],
+  "gaps": [
+   "No cost printed (library programs; not inferred as free). Jammin' JanBoree is a children's/family program, not an adult event.",
+   "JanBoree programs are children's/family programs, not adult; cost not shown (library programs). Registration status not shown.",
+   "Cost not stated for any program (not assumed free). JanBoree programs are children's programs; adult-oriented January programs are separate (listed)."
+  ],
+  "agent_notes": [
+   "Editor: JanBoree is a kids' event; if the guide section is adult-oriented, the Jan 12-14 adult programs are the better fit.",
+   "Flag for editor: JanBoree is a kids/family event, not an adult Dry January activity."
+  ],
+  "discovery_notes": "Suggests JanBoree 2027 runs the weekend of Jan 30 (Retzer's JanBoree scavenger hunt is Jan 23) - the citywide festival schedule itself was unreachable.",
+  "good_for_seed": [
+   "JanBoree weekend with kids",
+   "evening book club",
+   "open until 8:30pm weeknights"
+  ],
+  "food": null,
+  "venue_type": "public library",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "alcohol-free",
+   "event",
+   "family",
+   "free-budget",
+   "open-late",
+   "special"
+  ]
+ },
+ {
+  "id": "wauwatosa-public-library-january-2027-adult-programs",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "Wauwatosa Public Library – January 2027 Adult Programs",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "North Ave corridor / Tosa Village",
+  "address": "7635 W. N. Ave.",
+  "city": "Wauwatosa",
+  "zip": "53213",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Mon-Thu 9am-8pm; Fri 9am-5pm; Sat 9am-5pm; Sun 1pm-4pm",
+   "Monday-Thursday 9am - 8pm; Friday 9am - 5pm; Saturday 9am - 5pm; Sunday 1pm - 4pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "price_variants": [
+   "Cost not listed",
+   "No cost listed for any adult event"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": null,
+  "free": false,
+  "age_variants": [
+   "Adults (age-group filter)",
+   "Adults (calendar filter)",
+   "Adults (per age-group filter); Board Game ages 13+"
+  ],
+  "reservations": null,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Adult programs: Yoga at the Library Thu Jan 7, 2027 5:00-5:45pm; Board Game Sat Jan 9 9am-1pm (no registration); Come Write In Writer's Group Mon Jan 11 6-7:30pm; Intro to Drawing with Pencil and Charcoal Mon Jan 11 6-7:30pm (registration required); Senior Planet Tue Jan 12 9:30am-noon; Great Decisions Thu Jan 14 10am-noon",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.wauwatosalibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://wauwatosa.librarycalendar.com/events/upcoming?age_groups%5B%5D=adults",
+  "confirmed_facts": [
+   "Library homepage confirms address and hours; adult calendar lists dated January 2027 programs (Jan 7-14) at the library.",
+   "Library's own calendar shows multiple dated adult programs in January 2027 (yoga, board games, writing group, drawing class with registration, Great Decisions); address and hours confirmed on homepage.",
+   "Library is open at 7635 W. North Avenue with posted hours; its calendar lists six adult programs between Jan 7 and Jan 14, 2027 with 2027 dates."
+  ],
+  "gaps": [
+   "No cost statements; holiday closures not shown on homepage; only calendar page 1 of 15 read.",
+   "Cost not shown (library programs). Only page 1 of 15 read.",
+   "Costs not shown (not assumed free). Only page 1 of 15 read; later January adult events not captured."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Costs are not stated on listings; library programs are presumed free but the pages do not say so.",
+  "good_for_seed": [
+   "free evenings",
+   "yoga",
+   "board games",
+   "writing group",
+   "local history talk",
+   "weeknight activity"
+  ],
+  "food": null,
+  "venue_type": "public library",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "alcohol-free",
+   "event",
+   "family",
+   "free-budget",
+   "special",
+   "wellness"
+  ]
+ },
+ {
+  "id": "west-allis-public-library-adult-programs",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "West Allis Public Library – Adult Programs",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "West Allis (National Ave)",
+  "address": "7421 W. National Ave.",
+  "city": "West Allis",
+  "zip": "53214",
+  "lat": 43.0117901,
+  "lng": -88.0052586,
+  "hours_variants": [
+   "Mon-Thu 9:30 a.m. to 8:30 p.m.; Fri & Sat 9:30 a.m. to 5:30 p.m.; Sun 1:00 to 5:00 p.m.",
+   "Mon-Thu 9:30 a.m.-8:30 p.m.; Fri-Sat 9:30 a.m.-5:30 p.m.; Sun 1:00-5:00 p.m. Closes 5pm Thu Dec 31, 2026; closed Fri Jan 1, 2027.",
+   "Monday, Tuesday, Wednesday & Thursday 9:30 a.m. to 8:30 p.m.; Friday & Saturday 9:30 a.m. to 5:30 p.m.; Sunday 1:00 to 5:00 p.m."
+  ],
+  "open_after_8pm": true,
+  "latest_close": "8:30 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "price_variants": [
+   "Cost not listed",
+   "No cost listed"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": null,
+  "free": false,
+  "age_variants": [
+   "Adult and Senior (Leisure Learners, Popcorn & a Movie)",
+   "Adult, Senior (Leisure Learners; Popcorn & a Movie)",
+   "Adult, Senior (program audience tags)"
+  ],
+  "reservations": null,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Leisure Learners Tue Jan 5, 2027 10:30-11:30 AM (Dr. Hribar, eye exams), Constitution Room; Popcorn & a Movie Fri Jan 8, 2027 2:00-5:15 PM ('And Then There Were None'); recurring Shear Joy fiber meetup select Mondays 6:30pm and Cult Classics Movie Club select Mondays 6pm",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.westallislibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://westallislibrary.libcal.com/",
+  "confirmed_facts": [
+   "Library site confirms address and hours; LibCal lists dated adult programs on Jan 5 and Jan 8, 2027 and the Jan 1, 2027 closure.",
+   "Library site and LibCal confirm address, hours (to 8:30pm Mon-Thu) and dated January 2027 adult programs (Leisure Learners Jan 5; Popcorn & a Movie Jan 8).",
+   "Library open at 7421 W National Avenue; LibCal shows adult programs dated January 5 and January 8, 2027."
+  ],
+  "gaps": [
+   "Cost and registration not shown on list view.",
+   "Registration requirement and cost not displayed on the calendar list view.",
+   "Costs and registration not stated. Only first LibCal view read."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Needs a manual check of the LibCal calendar for specific January dates.",
+  "good_for_seed": [
+   "free evenings",
+   "movie club",
+   "crafting meetup"
+  ],
+  "food": null,
+  "venue_type": "public library",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "alcohol-free",
+   "event",
+   "family",
+   "free-budget",
+   "open-late",
+   "special"
+  ]
+ },
+ {
+  "id": "milwaukee-art-museum-thursday-nights-at-mam-pay-what-you-wis-2027-01-07",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Milwaukee Art Museum — Thursday Nights at MAM (pay-what-you-wish)",
+  "venue": null,
+  "organizer": "Milwaukee Art Museum",
+  "neighborhood": "East Town / Lakefront",
+  "address": "700 N. Art Museum Dr.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.0398098,
+  "lng": -87.8970583,
+  "hours_variants": [
+   "Mon-Tue Closed; Wed 10 a.m.-5 p.m.; Thu 10 a.m.-8 p.m.; Fri-Sun 10 a.m.-5 p.m. Holiday hours: Dec 31 10 a.m.-3 p.m.; Fri Jan 1 Closed; Sat Jan 2 & Sun Jan 3 10 a.m.-5 p.m.",
+   "Mon-Tue Closed; Wed 10 a.m.-5 p.m.; Thu 10 a.m.-8 p.m.; Fri-Sun 10 a.m.-5 p.m. Holiday: Dec 31 10-3; Jan 1 Closed; Jan 2-3 10-5",
+   "Mon-Tue closed; Wed 10 a.m.-5 p.m.; Thu 10 a.m.-8 p.m.; Fri-Sun 10 a.m.-5 p.m. Closed New Year's Day; open Sat-Sun Jan 2-3 10 a.m.-5 p.m."
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Every Thursday night, Museum admission is pay-what-you-wish from 4 to 8 p.m. (regular: Adults $27; students/seniors 65+/military $20; kids 12 and under free)",
+   "Every Thursday night, Museum admission is pay-what-you-wish from 4 to 8 p.m. Regular: Adults $27; students/seniors 65+/military $20; kids 12 and under free; WI K-12 teachers free."
+  ],
+  "min_price": 0,
+  "max_price": 27,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "None stated (kids 12 and under free)",
+   "None stated; kids 12 and under always free",
+   "None stated; kids 12 and under free"
+  ],
+  "reservations": false,
+  "date": "2027-01-07",
+  "dates": null,
+  "start": "16:00",
+  "end": "20:00",
+  "special": "Standing policy: pay-what-you-wish admission every Thursday 4-8 p.m.",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://mam.org/visit/",
+  "menu_url": null,
+  "booking_url": "https://www.etix.com/ticket/e/1014112/museum-admission-milwaukee-milwaukee-art-museum-admissions",
+  "confirmed_facts": [
+   "Visit page states the standing policy that admission is pay-what-you-wish every Thursday 4-8 p.m., with Thursday hours 10 a.m.-8 p.m.; Jan 7, 2027 is a Thursday and no closure is listed for it. Lakeshore Cafe serves wine, beer and cocktails.",
+   "MAM's own visit page states pay-what-you-wish admission every Thursday 4-8 p.m. and Thursday hours of 10 a.m.-8 p.m.; Jan 7, 2027 is a Thursday. Address 700 N. Art Museum Drive, Milwaukee, WI 53202. Lakeshore Cafe serves beer, wine and cocktails.",
+   "MAM's visit page states pay-what-you-wish admission every Thursday 4-8 p.m., Thursday hours to 8 p.m., address 700 N. Art Museum Drive; holiday schedule shows regular hours resume Jan 2-3, 2027. Jan 7, 2027 is a Thursday."
+  ],
+  "gaps": [
+   "No MAM page prints Jan 7, 2027 specifically; the calendar only extends to Jan 2, 2027 as of today. Pay-what-you-wish Thursday is a standing policy, not a dated event. Minimum donation amount not stated.",
+   "No page lists Jan 7, 2027 individually; confirmation rests on the recurring 'every Thursday' statement and matching weekday. Ticket store not opened.",
+   "No dated Jan 7, 2027 listing exists; confirmation rests on the standing weekly policy plus the published 2027 holiday schedule. Whether the cafe/bar is open until 8 p.m. on Thursdays was not seen."
+  ],
+  "agent_notes": [
+   "Marked PARTIAL only because the organizer calendar does not yet print Jan 7, 2027; the policy itself is clear and current. Alcohol is available on premises (cafe), not at a ticketed event.",
+   "Pricing basis is pay-what-you-wish per person (min $0). Not alcohol-free: cafe serves alcohol. Kids 12 and under free every day.",
+   "Alcohol is sold at the museum's Lakeshore Cafe (wine, beer, cocktails), so the venue is not alcohol-free. No December 2026 notice of any policy change for 2027."
+  ],
+  "discovery_notes": "CURRENT POLICY: no 'first Thursday free' is stated anywhere on mam.org; the free/cheap mechanism is pay-what-you-wish EVERY Thursday 4-8pm plus kids 12 and under always free. No Kohl's Art Generation 'family free day' or 'MAM After Dark' found on the site; Kohl's page returned 404. Lakeshore Café (no ticket needed) serves wine, beer, cocktails; Thursday Nights has a bar in Windhover Hall.",
+  "good_for_seed": [
+   "date night",
+   "solo reset",
+   "budget culture night",
+   "kids free"
+  ],
+  "food": null,
+  "venue_type": "art museum / pay-what-you-wish evening",
+  "duration": "self-paced",
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "free-budget",
+   "indoor",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "harley-davidson-museum-incl-free-marquette-thursdays-radio-s-2027-01-14",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Harley-Davidson Museum (incl. free Marquette Thursdays radio show at MOTOR)",
+  "venue": null,
+  "organizer": "Harley-Davidson Museum",
+  "neighborhood": "Menomonee Valley",
+  "address": "400 W. Canal St.",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "lat": 43.0313223,
+  "lng": -87.916965,
+  "hours_variants": [
+   "Museum open daily 10:00 a.m. to 5:00 p.m.; 'hours may vary on select holidays'. Marquette Thursdays 6-7 p.m.",
+   "Museum open daily 10:00 a.m. to 5:00 p.m.; hours may vary on select holidays",
+   "Museum open daily 10:00 a.m.-5:00 p.m.; hours may vary on select holidays"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "5:00 PM (museum); radio show 6-7 PM at MOTOR Restaurant",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Free (radio show at MOTOR Restaurant). Museum admission prices not readable (ticket store 403); Discover and Dine Bundle $72.",
+   "Free (radio show). Museum admission prices not published as text on the museum page; webstore blocked (403).",
+   "Marquette Thursdays Radio Show: Free (tags: Family-Friendly, Free, Food & Beverage). Museum admission prices not shown on museum page; ticket store returned 403."
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "None stated; tagged 'Family-Friendly'",
+   "None stated; tagged Family-Friendly"
+  ],
+  "reservations": false,
+  "date": "2027-01-14",
+  "dates": null,
+  "start": "18:00",
+  "end": "19:00",
+  "special": "Marquette Thursdays Radio Show at MOTOR Restaurant, Jan 14, 21 and 28, 2027, 6-7 p.m., Free. Campus goes cashless Jan 4, 2027.",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.harley-davidson.com/us/en/museum.html",
+  "menu_url": null,
+  "booking_url": "https://www.harley-davidson.com/us/en/experiences/events/marquettethursdays.html?date=jan-14-2027",
+  "confirmed_facts": [
+   "H-D's own event page lists the Marquette Thursdays Radio Show for January 14, 2027, 6-7 PM at MOTOR Restaurant on the museum campus (400 W. Canal St.), marked Free and Family-Friendly.",
+   "H-D's own event page lists the Marquette Thursdays Radio Show at MOTOR Restaurant on 01/14/2027, 6-7 PM, Free, Family-Friendly. Museum campus address 400 W. Canal St., Milwaukee, WI 53203.",
+   "H-D Museum pages list the free Marquette Thursdays Radio Show on Jan 14, 2027, 6-7 p.m., at MOTOR Restaurant on the 400 W. Canal St. campus; museum open daily 10-5."
+  ],
+  "gaps": [
+   "Alcohol not mentioned on the H-D pages, but the venue is a restaurant; whether a bar operates during the show was not seen. Museum admission prices unreadable (webstore 403).",
+   "Museum general admission prices not readable (ticket store returned 403). MOTOR is a restaurant/bar but the page does not state alcohol service. Street address of MOTOR not printed on event page (same campus).",
+   "Museum admission price not seen (ticket store 403). MOTOR is a bar & restaurant but neither page states that alcohol is served; alcohol_served left null. Whether 'Free Food & Beverage' means complimentary was not explicit."
+  ],
+  "agent_notes": [
+   "Only the radio show is free; general museum admission is paid.",
+   "Free event; museum admission itself is not free. Shows also Jan 21 and Jan 28, 2027.",
+   "Campus transitions to cashless payments beginning January 4, 2027."
+  ],
+  "discovery_notes": "Fetched H-D pages call the venue 'MOTOR Restaurant' and did not itemize bar/alcohol service, so alcohol flag left null; treat as restaurant-with-bar when writing copy. No explicit statement that the campus/grounds are free to walk; only 'parking remains free'. No military/first-responder free admission stated on fetched pages. Museum ticket store returned 403.",
+  "good_for_seed": [
+   "free night out",
+   "sports fans",
+   "budget date"
+  ],
+  "food": null,
+  "venue_type": "museum campus / free live radio-show event",
+  "duration": "self-paced; radio show 1 hr",
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "indoor",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "grohmann-museum-msoe-free-days-in-january-2027-01-15",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Grohmann Museum (MSOE) — free days in January",
+  "venue": null,
+  "organizer": "Grohmann Museum, Milwaukee School of Engineering",
+  "neighborhood": "East Town / Downtown",
+  "address": "1000 N. Broadway",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.0438191,
+  "lng": -87.907956,
+  "hours_variants": [
+   "Mon-Fri 9 a.m.-5 p.m.; Sat 12-6 p.m.; Sun 1-4 p.m. Closed Dec 24-Jan 1 (MSOE holiday break); reopens Sat Jan 2. Rooftop sculpture garden closed through winter (one page says 'through summer 2027').",
+   "Mon-Fri 9 a.m.-5 p.m.; Sat 12-6 p.m.; Sun 1-4 p.m. Holiday closure Dec 24-Jan 1 (reopens Sat Jan 2). Rooftop sculpture garden closed for construction through summer 2027.",
+   "Monday-Friday 9 a.m. to 5 p.m.; Saturday 12 to 6 p.m.; Sunday 1 to 4 p.m.; closed Dec 24-Jan 1, reopens Sat Jan 2"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "9:00 PM Fri Jan 15, 2027 (Gallery Night); regular latest 6 p.m. Sat",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Free admission Jan 15 5-9 p.m. (Gallery Night), Jan 16 12-6 p.m. (Gallery Day), Jan 18 (MLK Jr. Day), Jan 21-31 (Museum Days, sponsored by Dr. Eckhart Grohmann). Regular: General $5.00; Students/Seniors $3.00; Children under 12 Free",
+   "Gallery Night Jan 15, 2027 5-9 p.m. free; Gallery Day Jan 16 12-6 p.m. free; MLK Jr. Day Jan 18 9 a.m.-5 p.m. free; Milwaukee Museum Days Jan 21-31, 2027 free for all guests. Regular: general $5, students/seniors $3, children under 12 free.",
+   "General admission $5.00; students/seniors $3.00; children under 12 free. Free admission: Jan 15 Gallery Night 5-9 p.m.; Jan 16 Gallery Day 12-6 p.m.; Jan 18 MLK Day; Jan 21-31 Museum Days (sponsored by Dr. Eckhart Grohmann)."
+  ],
+  "min_price": 0,
+  "max_price": 5,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "None stated",
+   "None; Kids' Art Day (Jan 18, 10 a.m.-2 p.m.) ages 3+ with adult supervision",
+   "None; Kids' Art Day Jan 18 recommended ages 3+ with adult supervision"
+  ],
+  "reservations": false,
+  "date": "2027-01-15",
+  "dates": null,
+  "start": "17:00",
+  "end": "21:00",
+  "special": "Free admission: Gallery Night Jan 15 (5-9 p.m., gallery talk 6:30), Gallery Day Jan 16 (12-6), MLK Jr. Day Jan 18 (9-5), Milwaukee Museum Days Jan 21-31 (free for all guests)",
+  "promo_start": "2027-01-15",
+  "promo_end": "2027-01-31",
+  "official_url": "https://www.msoe.edu/grohmann-museum/",
+  "menu_url": null,
+  "booking_url": "https://www.msoe.edu/grohmann-museum/exhibitions-events/",
+  "confirmed_facts": [
+   "MSOE's Grohmann pages list four free-admission windows in January 2027: Gallery Night Jan 15 5-9 p.m., Gallery Day Jan 16, MLK Day Jan 18, and Museum Days Jan 21-31 (free for all guests). Address 1000 N. Broadway; regular admission $5.",
+   "Grohmann Museum's own exhibitions-events page lists four free-admission windows in January 2027: Gallery Night Jan 15 (5-9 p.m.), Gallery Day Jan 16 (12-6 p.m.), MLK Day Jan 18 (9-5) and Museum Days Jan 21-31. Address 1000 N. Broadway, 53202; regular admission $5.",
+   "Grohmann's exhibitions page lists free admission on Fri Jan 15 (5-9 p.m. Gallery Night), Sat Jan 16, Mon Jan 18, and Jan 21-31 Museum Days; regular admission $5; closed Dec 24-Jan 1."
+  ],
+  "gaps": [
+   "Year on the events list is carried by the surrounding exhibition dates (Jan. 15-April 25, 2027) rather than printed on each event line. Alcohol at the opening reception not mentioned.",
+   "Alcohol service at Gallery Night not stated. Year of the Dec 24-Jan 1 closure not printed but consistent with the Jan 2 reopening note.",
+   "Event dates on the exhibitions page carry weekdays that match 2027 but not an explicit year; the exhibition they open (Jan 15-April 25, 2027) does. No alcohol statement for the Gallery Night reception."
+  ],
+  "agent_notes": [
+   "Cashless (credit/debit/check/tap) for regular admission.",
+   "Rooftop sculpture garden is closed (construction)."
+  ],
+  "discovery_notes": "Correction to brief: Grohmann is NOT generally free; $5 adults, but four+ free occasions in Jan 2027 (Jan 15, 16, 18, 21-31).",
+  "good_for_seed": [
+   "free art fix",
+   "solo reset",
+   "kids art day"
+  ],
+  "food": null,
+  "venue_type": "art museum (Man at Work collection)",
+  "duration": "self-paced",
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "free-budget",
+   "indoor",
+   "open-late",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "haggerty-museum-of-art-marquette-university",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "Haggerty Museum of Art (Marquette University)",
+  "venue": null,
+  "organizer": "Haggerty Museum of Art, Marquette University",
+  "neighborhood": "Marquette / Near West Side",
+  "address": "1234 W. Tory Hill St.",
+  "city": "Milwaukee",
+  "zip": "53233",
+  "lat": 43.0369597,
+  "lng": -87.9278005,
+  "hours_variants": [
+   "Monday through Saturday: 10 a.m. to 4:30 p.m., Sunday: Closed. Closed for winter holidays after Dec 19, 2026; reopens Monday, January 4, 2027. Closed MLK Jr. Day.",
+   "Monday through Saturday: 10 a.m. to 4:30 p.m., Sunday: Closed. Closed for winter holidays after Sat Dec 19, 2026; reopens Mon Jan 4, 2027. Also closed MLK Jr. Day.",
+   "Monday through Saturday: 10 a.m. to 4:30 p.m.; Sunday: Closed. Closed for winter holidays after Sat Dec 19, 2026; reopens Mon Jan 4, 2027."
+  ],
+  "open_after_8pm": false,
+  "latest_close": "4:30 PM Mon-Sat",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Free and Open to the Public",
+   "Free and Open to the Public; 'exhibitions and programs are free and open to the public, unless otherwise noted'",
+   "The museum's exhibitions and programs are free and open to the public, unless otherwise noted."
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "None stated"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Reopens Monday, January 4, 2027 after winter closure; closed MLK Jr. Day (Jan 18)",
+  "promo_start": "2026-08-28",
+  "promo_end": "2027-03-20",
+  "official_url": "https://www.marquette.edu/haggerty-museum/",
+  "menu_url": null,
+  "booking_url": null,
+  "confirmed_facts": [
+   "Marquette's Haggerty pages confirm free admission, address 1234 W Tory Hill St, hours Mon-Sat 10-4:30, closed Sundays and MLK Day, reopening Jan 4, 2027.",
+   "Haggerty's own pages: free admission, Mon-Sat 10-4:30, 1234 W Tory Hill St, closed Dec 20, 2026 through Jan 3, 2027, reopening Jan 4, 2027; exhibitions on view through Mar 20, 2027; free Lot J parking.",
+   "Marquette's Haggerty pages state free admission, Mon-Sat 10-4:30, address 1234 W Tory Hill St, and a winter closure ending with reopening Mon Jan 4, 2027."
+  ],
+  "gaps": [
+   "Current exhibition titles/dates for January 2027 not read (exhibitions page not fetched).",
+   "Jan 18, 2027 (MLK Day) closure inferred from the stated 'follows Marquette University's holiday schedule' list. No January 2027 events read.",
+   "No drinks offering (museum); alcohol policy not stated."
+  ],
+  "agent_notes": [
+   "Closed Jan 1-3 and Jan 18, 2027.",
+   "operating_status 'temporarily closed' reflects the winter closure in effect on verification date; open again from Jan 4, 2027.",
+   "Closed Jan 1-3, 2027 (holiday closure); open from Jan 4."
+  ],
+  "discovery_notes": "Alcohol flag false based on it being a university gallery with no café mentioned; not an explicit page statement.",
+  "good_for_seed": [
+   "free art",
+   "lunch-break culture",
+   "solo reset"
+  ],
+  "food": null,
+  "venue_type": "university art museum (free)",
+  "duration": "self-paced",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "free",
+   "free-budget",
+   "indoor",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "jewish-museum-milwaukee-chosen-heroes-the-jewish-comics-expe-2027-01-12",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Jewish Museum Milwaukee — 'Chosen Heroes: The Jewish Comics Experience'",
+  "venue": "Daniel M. Soref Community Hall, Harry & Rose Samson Family JCC",
+  "organizer": "Jewish Museum Milwaukee",
+  "neighborhood": "Lower East Side / Museum Mile",
+  "address": "6255 N. Santa Monica Blvd.",
+  "city": "Whitefish Bay",
+  "zip": "53217",
+  "lat": 43.047951,
+  "lng": -87.8947464,
+  "hours_variants": [
+   "Mon-Thu 10:00 am-5:00 pm; Fri 10:00 am-3:00 pm; Sat Closed; Sun 12:00-4:00 pm. Closed Fri Jan 1 (New Year's); Dec 31 appointment only.",
+   "Museum: Mon-Thu 10-5; Fri 10-3; Sat closed; Sun 12-4. Closed Fri Jan 1; Thu Dec 31 appointment only.",
+   "Museum: Mon-Thu 10am-5pm; Fri 10am-3pm; Sat closed; Sun 12pm-4pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "5:00 PM Mon-Thu (museum); event ends 9:00 PM",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Adults $9.00; Seniors (60+) $8.00; Students $6.00; Youth (6-) Free; Members Free; Museums for All $3.00; Active Duty Military & Veterans Free. Museum Days Jan 21-31, 2027: 25% off admission. American Splendor screening Jan 12: Free (at JCC).",
+   "COST: Free (film screening). Museum admission: Adults $9, Seniors 60+ $8, Students $6, Museums for All $3, Youth 6 and under free; Museum Days Jan 21-31, 2027 25% off.",
+   "COST: Free (film screening). Museum admission: Adults $9; Seniors 60+ $8; Students $6; Museums for All $3; Youth 6 and under free; 25% off during Museum Days Jan 21-31, 2027"
+  ],
+  "min_price": 0,
+  "max_price": 9,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "None stated",
+   "None stated for event; film rated R",
+   "None stated for the event; film rated R"
+  ],
+  "reservations": true,
+  "date": "2027-01-12",
+  "dates": null,
+  "start": "19:00",
+  "end": "21:00",
+  "special": "American Splendor screening Jan 12 free at JCC; Museum Days 25% off admission Jan 21-31, 2027; Chosen Heroes exhibit Oct 16, 2026-May 16, 2027",
+  "promo_start": "2027-01-21",
+  "promo_end": "2027-01-31",
+  "official_url": "https://jewishmuseummilwaukee.org/event/american-splendor-film-screening-talkback/",
+  "menu_url": null,
+  "booking_url": "https://jccmilwaukee.my.site.com/s/registration",
+  "confirmed_facts": [
+   "JMM's events page lists the American Splendor Film Screening & Talkback on January 12, 2027, 7-9 PM, free; the event page places it at the JCC's Daniel M. Soref Community Hall with JCC registration. The Chosen Heroes exhibit runs Oct 16, 2026-May 16, 2027 at the museum.",
+   "The museum's own pages list 'American Splendor: Film Screening & Talkback' on Tuesday, January 12, 2027, 7-9 PM, Free, registration through the JCC, located at the JCC's Daniel M. Soref Community Hall. The Chosen Heroes exhibit runs Oct 16, 2026 - May 16, 2027 at the museum.",
+   "JMM pages confirm 'Chosen Heroes: The Jewish Comics Experience' runs Oct 16, 2026-May 16, 2027 at 1360 N Prospect Ave; museum open Tue Jan 12, 2027 10-5; adult admission $9; Museum Days 25% off Jan 21-31, 2027."
+  ],
+  "gaps": [
+   "JCC street address not shown on JMM pages (not copied from memory). Whether refreshments/alcohol are served not stated.",
+   "Could not read the JCC registration portal (JS shell) to confirm availability. Year on the event detail page is not printed; the events listing shows 2027 and the weekday matches.",
+   "Treated the row as the exhibit on Jan 12. Not free ($9 adults). Alcohol/reception policy not stated."
+  ],
+  "agent_notes": [
+   "Fixable: date/price are solid; the venue must be changed to the JCC (not 1360 N. Prospect) and the registration link is the JCC's. If the guide instead wants the museum itself, Museum Days 25% off (Jan 21-31) is the budget angle.",
+   "Material venue discrepancy: the event is not at the museum. If listed, the address must be the JCC. The exhibit itself at 1360 N Prospect is paid ($9 adult) with Museum Days 25% off Jan 21-31.",
+   "Only Jan 12 *event* (free film screening) is off-site at the JCC; editor should decide which the row means."
+  ],
+  "discovery_notes": "No regular free day listed. Event prices for Jan 12 and Jan 28 not stated.",
+  "good_for_seed": [
+   "comics fans",
+   "budget culture",
+   "solo"
+  ],
+  "food": null,
+  "venue_type": "history/culture museum",
+  "duration": "self-paced",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": "All three agents read the museum's own event page: free screening of 'American Splendor', Tuesday Jan 12, 2027, 7-9 PM, at the Daniel M. Soref Community Hall, JCC, 6255 N. Santa Monica Blvd., Whitefish Bay, registration via the JCC. Two agents marked CONTRADICTED because the packet placed it at the museum. Published with the JCC venue and address; the exhibit itself (at the museum, $9) is mentioned in the description.",
+  "tags": [
+   "date-night",
+   "event",
+   "free",
+   "free-budget",
+   "indoor",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "charles-allis-art-museum-free-first-thursday-jan-7-winter-ga-2027-01-07",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Charles Allis Art Museum — Free First Thursday (Jan 7) + Winter Gallery Night",
+  "venue": null,
+  "organizer": "Charles Allis Art Museum (Charles Allis & Villa Terrace Art Museums)",
+  "neighborhood": "Lower East Side / Museum Mile",
+  "address": "1801 N. Prospect Ave.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.0538282,
+  "lng": -87.8904894,
+  "hours_variants": [
+   "Thu & Fri 11 a.m.-5 p.m. (last entry 4:30); Sat 12-4 p.m. (last entry 3:30); Sun 1-4 p.m. (hours page) / Sunday only May-Sep (homepage). Closed Dec 21-Jan 2 and New Year's Day.",
+   "Thu & Fri 11 a.m.-5 p.m. (last entry 4:30); Sat 12-4 p.m. (last entry 3:30); Sun 1-4 p.m. (plan-your-visit page; homepage omits Sunday Oct-Apr). Closed New Year's Eve and New Year's Day.",
+   "Thursday & Friday 11 a.m.-5 p.m. (last entry 4:30); Saturday 12-4 p.m.; Sunday 1-4 p.m. (plan-your-visit page; homepage winter hours omit Sunday). Closed New Year's Eve/Day."
+  ],
+  "open_after_8pm": false,
+  "latest_close": "5:00 PM Thu-Fri; 8:00 PM Fri Jan 15, 2027 (Gallery Night)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Free Admission Thursday Jan 7, 2027 ('Free on the first Thursday of the month'); regular $15 adults/children 12+, $12 seniors/students/military, $20 with audio guide; Winter Gallery Night Jan 15 'free and open to all'",
+   "Free Admission Thursday Jan 7, 2027 ('The first Thursday of the month is always free'). Regular: $15 adults/12+; $12 seniors, students, military; $20 with audio guide; Museums for All free (up to 4).",
+   "Free Admission Thursday Jan 7, 2027 11:00 am-5:00 pm ('The first Thursday of the month is always free'). Regular: $15 adults and children 12+; $12 seniors/students/military; $20 with audio guide."
+  ],
+  "min_price": 0,
+  "max_price": 15,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "None stated"
+  ],
+  "reservations": false,
+  "date": "2027-01-07",
+  "dates": null,
+  "start": "11:00",
+  "end": "17:00",
+  "special": "Free Admission Thursday Jan 7, 2027 11 a.m.-5 p.m.; Winter Gallery Night @ The Allis Fri Jan 15, 2027 5-8 p.m. free (RSVP link); Winter Gallery Day Sat Jan 16 12-4 p.m.",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.charlesallis.org/",
+  "menu_url": null,
+  "booking_url": "https://www.charlesallis.org/events/?eid=415",
+  "confirmed_facts": [
+   "Charles Allis's own event page shows 'Free Admission Thursday' on January 7, 2027, 11 am-5 pm; the site states the first Thursday of every month is free; Winter Gallery Night Jan 15, 2027 5-8 pm is free.",
+   "Charles Allis's own site lists Free Admission Thursday on January 7, 2027, 11 a.m.-5 p.m., and Winter Gallery Night Jan 15, 2027 5-8 p.m. at 1801 N. Prospect Ave. Regular admission $15.",
+   "Charles Allis homepage lists 'Free Admission Thursday' on Jan 7, 2027 (11-5) and Winter Gallery Night Jan 15, 2027 (5-8 p.m.); address 1801 N. Prospect Ave.; first Thursdays always free; museum open."
+  ],
+  "gaps": [
+   "Alcohol at Gallery Night not mentioned.",
+   "Alcohol service at Gallery Night not stated. Hours page lists Sunday 1-4 while homepage says Sunday hours are summer-only (not material to Jan 7).",
+   "No statement on whether alcohol is served at Gallery Night. Homepage shows unfinished placeholder content ('This is the Body Text')."
+  ],
+  "agent_notes": [
+   "Gallery Night price not printed on the Allis page; Gallery Night MKE describes the citywide event as free."
+  ],
+  "discovery_notes": "Correction to brief: free day is FIRST THURSDAY, not first Wednesday. Minor conflict: hours page says closed Dec 21-Jan 2, yet events list a Jan 2 docent tour; confirm by phone (414) 296-1101. Workshop prices not captured.",
+  "good_for_seed": [
+   "free first Thursday",
+   "gallery night",
+   "mansion wandering"
+  ],
+  "food": null,
+  "venue_type": "historic mansion art museum",
+  "duration": "self-paced",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "free-budget",
+   "indoor",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "mitchell-park-domes-domes-after-dark-jan-2-2027-train-show-o-2027-01-02",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Mitchell Park Domes — Domes After Dark (Jan 2) & 2027 Train Show (opens Jan 16)",
+  "venue": null,
+  "organizer": "Milwaukee County Parks / Milwaukee Domes Alliance",
+  "neighborhood": "Clarke Square / Mitchell Park",
+  "address": "524 S. Layton Blvd.",
+  "city": "Milwaukee",
+  "zip": "53215",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Mon-Fri 9 AM-5 PM (last admission 4 PM); Sat, Sun & Holidays 9 AM-4 PM (last admission 3 PM); Domes After Dark (Holiday Late Hours) 9 AM-8 PM on Fri Nov 27, Sat Dec 19, Sat Dec 26, Sat Jan 2 (last admission 7 PM).",
+   "Mon-Fri 9 AM-5 PM (last admission 4); Sat, Sun & Holidays 9 AM-4 PM (last admission 3); Domes After Dark dates open until 8 PM (last admission 7)",
+   "Mon-Fri 9 AM-5 PM (last admission 4); Sat, Sun & holidays 9 AM-4 PM (last admission 3). Sat Jan 2, 2027: 9 AM-8 PM (Domes After Dark), last admission 7 PM."
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM Sat Jan 2, 2027 (Domes After Dark)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Adults $10.00 | $9.00 residents; Seniors 60+ $10.00 | $6.50 residents; Military/adults with disabilities/Juniors 3-12/Students $6.50; Children 2 & under Free. Domes After Dark entertainment 'Included with admission.' Tickets at the door only.",
+   "Included with admission. Adults $10.00 ($9.00 Milwaukee County residents); Seniors 60+ $10.00 ($6.50 residents); Juniors 3-12 $6.50; Students/Military/Adults with disabilities $6.50; Children 2 & under free.",
+   "Included with regular admission: Adults $10.00 ($9.00 Milwaukee County residents); Seniors 60+ $10.00 ($6.50 residents); Juniors 3-12 $6.50; Students/Military/Adults with disabilities $6.50; Children 2 & under Free. Tickets at the door only."
+  ],
+  "min_price": 0,
+  "max_price": 10,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "None stated",
+   "None; Juniors 3-12 rate, under 2 free",
+   "None; children 2 & under free"
+  ],
+  "reservations": false,
+  "date": "2027-01-02",
+  "dates": null,
+  "start": "09:00",
+  "end": "20:00",
+  "special": "Domes After Dark: Open Until 8 PM, Sat Jan 2, 2027, live evening entertainment (Latin Sound System 6:30-7:45 pm) included with admission. 2027 Train Show opens January 16, 2027 (runs to May 31); member preview Fri Jan 15 6-8 pm.",
+  "promo_start": "2027-01-02",
+  "promo_end": "2027-05-31",
+  "official_url": "https://milwaukeedomes.org/about-the-domes/plan-your-visit/",
+  "menu_url": null,
+  "booking_url": "https://milwaukeedomes.org/event/open-late/2027-01-02/",
+  "confirmed_facts": [
+   "Domes' own event page lists Domes After Dark on January 2, 2027, 9 am-8 pm, included with regular admission ($10 adult / $9 county resident). The 2027 Train Show opens Jan 16, 2027 per its event page.",
+   "Domes' own plan-your-visit page lists Domes After Dark on January 2, 2027, 9 am-8 pm, included with admission ($10 adult / $9 county resident; juniors $6.50; 2 and under free), tickets at the door only.",
+   "The Domes' plan-your-visit page lists Domes After Dark on Sat Jan 2, 2027 9 AM-8 PM included with admission ($10 adults/$9 residents), address 524 S. Layton Blvd., and the 2027 Train Show from mid-January to May 31."
+  ],
+  "gaps": [
+   "Alcohol/bar at Domes After Dark not mentioned on any page read. Packet name truncates 'train show o...'; use Jan 16 per the event page and flag the Jan 17 sidebar discrepancy.",
+   "Alcohol service during evening entertainment not stated. Train Show exact opening day ambiguous (Jan 16 vs 17).",
+   "No alcohol/cash-bar statement for the evening entertainment. Train Show opening day ambiguous (16 vs 17)."
+  ],
+  "agent_notes": [
+   "No free admission; budget-priced. Not online-ticketed.",
+   "Major WisDOT construction detours around the Domes; 27th Street Viaduct closed long-term."
+  ],
+  "discovery_notes": "NO free day for Milwaukee County residents appears on the official plan-your-visit page (residents get a discount, not a free day); could not confirm the 'last Thursday $5' county discount day on an official page (appeared only in a press release via search). Train Show banner says Jan 17, events list says Jan 16 — use Jan 16 with caveat. No renovation closure stated; 'Domes Reimagined' plan linked without closure dates. 27th St viaduct closed; detour via 35th St.",
+  "good_for_seed": [
+   "warm tropical escape",
+   "kids",
+   "budget date"
+  ],
+  "food": null,
+  "venue_type": "horticultural conservatory",
+  "duration": "self-paced",
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "free-budget",
+   "indoor",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "milwaukee-county-zoo-family-free-day-sat-jan-2-2027-2027-01-02",
+  "section": "free-budget",
+  "kind": "event",
+  "name": "Milwaukee County Zoo — Family Free Day (Sat Jan 2, 2027)",
+  "venue": null,
+  "organizer": "Milwaukee County Zoo (sponsored by Tri City National Bank & FOX6)",
+  "neighborhood": "West Side / Bluemound",
+  "address": "10001 W. Bluemound Rd.",
+  "city": "Milwaukee",
+  "zip": "53226",
+  "lat": 43.0326801,
+  "lng": -88.0371783,
+  "hours_variants": [
+   "Winter hours now through Feb. 28, 2027: Weekdays 9:30 a.m. to 2:30 p.m.; Weekends 9:30 a.m. to 4:30 p.m.",
+   "Winter hours now through Feb. 28, 2027: Weekdays 9:30 a.m.-2:30 p.m.; Weekends 9:30 a.m.-4:30 p.m. Closed Thanksgiving, Christmas Day, New Year's Day.",
+   "Winter hours now through Feb. 28, 2027: weekdays 9:30 a.m.-2:30 p.m.; weekends 9:30 a.m.-4:30 p.m. Parking lots open 8 a.m."
+  ],
+  "open_after_8pm": false,
+  "latest_close": "4:30 PM weekends",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Family Free Day Jan 2, 2027: 'All guests receive free admission (parking and regular attraction fees still apply).' Parking fee amount not shown; parking registered on-site via QR code.",
+   "Family Free Day: all guests receive free admission (parking and regular attraction fees still apply). General parking $15 plus service fee plus tax.",
+   "Free admission on Family Free Day; General Parking is $15 (plus service fee, plus tax)"
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "None",
+   "None stated"
+  ],
+  "reservations": false,
+  "date": "2027-01-02",
+  "dates": null,
+  "start": "09:30",
+  "end": "16:30",
+  "special": "2027 Family Free Days, sponsored by Tri City National Bank & WITI FOX6: January 2, February 6, March 6, October 2, November 6, December 4",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://milwaukeezoo.org/contact/faqs/",
+  "menu_url": null,
+  "booking_url": "https://tickets.milwaukeezoo.org/webstore/landingpage?CG=1&C=42",
+  "confirmed_facts": [
+   "The Zoo's FAQ lists January 2 among its 2027 Family Free Days (sponsored by Tri City National Bank & FOX6); winter weekend hours 9:30-4:30; parking $15 plus fees.",
+   "Zoo's own FAQ and events pages list Family Free Day on Saturday, January 2, 2027 with free admission for all (parking $15 + fees and attraction fees still apply); winter weekend hours 9:30-4:30; address 10001 W Bluemound Rd, 53226.",
+   "Zoo FAQ and events pages list Family Free Day on Sat Jan 2, 2027 with free admission for all guests (parking and attraction fees apply); winter weekend hours 9:30-4:30; address 10001 W Bluemound Rd."
+  ],
+  "gaps": [
+   "Regular admission prices not shown as text. Whether alcohol is sold on grounds not stated (only carry-in ban).",
+   "Whether alcohol is sold on grounds not stated (carry-ins prohibited). Winter admission prices for other days not read.",
+   "Parking fee amount and whether beer is sold in winter were not seen."
+  ],
+  "agent_notes": [
+   "Parking is not free on Family Free Day ($15 + fees).",
+   "Pricing basis free (admission); parking is the only cost."
+  ],
+  "discovery_notes": "Only ONE Family Free Day in Jan 2027 (Jan 2). Regular admission prices not obtainable (tickets.milwaukeezoo.org returned 403).",
+  "good_for_seed": [
+   "kids",
+   "free family day",
+   "winter walk"
+  ],
+  "food": null,
+  "venue_type": "zoo free admission day",
+  "duration": "self-paced",
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "america-s-black-holocaust-museum",
+  "section": "free-budget",
+  "kind": "place",
+  "name": "America's Black Holocaust Museum",
+  "venue": null,
+  "organizer": "America's Black Holocaust Museum (ABHM)",
+  "neighborhood": "Bronzeville",
+  "address": "401 W. N. Ave.",
+  "city": "Milwaukee",
+  "zip": "53212",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Sun-Mon closed; Tue-Thu 10:00 AM-5:00 PM; Fri-Sat 10:00 AM-3:00 PM",
+   "Sunday-Monday Closed; Tuesday-Thursday 10:00 AM-5:00 PM; Friday-Saturday 10:00 AM-3:00 PM. Closed Dec 25-26; open Sun Dec 27 for Kwanzaa Marketplace.",
+   "Tuesday-Thursday 10:00 AM-5:00 PM; Friday-Saturday 10:00 AM-3:00 PM; Sunday-Monday closed"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "5:00 PM Tue-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Adults 18 and up $7.00; Children ages 3-17 $5.00; Children under 3 free; guided tours $10/person (groups 10+), $7/person every Wednesday through May 17, 2027",
+   "Adults 18 and up $7.00; Children ages 3-17 $5.00; under 3 Free. Guided by Griot (docent) $10/person; discounted guided tours $7/person every Wednesday through May 17, 2027.",
+   "Adults 18+ $7.00; children ages 3-17 $5.00; under 3 free. Discounted guided tours $7/person every Wednesday through May 17, 2027 (chaperones free)."
+  ],
+  "min_price": 0,
+  "max_price": 7,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "Adult rate 18+; child rate 3-17; under 3 free",
+   "None",
+   "None stated"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Discounted guided tours $7/person every Wednesday through May 17, 2027 (groups of 10+)",
+  "promo_start": null,
+  "promo_end": "2027-05-17",
+  "official_url": "https://www.abhmuseum.org/visit/",
+  "menu_url": null,
+  "booking_url": "https://www.abhmuseum.org/tours/",
+  "confirmed_facts": [
+   "ABHM's visit page confirms address, hours (Tue-Thu 10-5, Fri-Sat 10-3), and admission $7 adults / $5 ages 3-17 / under 3 free.",
+   "ABHM's own visit page: 401 W. North Avenue, 53212; Tue-Thu 10-5, Fri-Sat 10-3; admission $7 adults / $5 ages 3-17 / under 3 free; no timed ticket required for general visits.",
+   "ABHM visit page shows the museum operating at 401 W North Avenue, Tue-Thu 10-5 and Fri-Sat 10-3, admission $7 adults / $5 ages 3-17."
+  ],
+  "gaps": [
+   "No January 2027 closures listed; no free day. Alcohol not mentioned.",
+   "No January 2027 closures listed; did not read a separate events page.",
+   "No January 2027 events listed; alcohol not mentioned."
+  ],
+  "agent_notes": [
+   "Budget (not free) admission.",
+   "Budget rather than free listing."
+  ],
+  "discovery_notes": "Correction to brief: ABHM is NOT free ($7 adults). No free day listed.",
+  "good_for_seed": [
+   "MLK weekend reflection",
+   "budget history visit"
+  ],
+  "food": null,
+  "venue_type": "history museum",
+  "duration": "self-paced",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "free-budget",
+   "indoor",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ }
+]

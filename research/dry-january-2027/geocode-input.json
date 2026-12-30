@@ -1,0 +1,1688 @@
+[
+ {
+  "id": "lakefront-brewery",
+  "address": "1872 N Commerce St",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "eagle-park-brewing-company-hamilton",
+  "address": "823 E Hamilton St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "third-space-brewing",
+  "address": "1505 W St. Paul Ave",
+  "city": "Milwaukee",
+  "zip": "53233"
+ },
+ {
+  "id": "indeed-brewing-company-milwaukee-taproom",
+  "address": "530 S 2nd St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "mobcraft-beer",
+  "address": "505 S 5th St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "broken-bat-brewing-co",
+  "address": "135 E Pittsburgh Ave",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "black-husky-brewing",
+  "address": "909 E Locust St",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "amorphic-beer",
+  "address": "3700 N Fratney St",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "dead-bird-brewing-company",
+  "address": "1726 Dr. William Finlayson St",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "pilot-project-brewing-milwaukee",
+  "address": "1128 N 9th St",
+  "city": "Milwaukee",
+  "zip": "53233"
+ },
+ {
+  "id": "sprecher-brewing-co-taproom-gift-shop",
+  "address": "701 W Glendale Ave",
+  "city": "Glendale",
+  "zip": "53209"
+ },
+ {
+  "id": "the-explorium-brewpub-third-ward-greendale-wauwatosa",
+  "address": "143 W St. Paul Ave (Third Ward); 5300 S 76th St Unit 1450A (Greendale); 11200 W Burleigh St (Wauwatosa)",
+  "city": "Milwaukee",
+  "zip": "53203 / 53129 / 53222"
+ },
+ {
+  "id": "water-street-brewery",
+  "address": "1251 Gateway Dr (Grafton); 3191 Golf Rd (Delafield); 140 W Town Square Way (Oak Creek)",
+  "city": "Grafton",
+  "zip": "53024 / 53018 / 53154"
+ },
+ {
+  "id": "great-lakes-distillery-tasting-room",
+  "address": "616 W Virginia St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "lion-s-tail-brewing-co-wauwatosa",
+  "address": "8520 W North Ave",
+  "city": "Wauwatosa",
+  "zip": "53226"
+ },
+ {
+  "id": "draft-vessel-shorewood",
+  "address": "4417 N Oakland Ave",
+  "city": "Shorewood",
+  "zip": "53211"
+ },
+ {
+  "id": "ray-s-wine-spirits",
+  "address": "8930 W North Ave (Wauwatosa); 7555 W Mequon Rd (Mequon)",
+  "city": "Wauwatosa",
+  "zip": "53226 / 53092"
+ },
+ {
+  "id": "discount-liquor",
+  "address": "5031 W Oklahoma Ave (Milwaukee); 919 N Barstow Ave (Waukesha)",
+  "city": "Milwaukee",
+  "zip": "53219 / 53186"
+ },
+ {
+  "id": "downer-wine-spirits",
+  "address": "2638 N Downer Ave",
+  "city": "Milwaukee",
+  "zip": "53211"
+ },
+ {
+  "id": "thief-wine-shop-bar-milwaukee-public-market",
+  "address": "400 N Water St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "waterford-wine-spirits",
+  "address": "2120 N Farwell Ave (Milwaukee); 631 Genesee St (Delafield)",
+  "city": "Milwaukee",
+  "zip": "53202 / 53018"
+ },
+ {
+  "id": "honeybee-sage-wellness-apothecary-cafe",
+  "address": "1819 N Dr. Martin Luther King Jr. Dr (per Shepherd Express",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "canary-coffee-bar",
+  "address": "720 N Old World 3rd St",
+  "city": "Milwaukee",
+  "zip": "53203"
+ },
+ {
+  "id": "haven-cafe",
+  "address": "1201 N Van Buren St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "azal-coffee",
+  "address": "1318 S 1st St (Freshwater Plaza)",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "rochambo-coffee-tea-house",
+  "address": "1317 E Brady St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "anodyne-coffee-bay-view",
+  "address": "2920 S Kinnickinnic Ave",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "anodyne-coffee-walker-s-point-roastery",
+  "address": "224 W Bruce St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "anodyne-coffee-milwaukee-public-market",
+  "address": "400 N Water St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "colectivo-coffee-lakefront",
+  "address": "1701 N Lincoln Memorial Dr",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "stone-creek-coffee-downer-cafe-kitchen",
+  "address": "2650 N Downer Ave",
+  "city": "Milwaukee",
+  "zip": "53211"
+ },
+ {
+  "id": "fiddleheads-coffee-roasters-wauwatosa",
+  "address": "8807 W North Ave",
+  "city": "Wauwatosa",
+  "zip": "53226"
+ },
+ {
+  "id": "vennture-brew-co",
+  "address": "5519 W North Ave",
+  "city": "Milwaukee",
+  "zip": "53208"
+ },
+ {
+  "id": "discourse-coffee-workshop-downtown",
+  "address": "1016 N Broadway (Toast lists 1020 N Broadway)",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "jasher-s-organic-tea-house",
+  "address": "2680 S Kinnickinnic Ave (rear of Joyce Skylight Court)",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "indulgence-chocolatiers-walker-s-point-kitchen-shop-pairing-",
+  "address": "211 S 2nd St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "haraz-coffee-house-milwaukee",
+  "address": "2900 N Oakland Ave",
+  "city": "Milwaukee",
+  "zip": "53211"
+ },
+ {
+  "id": "valentine-coffee-co-third-ward",
+  "address": "189 N Milwaukee St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "pilcrow-coffee-tasting-room",
+  "address": "416 W Walnut St",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "up-down-mke",
+  "address": "615 E Brady St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "summer-of-85",
+  "address": "2213 N Martin Luther King Jr Dr",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "landmark-lanes",
+  "address": "2220 N Farwell Ave",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "bowlero-wauwatosa",
+  "address": "11737 W Burleigh St",
+  "city": "Wauwatosa",
+  "zip": "53222"
+ },
+ {
+  "id": "dave-buster-s-wauwatosa",
+  "address": "2201 N Mayfair Rd",
+  "city": "Wauwatosa",
+  "zip": "53226"
+ },
+ {
+  "id": "amped-private-suite-karaoke",
+  "address": "910 W Juneau Ave",
+  "city": "Milwaukee",
+  "zip": "53233"
+ },
+ {
+  "id": "tabletop-bookshelf",
+  "address": "134 W Pittsburgh Ave",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "purple-door-ice-cream-walker-s-point",
+  "address": "205 S 2nd St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "kopp-s-frozen-custard",
+  "address": "5373 N Port Washington Rd (Glendale); also 7631 W Layton Ave",
+  "city": "Glendale",
+  "zip": "53217"
+ },
+ {
+  "id": "gilles-frozen-custard",
+  "address": "7515 W Bluemound Rd",
+  "city": "Milwaukee",
+  "zip": "53213"
+ },
+ {
+  "id": "real-chili",
+  "address": "419 E Wells St (East Town); 1625 W Wells St (Marquette)",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "oakland-gyros",
+  "address": "2867 N Oakland Ave (also 530 W Layton Ave)",
+  "city": "Milwaukee",
+  "zip": "53211"
+ },
+ {
+  "id": "ma-fischer-s",
+  "address": "2214 N Farwell Ave",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "the-laughing-tap",
+  "address": "761 N Jefferson St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "cactus-club",
+  "address": "2496 S Wentworth Ave",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "milwaukee-turners-gym-turner-hall",
+  "address": "1034 N Vel R. Phillips Ave",
+  "city": "Milwaukee",
+  "zip": "53203"
+ },
+ {
+  "id": "la-gozadera-social-mke-at-the-cooperage",
+  "address": "822 S Water St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "pettit-national-ice-center-public-skating",
+  "address": "500 S 84th St",
+  "city": "Milwaukee",
+  "zip": "53214"
+ },
+ {
+  "id": "braise-basics-hands-on-cooking-classes-january-2027",
+  "address": "1101 S. 2nd St.",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "kitchen-basics-braise-3-part-saturday-morning-series",
+  "address": "1101 S. 2nd St.",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "pop-in-pour-candle-making-session",
+  "address": "608 N. Broadway",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "candle-making-workshop-dried-floral-magnet-acrylic-mini-canv",
+  "address": "2289 Ludington Ave.",
+  "city": "Wauwatosa",
+  "zip": "53226"
+ },
+ {
+  "id": "cupping-tasting-the-perfect-cup-public-coffee-class",
+  "address": "422 N. 5th St.",
+  "city": "Milwaukee",
+  "zip": "53203"
+ },
+ {
+  "id": "escape-rooms-the-apartment-the-dig-the-agency-the-rec-room",
+  "address": "222 E. Erie St.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "private-escape-rooms-the-kidnapping-mystery-mansion-bomb-squ",
+  "address": "4125 N. 124th St.",
+  "city": "Brookfield",
+  "zip": "53005"
+ },
+ {
+  "id": "axe-throwing-at-northsouth-club",
+  "address": "230 E. Pittsburgh Ave.",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "indoor-rock-climbing-day-pass",
+  "address": "613 S. 2nd St. (Walker's Point); 2220 N. Commerce St. (Milwaukee); 21250 W. Capitol Dr. (Brookfield)",
+  "city": "Milwaukee",
+  "zip": "53204 / 53212 / 53072"
+ },
+ {
+  "id": "pickleball-open-play-indoor-fieldhouse",
+  "address": "6000 W. Ryan Rd.",
+  "city": "Franklin",
+  "zip": "53132"
+ },
+ {
+  "id": "slice-of-ice-outdoor-skating",
+  "address": "920 N. Water St.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "comedysportz-match-improv",
+  "address": "420 S. 1st St.",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "stand-up-headliners-preacher-lawson-jan-15-17-russell-peters",
+  "address": "20110 Lower Union St.",
+  "city": "Brookfield",
+  "zip": "53045"
+ },
+ {
+  "id": "john-proctor-is-the-villain",
+  "address": "108 E. Wells St.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "dear-evan-hansen",
+  "address": "158 N. Broadway",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "songs-without-words-or-the-mendelssohn-play-locally-grown-ne",
+  "address": "158 N. Broadway",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "the-great-leap-lauren-yee",
+  "address": "255 S. Water St.",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "winnie-the-pooh-forever-friends-world-premiere-musical",
+  "address": "929 N. Water St. (Marcus Center); First Stage offices 325 W. Walnut St.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "buena-vista-social-club-broadway-tour",
+  "address": "929 N. Water St.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "guitar-celebration-from-rodrigo-to-zappa-mso-classics-cl-7",
+  "address": "212 W. Wisconsin Ave.",
+  "city": "Milwaukee",
+  "zip": "53203"
+ },
+ {
+  "id": "mke-mix-art-moves",
+  "address": "128 N. Jackson St.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "cake-and-constellations-pride-night-fly-me-to-the-moon-janua",
+  "address": "1900 E. Kenwood Blvd. (Physics Building)",
+  "city": "Milwaukee",
+  "zip": "53211"
+ },
+ {
+  "id": "discovery-world-daytime-science-aquarium",
+  "address": "500 N. Harbor Dr.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "mitchell-park-domes-domes-after-dark-jan-2-2027-train-show",
+  "address": "524 S. Layton Blvd.",
+  "city": "Milwaukee",
+  "zip": "53215"
+ },
+ {
+  "id": "harley-davidson-museum-marquette-thursdays-radio-show",
+  "address": "400 W. Canal St.",
+  "city": "Milwaukee",
+  "zip": "53203"
+ },
+ {
+  "id": "social-and-private-sauna-sessions-at-mckinley-marina",
+  "address": "1750 N. Lincoln Memorial Dr. (McKinley Marina)",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "doubles-couples-massage-relax-me-or-deep-tissue-yoga-balm",
+  "address": "424 E. Wisconsin Ave.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "constellations-mythologies-quadrantids-meteor-shower-night-a",
+  "address": "1111 E. Brown Deer Rd.",
+  "city": "Bayside",
+  "zip": "53217"
+ },
+ {
+  "id": "brewery-tour-with-non-alcoholic-option-root-beer-soda",
+  "address": "1872 N. Commerce St.",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "n-a-day-2027-a-dry-january-beverage-festival-2027-01-03",
+  "address": "822 S. Water St.",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "4th-annual-mocktail-dinner-at-onesto-2027-01-20",
+  "address": "221 N. Broadway",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "na-wines-for-dry-january-wine-101-na-study-of-styles-2027-01-11",
+  "address": "2200 N. Terrace Ave.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "the-annual-spirit-free-dinner-at-lupi-iris-2027-01-23",
+  "address": "777 N. Van Buren St.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "zero-proof-maximum-flavor-the-art-of-non-alcoholic-cocktails-2027-01-20",
+  "address": "400 N. Water St.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "boone-crockett-dry-january-na-drink-specials",
+  "address": "818 S. Water St.",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "boone-crockett",
+  "address": "818 S Water St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "pufferfish",
+  "address": "411 E Mason St (6th floor",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "central-standard-crafthouse-kitchen",
+  "address": "320 E Clybourn St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "centraal-grand-caf-tappery",
+  "address": "2306 S Kinnickinnic Ave",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "caf-benelux",
+  "address": "346 N Broadway",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "caf-hollander-downer-ave",
+  "address": "2608 N Downer Ave",
+  "city": "Milwaukee",
+  "zip": "53211"
+ },
+ {
+  "id": "lost-whale",
+  "address": "2151 S Kinnickinnic Ave",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "foundation",
+  "address": "2718 N Bremen St",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "odd-duck",
+  "address": "939 S 2nd St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "blu-the-pfister-hotel",
+  "address": "424 E Wisconsin Ave (23rd floor)",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "lobby-lounge-the-pfister-hotel",
+  "address": "424 E Wisconsin Ave",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "the-bar-at-saint-kate",
+  "address": "139 E Kilbourn Ave",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "palomino",
+  "address": "2491 S Superior St",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "la-merenda",
+  "address": "125 E National Ave",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "movida-hotel-madrid",
+  "address": "600 S 6th St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "onesto",
+  "address": "221 N Broadway",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "blue-bat-kitchen-tequilaria",
+  "address": "249 N Water St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "goodkind",
+  "address": "2457 S Wentworth Ave",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "sanford",
+  "address": "1547 N Jackson St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "birch",
+  "address": "459 E Pleasant St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "third-coast-provisions",
+  "address": "724 N Milwaukee St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "the-mothership",
+  "address": "2301 S Logan Ave",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "agency-cocktail-lounge",
+  "address": "817 N Marshall St (Dubbel Dutch hotel)",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "morel",
+  "address": "430 S 2nd St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "burnhearts",
+  "address": "2599 S Logan Ave",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "the-pasta-tree-restaurant-wine-bar",
+  "address": "1503 N Farwell Ave",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "bacchus-a-bartolotta-restaurant",
+  "address": "925 E. Wells Street",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "the-bridgewater-modern-grill",
+  "address": "2011 S 1st St",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "the-edison-kitchen-cocktails",
+  "address": "322 N Broadway",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "buckley-s-restaurant-bar",
+  "address": "801 N. Cass St.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "zarletti-downtown",
+  "address": "741 N Milwaukee St",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "caf-coraz-n",
+  "address": "3129 N Bremen St. (Riverwest); 4102 W Bradley Rd (Brown Deer)",
+  "city": "Milwaukee",
+  "zip": "53212 / 53209"
+ },
+ {
+  "id": "belair-cantina",
+  "address": "1935 N Water St (Water St); 6817 W North Ave (Wauwatosa); 2625 N Downer Ave; 410 W Town Square Way (Oak Creek); 250 High St (Brookfield)",
+  "city": "Milwaukee",
+  "zip": "53202 / 53213 / 53211 / 53154 / 53045"
+ },
+ {
+  "id": "la-dama-mexican-kitchen",
+  "address": "839 South 2nd Street",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "bar-centro-centro-cafe",
+  "address": "804 E. Center St.",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "caf-hollander-wauwatosa-village",
+  "address": "7677 W State St",
+  "city": "Wauwatosa",
+  "zip": "53213"
+ },
+ {
+  "id": "caf-hollander-brookfield-corners",
+  "address": "20150 Union Street",
+  "city": "Brookfield",
+  "zip": "53045"
+ },
+ {
+  "id": "caf-hollander-mequon",
+  "address": "5900 W Mequon Rd",
+  "city": "Mequon",
+  "zip": "53092"
+ },
+ {
+  "id": "buckatabon-tavern-supper-club",
+  "address": "7700 Harwood Ave",
+  "city": "Wauwatosa",
+  "zip": "53213"
+ },
+ {
+  "id": "tofte-s-table",
+  "address": "331 Riverfront Street",
+  "city": "Waukesha",
+  "zip": "53189"
+ },
+ {
+  "id": "people-s-park",
+  "address": "337 W Main Street",
+  "city": "Waukesha",
+  "zip": "53186"
+ },
+ {
+  "id": "parkside-23",
+  "address": "2300 Pilgrim Square Dr",
+  "city": "Brookfield",
+  "zip": "53005"
+ },
+ {
+  "id": "highland-house",
+  "address": "12741 North Port Washington Road",
+  "city": "Mequon",
+  "zip": "53092"
+ },
+ {
+  "id": "cooper-s-hawk-winery-restaurant-brookfield",
+  "address": "15 S Moorland Rd",
+  "city": "Brookfield",
+  "zip": "53005"
+ },
+ {
+  "id": "eddie-martini-s",
+  "address": "8612 W Watertown Plank Rd",
+  "city": "Wauwatosa",
+  "zip": "53226"
+ },
+ {
+  "id": "joey-gerard-s-a-bartolotta-supper-club",
+  "address": "5601 Broad Street",
+  "city": "Greendale",
+  "zip": "53129"
+ },
+ {
+  "id": "fleming-s-prime-steakhouse-wine-bar-brookfield",
+  "address": "15665 West Bluemound Road",
+  "city": "Brookfield",
+  "zip": "53005"
+ },
+ {
+  "id": "jake-s-restaurant",
+  "address": "21445 Gumina Road",
+  "city": "Pewaukee",
+  "zip": "53072"
+ },
+ {
+  "id": "mr-b-s-a-bartolotta-steakhouse-mequon",
+  "address": "11120 N Cedarburg Road",
+  "city": "Mequon",
+  "zip": "53092"
+ },
+ {
+  "id": "zarletti-mequon",
+  "address": "1515 W Mequon Rd.",
+  "city": "Mequon",
+  "zip": "53092"
+ },
+ {
+  "id": "jack-pandl-s-whitefish-bay-inn",
+  "address": "1319 East Henry Clay Street",
+  "city": "Whitefish Bay",
+  "zip": "53217"
+ },
+ {
+  "id": "five-o-clock-steakhouse",
+  "address": "2416 West State Street",
+  "city": "Milwaukee",
+  "zip": "53233"
+ },
+ {
+  "id": "mader-s",
+  "address": "1041 N Old World 3rd St",
+  "city": "Milwaukee",
+  "zip": "53203"
+ },
+ {
+  "id": "cafe-corazon-brown-deer",
+  "address": "4102 W. Bradley Rd.",
+  "city": "Brown Deer",
+  "zip": "53209"
+ },
+ {
+  "id": "the-stillery-grafton",
+  "address": "1304 12th Ave",
+  "city": "Grafton",
+  "zip": "53024"
+ },
+ {
+  "id": "the-explorium-brewpub-greendale-southridge",
+  "address": "5300 S 76th St",
+  "city": "Greendale",
+  "zip": "53129"
+ },
+ {
+  "id": "le-r-ve-patisserie-caf",
+  "address": "7610 Harwood Ave",
+  "city": "Wauwatosa",
+  "zip": "53213"
+ },
+ {
+  "id": "cubanitas-drexel-town-square",
+  "address": "7973 S Main St",
+  "city": "Oak Creek",
+  "zip": "53154"
+ },
+ {
+  "id": "artisan-179",
+  "address": "179 W. Wisconsin Ave",
+  "city": "Pewaukee",
+  "zip": "53072"
+ },
+ {
+  "id": "the-fermentorium-brewery-tasting-room-cedarburg-five-corners",
+  "address": "7481 WI-60 Trunk",
+  "city": "Cedarburg",
+  "zip": "53012"
+ },
+ {
+  "id": "water-street-brewery-delafield",
+  "address": "3191 Golf Road",
+  "city": "Delafield",
+  "zip": "53018"
+ },
+ {
+  "id": "water-street-brewery-grafton",
+  "address": "1251 Gateway Dr",
+  "city": "Grafton",
+  "zip": "53024"
+ },
+ {
+  "id": "hop-yard-ale-works-the-falls",
+  "address": "N88W16521 Main Street (address inferred from gift-card URL slug; not printed on page)",
+  "city": "Menomonee Falls",
+  "zip": "53051"
+ },
+ {
+  "id": "foxtown-brewing",
+  "address": "6411 W Mequon Rd",
+  "city": "Mequon",
+  "zip": "53092"
+ },
+ {
+  "id": "water-street-brewery-oak-creek",
+  "address": "140 W Town Square Way",
+  "city": "Oak Creek",
+  "zip": "53154"
+ },
+ {
+  "id": "reefpoint-brew-house",
+  "address": "2 Christopher Columbus Causeway",
+  "city": "Racine",
+  "zip": "53403"
+ },
+ {
+  "id": "the-landing-at-hoyt-park-winter-beer-garden-in-the-grand-hal",
+  "address": "1800 Swan Blvd",
+  "city": "Wauwatosa",
+  "zip": "53226"
+ },
+ {
+  "id": "blue-collar-coffee-co-delafield",
+  "address": "523 Milwaukee St.",
+  "city": "Delafield",
+  "zip": "53018"
+ },
+ {
+  "id": "qahwah-house-oak-creek",
+  "address": "7981 S 6th St",
+  "city": "Oak Creek",
+  "zip": "53154"
+ },
+ {
+  "id": "java-dock-cafe",
+  "address": "116 West Grand Avenue",
+  "city": "Port Washington",
+  "zip": "53074"
+ },
+ {
+  "id": "fiddleheads-coffee-roasters-thiensville-riverside-cafe",
+  "address": "192 S Main St",
+  "city": "Thiensville",
+  "zip": "53092"
+ },
+ {
+  "id": "cafe-de-arts",
+  "address": "830 W. St. Paul Ave.",
+  "city": "Waukesha",
+  "zip": "53188"
+ },
+ {
+  "id": "the-steaming-cup",
+  "address": "340 W Main St",
+  "city": "Waukesha",
+  "zip": "53186"
+ },
+ {
+  "id": "stone-creek-coffee-whitefish-bay-cafe-and-kitchen",
+  "address": "527 E Silver Spring Dr",
+  "city": "Whitefish Bay",
+  "zip": "53217"
+ },
+ {
+  "id": "cedarburg-cultural-center",
+  "address": "W62 N546 Washington Ave",
+  "city": "Cedarburg",
+  "zip": "53012"
+ },
+ {
+  "id": "circle-b-recreation",
+  "address": "6261 Highway 60",
+  "city": "Cedarburg",
+  "zip": "53012"
+ },
+ {
+  "id": "crystal-ridge-snow-tubing-skiing-glow-tubing",
+  "address": "7011 S Ballpark Dr",
+  "city": "Franklin",
+  "zip": "53132"
+ },
+ {
+  "id": "luxe-golf-bays",
+  "address": "7065 S Ballpark Dr",
+  "city": "Franklin",
+  "zip": "53132"
+ },
+ {
+  "id": "hawaii-fluid-art-glendale-bayshore",
+  "address": "5681 N Bayshore Dr",
+  "city": "Glendale",
+  "zip": "53217"
+ },
+ {
+  "id": "schauer-arts-center-january-2027-shows-incl-guys-on-ice-2027-01-23",
+  "address": "147 N. Rural Street",
+  "city": "Hartford",
+  "zip": "53027"
+ },
+ {
+  "id": "just-kiln-time-paint-your-own-pottery",
+  "address": "N88W16683 Appleton Ave",
+  "city": "Menomonee Falls",
+  "zip": "53051"
+ },
+ {
+  "id": "wanaki-golf-course-indoor-golf-simulators",
+  "address": "N50 W20830 Lisbon Road",
+  "city": "Menomonee Falls",
+  "zip": "53051"
+ },
+ {
+  "id": "oconomowoc-arts-center-january-2027-main-stage-shows-2027-01-09",
+  "address": "641 E. Forest Street",
+  "city": "Oconomowoc",
+  "zip": "53066"
+ },
+ {
+  "id": "art-perspective-gallery-january-2027-workshops",
+  "address": "226 East Main Street",
+  "city": "Port Washington",
+  "zip": "53074"
+ },
+ {
+  "id": "racine-theatre-guild-god-of-carnage",
+  "address": "2519 Northwestern Ave",
+  "city": "Racine",
+  "zip": "53404"
+ },
+ {
+  "id": "blind-dating-at-happy-hour-waukesha-civic-theatre-mainstage-2027-01-29",
+  "address": "264 W Main St.",
+  "city": "Waukesha",
+  "zip": "53186"
+ },
+ {
+  "id": "fun-home-outskirts-theatre-co-at-waukesha-civic-theatre-2027-01-08",
+  "address": "264 W Main St.",
+  "city": "Waukesha",
+  "zip": "53186"
+ },
+ {
+  "id": "slingshot-bar-bars-recreation",
+  "address": "6325 W. National Ave.",
+  "city": "West Allis",
+  "zip": "53214"
+ },
+ {
+  "id": "cedarburg-performing-arts-center-the-boulevards-rock-roll-is-2027-01-09",
+  "address": "W68 N611 Evergreen Blvd (CPAC administration/mailing address at Cedarburg High School)",
+  "city": "Cedarburg",
+  "zip": "53012"
+ },
+ {
+  "id": "lapham-peak-candlelight-hike-ski-2027",
+  "address": "W329 N846 County Highway C (Homestead Hollow area",
+  "city": "Delafield",
+  "zip": "53018"
+ },
+ {
+  "id": "sunset-playhouse-lobby-hero-studio-theatre",
+  "address": "700 Wall Street",
+  "city": "Elm Grove",
+  "zip": "53122"
+ },
+ {
+  "id": "brews-and-snowshoes-at-wehr-nature-center",
+  "address": "9701 W College Ave",
+  "city": "Franklin",
+  "zip": "53132"
+ },
+ {
+  "id": "adventure-rock-brookfield",
+  "address": "21250 W Capitol Drive",
+  "city": "Brookfield",
+  "zip": "53072"
+ },
+ {
+  "id": "eble-park-ice-arena-public-glow-skating-2027-01-01",
+  "address": "19400 W Bluemound Rd (Eble Park)",
+  "city": "Brookfield",
+  "zip": "53045"
+ },
+ {
+  "id": "the-corners-of-brookfield-winter-yoga-series",
+  "address": "20111 W. Bluemound Road",
+  "city": "Brookfield",
+  "zip": "53045"
+ },
+ {
+  "id": "lapham-peak-unit-kettle-moraine-state-forest-lighted-xc-ski-",
+  "address": "W329 N846 County Hwy C",
+  "city": "Delafield",
+  "zip": "53018"
+ },
+ {
+  "id": "naga-waukee-park-ice-arena-public-skating",
+  "address": "2699 Golf Rd",
+  "city": "Delafield",
+  "zip": "53018"
+ },
+ {
+  "id": "guided-forest-bathing-at-wehr-nature-center-2027-01-10",
+  "address": "9701 W College Ave",
+  "city": "Franklin",
+  "zip": "53132"
+ },
+ {
+  "id": "mullett-ice-center-public-skate",
+  "address": "700 North Ave.",
+  "city": "Hartland",
+  "zip": "53029"
+ },
+ {
+  "id": "peace-yoga-studio-wellness-center",
+  "address": "N89 W16800 Appleton Ave",
+  "city": "Menomonee Falls",
+  "zip": "53051"
+ },
+ {
+  "id": "pickleball-kingdom-menomonee-falls",
+  "address": "N58 W14900 Shawn Circle",
+  "city": "Menomonee Falls",
+  "zip": "53051"
+ },
+ {
+  "id": "retzer-nature-center-winter-programs-snowshoe-rental-2027-01-23",
+  "address": "S14W28167 Madison St",
+  "city": "Waukesha",
+  "zip": "53188"
+ },
+ {
+  "id": "harry-rose-samson-family-jewish-community-center-jcc-open-ho-2027-01-03",
+  "address": "6255 N Santa Monica Blvd",
+  "city": "Whitefish Bay",
+  "zip": "53217"
+ },
+ {
+  "id": "brookfield-public-library-january-2027-adult-programs",
+  "address": "1900 N. Calhoun Road",
+  "city": "Brookfield",
+  "zip": "53005"
+ },
+ {
+  "id": "brown-deer-park-sledding-cross-country-ski-snowshoe-trails",
+  "address": "7835 N Green Bay Rd",
+  "city": "Brown Deer",
+  "zip": "53209"
+ },
+ {
+  "id": "brown-deer-public-library-january-2027-adult-programs-2027-01-12",
+  "address": "4301 W Brown Deer Rd",
+  "city": "Brown Deer",
+  "zip": "53223"
+ },
+ {
+  "id": "cedarburg-art-museum",
+  "address": "W63 N675 Washington Ave",
+  "city": "Cedarburg",
+  "zip": "53012"
+ },
+ {
+  "id": "cedarburg-public-library-winter-reading-program-2027",
+  "address": "W63 N589 Hanover Ave",
+  "city": "Cedarburg",
+  "zip": "53012"
+ },
+ {
+  "id": "elm-grove-public-library-january-2027-programs",
+  "address": "13600 Juneau Boulevard",
+  "city": "Elm Grove",
+  "zip": "53122"
+ },
+ {
+  "id": "franklin-public-library-january-2027-programs",
+  "address": "9151 W Loomis Rd",
+  "city": "Franklin",
+  "zip": "53132"
+ },
+ {
+  "id": "germantown-community-library-winter-reading-program-adult-pr",
+  "address": "N112W16957 Mequon Rd",
+  "city": "Germantown",
+  "zip": "53022"
+ },
+ {
+  "id": "kletzsch-park-sledding-hill",
+  "address": "6560 N Milwaukee River Pkwy",
+  "city": "Glendale",
+  "zip": "53209"
+ },
+ {
+  "id": "boerner-botanical-gardens-off-season-whitnall-park",
+  "address": "9400 Boerner Dr",
+  "city": "Hales Corners",
+  "zip": "53130"
+ },
+ {
+  "id": "kenosha-harbormarket-indoor-winter-market",
+  "address": "913 57th St (Reuther High School Gymnasium)",
+  "city": "Kenosha",
+  "zip": "53140"
+ },
+ {
+  "id": "mequon-nature-preserve",
+  "address": "8200 W County Line Rd",
+  "city": "Mequon",
+  "zip": "53097"
+ },
+ {
+  "id": "new-berlin-public-library-january-2027-programs",
+  "address": "15105 Library Lane",
+  "city": "New Berlin",
+  "zip": "53151"
+ },
+ {
+  "id": "oconomowoc-public-library-free-january-2027-adult-programs-2027-01-04",
+  "address": "200 W. South St.",
+  "city": "Oconomowoc",
+  "zip": "53066"
+ },
+ {
+  "id": "port-washington-historical-society-resource-center-exhibits",
+  "address": "205 N Franklin St",
+  "city": "Port Washington",
+  "zip": "53074"
+ },
+ {
+  "id": "port-washington-winter-market-at-inventors-brewpub-edison-ha",
+  "address": "305 E Washington St",
+  "city": "Port Washington",
+  "zip": "53074"
+ },
+ {
+  "id": "w-j-niederkorn-library-free-january-programs",
+  "address": "316 W Grand Ave",
+  "city": "Port Washington",
+  "zip": "53074"
+ },
+ {
+  "id": "shorewood-public-library-dungeon-crawl-classics-for-adults-2027-01-07",
+  "address": "3920 N Murray Ave",
+  "city": "Shorewood",
+  "zip": "53211"
+ },
+ {
+  "id": "shorewood-winter-farmers-market-2027-01-03",
+  "address": "2107 E Capitol Dr (The Atrium)",
+  "city": "Shorewood",
+  "zip": "53211"
+ },
+ {
+  "id": "waukesha-county-museum-museum-days-5-admission-coffee-with-t-2027-01-21",
+  "address": "101 West Main Street",
+  "city": "Waukesha",
+  "zip": "53186"
+ },
+ {
+  "id": "waukesha-public-library-january-2027-programs-incl-jammin-ja-2027-01-30",
+  "address": "321 Wisconsin Avenue",
+  "city": "Waukesha",
+  "zip": "53186"
+ },
+ {
+  "id": "wauwatosa-public-library-january-2027-adult-programs",
+  "address": "7635 W. North Avenue",
+  "city": "Wauwatosa",
+  "zip": "53213"
+ },
+ {
+  "id": "west-allis-public-library-adult-programs",
+  "address": "7421 W National Avenue",
+  "city": "West Allis",
+  "zip": "53214"
+ },
+ {
+  "id": "heat-haven-sauna-park-at-hoyt-park-community-sweat-sessions-2027-01-01",
+  "address": "1800 N Swan Blvd",
+  "city": "Wauwatosa",
+  "zip": "53226"
+ },
+ {
+  "id": "dry-toasty-fest-dry-january-nonalcoholic-tasting-sauna-2027-01-16",
+  "address": "1800 N Swan Blvd",
+  "city": "Wauwatosa",
+  "zip": "53226"
+ },
+ {
+  "id": "heat-haven-at-blum-coffee-garden-saturday-sauna-socials-2027-01-02",
+  "address": "4930 W Loomis Rd",
+  "city": "Greenfield",
+  "zip": "53220"
+ },
+ {
+  "id": "the-hive-wellness-social-bay-view-grand-opening-jan-2-2027-2027-01-02",
+  "address": "2160 S. Kinnickinnic Ave. (ground floor",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "awell-aesthetically-well-contrast-therapy-infrared-sauna",
+  "address": "222 East Erie Street #150",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "perspire-sauna-studio-brookfield",
+  "address": "15455 West Bluemound Road Suite 230",
+  "city": "Brookfield",
+  "zip": "53005"
+ },
+ {
+  "id": "plunge-pewaukee-cold-plunge-infrared-sauna-winter-lake-plung",
+  "address": "145 Park Ave",
+  "city": "Pewaukee",
+  "zip": "53072"
+ },
+ {
+  "id": "the-salt-spot-brookfield-cold-plunge-infrared-sauna",
+  "address": "17000 W. Capitol Dr.",
+  "city": "Brookfield",
+  "zip": null
+ },
+ {
+  "id": "float-oasis-infrared-sauna-cold-plunge-room-brookfield",
+  "address": "12745 W. Capitol Dr.",
+  "city": "Brookfield",
+  "zip": "53005"
+ },
+ {
+  "id": "adventure-rock-walker-s-point-day-pass-climbing",
+  "address": "613 S 2nd St",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "pulaski-indoor-pool-lap-swim-and-open-swim-2027-01-01",
+  "address": "2701 S. 16th St.",
+  "city": "Milwaukee",
+  "zip": "53215"
+ },
+ {
+  "id": "noyes-indoor-pool-lap-swim-and-open-swim-2027-01-01",
+  "address": "8235 W. Good Hope Road",
+  "city": "Milwaukee",
+  "zip": "53223"
+ },
+ {
+  "id": "wisconsin-athletic-club-downtown-daily-membership-day-pass",
+  "address": "411 E. Wisconsin Ave",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "yogasix-milwaukee-intro-offer-3-classes-for-36",
+  "address": "2227 N Prospect Ave",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "tosa-yoga-center-new-student-intro-4-weeks-unlimited-for-49",
+  "address": "6734 W. North Avenue",
+  "city": "Wauwatosa",
+  "zip": "53213"
+ },
+ {
+  "id": "healium-hot-yoga-new-student-2-weeks-unlimited-45-yoga-only-",
+  "address": "2534 S Kinnickinnic Ave",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "new-year-s-day-mala-108-sun-salutations-2027-01-01",
+  "address": "2534 South Kinnickinnic Avenue",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "ritual-rest-restorative-yoga-sound-bath-w-sineigh-2027-01-02",
+  "address": "435 East Lincoln Avenue",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "sound-bath-and-restorative-yoga-w-jordan-sarina-2027-01-17",
+  "address": "435 East Lincoln Avenue",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "community-meditation-w-kelsey-donation-based-2027-01-24",
+  "address": "435 East Lincoln Avenue",
+  "city": "Milwaukee",
+  "zip": "53207"
+ },
+ {
+  "id": "club-pilates-third-ward-free-30-minute-intro-class",
+  "address": "340 N. Milwaukee Street",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "milwaukee-zen-center-new-year-s-peace-gathering-and-weekly-z-2027-01-01",
+  "address": "2825 N Stowell Ave",
+  "city": "Milwaukee",
+  "zip": "53211"
+ },
+ {
+  "id": "wednesdays-in-the-ward-free-weekly-group-run",
+  "address": "403 E Buffalo Street",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "samson-stomp-romp-5k-2-mile-1-mile-at-the-zoo-2027-01-17",
+  "address": "10001 W Bluemound Rd",
+  "city": "Milwaukee",
+  "zip": "53226"
+ },
+ {
+  "id": "wilson-park-ice-arena-public-skate-2027-01-01",
+  "address": "4001 S. 20th St.",
+  "city": "Milwaukee",
+  "zip": "53221"
+ },
+ {
+  "id": "lapham-peak-lighted-cross-country-ski-trails-snowmaking-loop-2027-01-06",
+  "address": "W329 N846 County Highway C",
+  "city": "Delafield",
+  "zip": "53018"
+ },
+ {
+  "id": "havenwoods-state-forest-first-day-hikes-and-january-2027-pro-2027-01-01",
+  "address": "6141 N. Hopkins St.",
+  "city": "Milwaukee",
+  "zip": "53209"
+ },
+ {
+  "id": "first-day-hike-harrington-beach-state-park-2027-01-01",
+  "address": "531 County Highway D (meet at campfire ring behind Ansay Welcome Center)",
+  "city": "Belgium",
+  "zip": "53004"
+ },
+ {
+  "id": "schlitz-audubon-nature-center-winter-trails-and-january-2027-2027-01-02",
+  "address": "1111 E. Brown Deer Road",
+  "city": "Milwaukee",
+  "zip": "53217"
+ },
+ {
+  "id": "trails-aglow-night-hikes-at-riveredge-nature-center-2027-01-08",
+  "address": "4458 County Hwy Y",
+  "city": "Saukville",
+  "zip": "53080"
+ },
+ {
+  "id": "retzer-nature-center-snowshoe-rentals-and-trails",
+  "address": "S14W28167 Madison St.",
+  "city": "Waukesha",
+  "zip": "53188"
+ },
+ {
+  "id": "sunburst-winter-sports-park-snow-tubing",
+  "address": "8355 Prospect Dr.",
+  "city": "Kewaskum",
+  "zip": "53040"
+ },
+ {
+  "id": "milwaukee-art-museum-thursday-nights-at-mam-pay-what-you-wis-2027-01-07",
+  "address": "700 N. Art Museum Drive",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "discovery-world-2027-01-01",
+  "address": "500 N. Harbor Dr.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "harley-davidson-museum-incl-free-marquette-thursdays-radio-s-2027-01-14",
+  "address": "400 W. Canal St.",
+  "city": "Milwaukee",
+  "zip": "53203"
+ },
+ {
+  "id": "grohmann-museum-msoe-free-days-in-january-2027-01-15",
+  "address": "1000 N. Broadway",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "haggerty-museum-of-art-marquette-university",
+  "address": "1234 W. Tory Hill St.",
+  "city": "Milwaukee",
+  "zip": "53233"
+ },
+ {
+  "id": "jewish-museum-milwaukee-chosen-heroes-the-jewish-comics-expe-2027-01-12",
+  "address": "1360 N. Prospect Ave.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "charles-allis-art-museum-free-first-thursday-jan-7-winter-ga-2027-01-07",
+  "address": "1801 N. Prospect Ave.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "villa-terrace-decorative-arts-museum-2027-01-03",
+  "address": "2220 N. Terrace Ave.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "mitchell-park-domes-domes-after-dark-jan-2-2027-train-show-o-2027-01-02",
+  "address": "524 S. Layton Blvd.",
+  "city": "Milwaukee",
+  "zip": "53215"
+ },
+ {
+  "id": "milwaukee-county-zoo-family-free-day-sat-jan-2-2027-2027-01-02",
+  "address": "10001 W. Bluemound Rd.",
+  "city": "Milwaukee",
+  "zip": "53226"
+ },
+ {
+  "id": "america-s-black-holocaust-museum",
+  "address": "401 W. North Ave.",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "milwaukee-county-historical-society-2027-01-21",
+  "address": "910 N. Dr. Martin Luther King Jr. Drive",
+  "city": "Milwaukee",
+  "zip": "53203"
+ },
+ {
+  "id": "betty-brinn-children-s-museum-community-access-day-3rd-thurs",
+  "address": "929 E. Wisconsin Ave. (Miller Pavilion",
+  "city": "Milwaukee",
+  "zip": "53202"
+ },
+ {
+  "id": "lynden-sculpture-garden-15th-annual-winter-carnival-sat-jan--2027-01-23",
+  "address": "2145 W. Brown Deer Rd.",
+  "city": "Milwaukee",
+  "zip": "53217"
+ },
+ {
+  "id": "racine-art-museum-ram-downtown-ram-wustum-2027-01-10",
+  "address": "441 Main St. (RAM Downtown); 2519 Northwestern Ave. (RAM Wustum)",
+  "city": "Racine",
+  "zip": "53403"
+ },
+ {
+  "id": "milwaukee-public-library-central-library-free-visits-exhibit",
+  "address": "814 W. Wisconsin Ave.",
+  "city": "Milwaukee",
+  "zip": "53233"
+ },
+ {
+  "id": "riverwest-winter-indoor-farmers-market-at-amorphic-beer-2027-01-10",
+  "address": "3700 N. Fratney St.",
+  "city": "Milwaukee",
+  "zip": "53212"
+ },
+ {
+  "id": "knit-lynden-free-monthly-knitting-morning-2027-01-12",
+  "address": "2145 W. Brown Deer Rd.",
+  "city": "Milwaukee",
+  "zip": "53217"
+ },
+ {
+  "id": "lynden-sculpture-garden-dog-days-free-admission-dogs-welcome-2027-01-16",
+  "address": "2145 W. Brown Deer Rd.",
+  "city": "Milwaukee",
+  "zip": "53217"
+ },
+ {
+  "id": "urban-ecology-center-screen-free-saturdays-free-adults-2027-01-02",
+  "address": "1500 E. Park Pl.",
+  "city": "Milwaukee",
+  "zip": "53211"
+ },
+ {
+  "id": "urban-ecology-center-friends-families-game-night-free-2027-01-07",
+  "address": "1859 N. 40th St.",
+  "city": "Milwaukee",
+  "zip": "53208"
+ },
+ {
+  "id": "urban-ecology-center-snowshoe-hike-animal-behaviors-in-winte-2027-01-09",
+  "address": "3700 W. Pierce St.",
+  "city": "Milwaukee",
+  "zip": "53215"
+ },
+ {
+  "id": "urban-ecology-center-take-it-outside-day-cross-country-skiin-2027-01-16",
+  "address": "1500 E. Park Pl.",
+  "city": "Milwaukee",
+  "zip": "53211"
+ },
+ {
+  "id": "wauwatosa-public-library-yoga-at-the-library-2027-01-07",
+  "address": "7635 W. North Ave.",
+  "city": "Wauwatosa",
+  "zip": "53213"
+ },
+ {
+  "id": "arts-large-embody-democracy-free-centering-yoga-2027-01-09",
+  "address": "1100 S. 5th St.",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "arts-large-gallery-night-mke-niki-johnson-embody-democracy-c-2027-01-15",
+  "address": "1100 S. 5th St.",
+  "city": "Milwaukee",
+  "zip": "53204"
+ },
+ {
+  "id": "hunger-task-force-volunteer-shifts-warehouse-food-sorting-mo",
+  "address": "5000 W. Electric Ave.",
+  "city": "West Milwaukee",
+  "zip": "53219"
+ },
+ {
+  "id": "feeding-america-eastern-wisconsin-milwaukee-volunteer-shifts",
+  "address": "1700 W. Fond du Lac Ave.",
+  "city": "Milwaukee",
+  "zip": "53205"
+ },
+ {
+  "id": "milwaukee-habitat-for-humanity-restore-volunteer-shifts-wauw",
+  "address": "3015 N. 114th St. (Wauwatosa) and 6939 S. Riverwood Blvd. (Franklin)",
+  "city": "Wauwatosa",
+  "zip": "53222 / 53132"
+ },
+ {
+  "id": "fiserv-forum-public-arena-tours",
+  "address": "1111 Vel R. Phillips Ave.",
+  "city": "Milwaukee",
+  "zip": "53203"
+ },
+ {
+  "id": "milwaukee-film-oriental-theatre-january-repertory-special-sc-2027-01-09",
+  "address": "2230 N. Farwell Ave.",
+  "city": "Milwaukee",
+  "zip": "53202"
+ }
+]

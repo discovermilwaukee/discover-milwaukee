@@ -1,0 +1,3150 @@
+[
+ {
+  "id": "milwaukee-art-museum-thursday-nights-at-mam-pay-what-you-wis-2027-01-07",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "700 N. Art Museum Drive",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Mon-Tue Closed; Wed 10 a.m.-5 p.m.; Thu 10 a.m.-8 p.m.; Fri-Sun 10 a.m.-5 p.m. Holiday hours: Dec 31 10 a.m.-3 p.m.; Fri Jan 1 Closed; Sat Jan 2 & Sun Jan 3 10 a.m.-5 p.m.",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Every Thursday night, Museum admission is pay-what-you-wish from 4 to 8 p.m. Regular: Adults $27; students/seniors 65+/military $20; kids 12 and under free; WI K-12 teachers free.",
+  "min_price_usd": 0,
+  "max_price_usd": 27,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated (kids 12 and under free)",
+  "reservations_required": false,
+  "date": "2027-01-07",
+  "start_time": "16:00",
+  "end_time": "20:00",
+  "availability_status": "open",
+  "january_2027_special": "Pay-what-you-wish admission every Thursday 4-8 p.m. (standing policy)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://mam.org/visit/",
+  "menu_url": null,
+  "booking_url": "https://www.etix.com/ticket/e/1014112/museum-admission-milwaukee-milwaukee-art-museum-admissions",
+  "sources": [
+   {
+    "url": "https://mam.org/visit/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "offering_confirmed",
+     "alcohol_served",
+     "booking_url"
+    ],
+    "note": "Visit page: 'Every Thursday night, Museum admission is pay-what-you-wish from 4 to 8 p.m.'; holiday hours through Sun Jan 3; Lakeshore Cafe serves wine, beer, cocktails. Footer still says ©2022."
+   },
+   {
+    "url": "https://mam.org/events/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "date",
+     "hours_text"
+    ],
+    "note": "Events list runs only through Sat Jan 2, 2027 (Jan 1, 2027 'Museum Closed'); no Jan 7 listing, no 'Thursday Nights' branding found."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Packet calls it 'Thursday Nights at MAM'; the site uses no such program name, only the pay-what-you-wish Thursday policy.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "MAM's visit page states pay-what-you-wish admission every Thursday 4-8 p.m., Thursday hours to 8 p.m., address 700 N. Art Museum Drive; holiday schedule shows regular hours resume Jan 2-3, 2027. Jan 7, 2027 is a Thursday.",
+  "assumptions_or_gaps": "No dated Jan 7, 2027 listing exists; confirmation rests on the standing weekly policy plus the published 2027 holiday schedule. Whether the cafe/bar is open until 8 p.m. on Thursdays was not seen.",
+  "confidence": "medium",
+  "notes": "Alcohol is sold at the museum's Lakeshore Cafe (wine, beer, cocktails), so the venue is not alcohol-free. No December 2026 notice of any policy change for 2027.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "discovery-world-2027-01-01",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "500 N Harbor Dr",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Fall & Winter: Wed-Sun 9:00am-4:00pm, closed Mon-Tue. HOLIDAY HOURS (DEC 28-JAN 3) Open 9:00am-4:00pm. Open January 18, 2027, 9:00am-4:00pm.",
+  "open_after_8pm": false,
+  "latest_close_time": "4:00 PM daily",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Admission prices shown only as an image ('26_WinterDynamic_Web-Prices.png'); 'dynamic admission pricing applies'. Access Program: $7/person for up to 5 (WI EBT, in person). Not free.",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per person",
+  "age_restriction": "All children must be accompanied by a chaperone age 16 or older",
+  "reservations_required": false,
+  "date": "2027-01-01",
+  "start_time": "09:00",
+  "end_time": "16:00",
+  "availability_status": "open",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://discoveryworld.org/visit/",
+  "menu_url": null,
+  "booking_url": "https://discoveryworld.org/visit/buy-tickets/",
+  "sources": [
+   {
+    "url": "https://discoveryworld.org/visit/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "age_restriction",
+     "booking_url"
+    ],
+    "note": "Banner 'HOLIDAY HOURS (DEC 28-JAN 3) Open Hours: 9:00am-4:00pm'; hours tab lists only Dec 21-22 & 28-29 explicitly; prices are an image."
+   },
+   {
+    "url": "https://discoveryworld.org/calendar-of-events/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "availability_status"
+    ],
+    "note": "Calendar shows 'OPEN Holiday Break' Dec 26-Jan 3 and Animal Encounters 10:00-12:15 on Fri Jan 1, 2027; text typo 'Sunday, January 3, 2026'."
+   },
+   {
+    "url": "https://discoveryworld.org/visit/buy-tickets/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "No dollar admission prices in text; only Access $7, ASTC, Blue Star programs."
+   },
+   {
+    "url": "https://discoveryworld.ticketapp.org/portal/product/2",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [],
+    "note": "JS-only shell: 'Loading Event Data' placeholders; no prices or dates readable."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Row sits in 'free-budget' but Discovery World charges dynamic general admission (amount unreadable); no free day is offered.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Discovery World's own calendar lists it OPEN during Holiday Break Dec 26-Jan 3 including Fri Jan 1, 2027 (banner hours 9am-4pm); address 500 N Harbor Dr.",
+  "assumptions_or_gaps": "Admission prices could not be read (image only, dynamic pricing); the hours tab does not name Jan 1 explicitly, only the banner and calendar do.",
+  "confidence": "medium",
+  "notes": "Not a free listing. Editor should confirm the Jan 1 price tier by phone or by viewing the price image.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "harley-davidson-museum-incl-free-marquette-thursdays-radio-s-2027-01-14",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "400 W. Canal St.",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "hours_text": "Museum open daily 10:00 a.m. to 5:00 p.m.; 'hours may vary on select holidays'. Marquette Thursdays 6-7 p.m.",
+  "open_after_8pm": false,
+  "latest_close_time": "5:00 PM daily (museum); event ends 7:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Marquette Thursdays Radio Show: Free (tags: Family-Friendly, Free, Food & Beverage). Museum admission prices not shown on museum page; ticket store returned 403.",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated; tagged Family-Friendly",
+  "reservations_required": false,
+  "date": "2027-01-14",
+  "start_time": "18:00",
+  "end_time": "19:00",
+  "availability_status": "open",
+  "january_2027_special": "Marquette Thursdays Radio Show Jan 14, 21, 28, 2027 at 6:00 PM, Free",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.harley-davidson.com/us/en/museum.html",
+  "menu_url": null,
+  "booking_url": "https://www.harley-davidson.com/us/en/experiences/events/marquettethursdays.html?date=jan-14-2027",
+  "sources": [
+   {
+    "url": "https://www.harley-davidson.com/us/en/museum.html",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "date",
+     "january_2027_special",
+     "price_text"
+    ],
+    "note": "Lists Marquette Thursdays Radio Show 01/14/2027, 01/21/2027, 01/28/2027 at 6:00 PM, 'Free'. Notes campus goes cashless Jan 4, 2027."
+   },
+   {
+    "url": "https://www.harley-davidson.com/us/en/experiences/events/marquettethursdays.html?date=jan-14-2027",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "age_restriction"
+    ],
+    "note": "Event page: 'Marquette Thursdays Radio Show - January 14, 2027', 6-7 p.m., Free; names MOTOR Restaurant; no alcohol mention."
+   },
+   {
+    "url": "https://purchase.h-dmuseum.com/webstore/shop/viewitems.aspx?cg=hdwebcg&c=hdtkt",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [],
+    "note": "HTTP 403 Forbidden; museum admission prices not read."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "H-D Museum pages list the free Marquette Thursdays Radio Show on Jan 14, 2027, 6-7 p.m., at MOTOR Restaurant on the 400 W. Canal St. campus; museum open daily 10-5.",
+  "assumptions_or_gaps": "Museum admission price not seen (ticket store 403). MOTOR is a bar & restaurant but neither page states that alcohol is served; alcohol_served left null. Whether 'Free Food & Beverage' means complimentary was not explicit.",
+  "confidence": "high",
+  "notes": "Campus transitions to cashless payments beginning January 4, 2027.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "grohmann-museum-msoe-free-days-in-january-2027-01-15",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1000 N. Broadway",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Mon-Fri 9 a.m.-5 p.m.; Sat 12-6 p.m.; Sun 1-4 p.m. Closed Dec 24-Jan 1 (MSOE holiday break); reopens Sat Jan 2. Rooftop sculpture garden closed through winter (one page says 'through summer 2027').",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Fri Jan 15 (Gallery Night only); normally 5:00 PM Mon-Fri, 6:00 PM Sat",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "General admission $5.00; students/seniors $3.00; children under 12 free. Free admission: Jan 15 Gallery Night 5-9 p.m.; Jan 16 Gallery Day 12-6 p.m.; Jan 18 MLK Day; Jan 21-31 Museum Days (sponsored by Dr. Eckhart Grohmann).",
+  "min_price_usd": 0,
+  "max_price_usd": 5,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-15",
+  "start_time": "17:00",
+  "end_time": "21:00",
+  "availability_status": "open",
+  "january_2027_special": "Free admission Jan 15 (5-9 p.m.), Jan 16, Jan 18, and Jan 21-31, 2027",
+  "promo_start": "2027-01-15",
+  "promo_end": "2027-01-31",
+  "official_url": "https://www.msoe.edu/grohmann-museum/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.msoe.edu/grohmann-museum/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Contact block: address, hours, $5/$3/free; 'Upcoming closure: December 24 - January 1'; cashless."
+   },
+   {
+    "url": "https://www.msoe.edu/grohmann-museum/exhibitions-events/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "date",
+     "january_2027_special",
+     "price_text",
+     "start_time",
+     "end_time"
+    ],
+    "note": "Lists Jan. 15 (Fri) Gallery Night 5-9 p.m. free admission, Jan. 16 (Sat) Gallery Day free, Jan. 18 (Mon) MLK Day free, Jan. 21-31 Museum Days free (sponsored); new exhibition Jan. 15-April 25, 2027."
+   },
+   {
+    "url": "https://www.msoe.edu/grohmann-museum/visit/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Visit page repeats hours/prices; free parking lot; rooftop garden 'CLOSED for construction through summer 2027'."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Grohmann's exhibitions page lists free admission on Fri Jan 15 (5-9 p.m. Gallery Night), Sat Jan 16, Mon Jan 18, and Jan 21-31 Museum Days; regular admission $5; closed Dec 24-Jan 1.",
+  "assumptions_or_gaps": "Event dates on the exhibitions page carry weekdays that match 2027 but not an explicit year; the exhibition they open (Jan 15-April 25, 2027) does. No alcohol statement for the Gallery Night reception.",
+  "confidence": "high",
+  "notes": "Rooftop sculpture garden is closed (construction).",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "haggerty-museum-of-art-marquette-university",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1234 W Tory Hill St",
+  "city": "Milwaukee",
+  "zip": "53233",
+  "hours_text": "Monday through Saturday: 10 a.m. to 4:30 p.m.; Sunday: Closed. Closed for winter holidays after Sat Dec 19, 2026; reopens Mon Jan 4, 2027.",
+  "open_after_8pm": false,
+  "latest_close_time": "4:30 PM Mon-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Free and Open to the Public; 'exhibitions and programs are free and open to the public, unless otherwise noted'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Exhibitions 'The Otherworld Is Home' group (African Art; Ike Ude: Sartorial Anarchy; Thresholds; Standtune) on view Aug 28, 2026-Mar 20, 2027",
+  "promo_start": "2026-08-28",
+  "promo_end": "2027-03-20",
+  "official_url": "https://www.marquette.edu/haggerty-museum/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.marquette.edu/haggerty-museum/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "price_text",
+     "operating_status"
+    ],
+    "note": "'Free and Open to the Public'; 'open through Saturday, December 19, 2026, then close for the winter holidays and reopen on Monday, January 4, 2027.'"
+   },
+   {
+    "url": "https://www.marquette.edu/haggerty-museum/hours.php",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "hours_text",
+     "address",
+     "price_text"
+    ],
+    "note": "Hours Mon-Sat 10-4:30, Sun closed; address 1234 W Tory Hill St, 53233."
+   },
+   {
+    "url": "https://www.marquette.edu/haggerty-museum/directions-parking.php",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Address and free Lot J parking instructions."
+   },
+   {
+    "url": "https://www.marquette.edu/haggerty-museum/exhibitions.php",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "january_2027_special"
+    ],
+    "note": "Current exhibitions Aug 28, 2026 - Mar 20, 2027."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Marquette's Haggerty pages state free admission, Mon-Sat 10-4:30, address 1234 W Tory Hill St, and a winter closure ending with reopening Mon Jan 4, 2027.",
+  "assumptions_or_gaps": "No drinks offering (museum); alcohol policy not stated.",
+  "confidence": "high",
+  "notes": "Closed Jan 1-3, 2027 (holiday closure); open from Jan 4.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "jewish-museum-milwaukee-chosen-heroes-the-jewish-comics-expe-2027-01-12",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1360 N Prospect Avenue",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Mon-Thu 10:00 am-5:00 pm; Fri 10:00 am-3:00 pm; Sat Closed; Sun 12:00-4:00 pm. Closed Fri Jan 1 (New Year's); Dec 31 appointment only.",
+  "open_after_8pm": false,
+  "latest_close_time": "5:00 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Adults $9.00; Seniors (60+) $8.00; Students $6.00; Youth (6-) Free; Members Free; Museums for All $3.00; Active Duty Military & Veterans Free. Museum Days Jan 21-31, 2027: 25% off admission. American Splendor screening Jan 12: Free (at JCC).",
+  "min_price_usd": 0,
+  "max_price_usd": 9,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-12",
+  "start_time": "10:00",
+  "end_time": "17:00",
+  "availability_status": "open",
+  "january_2027_special": "Chosen Heroes: The Jewish Comics Experience on view Oct 16, 2026-May 16, 2027; Museum Days 25% off Jan 21-31, 2027",
+  "promo_start": "2026-10-16",
+  "promo_end": "2027-05-16",
+  "official_url": "https://jewishmuseummilwaukee.org/visit/",
+  "menu_url": null,
+  "booking_url": "https://secure.qgiv.com/for/membershippayments/event/950155/embed/81748/",
+  "sources": [
+   {
+    "url": "https://jewishmuseummilwaukee.org/visit/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "booking_url"
+    ],
+    "note": "Hours, admission, address; 'Reserved tickets are encouraged'; closures list without year (Dec 31 appointment only, Jan 1 closed)."
+   },
+   {
+    "url": "https://jewishmuseummilwaukee.org/exhibits/chosen-heroes-the-jewish-comics-experience/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "january_2027_special",
+     "promo_start",
+     "promo_end"
+    ],
+    "note": "Exhibit dates 'October 16, 2026 - May 16, 2027'; related programs Jan 12, Jan 21-31, Jan 28."
+   },
+   {
+    "url": "https://jewishmuseummilwaukee.org/events/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "Events: American Splendor Film Screening & Talkback Tue Jan 12, 2027 7-9 PM; Museum Days: Discover Chosen Heroes! Jan 21-31, 2027 (25% off); Comics & Conversation Thu Jan 28, 2027."
+   },
+   {
+    "url": "https://jewishmuseummilwaukee.org/event/american-splendor-film-screening-talkback/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Jan 12 screening is Free, 7-9 PM, at 'Daniel M. Soref Community Hall, JCC' with registration through the JCC (not at the museum)."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "If the Jan 12 row is meant to be the 'American Splendor' screening, its venue is the JCC's Daniel M. Soref Community Hall, not the museum at 1360 N Prospect Ave. The exhibit itself is at the museum on that date.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "JMM pages confirm 'Chosen Heroes: The Jewish Comics Experience' runs Oct 16, 2026-May 16, 2027 at 1360 N Prospect Ave; museum open Tue Jan 12, 2027 10-5; adult admission $9; Museum Days 25% off Jan 21-31, 2027.",
+  "assumptions_or_gaps": "Treated the row as the exhibit on Jan 12. Not free ($9 adults). Alcohol/reception policy not stated.",
+  "confidence": "high",
+  "notes": "Only Jan 12 *event* (free film screening) is off-site at the JCC; editor should decide which the row means.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "charles-allis-art-museum-free-first-thursday-jan-7-winter-ga-2027-01-07",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1801 N. Prospect Ave.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Thu & Fri 11 a.m.-5 p.m. (last entry 4:30); Sat 12-4 p.m. (last entry 3:30); Sun 1-4 p.m. (plan-your-visit page; homepage omits Sunday Oct-Apr). Closed New Year's Eve and New Year's Day.",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Fri Jan 15 (Winter Gallery Night); normally 5:00 PM Thu-Fri",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Free Admission Thursday Jan 7, 2027 ('The first Thursday of the month is always free'). Regular: $15 adults/12+; $12 seniors, students, military; $20 with audio guide; Museums for All free (up to 4).",
+  "min_price_usd": 0,
+  "max_price_usd": 15,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-07",
+  "start_time": "11:00",
+  "end_time": "17:00",
+  "availability_status": "open",
+  "january_2027_special": "Free Admission Thursday Jan 7, 11 a.m.-5 p.m.; Winter Gallery Night @ The Allis Fri Jan 15, 5-8 p.m.; Winter Gallery Day Sat Jan 16, 12-4 p.m.",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.charlesallis.org/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.charlesallis.org/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "date",
+     "january_2027_special",
+     "price_text"
+    ],
+    "note": "Homepage January 2027 listing: Jan 7 'Free Admission Thursday' 11:00 a.m.-5:00 p.m.; Jan 15 'Winter Gallery Night @ The Allis' 5-8 p.m.; Jan 16 Gallery Day; 'The first Thursday of the month is always free.' Page has some placeholder text."
+   },
+   {
+    "url": "https://www.charlesallis.org/events/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "December 2026 calendar incl. Dec 3 Free Admission Thursday; nav shows Jan 2 docent tour; no alcohol/cash bar mentioned."
+   },
+   {
+    "url": "https://www.charlesallis.org/plan_your_visit/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "price_text",
+     "hours_text",
+     "address"
+    ],
+    "note": "Admission $15/$12/$20; 'Free on the first Thursday of the month'; banner 'The museum is open for visitors!'; holiday closures incl. New Year's Eve/Day."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Charles Allis homepage lists 'Free Admission Thursday' on Jan 7, 2027 (11-5) and Winter Gallery Night Jan 15, 2027 (5-8 p.m.); address 1801 N. Prospect Ave.; first Thursdays always free; museum open.",
+  "assumptions_or_gaps": "No statement on whether alcohol is served at Gallery Night. Homepage shows unfinished placeholder content ('This is the Body Text').",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "villa-terrace-decorative-arts-museum-2027-01-03",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "2220 N. Terrace Ave.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Mon-Wed Closed; Thu-Sun 11:00AM-4:00PM. Holiday closures: Thanksgiving Day, Christmas Weekend, New Years Weekend (no dates given).",
+  "open_after_8pm": false,
+  "latest_close_time": "4:00 PM Thu-Sun",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "$15 Adults and Children Ages 10+; $10 Students with valid ID; $5 Seniors (60+); free for members (+2 guests), SNAP/EBT/Quest (up to 4), military and families. No free public day listed.",
+  "min_price_usd": 5,
+  "max_price_usd": 15,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-03",
+  "start_time": "11:00",
+  "end_time": "16:00",
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.villaterrace.org/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.villaterrace.org/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Homepage: address/phone; upcoming events start Feb 6, 2027; no January 2027 events."
+   },
+   {
+    "url": "https://www.villaterrace.org/plan_your_visit/hours_admission/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Hours Thu-Sun 11-4; admission $15/$10/$5; 'Holiday Closures: Thanksgiving Day, Christmas Weekend, New Years Weekend' without dates."
+   },
+   {
+    "url": "https://www.villaterrace.org/plan_your_visit/restoration_update.php",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "operating_status"
+    ],
+    "note": "'The Villa's interior remains open and unaffected by the exterior restoration'; exterior work may run into early spring 2027."
+   },
+   {
+    "url": "https://www.villaterrace.org/exhibitions_events/upcoming_events/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "No events Dec 26, 2026-Jan 31, 2027; first is Feb 6, 2027."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Packet date Sun Jan 3, 2027 falls on New Year's weekend; the museum lists 'New Years Weekend' as a holiday closure without dates, so it may be closed that day.",
+    "material": true
+   },
+   {
+    "what": "Row is in 'free-budget' but Villa Terrace charges $15 adults with no free public day on its pages.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Villa Terrace's own pages give address 2220 N. Terrace Ave., hours Thu-Sun 11-4, admission $15/$10/$5, interior open during exterior restoration, and a 'New Years Weekend' holiday closure with no dates.",
+  "assumptions_or_gaps": "Could not determine whether Sun Jan 3, 2027 is inside the 'New Years Weekend' closure; no January 2027 event or free day found.",
+  "confidence": "low",
+  "notes": "Editor should call (414) 293-5678 to confirm Jan 3 status, or move the visit date to Jan 7 or later.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "mitchell-park-domes-domes-after-dark-jan-2-2027-train-show-o-2027-01-02",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "524 S. Layton Blvd.",
+  "city": "Milwaukee",
+  "zip": "53215",
+  "hours_text": "Mon-Fri 9 AM-5 PM (last admission 4 PM); Sat, Sun & Holidays 9 AM-4 PM (last admission 3 PM); Domes After Dark (Holiday Late Hours) 9 AM-8 PM on Fri Nov 27, Sat Dec 19, Sat Dec 26, Sat Jan 2 (last admission 7 PM).",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Sat Jan 2 (Domes After Dark)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Adults $10.00 | $9.00 residents; Seniors 60+ $10.00 | $6.50 residents; Military/adults with disabilities/Juniors 3-12/Students $6.50; Children 2 & under Free. Domes After Dark entertainment 'Included with admission.' Tickets at the door only.",
+  "min_price_usd": 0,
+  "max_price_usd": 10,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-02",
+  "start_time": "09:00",
+  "end_time": "20:00",
+  "availability_status": "open",
+  "january_2027_special": "Domes After Dark Sat Jan 2, 2027 (open until 8 PM, Latin Sound System 6:30-7:45 pm); Train Show Member Preview Fri Jan 15 6-8 pm; 2027 Train Show opens Jan 16 (one section says Jan 17) through May 31",
+  "promo_start": "2027-01-02",
+  "promo_end": "2027-05-31",
+  "official_url": "https://milwaukeedomes.org/about-the-domes/plan-your-visit/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://milwaukeedomes.org/about-the-domes/plan-your-visit/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "date",
+     "start_time",
+     "end_time",
+     "january_2027_special"
+    ],
+    "note": "'Domes After Dark: January 2, 2027 @ 9:00 am - 8:00 pm'; 'Latin Sound System: Saturday, January 2, 2027 6:30-7:45 pm'; Train Show 'January 16 - May 31' vs 'January 17 - May 31' inconsistency; no online tickets; WisDOT traffic alert."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Train Show start date given as both Jan 16 and Jan 17 on the same page.",
+    "material": false
+   },
+   {
+    "what": "Row is 'free-budget' but admission is $10 ($9 county residents); no free day listed (free Monday mornings not mentioned).",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "The Domes' plan-your-visit page lists Domes After Dark on Sat Jan 2, 2027 9 AM-8 PM included with admission ($10 adults/$9 residents), address 524 S. Layton Blvd., and the 2027 Train Show from mid-January to May 31.",
+  "assumptions_or_gaps": "No alcohol/cash-bar statement for the evening entertainment. Train Show opening day ambiguous (16 vs 17).",
+  "confidence": "high",
+  "notes": "Major WisDOT construction detours around the Domes; 27th Street Viaduct closed long-term.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "milwaukee-county-zoo-family-free-day-sat-jan-2-2027-2027-01-02",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "10001 W Bluemound Rd",
+  "city": "Milwaukee",
+  "zip": "53226",
+  "hours_text": "Winter hours now through Feb. 28, 2027: Weekdays 9:30 a.m.-2:30 p.m.; Weekends 9:30 a.m.-4:30 p.m. Closed Thanksgiving, Christmas Day, New Year's Day.",
+  "open_after_8pm": false,
+  "latest_close_time": "4:30 PM weekends",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Family Free Day Jan 2, 2027: 'All guests receive free admission (parking and regular attraction fees still apply).' Parking fee amount not shown; parking registered on-site via QR code.",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-02",
+  "start_time": "09:30",
+  "end_time": "16:30",
+  "availability_status": "open",
+  "january_2027_special": "Family Free Day Sat Jan 2, 2027, sponsored by Tri City National Bank & FOX6",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://milwaukeezoo.org/",
+  "menu_url": null,
+  "booking_url": "https://tickets.milwaukeezoo.org/webstore/landingpage?CG=1&C=42",
+  "sources": [
+   {
+    "url": "https://milwaukeezoo.org/contact/faqs/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "date",
+     "january_2027_special"
+    ],
+    "note": "'Family Free Days... sponsored by Tri City National Bank & WITI FOX6... are January 2, February 6, March 6, October 2, November 6, and December 4' (2027); winter hours through Feb 28, 2027; 'Carry-ins of alcoholic beverages are not allowed.'"
+   },
+   {
+    "url": "https://milwaukeezoo.org/events/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "date",
+     "price_text"
+    ],
+    "note": "'Family Free Day, January 2, 2027... All guests receive free admission (parking and regular attraction fees still apply).'"
+   },
+   {
+    "url": "https://milwaukeezoo.org/visit/tickets/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "booking_url"
+    ],
+    "note": "Ticket links only; no prices or free-day info in text."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Zoo FAQ and events pages list Family Free Day on Sat Jan 2, 2027 with free admission for all guests (parking and attraction fees apply); winter weekend hours 9:30-4:30; address 10001 W Bluemound Rd.",
+  "assumptions_or_gaps": "Parking fee amount and whether beer is sold in winter were not seen.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "america-s-black-holocaust-museum",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "401 W North Avenue",
+  "city": "Milwaukee",
+  "zip": "53212",
+  "hours_text": "Sunday-Monday Closed; Tuesday-Thursday 10:00 AM-5:00 PM; Friday-Saturday 10:00 AM-3:00 PM. Closed Dec 25-26; open Sun Dec 27 for Kwanzaa Marketplace.",
+  "open_after_8pm": false,
+  "latest_close_time": "5:00 PM Tue-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Adults 18 and up $7.00; Children ages 3-17 $5.00; under 3 Free. Guided by Griot (docent) $10/person; discounted guided tours $7/person every Wednesday through May 17, 2027.",
+  "min_price_usd": 0,
+  "max_price_usd": 7,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Discounted $7 guided tours every Wednesday through May 17, 2027",
+  "promo_start": null,
+  "promo_end": "2027-05-17",
+  "official_url": "https://www.abhmuseum.org/visit/",
+  "menu_url": null,
+  "booking_url": "https://www.abhmuseum.org/tours/",
+  "sources": [
+   {
+    "url": "https://www.abhmuseum.org/visit/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "january_2027_special",
+     "booking_url"
+    ],
+    "note": "Address, hours, admission $7/$5/free, tour pricing; closure notice Dec 25-26 (no year); no renovation notice."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Row is 'free-budget' but general admission is $7 adults; no free day listed.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "ABHM visit page shows the museum operating at 401 W North Avenue, Tue-Thu 10-5 and Fri-Sat 10-3, admission $7 adults / $5 ages 3-17.",
+  "assumptions_or_gaps": "No January 2027 events listed; alcohol not mentioned.",
+  "confidence": "high",
+  "notes": "Budget rather than free listing.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "milwaukee-county-historical-society-2027-01-21",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "910 N. Dr. Martin Luther King Jr. Drive",
+  "city": "Milwaukee",
+  "zip": "53203-1591",
+  "hours_text": "Monday, Wednesday-Saturday 9:30 a.m. to 5:00 p.m.; Tuesday & Sunday Closed. CLOSED FOR MAINTENANCE Mon Jan 11-Fri Jan 15, 2027. Closed New Year's Eve/Day.",
+  "open_after_8pm": false,
+  "latest_close_time": "5:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Daily Visitor $8.00; Senior 62+ $6.00; Military $6.00; Children 13-18 & students $6.00; Children 12 & under Free; Members Free; Museums for All free (up to 4). No Museum Days offer stated on MCHS pages.",
+  "min_price_usd": 0,
+  "max_price_usd": 8,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-21",
+  "start_time": "09:30",
+  "end_time": "17:00",
+  "availability_status": "open",
+  "january_2027_special": "'Behind the Marquee: Stories from Milwaukee's Theater District' exhibition opens Jan 21, 2027, runs through March 31, 2027",
+  "promo_start": "2027-01-21",
+  "promo_end": "2027-03-31",
+  "official_url": "https://milwaukeehistory.net/visit/visitor-information/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://milwaukeehistory.net/visit/visitor-information/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Hours, admission, 'CLOSED FOR MAINTENANCE: Monday, January 11 through Friday, January 15, 2027'."
+   },
+   {
+    "url": "https://milwaukeehistory.net/milwaukee-theater-district-milwaukee-county-historical-society-announce-behind-the-marquee-exhibition/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "date",
+     "january_2027_special"
+    ],
+    "note": "MCHS press release Oct 20, 2026: exhibition 'opening Jan. 21, 2027', runs through March 31, 2027."
+   },
+   {
+    "url": "https://milwaukeehistory.net/events/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "January 2027 events: Jan 5 SPARK! (free), Jan 7 trivia at Component Brewing (free), Jan 16 Connecting Community Voices (free), Jan 30 puppet workshop; nothing on Jan 21; Museum Days not mentioned."
+   },
+   {
+    "url": "https://www.visitmilwaukee.org/museum-days/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "january_2027_special"
+    ],
+    "note": "Secondary: Museum Days Jan. 21-31, 2027; Behind the Marquee Jan. 21-March 31, 2027 at MCHS."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Row is 'free-budget' but MCHS admission is $8 and its own pages list no free or Museum Days discount for Jan 21-31.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "MCHS pages confirm the museum at 910 N. Dr. MLK Jr. Drive, open Thu Jan 21, 2027 9:30-5, with 'Behind the Marquee' opening that day; a maintenance closure runs Jan 11-15, 2027.",
+  "assumptions_or_gaps": "Any Museum Days free/discount offer for MCHS was not found on its site; admission $8 applies unless otherwise announced.",
+  "confidence": "medium",
+  "notes": "Closed Jan 11-15, 2027 for maintenance; do not send readers that week.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "betty-brinn-children-s-museum-community-access-day-3rd-thurs",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "929 E. Wisconsin Avenue",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Wednesday-Monday 9 a.m.-4:30 p.m.; closed Tuesdays. Community Access Days 9 a.m.-7 p.m. (no admission after 6:30 p.m.). Closed New Year's Day.",
+  "open_after_8pm": false,
+  "latest_close_time": "7:00 PM on Community Access Days (third Thursday)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "FREE admission on the third Thursday of every month (first-come, first-served, capacity limits, no groups of 10+). Regular: $15 adults & children ($14 online); seniors 60+ $14 ($13 online); under 1 free; dynamic pricing in high-demand periods; Museums for All $5.",
+  "min_price_usd": 0,
+  "max_price_usd": 15,
+  "pricing_basis": "per person",
+  "age_restriction": "Children must be accompanied by an adult 18+; adults must be visiting with a child or have an appointment",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Third-Thursday Community Access Day would fall on Thu Jan 21, 2027 (date not listed on site; '2026 schedule: No Events')",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://bbcmkids.org/discounts-community/",
+  "menu_url": null,
+  "booking_url": "https://ecom.roller.app/bettybrinnchildrensmuseum/onlinecheckout/en-us/home",
+  "sources": [
+   {
+    "url": "https://bbcmkids.org/discounts-community/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "january_2027_special"
+    ],
+    "note": "'FREE admission... on the third Thursday of every month'; hours 9 a.m.-7 p.m., no admission after 6:30; walk-up not guaranteed; 2027 dates not listed."
+   },
+   {
+    "url": "https://bbcmkids.org/plan-your-visit/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "price_text",
+     "hours_text",
+     "age_restriction",
+     "booking_url"
+    ],
+    "note": "Admission $15/$14 ($14/$13 online), under 1 free; holiday closures include New Year's Day; adult-with-child rule."
+   },
+   {
+    "url": "https://bbcmkids.org/",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "address",
+     "hours_text"
+    ],
+    "note": "Hours Wed-Mon 9-4:30; address."
+   },
+   {
+    "url": "https://ecom.roller.app/bettybrinnchildrensmuseum/onlinecheckout/en-us/home",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "booking_url"
+    ],
+    "note": "Ticket store link (not opened beyond landing)."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Betty Brinn's pages state free admission on the third Thursday of every month with extended 9-7 hours, regular admission $15, address 929 E. Wisconsin Ave., open Wed-Mon.",
+  "assumptions_or_gaps": "The site lists no specific 2027 Community Access dates; Jan 21, 2027 is inferred from the standing rule. Capacity-limited.",
+  "confidence": "medium",
+  "notes": "Packet address suffix '(Miller Pavilion, Museum Center Park, 2nd level)' not seen on the site.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "lynden-sculpture-garden-15th-annual-winter-carnival-sat-jan--2027-01-23",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "2145 West Brown Deer Road",
+  "city": "Milwaukee",
+  "zip": "53217",
+  "hours_text": "Mon, Tue, Wed, Fri 10 am-5 pm; Thu CLOSED; Sat-Sun 10 am-5 pm. End of Year Closure Thu Dec 24, 2026 through Mon Jan 4, 2027 (homepage says through Jan 3).",
+  "open_after_8pm": false,
+  "latest_close_time": "5:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "15th Annual Winter Carnival: FREE (homepage). 'Admission to the Lynden Sculpture Garden is free' / 'admission is free at this time'.",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None; all ages/family-friendly",
+  "reservations_required": false,
+  "date": "2027-01-23",
+  "start_time": "10:00",
+  "end_time": "16:00",
+  "availability_status": "open",
+  "january_2027_special": "15th Annual Winter Carnival Sat Jan 23, 2027 10 am-4 pm, FREE",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.lyndensculpturegarden.org/",
+  "menu_url": null,
+  "booking_url": "https://www.lyndensculpturegarden.org/calendar/15th-annual-winter-carnival",
+  "sources": [
+   {
+    "url": "https://www.lyndensculpturegarden.org/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "date",
+     "price_text",
+     "january_2027_special"
+    ],
+    "note": "'15th Annual Winter Carnival / Jan. 23, 2027 / 10 am - 4pm / FREE'; 'admission is free at this time'; closed Dec 24-Jan 3."
+   },
+   {
+    "url": "https://www.lyndensculpturegarden.org/calendar/15th-annual-winter-carnival",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time"
+    ],
+    "note": "Event page: January 23, 2027, 10:00am-4:00pm; artist-led workshops, outdoor artmaking, skating/skiing/snowshoeing weather permitting; admission cost not restated."
+   },
+   {
+    "url": "https://www.lyndensculpturegarden.org/visit",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "hours_text",
+     "price_text",
+     "address"
+    ],
+    "note": "'Admission to the Lynden Sculpture Garden is free'; hours; End of Year Closure Dec 24, 2026-Jan 4, 2027."
+   },
+   {
+    "url": "https://www.lyndensculpturegarden.org/calendar",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [],
+    "note": "Upcoming list did not show Winter Carnival (only through Jan 20)."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Homepage says closed through January 3; visit page says through Monday, January 4, 2027.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Lynden's homepage lists the 15th Annual Winter Carnival on Jan 23, 2027, 10 am-4 pm, FREE; admission to the garden is free; address 2145 W. Brown Deer Rd.",
+  "assumptions_or_gaps": "No food/drink or alcohol statement for the carnival. Lynden has no paths; activities weather dependent.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "racine-art-museum-ram-downtown-ram-wustum-2027-01-10",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "441 Main Street (RAM Downtown); 2519 Northwestern Avenue (RAM Wustum)",
+  "city": "Racine",
+  "zip": "53403 / 53404",
+  "hours_text": "RAM Downtown: Wed-Sat 10am-4pm, Thu 10am-8pm, Sun 12pm-4pm. RAM Wustum: Wed-Sat 10am-4pm. Both closed Dec 24-25 and Dec 31-Jan 1.",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Thu (RAM Downtown)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Craft Chat Sun Jan 10, 2027: 'This is a free event', no RSVP. RAM Downtown general admission: free for Racine County residents with ID; non-residents $15 adults, $10 students/seniors 62+/veterans; children 12 and under free; select First Fridays free. RAM Wustum: 'Admission is always free.'",
+  "min_price_usd": 0,
+  "max_price_usd": 15,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-10",
+  "start_time": "13:00",
+  "end_time": "14:00",
+  "availability_status": "open",
+  "january_2027_special": "Craft Chat guided tour Sun Jan 10, 2027 1-2pm at RAM Downtown (free); Toshiko Takaezu exhibition through Jan 31, 2027",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.ramart.org/",
+  "menu_url": null,
+  "booking_url": "https://www.ramart.org/event/craft-chat-2/",
+  "sources": [
+   {
+    "url": "https://www.ramart.org/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Addresses, hours, 'closed for the holidays December 31 - January 1'; Jan 10 Craft Chat in events."
+   },
+   {
+    "url": "https://www.ramart.org/calendar/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "'Sun Jan 10, 2027 1pm-2pm Craft Chat' (Event Downtown); other Jan 11-12 items are paid classes at Wustum."
+   },
+   {
+    "url": "https://www.ramart.org/event/craft-chat-2/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "address"
+    ],
+    "note": "Craft Chat, Sun Jan 10, 2027, 1-2pm, RAM Downtown 441 Main Street; 'This is a free event'; 'No RSVP is required'."
+   },
+   {
+    "url": "https://www.ramart.org/ram-downtown/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "price_text",
+     "hours_text"
+    ],
+    "note": "Non-resident admission $15/$10; free for Racine County residents, children 12 and under, members; select First Fridays free; closures Dec 24-25, Dec 31-Jan 1."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "RAM Wustum is closed on Sundays (Wed-Sat only), so the Jan 10 (Sunday) date applies only to RAM Downtown.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "RAM's pages list a free, no-RSVP Craft Chat tour Sun Jan 10, 2027 1-2pm at RAM Downtown, 441 Main St.; Downtown open Sun 12-4; Wustum always free but closed Sundays.",
+  "assumptions_or_gaps": "Whether 'free event' waives the $15 non-resident admission for the tour was not explicit.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "winter-gallery-night-mke-night-day-jan-15-16-2027-2027-01-15",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "Historic Third Ward Association, 525 East Chicago Street (organizer); venues citywide",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Night Fri Jan 15 (venue hours vary, e.g. 4-10 p.m.); Day Sat Jan 16 (e.g. 11 a.m.-5 p.m.). No overall hours posted.",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Fri (varies by venue)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'This free, quarterly event'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-15",
+  "start_time": null,
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "Winter Gallery Night & Day Jan 15-16, 2027; 'Celebrating 40 years in 2027'",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.gallerynightmke.com/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.gallerynightmke.com/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "date",
+     "price_text",
+     "address",
+     "january_2027_special"
+    ],
+    "note": "'JAN. 15 & 16, 2027'; 'This free, quarterly event'; neighborhoods Historic Third Ward, East Town, Walker's Point, Around Town; organizer footer Historic Third Ward Association, 525 E. Chicago St.; venue listings with hours; 'Load More' means list incomplete."
+   },
+   {
+    "url": "https://www.charlesallis.org/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "Supporting: 'Winter Gallery Night @ The Allis' Jan 15, 2027 5-8 p.m."
+   },
+   {
+    "url": "https://artsatlargeinc.org/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "Supporting: Gallery Night MKE closing celebration Jan 15, 2027 6-9 PM."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "gallerynightmke.com lists Winter Gallery Night & Day on Jan 15-16, 2027 as a free quarterly event across the Third Ward, East Town, Walker's Point and Around Town; participating venues (Charles Allis, Arts @ Large, Grohmann) list matching dates.",
+  "assumptions_or_gaps": "No event-wide hours; alcohol varies by venue and is not stated on the organizer page.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "milwaukee-museum-days-jan-21-31-2027-citywide-free-discount--2027-01-21",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "Various participating museums",
+  "city": "Milwaukee",
+  "zip": null,
+  "hours_text": "Per museum",
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Offer tiers listed: 'Free Admission', '25% Off', '20% Off', '15% Off' (no museum named per tier on the page). Seen elsewhere: Grohmann free Jan 21-31; Jewish Museum Milwaukee 25% off Jan 21-31.",
+  "min_price_usd": 0,
+  "max_price_usd": null,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-21",
+  "start_time": null,
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "Milwaukee Museum Days Jan. 21-31, 2027",
+  "promo_start": "2027-01-21",
+  "promo_end": "2027-01-31",
+  "official_url": "https://www.visitmilwaukee.org/museum-days/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.visitmilwaukee.org/museum-days/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "date",
+     "promo_start",
+     "promo_end",
+     "price_text"
+    ],
+    "note": "Heading 'Jan. 21-31, 2027'; offer tiers Free/25%/20%/15% with no venue list in the captured text (likely dynamic); Behind the Marquee Jan 21-Mar 31, 2027 at MCHS."
+   },
+   {
+    "url": "https://jewishmuseummilwaukee.org/events/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "'Museum Days: Discover Chosen Heroes!' Jan 21-31, 2027, 25% off admission."
+   },
+   {
+    "url": "https://www.msoe.edu/grohmann-museum/exhibitions-events/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Grohmann: Jan. 21-31 Milwaukee Museum Days free admission for all guests."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "VISIT Milwaukee's page dates Museum Days Jan. 21-31, 2027 with free/discount tiers; two museums' own pages confirm their participation (Grohmann free, JMM 25% off).",
+  "assumptions_or_gaps": "The participating-museum list did not render, so the full roster and per-museum offers are unverified.",
+  "confidence": "medium",
+  "notes": "Editor should open the VISIT Milwaukee page in a browser for the venue list before publishing specifics.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "milwaukee-public-library-central-library-free-visits-exhibit",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "814 W. Wisconsin Ave.",
+  "city": "Milwaukee",
+  "zip": "53233",
+  "hours_text": "Mon-Tue 10 AM-7 PM; Wed-Fri 10 AM-6 PM; Sat 9 AM-5 PM; Sun 10 AM-5 PM. All MPL locations closed Thu Dec 31, Fri Jan 1, Sat Jan 2 and Sun Jan 3, 2027.",
+  "open_after_8pm": false,
+  "latest_close_time": "7:00 PM Mon-Tue",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Free; 'Free public tours are available on Saturdays at 11 a.m.' starting in the rotunda.",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Exhibit 'The Art of Community' Nov 30-Jan 3 (location not stated); free Saturday 11 a.m. building tours",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.mpl.org/hours_locations/central.php",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.mpl.org/hours_locations/central.php",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Weekly hours; holiday closure list incl. Jan 1-3, 2027; 'Free public tours are available on Saturdays at 11 a.m.'"
+   },
+   {
+    "url": "https://www.mpl.org",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text"
+    ],
+    "note": "Homepage closure notice; Central hours today; exhibit 'The Art of Community' Nov 30-Jan 3."
+   },
+   {
+    "url": "https://mpl.libnet.info/events",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [],
+    "note": "Events widget is dynamic (Communico); no January 2027 events readable."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "MPL's Central Library page gives 814 W. Wisconsin Ave., weekly hours, free Saturday 11 a.m. tours, and closures Dec 31-Jan 3, 2027.",
+  "assumptions_or_gaps": "January 2027 program listings could not be read (dynamic calendar). First open Saturday tour in 2027 would be Jan 9 (inferred from hours/closures).",
+  "confidence": "high",
+  "notes": "Library: no alcohol on premises (public library).",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "milwaukee-winter-farmers-market-fondy-at-sherman-phoenix-2027-01-16",
+  "result": "PARTIAL",
+  "operating_status": "seasonal",
+  "address": "Sherman Phoenix, 3536 W. Fond Du Lac Ave",
+  "city": "Milwaukee",
+  "zip": "53216",
+  "hours_text": "10:00am to 3:00pm, two Saturdays each month (2026-27 season, began November 2026)",
+  "open_after_8pm": false,
+  "latest_close_time": "3:00 PM market Saturdays",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Admission not stated on organizer page (market is open to the public; vendors sell goods).",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-16",
+  "start_time": "10:00",
+  "end_time": "15:00",
+  "availability_status": null,
+  "january_2027_special": "Secondary source lists 2027 market Saturdays Jan 16 and Jan 30, 10 a.m.-3 p.m.",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.fondymke.org/milwaukee-winter-farmers-market",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.fondymke.org/milwaukee-winter-farmers-market",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "offering_confirmed"
+    ],
+    "note": "'2026-27 Milwaukee Winter Farmers Market' at Sherman Phoenix, 'two Saturdays each month, 10:00am to 3:00pm'; no specific dates, no admission statement."
+   },
+   {
+    "url": "https://www.fondymke.org/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "'17th season... began in November 2026!'; address 3536 W. Fond Du Lac Ave."
+   },
+   {
+    "url": "https://www.fondymke.org/events",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [],
+    "note": "No market dates listed."
+   },
+   {
+    "url": "https://urbanmilwaukee.com/2026/11/06/three-winter-farmers-markets-you-dont-want-to-miss/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "date",
+     "january_2027_special"
+    ],
+    "note": "Secondary (press, Nov 6, 2026): Sherman Phoenix market 10 a.m.-3 p.m. on 2027: Jan. 16, Jan. 30, Feb. 6, Feb. 20, Mar. 6, Mar. 20, Apr. 3, Apr. 17."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Fondy's own page confirms the 2026-27 winter market at Sherman Phoenix, 3536 W. Fond du Lac Ave., 10am-3pm on two Saturdays a month; only a Nov 2026 press article gives Jan 16 and Jan 30, 2027 as the January dates.",
+  "assumptions_or_gaps": "Jan 16 date not on the organizer's site; Fondy's social links point to Wix placeholders so Instagram/Facebook could not be checked. Free entry not stated.",
+  "confidence": "medium",
+  "notes": "Editor should confirm Jan 16 with Fondy (414-933-8121) or its Instagram before publishing.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "riverwest-winter-indoor-farmers-market-at-amorphic-beer-2027-01-10",
+  "result": "CONFIRMED",
+  "operating_status": "seasonal",
+  "address": "3700 N Fratney St",
+  "city": "Milwaukee",
+  "zip": "53212",
+  "hours_text": "Market 11 am-3 pm on Sun Jan 10 and Sun Jan 24 (taproom opens early at 11 am; regular taproom Sun 12-8).",
+  "open_after_8pm": false,
+  "latest_close_time": "3:00 PM (market); taproom 8:00 PM Sun",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Admission not stated (free-entry market inside a brewery taproom; vendors sell goods).",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-10",
+  "start_time": "11:00",
+  "end_time": "15:00",
+  "availability_status": "open",
+  "january_2027_special": "Riverwest winter indoor farmers market Sun Jan 10 and Sun Jan 24, 2027, 11 am-3 pm",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://riverwestmarket.com/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://riverwestmarket.com/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "offering_confirmed"
+    ],
+    "note": "Organizer (Riverworks Development Corporation) page: indoor market at Amorphic Beer, 3700 N Fratney; no 2027 dates ('Stay tuned for more info for the 2027 regular season!')."
+   },
+   {
+    "url": "https://www.amorphicbeer.com/events/events",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "january_2027_special"
+    ],
+    "note": "Host venue events page: 'Riverwest winter indoor farmers market' Sun Jan 10 and Sun Jan 24, 11 am-3 pm, taproom opens 11 am; weekdays match 2027."
+   },
+   {
+    "url": "https://www.amorphicbeer.com/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "alcohol_served"
+    ],
+    "note": "Address 3700 N Fratney St, 53212; taproom hours; 'Opens at 11am on Winter Farmers Market days'; beer and hard seltzers only, no NA options listed."
+   },
+   {
+    "url": "https://urbanmilwaukee.com/2026/11/06/three-winter-farmers-markets-you-dont-want-to-miss/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "Secondary: Riverwest Indoor Market 11 a.m.-3 p.m., 2027: Jan. 10, Jan. 24, Feb. 7, ..."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "The host brewery's own events page lists the Riverwest winter indoor farmers market on Sun Jan 10 and Jan 24, 2027, 11 am-3 pm at 3700 N Fratney St; organizer site confirms the venue but posts no dates.",
+  "assumptions_or_gaps": "Dates come from the host venue, not the organizer; year inferred from weekdays. Venue is a brewery taproom with no listed NA drinks.",
+  "confidence": "medium",
+  "notes": "Alcohol is served on premises (taproom); flag in a Dry January guide.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "oak-creek-winter-farmers-market-2027-01-02",
+  "result": "CONFIRMED",
+  "operating_status": "seasonal",
+  "address": "Oak Creek Community Center, 8580 S. Howell Avenue",
+  "city": "Oak Creek",
+  "zip": "53154",
+  "hours_text": "Winter Market Sat Jan 2, 2027 9:00 am-1:00 pm (Community Center calendar)",
+  "open_after_8pm": false,
+  "latest_close_time": "1:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Admission not stated (public market).",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-02",
+  "start_time": "09:00",
+  "end_time": "13:00",
+  "availability_status": "open",
+  "january_2027_special": "Winter Market Jan 2, 2027 (press also lists Jan 16, 2027)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.oakcreekwi.gov/visitor/events/farmers-market",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://occenter.com/calendar2/",
+    "retrieved_at": "2026-12-30T09:01:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address"
+    ],
+    "note": "Oak Creek Community Center calendar: 'Public - Winter Market' 'January 2, 2027 @ 9:00 am - 1:00 pm'."
+   },
+   {
+    "url": "https://www.occenter.com/calendar",
+    "retrieved_at": "2026-12-30T09:01:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Community Center address 8580 S. Howell Avenue, Oak Creek, WI 53154."
+   },
+   {
+    "url": "https://www.oakcreekwi.gov/visitor/events/farmers-market",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [],
+    "note": "City market page covers only the summer market; '2027 Farmers Market Information Coming Soon!'; no winter dates."
+   },
+   {
+    "url": "https://www.oakcreekwi.gov/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [],
+    "note": "Homepage: no farmers market content."
+   },
+   {
+    "url": "https://urbanmilwaukee.com/2026/11/06/three-winter-farmers-markets-you-dont-want-to-miss/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "date",
+     "hours_text"
+    ],
+    "note": "Secondary: Oak Creek winter market 9 a.m.-1 p.m., 2027: Jan. 2, Jan. 16, Feb. 6, ..."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "The Oak Creek Community Center's own calendar lists a public Winter Market on Jan 2, 2027, 9 am-1 pm at 8580 S. Howell Ave.; press roundup matches.",
+  "assumptions_or_gaps": "The City's farmers-market page has no winter schedule; Jan 16 date rests on press only.",
+  "confidence": "medium",
+  "notes": "Used 1 WebSearch to locate the Community Center calendar.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "early-music-now-tenet-vocal-artists-auld-acquaintances-2027-01-23",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "St. Paul's Episcopal Church, 914 E. Knapp St.",
+  "city": "Milwaukee",
+  "zip": null,
+  "hours_text": "Concert 5:00 p.m. Sat Jan 23, 2027",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Tier 1 Adult/Senior $70.00; Tier 2 $55.00; Tier 3 $30.00; Tier 3 Student (ages 6-26) $10.00",
+  "min_price_usd": 10,
+  "max_price_usd": 70,
+  "pricing_basis": "per person",
+  "age_restriction": "Student tier ages 6-26; no other restriction stated",
+  "reservations_required": true,
+  "date": "2027-01-23",
+  "start_time": "17:00",
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://earlymusicnow.org/",
+  "menu_url": null,
+  "booking_url": "https://us.patronbase.com/_EarlyMusicNow/Productions/4003/Performances",
+  "sources": [
+   {
+    "url": "https://earlymusicnow.org/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "address",
+     "booking_url"
+    ],
+    "note": "'Tenet Vocal Artists... January 23, 2027... 5:00 p.m.... St. Paul's Episcopal Church, 914 E. Knapp St.'; organizer office 759 N Milwaukee St Ste 420."
+   },
+   {
+    "url": "https://us.patronbase.com/_EarlyMusicNow/Productions/4003/Performances",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "price_text",
+     "date",
+     "availability_status"
+    ],
+    "note": "Ticket page: Saturday, January 23, 5:00 pm; tiers $70/$55/$30, student $10; no sold-out notice; year not printed (weekday matches 2027)."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Row is 'free-budget' but tickets are $30-$70 ($10 students); the organizer's pay-what-you-wish series is the separate Thursday 'Milwaukee Early Music' series, not this concert.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Early Music Now's site and ticket page list Tenet Vocal Artists 'Auld Acquaintances' Sat Jan 23, 2027 at 5:00 p.m. at St. Paul's Episcopal Church, 914 E. Knapp St., tickets $30-$70 ($10 students).",
+  "assumptions_or_gaps": "Venue city/zip not printed; alcohol/reception not mentioned.",
+  "confidence": "high",
+  "notes": "Budget option is the $10 student tier only.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "frankly-music-bows-and-bellows-frank-almond-stas-venglevski--2027-01-25",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "Schwan Concert Hall, Wisconsin Lutheran College, 8815 W. Wisconsin Avenue",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "hours_text": "Concert 7:00PM Mon Jan 25, 2027",
+  "open_after_8pm": true,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Ticket prices not shown (vbotickets page is a JS shell; organizer pages give no prices).",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated",
+  "reservations_required": true,
+  "date": "2027-01-25",
+  "start_time": "19:00",
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.franklymusic.org/",
+  "menu_url": null,
+  "booking_url": "https://wlc.vbotickets.com/event/frankly_music/216183",
+  "sources": [
+   {
+    "url": "https://www.franklymusic.org/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "address"
+    ],
+    "note": "'Bows and Bellows... 7:00PM, Monday, January 25, 2027... Schwan Concert Hall, Wisconsin Lutheran College, 8815 W. Wisconsin Avenue, Wauwatosa, WI 53226'; Frank Almond, Stas Venglevski, Roza Borisova."
+   },
+   {
+    "url": "https://franklymusic.org/event/bows-and-bellows/",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "address",
+     "booking_url"
+    ],
+    "note": "Event page repeats date/venue; no prices; 'Get Tickets' link."
+   },
+   {
+    "url": "https://wlc.vbotickets.com/event/frankly_music/216183",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [],
+    "note": "Only the page title rendered; prices/availability unreadable (JS)."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Frankly Music's pages list 'Bows and Bellows' Mon Jan 25, 2027 7:00 PM at Schwan Concert Hall, 8815 W. Wisconsin Ave., Wauwatosa, with the named performers.",
+  "assumptions_or_gaps": "Ticket prices and availability not seen; cannot confirm it is a budget listing.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "festival-city-symphony-saturday-classics-grace-and-grandeur--2027-01-30",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "Bradley Symphony Center, 212 W Wisconsin Ave",
+  "city": "Milwaukee",
+  "zip": null,
+  "hours_text": "Sat Jan 30, 2027 2:00pm (Unlocking the Score talk 1:30pm; box office opens 1pm)",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'Admission to Saturday Classics concerts is FREE'; suggested donation $15 adults, $5 children/students/seniors. Free tickets reserved via MSO ticketing or at the box office on concert day.",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-30",
+  "start_time": "14:00",
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://festivalcitysymphony.org/orchestra-concert-schedule/",
+  "menu_url": null,
+  "booking_url": "https://festivalcitysymphony.org/order-saturday-classics-tickets/",
+  "sources": [
+   {
+    "url": "https://festivalcitysymphony.org/orchestra-concert-schedule/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "address",
+     "price_text"
+    ],
+    "note": "'Grace and Grandeur' Saturday Classics Jan 30, 2027 2:00pm, Bradley Symphony Center 212 W Wisconsin Ave; free admission, suggested donation; program Haydn 26, Mozart Violin Concerto 5, Mozart 41; ~83 min + intermission."
+   },
+   {
+    "url": "https://festivalcitysymphony.org/order-saturday-classics-tickets/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "price_text",
+     "reservations_required",
+     "booking_url"
+    ],
+    "note": "Free tickets reserved through MSO ticketing (tickets@mso.org) or in person on concert day from 1pm; donations $15/$5 suggested."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Festival City Symphony's schedule lists the free Saturday Classics concert 'Grace and Grandeur' on Sat Jan 30, 2027 at 2:00pm at the Bradley Symphony Center, 212 W Wisconsin Ave., with optional free ticket reservation.",
+  "assumptions_or_gaps": "Alcohol service at the Bradley Symphony Center not stated.",
+  "confidence": "high",
+  "notes": "Footer shows both ©2026 and ©2022; content is current for 2026-27 season.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "mso-guitar-festival-coffee-break-at-colectivo-prospect-caf-2027-01-19",
+  "result": "NOT_CONFIRMED",
+  "operating_status": "unknown",
+  "address": null,
+  "city": "Milwaukee",
+  "zip": null,
+  "hours_text": null,
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": false,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Not stated in the press release (no free/paid statement).",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": "2027-01-19",
+  "start_time": "18:30",
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "MSO Guitar Festival Jan 19-23, 2027; 'Coffee Break' Tue-Wed Jan 19-20, 2027 6:30 p.m. at Colectivo Prospect Cafe (press release)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.mso.org/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.mso.org/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [],
+    "note": "HTTP 403 Forbidden."
+   },
+   {
+    "url": "https://www.mso.org/concerts/calendar/2027/january",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [],
+    "note": "HTTP 403 Forbidden."
+   },
+   {
+    "url": "https://urbanmilwaukee.com/pressrelease/the-milwaukee-symphony-orchestras-guitar-festival-brings-guitarists-together-for-a-genre-spanning-weekend/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "january_2027_special"
+    ],
+    "note": "Secondary: MSO press release dated 10/28/26 via Urban Milwaukee: Coffee Break 'Tuesday and Wednesday, Jan. 19-20, 2027, at 6:30 p.m.' at Colectivo Coffee Roasters Prospect Cafe with MSO musicians and Another Night on Earth; no price or address."
+   },
+   {
+    "url": "https://colectivo.com/cafes/prospect",
+    "retrieved_at": "2026-12-30T09:01:00-06:00",
+    "supports": [],
+    "note": "HTTP 404 (after redirect from colectivocoffee.com); cafe address not read."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Only a secondary source (MSO press release republished Oct 28, 2026) describes the Coffee Break events on Jan 19-20, 2027 at 6:30 p.m.; the organizer's site blocked fetching.",
+  "assumptions_or_gaps": "Could not reach mso.org (403) or Colectivo's cafe page (404); no official confirmation of date, price, address or RSVP requirement.",
+  "confidence": "low",
+  "notes": "Used 1 WebSearch. Editor should open mso.org/guitar-festival in a browser.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "wisconsin-conservatory-of-music-january-jazz-jam-session-fre-2027-01-12",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "McIntosh Goodrich Mansion, 1584 N. Prospect Ave.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Tue Jan 12, 2027 7:00 PM (calendar link implies 1 hour)",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'This event is free and open to the public.'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated; 'open to all skill levels'",
+  "reservations_required": false,
+  "date": "2027-01-12",
+  "start_time": "19:00",
+  "end_time": "20:00",
+  "availability_status": "open",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://wcmusic.org/events/",
+  "menu_url": null,
+  "booking_url": "https://wcmusic.org/event/january-jazz-jam-session-2/",
+  "sources": [
+   {
+    "url": "https://wcmusic.org/events/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "address",
+     "price_text"
+    ],
+    "note": "'Jan 12, 2027 (Tue) 7:00 PM January Jazz Jam Session, McIntosh Goodrich Mansion - WCM Downtown, free and open to all skill levels'."
+   },
+   {
+    "url": "https://wcmusic.org/event/january-jazz-jam-session-2/",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text"
+    ],
+    "note": "Event page: January 12, 2027, 7:00 PM, 1584 N. Prospect Ave.; 'This event is free and open to the public.'"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "WCM's events page and event page list the free January Jazz Jam Session on Tue Jan 12, 2027 at 7:00 PM at the McIntosh Goodrich Mansion, 1584 N. Prospect Ave.",
+  "assumptions_or_gaps": "End time inferred from calendar link; refreshments/alcohol not mentioned.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "wisconsin-conservatory-of-music-free-january-student-faculty-2027-01-16",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "McIntosh Goodrich Mansion, Helen Bader Recital Hall, 1584 N. Prospect Ave.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Sat Jan 16, 2027 3:00 PM (Horn Studio Recital: Darcy Hamlin)",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'This event is free and open to the public.' Other free January recitals: Jan 25 7 PM, Jan 28 7 PM, Jan 30 1 PM and 3 PM.",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-16",
+  "start_time": "15:00",
+  "end_time": "16:00",
+  "availability_status": "open",
+  "january_2027_special": "Free recitals Jan 16 (Horn Studio), Jan 25 & 28 (Piano Studio), Jan 30 (Chamber Music 1 PM; Cello Studio 3 PM)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://wcmusic.org/events/",
+  "menu_url": null,
+  "booking_url": "https://wcmusic.org/event/horn-studio-recital-darcy-hamlin/",
+  "sources": [
+   {
+    "url": "https://wcmusic.org/events/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "january_2027_special",
+     "address"
+    ],
+    "note": "January 2027 list incl. Jan 16 Horn Studio Recital 3:00 PM (Helen Bader Recital Hall) and several recitals marked free."
+   },
+   {
+    "url": "https://wcmusic.org/event/horn-studio-recital-darcy-hamlin/",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "address"
+    ],
+    "note": "'Horn Studio Recital: Darcy Hamlin', January 16, 2027, 3:00 PM, Helen Bader Recital Hall, 1584 N. Prospect Ave.; 'This event is free and open to the public.'"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "WCM's event page lists the free Horn Studio Recital on Sat Jan 16, 2027, 3:00 PM, in the Helen Bader Recital Hall at 1584 N. Prospect Ave.; other free student/faculty recitals follow later in January.",
+  "assumptions_or_gaps": "End time inferred; the Jan 23 'January Music Hour' and Jan 26 JCM recital pages were not opened (price not stated in the list).",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "43rd-annual-dr-martin-luther-king-jr-birthday-celebration-fr-2027-01-18",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "Wilson Theater at Vogel Hall, Marcus Performing Arts Center, 121 E State St",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Mon Jan 18, 2027 4:00 PM",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'free celebration event' (genre tag 'Free'); ticket requirement not stated",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "For all ages",
+  "reservations_required": null,
+  "date": "2027-01-18",
+  "start_time": "16:00",
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.marcuscenter.org/event/43rd-annual-mlk-celebration/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.marcuscenter.org/event/43rd-annual-mlk-celebration/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "address",
+     "price_text",
+     "age_restriction"
+    ],
+    "note": "'43rd Annual Dr. Martin Luther King Jr. Birthday Celebration', January 18, 2027, 4:00 PM, Wilson Theater at Vogel Hall, 121 E State St; 'free celebration event'; 'For all ages'; presenter MPAC Presents Culture Collective."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Marcus Center's event page lists the 43rd Annual MLK Birthday Celebration on Jan 18, 2027 at 4:00 PM in the Wilson Theater at Vogel Hall, 121 E State St, as a free all-ages event.",
+  "assumptions_or_gaps": "Whether free tickets must be reserved, and bar service at the venue, not stated.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "knit-lynden-free-monthly-knitting-morning-2027-01-12",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "2145 West Brown Deer Road",
+  "city": "Milwaukee",
+  "zip": "53217",
+  "hours_text": "Tue Jan 12, 2027 10:30am-12:00pm (second Tuesday monthly through Dec 14, 2027)",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'Free, but registration highly encouraged'; snacks served",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None; children welcome if able to focus on learning to knit",
+  "reservations_required": false,
+  "date": "2027-01-12",
+  "start_time": "10:30",
+  "end_time": "12:00",
+  "availability_status": "open",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.lyndensculpturegarden.org/calendar/knit-at-lynden",
+  "menu_url": null,
+  "booking_url": "https://form.jotform.com/252465606357159",
+  "sources": [
+   {
+    "url": "https://www.lyndensculpturegarden.org/calendar/knit-at-lynden",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "booking_url",
+     "address"
+    ],
+    "note": "'Knit @ Lynden 2027': Jan 12, Feb 9, ... Dec 14 (Tuesdays), 10:30am-12:00pm, in the gallery; 'Free, but registration highly encouraged'; JotForm link; snacks."
+   },
+   {
+    "url": "https://www.lyndensculpturegarden.org/calendar",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "'Knit @ Lynden 2027 - January 12, 2027 - 10:30am - 12:00pm'."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Lynden's event page lists Knit @ Lynden 2027 on Tue Jan 12, 2027, 10:30am-12pm, free with registration encouraged, at 2145 W. Brown Deer Rd.",
+  "assumptions_or_gaps": "None material; Lynden reopens from its holiday closure Jan 4 or 5, 2027.",
+  "confidence": "high",
+  "notes": "Packet lists the same starting URL twice.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "lynden-sculpture-garden-dog-days-free-admission-dogs-welcome-2027-01-16",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "2145 West Brown Deer Road",
+  "city": "Milwaukee",
+  "zip": "53217",
+  "hours_text": "Sat Jan 16, 2027 10:00am-5:00pm (third Saturday monthly)",
+  "open_after_8pm": false,
+  "latest_close_time": "5:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Event page states no price; visit page: 'Admission to the Lynden Sculpture Garden is free.'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-16",
+  "start_time": "10:00",
+  "end_time": "17:00",
+  "availability_status": "open",
+  "january_2027_special": "Dog Days Sat Jan 16, 2027 (dogs allowed on grounds only on Dog Days)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.lyndensculpturegarden.org/visit",
+  "menu_url": null,
+  "booking_url": "https://www.lyndensculpturegarden.org/calendar/dog-days",
+  "sources": [
+   {
+    "url": "https://www.lyndensculpturegarden.org/calendar/dog-days",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time"
+    ],
+    "note": "Dog Days repeats third Saturdays 2027 incl. January 16; 10:00am-5:00pm; visitor guidelines apply; no price stated."
+   },
+   {
+    "url": "https://www.lyndensculpturegarden.org/visit",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "january_2027_special"
+    ],
+    "note": "'Admission to the Lynden Sculpture Garden is free'; pets not allowed 'except for on Dog Days'; Dog Days Jan 16, 2027 in events list; closure Dec 24, 2026-Jan 4, 2027."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Lynden's Dog Days page lists Sat Jan 16, 2027 10am-5pm; the visit page states admission is free and that dogs are allowed only on Dog Days.",
+  "assumptions_or_gaps": "Dog-specific rules (leash, fee) not on the pages read.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "urban-ecology-center-screen-free-saturdays-free-adults-2027-01-02",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1500 E. Park Place",
+  "city": "Milwaukee",
+  "zip": "53211",
+  "hours_text": "Sat Jan 2, 2027 11am-2pm",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'Cost: Free'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "Tagged 'Adults' category; 'Who it's for' blank",
+  "reservations_required": true,
+  "date": "2027-01-02",
+  "start_time": "11:00",
+  "end_time": "14:00",
+  "availability_status": "sold out",
+  "january_2027_special": "Screen Free Saturdays series at Riverside Park: Jan 2 (vision board collage), Jan 9 (reading by the fire), Jan 16 (winter walk), Jan 23 (trinket swap), Jan 30 (put a goose on it), all 11am-2pm, free",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://urbanecologycenter.org/calendar",
+  "menu_url": null,
+  "booking_url": "https://urbanecologycenter.org/events/screen-free-saturdays-your-year-outdoors-vision-board-collage-making-2027-01-02",
+  "sources": [
+   {
+    "url": "https://urbanecologycenter.org/calendar",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "january_2027_special"
+    ],
+    "note": "Jan 2 (Sat) 11am-2pm 'Screen Free Saturdays - Your Year Outdoors Vision Board Collage Making', Riverside Park, Free; cards say 'Just show up'; page has template leftovers."
+   },
+   {
+    "url": "https://urbanecologycenter.org/events/screen-free-saturdays-your-year-outdoors-vision-board-collage-making-2027-01-02",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "date",
+     "price_text",
+     "availability_status",
+     "reservations_required"
+    ],
+    "note": "Saturday, January 2, 2027, 11am-2pm, Riverside Park 1500 E. Park Place; 'Cost: Free'; Register button; labeled 'Sold out' and 'This date has passed' (status widget appears broken)."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Event page shows 'Sold out' and 'This date has passed' while the calendar card says 'Just show up'; site status widgets look unreliable.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "UEC's calendar and event page list the free Screen Free Saturday on Sat Jan 2, 2027, 11am-2pm at Riverside Park, 1500 E. Park Place.",
+  "assumptions_or_gaps": "Availability unclear (page says sold out but also says the date has passed, which is false). Adults-only not explicitly stated.",
+  "confidence": "medium",
+  "notes": "Editor should check registration status in a browser.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "urban-ecology-center-friends-families-game-night-free-2027-01-07",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1859 N. 40th St.",
+  "city": "Milwaukee",
+  "zip": "53208",
+  "hours_text": "Thu Jan 7, 2027 4pm-6pm (Thursdays through Feb 25)",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'Free'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "All ages",
+  "reservations_required": null,
+  "date": "2027-01-07",
+  "start_time": "16:00",
+  "end_time": "18:00",
+  "availability_status": "sold out",
+  "january_2027_special": "Friends & Families Game Night Thursdays Jan 7, 14, 21, 28, 4-6pm, Washington Park, free",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://urbanecologycenter.org/calendar",
+  "menu_url": null,
+  "booking_url": "https://urbanecologycenter.org/events/friends-and-families-game-night-2027-01-07",
+  "sources": [
+   {
+    "url": "https://urbanecologycenter.org/calendar",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text"
+    ],
+    "note": "Jan 7 (Thu) 4pm-6pm Friends & Families Game Night, Washington Park, Free."
+   },
+   {
+    "url": "https://urbanecologycenter.org/events/friends-and-families-game-night-2027-01-07",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "date",
+     "address",
+     "price_text",
+     "age_restriction",
+     "availability_status"
+    ],
+    "note": "'Thursday, January 7, 2027', 4pm-6pm, Washington Park 1859 N. 40th St., Free, 'All ages'; Register button links to '#', labeled 'Sold out' and 'This date has passed'."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Event page labels say 'Sold out' and 'This date has passed' for a future free drop-in; likely template defects.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "UEC lists the free all-ages Friends & Families Game Night on Thu Jan 7, 2027, 4-6pm at Washington Park, 1859 N. 40th St.",
+  "assumptions_or_gaps": "Registration requirement and real availability unclear because of broken status labels.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "urban-ecology-center-snowshoe-hike-animal-behaviors-in-winte-2027-01-09",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "3700 W Pierce St (Menomonee Valley branch; hike in Three Bridges Park)",
+  "city": "Milwaukee",
+  "zip": "53215",
+  "hours_text": "Sat Jan 9, 2027 12:30 PM-2:00 PM",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Program Cost (Adult/Child) $10.00; Price-Break (Adult/Child) $7.00; snowshoes provided; ends with tea or cocoa",
+  "min_price_usd": 7,
+  "max_price_usd": 10,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated; adult and child pricing",
+  "reservations_required": true,
+  "date": "2027-01-09",
+  "start_time": "12:30",
+  "end_time": "14:00",
+  "availability_status": "open",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://urbanecologycenter.org/calendar",
+  "menu_url": null,
+  "booking_url": "https://30781a.blackbaudhosting.com/30781a/Snowshoe-Hike-Animal-Behaviors-in-Winter",
+  "sources": [
+   {
+    "url": "https://urbanecologycenter.org/calendar",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text"
+    ],
+    "note": "Jan 9 (Sat) 12:30pm-2pm Snowshoe Hike: Animal Behaviors in Winter, Menomonee Valley, $7-$10."
+   },
+   {
+    "url": "https://30781a.blackbaudhosting.com/30781a/Snowshoe-Hike-Animal-Behaviors-in-Winter",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "reservations_required"
+    ],
+    "note": "01/09/2027, 12:30-2:00 PM, Menomonee Valley; $10 program cost / $7 price-break; 'Registration required'; bilingual; ticket widget partly JS ('Loading...')."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "UEC's calendar and Blackbaud registration page list the Snowshoe Hike on Sat Jan 9, 2027, 12:30-2:00 PM at the Menomonee Valley branch for $7-$10 with registration required.",
+  "assumptions_or_gaps": "Remaining capacity not visible (JS widget). Tea/cocoa served; no alcohol mentioned.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "urban-ecology-center-take-it-outside-day-cross-country-skiin-2027-01-16",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1500 E. Park Place",
+  "city": "Milwaukee",
+  "zip": "53211",
+  "hours_text": "Sat Jan 16, 2027 10am-2pm (description says 10am-1:30pm)",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'Free'; equipment rental cost not listed (ski fleet fits shoe sizes 10.5 to men's 16)",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "All ages; under 18 with an adult",
+  "reservations_required": true,
+  "date": "2027-01-16",
+  "start_time": "10:00",
+  "end_time": "14:00",
+  "availability_status": "sold out",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://urbanecologycenter.org/calendar",
+  "menu_url": null,
+  "booking_url": "https://urbanecologycenter.org/events/take-it-outside-day-cross-country-skiing-and-sledding-2027-01-16",
+  "sources": [
+   {
+    "url": "https://urbanecologycenter.org/calendar",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text"
+    ],
+    "note": "Jan 16 (Sat) 10am-2pm Take it Outside Day - Cross Country Skiing & Sledding, Riverside Park, Free."
+   },
+   {
+    "url": "https://urbanecologycenter.org/events/take-it-outside-day-cross-country-skiing-and-sledding-2027-01-16",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "date",
+     "price_text",
+     "age_restriction",
+     "availability_status"
+    ],
+    "note": "'Saturday, January 16, 2027'; 10am-2pm (text says 10am-1:30pm); Riverside Park 1500 E. Park Place; Free; 'All ages; under 18 with an adult'; 'Activities are weather dependent'; RSVP form; labeled 'Sold out' and 'This date has passed'."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "End time 2pm (calendar) vs 1:30pm (description); 'Sold out'/'date has passed' labels appear unreliable.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "UEC lists the free Take It Outside Day (cross-country skiing & sledding) on Sat Jan 16, 2027 from 10am at Riverside Park, 1500 E. Park Place; all ages, minors with an adult; weather dependent.",
+  "assumptions_or_gaps": "Availability unclear; rental fee not shown.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "wauwatosa-public-library-yoga-at-the-library-2027-01-07",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "7635 West North Ave",
+  "city": "Wauwatosa",
+  "zip": "53213",
+  "hours_text": "Thu Jan 7, 2027 5:00pm-5:45pm, Firefly Room",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "No cost stated on the listing (library program).",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "Teens, Adults",
+  "reservations_required": false,
+  "date": "2027-01-07",
+  "start_time": "17:00",
+  "end_time": "17:45",
+  "availability_status": "open",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://wauwatosa.librarycalendar.com/events/upcoming",
+  "menu_url": null,
+  "booking_url": "https://wauwatosa.librarycalendar.com/event/yoga-17581",
+  "sources": [
+   {
+    "url": "https://wauwatosa.librarycalendar.com/events/upcoming",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address"
+    ],
+    "note": "'Yoga at the Library', January 7, 2027 (Thursday), 5:00pm-5:45pm, Firefly Room, instructor Caitlin Moyer; Teens, Adults; address 7635 West North Ave."
+   },
+   {
+    "url": "https://wauwatosa.librarycalendar.com/event/yoga-17581",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "date",
+     "reservations_required",
+     "age_restriction"
+    ],
+    "note": "'Thursday, January 7, 2027', 5:00pm-5:45pm, Firefly Room; 'Registration is not required'; bring mat, towel, water bottle."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Wauwatosa Public Library's calendar lists Yoga at the Library with Caitlin Moyer on Thu Jan 7, 2027, 5:00-5:45pm in the Firefly Room, teens and adults, no registration required.",
+  "assumptions_or_gaps": "Price not stated (library programs are typically free, but the page does not say so).",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "arts-large-embody-democracy-free-centering-yoga-2027-01-09",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1100 South 5th St",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "hours_text": "Sat Jan 9, 2027 12-1 PM. Gallery Tue-Sat 9am-2pm; Maria's Cafe Tue-Sun 7am-3pm.",
+  "open_after_8pm": false,
+  "latest_close_time": "2:00 PM gallery",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'FREE - all are welcome!' No experience necessary; bring your own mat.",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-09",
+  "start_time": "12:00",
+  "end_time": "13:00",
+  "availability_status": "open",
+  "january_2027_special": "Niki Johnson 'Embody Democracy' residency programs: Free Centering Yoga Jan 9; closing celebration Jan 15, 2027",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://artsatlargeinc.org/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://artsatlargeinc.org/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "date",
+     "start_time",
+     "end_time",
+     "price_text"
+    ],
+    "note": "'Embody Democracy | Free Centering Yoga' 'January 9, 2027 - 12-1 PM' 'FREE - all are welcome!'; address 1100 South 5th St, 53204; gallery hours."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Arts @ Large's homepage lists Embody Democracy Free Centering Yoga on Jan 9, 2027, 12-1 PM at 1100 S. 5th St., free.",
+  "assumptions_or_gaps": "No registration link found; Maria's Cafe drink menu not read.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "arts-large-gallery-night-mke-niki-johnson-embody-democracy-c-2027-01-15",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1100 South 5th St",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "hours_text": "Fri Jan 15, 2027 6-9 PM (Gallery Night MKE listing: remarks at 7:30 p.m.)",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Fri Jan 15",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'Free and open to all!'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": "2027-01-15",
+  "start_time": "18:00",
+  "end_time": "21:00",
+  "availability_status": "open",
+  "january_2027_special": "Niki Johnson 'Embody Democracy' Closing Celebration during Gallery Night MKE, Jan 15, 2027",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://artsatlargeinc.org/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://artsatlargeinc.org/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "address",
+     "date",
+     "start_time",
+     "end_time",
+     "price_text"
+    ],
+    "note": "'Niki Johnson | Embody Democracy Closing Celebration' 'January 15, 2027 - 6-9 PM' 'Free and open to all!' 'Join us for Gallery Night MKE'."
+   },
+   {
+    "url": "https://www.gallerynightmke.com/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "date",
+     "start_time"
+    ],
+    "note": "Arts@Large listing: Friday 6-9 p.m., remarks 7:30 p.m., closing of Niki Johnson's residency."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Arts @ Large's homepage and the Gallery Night MKE site both list the free Niki Johnson 'Embody Democracy' closing celebration on Fri Jan 15, 2027, 6-9 PM at 1100 S. 5th St.",
+  "assumptions_or_gaps": "Whether drinks/alcohol are served at the celebration is not stated.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "hunger-task-force-volunteer-shifts-warehouse-food-sorting-mo",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "5000 W. Electric Avenue",
+  "city": "West Milwaukee",
+  "zip": "53219",
+  "hours_text": "Shift days/hours not published; assigned after application (7-10 days processing). The Farm is in Franklin (no address given).",
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Volunteering; no cost stated.",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "Volunteers must be 16+ to apply; children under 16 only with a volunteering adult; background checks conducted",
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.hungertaskforce.org/volunteer/",
+  "menu_url": null,
+  "booking_url": "https://www.hungertaskforce.org/volunteer/individual-application-form/",
+  "sources": [
+   {
+    "url": "https://www.hungertaskforce.org/volunteer/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "address",
+     "offering_confirmed",
+     "age_restriction",
+     "booking_url"
+    ],
+    "note": "Opportunities: Food Sorting, The Farm, CSFP Boxes, Mobile Market, Warehouse, Special Events, Office, School Garden; 16+; application required; no holiday pause notice."
+   },
+   {
+    "url": "https://www.hungertaskforce.org/volunteer/individual-application-form/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "age_restriction",
+     "reservations_required",
+     "address"
+    ],
+    "note": "'Volunteers must be 16+'; 'allow 7-10 days'; background checks; 'cannot guarantee frequent or extended volunteering opportunities'; court-ordered volunteers not accepted. Form not filled."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Hunger Task Force's volunteer pages list warehouse, food sorting, Mobile Market and Farm opportunities at 5000 W. Electric Ave., West Milwaukee, requiring an application and age 16+.",
+  "assumptions_or_gaps": "No shift calendar or January 2027 schedule is public; availability depends on application processing.",
+  "confidence": "high",
+  "notes": "Volunteer listing; no drinks offering applies.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "feeding-america-eastern-wisconsin-milwaukee-volunteer-shifts",
+  "result": "CONFIRMED",
+  "operating_status": "temporarily closed",
+  "address": "1700 W. Fond du Lac Avenue",
+  "city": "Milwaukee",
+  "zip": "53205",
+  "hours_text": "Shifts Mon-Thu 9-11:30 a.m. or 1-3:30 p.m.; Fri 9-11:30 a.m.; select Saturdays 9-11:30 a.m. by appointment (vary with operational needs). Milwaukee and Appleton campuses CLOSED Dec. 23 through January 3.",
+  "open_after_8pm": false,
+  "latest_close_time": "3:30 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Volunteering; no cost stated.",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "At least 10 years old (volunteer page) / 12 (GivePulse FAQ); under 16 accompanied by an adult for the whole shift",
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Campus closed Dec 23-Jan 3; shifts resume after Jan 3 (no year printed)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://feedingamericawi.org/get-involved/volunteer",
+  "menu_url": null,
+  "booking_url": "https://feedingamericawi.givepulse.com/group/3439-Feeding-America-Eastern-Wisconsin",
+  "sources": [
+   {
+    "url": "https://feedingamericawi.org/get-involved/volunteer",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "age_restriction",
+     "booking_url",
+     "operating_status"
+    ],
+    "note": "Milwaukee address; shift windows; 'Our Milwaukee and Appleton campuses will be CLOSED Dec. 23 through January 3'; sign up via GivePulse."
+   },
+   {
+    "url": "https://feedingamericawi.givepulse.com/group/3439-Feeding-America-Eastern-Wisconsin",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "hours_text",
+     "age_restriction"
+    ],
+    "note": "JS shell: opportunities list empty; only typical weekly shift pattern and age rules readable. Not registered."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Minimum age given as 10 on the volunteer page and 12 in the GivePulse FAQ.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Feeding America Eastern Wisconsin's volunteer page lists the Milwaukee campus at 1700 W. Fond du Lac Ave., weekday and select Saturday shifts booked through GivePulse, and a holiday closure Dec 23-Jan 3.",
+  "assumptions_or_gaps": "Dated January 2027 shifts could not be read (GivePulse JS); closure notice has no year but matches the current holiday period.",
+  "confidence": "medium",
+  "notes": "'temporarily closed' reflects the holiday closure through Jan 3; normal operations expected to resume Jan 4, 2027.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "milwaukee-habitat-for-humanity-restore-volunteer-shifts-wauw",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "3015 N 114th St (Wauwatosa); 6939 S Riverwood Blvd (Franklin)",
+  "city": "Wauwatosa / Franklin",
+  "zip": "53222 / 53132",
+  "hours_text": "Stores Tues-Fri 10am-6pm; Sat 10am-4pm. Volunteer opportunities every Tuesday through Saturday at both locations; shifts typically 4 hours.",
+  "open_after_8pm": false,
+  "latest_close_time": "6:00 PM Tue-Fri",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Volunteering; no cost stated.",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "Must be 16 to volunteer as an individual; some tasks 18+",
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://milwaukeerestore.org/volunteer/",
+  "menu_url": null,
+  "booking_url": "https://milwaukeerestore.org/volunteer/",
+  "sources": [
+   {
+    "url": "https://milwaukeerestore.org/volunteer/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "age_restriction",
+     "offering_confirmed"
+    ],
+    "note": "Addresses for Wauwatosa and Franklin; store hours; 'Opportunities are available every Tuesday through Saturday'; 16+/18+; interest form, VolunteerHub for court-ordered service, Calendly for groups; no holiday-pause notice."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Milwaukee ReStore's volunteer page lists Tue-Sat volunteer shifts (about 4 hours) at 3015 N 114th St, Wauwatosa and 6939 S Riverwood Blvd, Franklin, for ages 16+.",
+  "assumptions_or_gaps": "No shift calendar or holiday schedule for late Dec/Jan published; sign-up form not submitted.",
+  "confidence": "high",
+  "notes": "Franklin contact link oddly points to 'restore-walkers-point'.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "fiserv-forum-public-arena-tours",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1111 Vel R. Phillips Avenue",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "hours_text": "Public tours approx. 90 minutes on select dates; January 2027 tour dates listed on booking site: Jan 17, 22, 23, 24, 29 (times not readable).",
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Adults $21.58; Youth (3-12) $16.19; Seniors 65+ $12.95; Military $12.95; children 2 and under free",
+  "min_price_usd": 0,
+  "max_price_usd": 21.58,
+  "pricing_basis": "per person",
+  "age_restriction": "None beyond pricing bands",
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Public tour dates Jan 17, 22, 23, 24, 29, 2027 (per booking platform)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.fiservforum.com/plan-your-visit/tours",
+  "menu_url": null,
+  "booking_url": "https://www.gofevo.com/group/Fiservforum7",
+  "sources": [
+   {
+    "url": "https://www.fiservforum.com/plan-your-visit/tours",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "address",
+     "price_text",
+     "reservations_required",
+     "booking_url"
+    ],
+    "note": "Address; tour prices; 'BOOK YOUR TOUR' to fevo; 'Tour dates, times and tour stop availability are subject to change'; no alcohol mention."
+   },
+   {
+    "url": "https://www.gofevo.com/group/Fiservforum7",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "january_2027_special"
+    ],
+    "note": "Booking platform (redirect from fevo-enterprise.com): 'Fiserv Forum Public Tours' with listings dated Jan 17, 22, 23, 24, 29, 2027; times/prices/availability not rendered (React shell)."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Row is 'free-budget' but tours cost $12.95-$21.58.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Fiserv Forum's tours page lists public tour pricing ($21.58 adult, $16.19 youth, $12.95 senior/military) at 1111 Vel R. Phillips Ave.; the booking platform shows January 2027 tour dates.",
+  "assumptions_or_gaps": "Tour times and remaining availability not readable; alcohol not mentioned.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "milwaukee-admirals-january-2027-home-games-at-uwm-panther-ar-2027-01-02",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "UWM Panther Arena, 400 W Kilbourn Ave",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "hours_text": "Sat Jan 2 6:00 pm vs Grand Rapids Griffins; Sat Jan 23 6:00 pm vs Texas Stars; Tue Jan 26 7:00 pm vs Texas Stars (promotions page; weekdays match 2027)",
+  "open_after_8pm": true,
+  "latest_close_time": "games end ~9:30 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Ticket prices not shown for January games (gofevo pages are JS shells); dynamic pricing noted.",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per person",
+  "age_restriction": "None stated",
+  "reservations_required": true,
+  "date": "2027-01-02",
+  "start_time": "18:00",
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "Jan 2: Admirals Winter Hats (first 4,500), autograph corner, Pat McCurdy in the Coors Light Chill Zone; Jan 23: Hockey Romance night, book drive, book light giveaway; Jan 26: Summerfest Winning Weekday, First Responders Night, Pride Night",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.milwaukeeadmirals.com/promotions/",
+  "menu_url": null,
+  "booking_url": "https://www.gofevo.com/event/20262773520260730-221118014?ref=website",
+  "sources": [
+   {
+    "url": "https://www.milwaukeeadmirals.com/promotions/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "january_2027_special",
+     "booking_url",
+     "alcohol_served"
+    ],
+    "note": "'Saturday, Jan 2, 6:00 pm, vs. Grand Rapids Griffins' with promotions; Jan 23 and Jan 26 games; 'Coors Light Chill Zone' mention; no prices."
+   },
+   {
+    "url": "https://www.uwmilwaukeepantherarena.com/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Arena address '400 W Kilbourn Ave, Milwaukee, WI 53203'."
+   },
+   {
+    "url": "https://www.milwaukeeadmirals.com/schedule/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [],
+    "note": "Only December 2026 view rendered; January list not captured."
+   },
+   {
+    "url": "https://www.milwaukeeadmirals.com/tickets/single-game-tickets/",
+    "retrieved_at": "2026-12-30T09:01:00-06:00",
+    "supports": [],
+    "note": "No prices; 'Single game tickets for the 2026-27 Admirals are on sale NOW!'; arena named UWM Panther Arena."
+   },
+   {
+    "url": "https://www.gofevo.com/group/202627ADS?ref=single",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [],
+    "note": "JS shell: '2026-27 Season - Individual Game Tickets' title only."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Row is 'free-budget' but ticket prices could not be read; not free.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "The Admirals' promotions page lists home promotions for Sat Jan 2 (6:00 pm vs Grand Rapids), Sat Jan 23 and Tue Jan 26 at Panther Arena; the arena's site gives 400 W Kilbourn Ave.",
+  "assumptions_or_gaps": "Year inferred from weekdays on the promotions page; prices unavailable; beer is sold (Coors Light Chill Zone) but NA options not listed.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "milwaukee-film-oriental-theatre-january-repertory-special-sc-2027-01-09",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "2230 N. Farwell Ave.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Sat Jan 9, 2027: The Rocky Horror Picture Show 11:55PM (Abele Cinema-Main) with live shadowcast; other January repertory listed Jan 13-30",
+  "open_after_8pm": true,
+  "latest_close_time": "late-night screening starts 11:55 PM Sat Jan 9",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Ticket prices not shown on the pages read.",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per person",
+  "age_restriction": "Film rated R",
+  "reservations_required": false,
+  "date": "2027-01-09",
+  "start_time": "23:55",
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "January repertory: Rocky Horror (Jan 9), What's in the Box?! (Jan 13), Friday Night Freak Show: Strange Brew (Jan 15), VelociPastor 1&2 (Jan 16), Cowboy Bebop (Jan 18-19), Beetlejuice (Jan 23), Miss Representation (Jan 28), Steel Magnolias (Jan 30)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://mkefilm.org/whats-playing/",
+  "menu_url": null,
+  "booking_url": "https://mkefilm.org/films/6942ff336e866b51dcd6f6ed",
+  "sources": [
+   {
+    "url": "https://mkefilm.org/whats-playing/",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "date",
+     "january_2027_special"
+    ],
+    "note": "January 2027 listings incl. 'Jan 9 Oriental The Rocky Horror Picture Show... live shadowcast... Sensual Daydreams'; no times/prices on list."
+   },
+   {
+    "url": "https://mkefilm.org/films/6942ff336e866b51dcd6f6ed",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "age_restriction"
+    ],
+    "note": "'Saturday, January 9, 2027' '11:55PM' 'The Oriental Theatre - Abele Cinema-Main'; rated R; no prices."
+   },
+   {
+    "url": "https://mkefilm.org/historic-theaters/",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "'2230 N. Farwell Ave., Milwaukee, WI 53202'; concessions yes; no prices or alcohol statement."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Row is 'free-budget' but ticket prices are not published on the pages read.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Milwaukee Film's site lists Rocky Horror at the Oriental Theatre, 2230 N. Farwell Ave., on Sat Jan 9, 2027 at 11:55PM, plus a January repertory slate.",
+  "assumptions_or_gaps": "Ticket prices and bar/alcohol service not found on the pages read (the Oriental does have concessions).",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ },
+ {
+  "id": "cathedral-of-st-john-the-evangelist-wednesday-concert-series",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "812 N. Jackson Street",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Concerts 'Each Wednesday from 12:15 PM to 12:45 PM'; parish office Mon-Fri 9:00 AM-4:00 PM",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'Admission is free'; free-will offering welcomed",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "None stated",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Cathedral Fine Arts Series: Danceworks MKE 'Pilgrimage: Journey of Faith' Fri Jan 22, 2027 7 PM and Sat Jan 23, 2027 1 PM (separate, ticketed via danceworksmke.org)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.stjohncathedral.org/wednesday-concert-series",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.stjohncathedral.org/wednesday-concert-series",
+    "retrieved_at": "2026-12-30T08:53:00-06:00",
+    "supports": [
+     "hours_text",
+     "price_text",
+     "offering_confirmed"
+    ],
+    "note": "Series description: 'Each Wednesday from 12:15 PM to 12:45 PM'; 'Admission is free'; upcoming performers shown only as images with no alt text, no dates or season/year anywhere."
+   },
+   {
+    "url": "https://www.stjohncathedral.org/contact",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "'812 N. Jackson Street, Milwaukee, WI 53202'; parish office hours."
+   },
+   {
+    "url": "https://www.stjohncathedral.org/",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "january_2027_special"
+    ],
+    "note": "Homepage: Danceworks MKE Fine Arts Series dates Jan 22-23, 2027; staff retreat Jan 25-26, 2027; no concert series dates."
+   },
+   {
+    "url": "https://www.stjohncathedral.org/calendar",
+    "retrieved_at": "2026-12-30T08:59:00-06:00",
+    "supports": [],
+    "note": "Calendar content did not render (intro text only)."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "The Cathedral's page describes a free Wednesday 12:15-12:45 PM concert series at 812 N. Jackson St., and the homepage shows other dated January 2027 events, indicating the parish is active.",
+  "assumptions_or_gaps": "No January 2027 concert dates or performers readable (images only; calendar dynamic), so it is unknown whether the series pauses in early January.",
+  "confidence": "medium",
+  "notes": "Editor should view the performer images or call the parish office to confirm Jan 6/13/20/27 concerts.",
+  "verified_at": "2026-12-30T09:02:00-06:00"
+ }
+]

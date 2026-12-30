@@ -1,0 +1,92 @@
+[
+ {
+  "from": "thief-wine-shop-bar-milwaukee-public-market",
+  "to": "onesto",
+  "minutes": 1,
+  "meters": 328
+ },
+ {
+  "from": "onesto",
+  "to": "escape-rooms-the-apartment-the-dig-the-agency-the-rec-room",
+  "minutes": 1,
+  "meters": 192
+ },
+ {
+  "from": "escape-rooms-the-apartment-the-dig-the-agency-the-rec-room",
+  "to": "dear-evan-hansen",
+  "minutes": 1,
+  "meters": 311
+ },
+ {
+  "from": "anodyne-coffee-walker-s-point-roastery",
+  "to": "mobcraft-beer",
+  "minutes": 1,
+  "meters": 507
+ },
+ {
+  "from": "mobcraft-beer",
+  "to": "odd-duck",
+  "minutes": 2,
+  "meters": 896
+ },
+ {
+  "from": "odd-duck",
+  "to": "comedysportz-match-improv",
+  "minutes": 2,
+  "meters": 731
+ },
+ {
+  "from": "slice-of-ice-outdoor-skating",
+  "to": "lobby-lounge-the-pfister-hotel",
+  "minutes": 2,
+  "meters": 759
+ },
+ {
+  "from": "lobby-lounge-the-pfister-hotel",
+  "to": "the-bar-at-saint-kate",
+  "minutes": 2,
+  "meters": 689
+ },
+ {
+  "from": "the-bar-at-saint-kate",
+  "to": "john-proctor-is-the-villain",
+  "minutes": 1,
+  "meters": 352
+ },
+ {
+  "from": "centraal-grand-caf-tappery",
+  "to": "goodkind",
+  "minutes": 3,
+  "meters": 1731
+ },
+ {
+  "from": "goodkind",
+  "to": "cactus-club",
+  "minutes": 0,
+  "meters": 170
+ },
+ {
+  "from": "cactus-club",
+  "to": "palomino",
+  "minutes": 0,
+  "meters": 15
+ },
+ {
+  "from": "black-husky-brewing",
+  "to": "amorphic-beer",
+  "minutes": 3,
+  "meters": 1570
+ },
+ {
+  "from": "amorphic-beer",
+  "to": "foundation",
+  "minutes": 4,
+  "meters": 1904
+ },
+ {
+  "from": "foundation",
+  "to": "bar-centro-centro-cafe",
+  "minutes": 0,
+  "meters": 114
+ }
+]

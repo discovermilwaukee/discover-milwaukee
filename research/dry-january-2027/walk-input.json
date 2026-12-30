@@ -1,0 +1,182 @@
+[
+ {
+  "from": {
+   "id": "thief-wine-shop-bar-milwaukee-public-market",
+   "lat": 43.0352717,
+   "lng": -87.9076704
+  },
+  "to": {
+   "id": "onesto",
+   "lat": 43.032917757313,
+   "lng": -87.907231666291
+  }
+ },
+ {
+  "from": {
+   "id": "onesto",
+   "lat": 43.032917757313,
+   "lng": -87.907231666291
+  },
+  "to": {
+   "id": "escape-rooms-the-apartment-the-dig-the-agency-the-rec-room",
+   "lat": 43.031823,
+   "lng": -87.9085086
+  }
+ },
+ {
+  "from": {
+   "id": "escape-rooms-the-apartment-the-dig-the-agency-the-rec-room",
+   "lat": 43.031823,
+   "lng": -87.9085086
+  },
+  "to": {
+   "id": "dear-evan-hansen",
+   "lat": 43.0317635,
+   "lng": -87.9066162
+  }
+ },
+ {
+  "from": {
+   "id": "anodyne-coffee-walker-s-point-roastery",
+   "lat": 43.0255265,
+   "lng": -87.9136305
+  },
+  "to": {
+   "id": "mobcraft-beer",
+   "lat": 43.0260641,
+   "lng": -87.917241
+  }
+ },
+ {
+  "from": {
+   "id": "mobcraft-beer",
+   "lat": 43.0260641,
+   "lng": -87.917241
+  },
+  "to": {
+   "id": "odd-duck",
+   "lat": 43.0213267,
+   "lng": -87.9129438
+  }
+ },
+ {
+  "from": {
+   "id": "odd-duck",
+   "lat": 43.0213267,
+   "lng": -87.9129438
+  },
+  "to": {
+   "id": "comedysportz-match-improv",
+   "lat": 43.0266169,
+   "lng": -87.9103994
+  }
+ },
+ {
+  "from": {
+   "id": "slice-of-ice-outdoor-skating",
+   "lat": 43.0430123,
+   "lng": -87.909807
+  },
+  "to": {
+   "id": "lobby-lounge-the-pfister-hotel",
+   "lat": 43.0394126,
+   "lng": -87.9057158
+  }
+ },
+ {
+  "from": {
+   "id": "lobby-lounge-the-pfister-hotel",
+   "lat": 43.0394126,
+   "lng": -87.9057158
+  },
+  "to": {
+   "id": "the-bar-at-saint-kate",
+   "lat": 43.0418844,
+   "lng": -87.9105627
+  }
+ },
+ {
+  "from": {
+   "id": "the-bar-at-saint-kate",
+   "lat": 43.0418844,
+   "lng": -87.9105627
+  },
+  "to": {
+   "id": "john-proctor-is-the-villain",
+   "lat": 43.0410602,
+   "lng": -87.911321
+  }
+ },
+ {
+  "from": {
+   "id": "centraal-grand-caf-tappery",
+   "lat": 43.002890283396,
+   "lng": -87.904125183997
+  },
+  "to": {
+   "id": "goodkind",
+   "lat": 42.9996016,
+   "lng": -87.8916377
+  }
+ },
+ {
+  "from": {
+   "id": "goodkind",
+   "lat": 42.9996016,
+   "lng": -87.8916377
+  },
+  "to": {
+   "id": "cactus-club",
+   "lat": 42.9990304,
+   "lng": -87.890202
+  }
+ },
+ {
+  "from": {
+   "id": "cactus-club",
+   "lat": 42.9990304,
+   "lng": -87.890202
+  },
+  "to": {
+   "id": "palomino",
+   "lat": 42.9991218,
+   "lng": -87.8900615
+  }
+ },
+ {
+  "from": {
+   "id": "black-husky-brewing",
+   "lat": 43.071003,
+   "lng": -87.8999675
+  },
+  "to": {
+   "id": "amorphic-beer",
+   "lat": 43.0840791,
+   "lng": -87.9005445
+  }
+ },
+ {
+  "from": {
+   "id": "amorphic-beer",
+   "lat": 43.0840791,
+   "lng": -87.9005445
+  },
+  "to": {
+   "id": "foundation",
+   "lat": 43.067835385762,
+   "lng": -87.900270486154
+  }
+ },
+ {
+  "from": {
+   "id": "foundation",
+   "lat": 43.067835385762,
+   "lng": -87.900270486154
+  },
+  "to": {
+   "id": "bar-centro-centro-cafe",
+   "lat": 43.0676579,
+   "lng": -87.901297
+  }
+ }
+]
