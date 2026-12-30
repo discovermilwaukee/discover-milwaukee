@@ -118,3 +118,8 @@ The pop-up guide, used as the design reference, has no listing images and no her
 
 - `pages/new-years-eve-milwaukee.js` (rewritten), `lib/nye2027.js` (new), `public/images/new-years-eve-milwaukee-og.png` (new), `public/sitemap.xml` (lastmod), `scripts/check-nye-links.mjs` (new).
 - `research/nye-2027/`: README, this report, discovery files and notes, candidates and triage outputs, packets, the 12 verification reports, matrix, overrides, QA screenshots and link report, tools.
+
+## 12. Dec. 30 morning recheck (before publishing)
+- Link checker re-run (`qa/link-check-2026-12-30.txt`): no listing-level failures beyond bot blocking; one data error found and fixed (the Oak Barrel New Year's Day brunch pointed at a mistyped Eventbrite id; corrected to the live listing 2005478996665), and the two Cactus Club Jan. 2-3 VenuePilot links were missing their hash suffixes (fixed from the venue's own page).
+- Real-browser availability recheck: SafeHouse, Oak Barrel open bar, Outsider, Brass Monkey, Clifford's, 5 Points, Argo kids' countdown, Chef Pam's and Betty Brinn (240 left at 9 a.m.) all still on sale; Gatsby GA still open; Hyatt GA still sold out with tickets from $59.55; Iron Horse still sold out; Deer District page still says 7:30 p.m.; Spafford on sale.
+- `UPDATED` bumped to 2026-12-30.
