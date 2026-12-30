@@ -1,0 +1,1190 @@
+[
+ {
+  "id": "lakefront-brewery",
+  "name": "Lakefront Brewery",
+  "venue": null,
+  "address": "1872 N Commerce St",
+  "city": "Milwaukee",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://lakefrontbrewery.com/",
+   "https://lakefrontbrewery.com/beer"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "eagle-park-brewing-company-hamilton",
+  "name": "Eagle Park Brewing Company (Hamilton)",
+  "venue": null,
+  "address": "823 E Hamilton St",
+  "city": "Milwaukee",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.eagleparkbrewing.com/hamilton/",
+   "https://www.beermenus.com/web_menus/251"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "third-space-brewing",
+  "name": "Third Space Brewing",
+  "venue": null,
+  "address": "1505 W St. Paul Ave",
+  "city": "Milwaukee",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://thirdspacebrewing.com/",
+   "https://thirdspacebrewing.com/beer/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "indeed-brewing-company-milwaukee-taproom",
+  "name": "Indeed Brewing Company - Milwaukee Taproom",
+  "venue": null,
+  "address": "530 S 2nd St",
+  "city": "Milwaukee",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://indeedbrewing.com/milwaukee",
+   "https://order.toasttab.com/online/indeed-milw-to-go"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "mobcraft-beer",
+  "name": "MobCraft Beer",
+  "venue": null,
+  "address": "505 S 5th St",
+  "city": "Milwaukee",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.mobcraftbeer.com/",
+   "https://www.mobcraftbeer.com/taprooms/milwaukee-taproom/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "broken-bat-brewing-co",
+  "name": "Broken Bat Brewing Co.",
+  "venue": null,
+  "address": "135 E Pittsburgh Ave",
+  "city": "Milwaukee",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://brokenbatbrewery.com/",
+   "https://brokenbatbrewery.com/our-beers/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "black-husky-brewing",
+  "name": "Black Husky Brewing",
+  "venue": null,
+  "address": "909 E Locust St",
+  "city": "Milwaukee",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.blackhuskybrewing.com/",
+   "https://www.blackhuskybrewing.com/other-drinks"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "amorphic-beer",
+  "name": "Amorphic Beer",
+  "venue": null,
+  "address": "3700 N Fratney St",
+  "city": "Milwaukee",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.amorphicbeer.com/",
+   "https://www.amorphicbeer.com/amorphicmenu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "dead-bird-brewing-company",
+  "name": "Dead Bird Brewing Company",
+  "venue": null,
+  "address": "1726 Dr. William Finlayson St",
+  "city": "Milwaukee",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://deadbirdbrewing.com/",
+   "https://deadbirdbrewing.com/cocktails"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "pilot-project-brewing-milwaukee",
+  "name": "Pilot Project Brewing - Milwaukee",
+  "venue": null,
+  "address": "1128 N 9th St",
+  "city": "Milwaukee",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.pilotprojectbrewing.com/",
+   "https://www.pilotprojectbrewing.com/milwaukee-zero-proof-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "sprecher-brewing-co-taproom-gift-shop",
+  "name": "Sprecher Brewing Co. Taproom & Gift Shop",
+  "venue": null,
+  "address": "701 W Glendale Ave",
+  "city": "Glendale",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://sprecherbrewery.com/",
+   "https://sprecherbrewery.com/pages/taproom"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "the-explorium-brewpub-third-ward-greendale-wauwatosa",
+  "name": "The Explorium Brewpub (Third Ward / Greendale / Wauwatosa)",
+  "venue": null,
+  "address": "143 W St. Paul Ave (Third Ward); 5300 S 76th St Unit 1450A (Greendale); 11200 W Burleigh St (Wauwatosa)",
+  "city": "Milwaukee / Greendale / Wauwatosa",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.exploriumbrew.com/",
+   "https://www.exploriumbrew.com/thirdwardmenus"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "water-street-brewery",
+  "name": "Water Street Brewery",
+  "venue": null,
+  "address": "1251 Gateway Dr (Grafton); 3191 Golf Rd (Delafield); 140 W Town Square Way (Oak Creek)",
+  "city": "Grafton / Delafield / Oak Creek",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://waterstreetbrewery.com/",
+   "https://waterstreetbrewery.com/menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "great-lakes-distillery-tasting-room",
+  "name": "Great Lakes Distillery Tasting Room",
+  "venue": null,
+  "address": "616 W Virginia St",
+  "city": "Milwaukee",
+  "section": "mocktails",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://greatlakesdistillery.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "lion-s-tail-brewing-co-wauwatosa",
+  "name": "Lion's Tail Brewing Co. - Wauwatosa",
+  "venue": null,
+  "address": "8520 W North Ave",
+  "city": "Wauwatosa",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.lionstailbrewing.com/",
+   "https://untappd.com/v/lions-tail-brewing-co-wauwatosa/11597205"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "draft-vessel-shorewood",
+  "name": "Draft & Vessel - Shorewood",
+  "venue": null,
+  "address": "4417 N Oakland Ave",
+  "city": "Shorewood",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.draftandvessel.com/dvshorewood"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "central-waters-brewing-milwaukee-taproom",
+  "name": "Central Waters Brewing - Milwaukee Taproom",
+  "venue": null,
+  "address": null,
+  "city": "Milwaukee",
+  "section": "brewery",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://centralwaters.com/milwaukee/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "eagle-park-solid-state-na-beer-line",
+  "name": "Eagle Park Solid State (NA beer line)",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.eagleparkbrewing.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "untitled-art-flvr-non-alcoholic",
+  "name": "Untitled Art - FLVR! Non-Alcoholic",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://drinkuntitled.com/",
+   "https://drinkuntitled.com/products/categories/flvr/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "stevens-point-brewery-point-na-beers-gourmet-sodas",
+  "name": "Stevens Point Brewery (Point) - NA beers & gourmet sodas",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://pointbeer.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "potosi-brewing-company-na",
+  "name": "Potosi Brewing Company NA",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.potosibrewery.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "sans-junipre-boundless-beverages",
+  "name": "SANS Junipre (Boundless Beverages)",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://greatlakesdistillery.com/sans-junipre-botanical-spirit/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "top-note-tonic",
+  "name": "Top Note Tonic",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://store.topnotetonic.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "mock-co-canned-na-wisconsin-old-fashioned",
+  "name": "Mock & Co. (canned NA Wisconsin Old Fashioned)",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://mockandco.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "ray-s-wine-spirits",
+  "name": "Ray's Wine & Spirits",
+  "venue": null,
+  "address": "8930 W North Ave (Wauwatosa); 7555 W Mequon Rd (Mequon)",
+  "city": "Wauwatosa / Mequon",
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.rayswine.com/",
+   "https://www.rayswine.com/collections/non-alcoholic"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "discount-liquor",
+  "name": "Discount Liquor",
+  "venue": null,
+  "address": "5031 W Oklahoma Ave (Milwaukee); 919 N Barstow Ave (Waukesha)",
+  "city": "Milwaukee / Waukesha",
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.discountliquorinc.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "downer-wine-spirits",
+  "name": "Downer Wine & Spirits",
+  "venue": null,
+  "address": "2638 N Downer Ave",
+  "city": "Milwaukee",
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.downerwineandspirits.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "thief-wine-shop-bar-milwaukee-public-market",
+  "name": "Thief Wine Shop & Bar (Milwaukee Public Market)",
+  "venue": null,
+  "address": "400 N Water St",
+  "city": "Milwaukee",
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.thiefwine.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "waterford-wine-spirits",
+  "name": "Waterford Wine & Spirits",
+  "venue": null,
+  "address": "2120 N Farwell Ave (Milwaukee); 631 Genesee St (Delafield)",
+  "city": "Milwaukee / Delafield",
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.waterfordwine.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "scout-wine-merchants",
+  "name": "Scout Wine Merchants",
+  "venue": null,
+  "address": null,
+  "city": "Shorewood",
+  "section": "retail",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.scoutwinemerchants.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "zero-proof-pass-milwaukee-2027",
+  "name": "Zero Proof Pass - Milwaukee 2027",
+  "venue": null,
+  "address": null,
+  "city": "Milwaukee",
+  "section": "event",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://zeroproofpass.com/milwaukee-2027",
+   "https://zeroproofpass.square.site"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "honeybee-sage-wellness-apothecary-cafe",
+  "name": "HoneyBee Sage Wellness & Apothecary Cafe",
+  "venue": null,
+  "address": "1819 N Dr. Martin Luther King Jr. Dr (per Shepherd Express, Jan 2024)",
+  "city": "Milwaukee",
+  "section": "mocktails",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.honeybeesage.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "canary-coffee-bar",
+  "name": "Canary Coffee Bar",
+  "venue": null,
+  "address": "720 N Old World 3rd St",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.canarycoffeebar.com/",
+   "https://www.canarycoffeebar.com/coffee-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "haven-cafe",
+  "name": "Haven Cafe",
+  "venue": null,
+  "address": "1201 N Van Buren St",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.havencafemke.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "azal-coffee",
+  "name": "Azal Coffee",
+  "venue": null,
+  "address": "1318 S 1st St (Freshwater Plaza)",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.toasttab.com/local/order/azal-coffee-milwaukee"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "rochambo-coffee-tea-house",
+  "name": "Rochambo Coffee & Tea House",
+  "venue": null,
+  "address": "1317 E Brady St",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://rochambomke.com/",
+   "https://rochambomke.com/drink-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "anodyne-coffee-bay-view",
+  "name": "Anodyne Coffee - Bay View",
+  "venue": null,
+  "address": "2920 S Kinnickinnic Ave",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://anodynecoffee.com/pages/bay-view"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "anodyne-coffee-walker-s-point-roastery",
+  "name": "Anodyne Coffee - Walker's Point Roastery",
+  "venue": null,
+  "address": "224 W Bruce St",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://anodynecoffee.com/pages/walkers-point-roastery"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "anodyne-coffee-milwaukee-public-market",
+  "name": "Anodyne Coffee - Milwaukee Public Market",
+  "venue": null,
+  "address": "400 N Water St",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://milwaukeepublicmarket.org/vendors/anodyne-coffee-roasting-co"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "colectivo-coffee-lakefront",
+  "name": "Colectivo Coffee - Lakefront",
+  "venue": null,
+  "address": "1701 N Lincoln Memorial Dr",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://colectivo.com/pages/milwaukee-cafes"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "stone-creek-coffee-downer-cafe-kitchen",
+  "name": "Stone Creek Coffee - Downer Cafe & Kitchen",
+  "venue": null,
+  "address": "2650 N Downer Ave",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.stonecreekcoffee.com/pages/downer-cafe"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "fiddleheads-coffee-roasters-wauwatosa",
+  "name": "Fiddleheads Coffee Roasters - Wauwatosa",
+  "venue": null,
+  "address": "8807 W North Ave",
+  "city": "Wauwatosa",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.fiddleheadscoffee.com/pages/wauwatosa"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "vennture-brew-co",
+  "name": "Vennture Brew Co.",
+  "venue": null,
+  "address": "5519 W North Ave",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://vennturebrewco.square.site/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "discourse-coffee-workshop-downtown",
+  "name": "Discourse Coffee Workshop - Downtown",
+  "venue": null,
+  "address": "1016 N Broadway (Toast lists 1020 N Broadway)",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "http://discourse.coffee/",
+   "http://discourse.coffee/drinks-2023"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "jasher-s-organic-tea-house",
+  "name": "Jasher's Organic Tea House",
+  "venue": null,
+  "address": "2680 S Kinnickinnic Ave (rear of Joyce Skylight Court)",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+# Suburban sweep — Dry January 2027 / "Milwaukee without drinking" discovery notes
+
+Research run: Wednesday 2026-12-30, ~00:50–01:40 CST (America/Chicago). Output: `suburbs-sweep.json` (104 records: 60 high / 39 medium / 5 low confidence). Discovery only; nothing ordered or booked.
+
+## Method and tooling caveat
+- Five parallel regional passes (North Shore + Mequon; Ozaukee + Germantown + Menomonee Falls; Wauwatosa/West Allis/Brookfield/Elm Grove/New Berlin; Waukesha + Lake Country; South suburbs + Racine/Kenosha) plus a cross-cutting pass on regional Dry January press.
+- The session's shared WebSearch budget (200 calls) was exhausted within the first ~30 queries, so most verification was WebFetch of OFFICIAL pages at known or inferred domains, plus official municipal/chamber/library calendars for discovery. No search-engine or proxy workarounds were used. Venues whose official URL could not be inferred are listed under "Not checked" per region below.
+- WebFetch could not read Toast ordering pages (HTTP 403 everywhere), JS-rendered menus (Wix/Squarespace SPAs, LibCal, FinnlyConnect), or image/outlined-text PDFs. Each such case is recorded as "unreadable," never as "no NA menu."
+- Every JSON record carries per-source `retrieved_at`; ABV is recorded only where the menu states it.
+
+## Towns searched
+Wauwatosa (Village, North Ave, Mayfair, State St), West Allis, Shorewood, Whitefish Bay, Glendale/Bayshore, Fox Point, Brown Deer, Bayside (Schlitz Audubon), Brookfield (Corners, Brookfield Square, Bluemound), Elm Grove, New Berlin, Mequon, Thiensville, Cedarburg, Grafton, Port Washington, Germantown, Menomonee Falls, Oak Creek (Drexel Town Square), Franklin (Ballpark Commons), Greendale, Greenfield (libraries only), Hales Corners, Muskego (library/city only), Waukesha, Pewaukee, Delafield, Hartland, Oconomowoc, Hartford (Schauer), Racine downtown, Kenosha downtown.
+
+## Headline finds (verified on official pages 2026-12-30)
+Dedicated zero-proof sections on current menus:
+- Café Hollander Wauwatosa, Brookfield, Mequon — "Free-Spirited Drinks" (7 NA cocktails $10–11), "N/A Wine from Luxembourg", "Hop Waters", "Zero Proof Wines*" (<0.5%), bier menu "Non-Alcoholic" (8 NA beers $5–9 with stated ABVs). Strongest suburban NA program. Winter igloos bookable (90 min; price not shown).
+- Le Rêve Patisserie & Café (Tosa Village) — "SANS BOISSON ALCOOLISÉE (spirit free cocktails)", 5 drinks $12–13 + Athletic NA beers $6; menu footer "fall/winter 2026".
+- Parkside 23 (Brookfield) — "Mocktails", 5 drinks $9–10. Closed Sundays.
+- Highland House (Mequon) — "Zero Proofs", 4 mocktails $7; Athletic / Coors Edge NA beers $6.
+- People's Park (Waukesha) — "MOCKTAILS" (4 drinks incl. Clean Co zero-proof gin) + "N.A BEER OPTIONS" (Corona, Blue Moon, Guinness, 2x Athletic). No prices online.
+- The Explorium Brewpub, Greendale (Southridge) — "NON ALCOHOLIC" section, 6 mocktails $8; homepage embeds a Dry January zero-proof Instagram post (year not shown).
+- The Stillery (Grafton) — 3 zero-proof "Seasonal Sips" $10 (Not So Old Fashioned contains Angostura bitters).
+- Hop Yard Ale Works – The Falls (Menomonee Falls) — "Non-Alcoholic Options": Athletic Lite/Hazy, Untitled Art NA Sour/Orange Wit/Chocolate Dark ($5), Eins-Zwei-Zero NA sparkling rosé ($5), Potosi sodas, Liquid Death.
+- Cafe Corazon (Brown Deer) — chain drink menu "Mocktails" ($5–9, "Add N/A Tequila +$3") and "N/A Heineken 0.0" $5; Brown Deer-specific menu unconfirmed (Toast 403).
+NA beer only: Artisan 179 Pewaukee (Heineken, Athletic Upside Dawn $6 under "NON - ALCOHOLIC"); Water Street Brewery Delafield / Grafton / Oak Creek (Heineken 0.0 $5, house root beer $3 — menus labeled Grafton, "Menus will vary by location"); Reefpoint Brew House Racine (Athletic Hazy IPA NA, Heineken 0.0); Delafield Brewhaus (house root beer only).
+Alcohol-free venues: Qahwah House Oak Creek (open to 11pm). Slingshot Bar West Allis (Bars & Rec) states "a number of N/A options" and ran a named N/A lineup for Dry January 2026; current PDF unreadable.
+Negative finding: Raised Grain (Waukesha) has NO alcohol-free item — its "LowDown" line is 2.5% ABV. Do not present as Dry January.
+
+Dated January 2027 anchors (43 records carry an event_date): Lapham Peak Candlelight Hike & Ski Sat Jan 30 (5–8:30pm, free with park sticker, rentals to 8pm); Sunset Playhouse "The Play That Goes Wrong" Jan 14–31 ($13–25) and "Lobby Hero" Jan 8–16 ($16); Waukesha Civic Theatre "Fun Home" Jan 8–17 and "Blind Dating at Happy Hour" Jan 29–Feb 14 ($27–36); Cedarburg Cultural Center Jan 6/15/17/23/30; CPAC The Boulevards Jan 9 ($60); Schauer "Guys on Ice" Jan 23; Oconomowoc Arts Center Jan 9; Racine Theatre Guild "God of Carnage" Jan 15–31; Crystal Ridge (ex-Rock Snowpark) glow tubing Saturdays in January 9:15–11pm, tubing $20–34; Pettit public skate Jan 1–2; Eble Glow Skate Jan 1 ($12); Naga-Waukee public skate ($7 + $3 rental); Wehr Nature Center Brews & Snowshoes Jan 22/29 (NA brews stated) and Forest Bathing Jan 10; Retzer Owls night hike Jan 14 and free JanBoree day Jan 23; Waukesha County Museum $5 Museum Days Jan 21–30; Shorewood Winter Farmers Market Sundays Jan 3–Mar 21; Brookfield Square winter market Sat Jan 2 and Jan 23 (none Jan 16); Port Washington Winter Market Jan 2; Kenosha indoor HarborMarket Saturdays Jan 9–Apr 17; Cedarburg Winter Festival Feb 20–21 (outside January); Sharon Lynne Wilson Center has NO January 2027 performances.
+
+## Dry January 2027 promotions found in the suburbs
+NONE on any official page in any town as of 2026-12-30. Regional 2027 Dry January events found are City of Milwaukee only (Milwaukee Record N/A Day at The Cooperage Sun Jan 3, 2027, ~$25; Onesto Mocktail Dinner Jan 20, 2027). Bars & Recreation issued Dry January press releases on Jan 2, 2025 and Jan 5, 2026 — expect a 2027 release in the first week of January covering Slingshot Bar (West Allis).
+
+## Closures / status changes / does-not-exist
+- rocksnowpark.com → crystalridge.com: Franklin hill now operates as Crystal Ridge (7011 S Ballpark Dr). therocksportscomplex.com DNS dead.
+- Topgolf has NO Oak Creek or Brookfield location (Madison is the only WI venue). Sur La Table has no Brookfield store (Glendale, Madison only). Color Me Mine Brookfield subdomain dead. Escape Room Wisconsin is Appleton/Green Bay only.
+- Inmoxicated (329 Main St, Racine; alcohol-free bar in 2024 Shepherd Express) — inmoxicated.com now redirects to an unrelated nail salon; realracine.com redirects elsewhere. Status unverified, possible closure; do not list without a phone check.
+- Jose's Blue Sombrero: official site lists only Mt. Pleasant — North Shore location absent. Buttermint (Shorewood) and The Cheel (Thiensville) domains dead/lapsed — likely closed, unconfirmed. Anvil Pub & Grille (Cedarburg) domain parked for sale. Red Dot Tosa domains dead. Taylor's People's Park domain dead (venue operates as People's Park). Fiddleheads has no Oconomowoc cafe. Colectivo Whitefish Bay page 404 (status unverified).
+- Bernie's Taproom (Waukesha) website appears compromised (injected gambling spam) — do not link.
+- Lake Country Playhouse .org redirects to a Texas theater — real URL unknown.
+- Fox Point village rink not yet open (ice unsafe) as of fetch. Cedarburg Art Museum closed Jan 6–17. Cedarburg Cultural Center January yoga cancelled. Bartolotta, Mr. B's, Ca'Lucchenzo closed Jan 1.
+
+## Checked — nothing NA-specific on the readable current menu
+Bavarian Bierhaus (Glendale; only Root Bier Float, PDF dated 2024), Sprecher taproom (sodas only, no NA beer list), Remington's River Inn, Mequon Public Market/Fenwick's, Hubbard Park Lodge, Stone Creek Whitefish Bay (serves alcohol; no NA list), Colectivo Shorewood (closes 6pm), North Shore Boulangerie, Ristorante Bartolotta, Mr. B's Brookfield, Il Mito, Ca'Lucchenzo, The Ruby Tap, Mo's Irish Pub Tosa, New Berlin Ale House (food-only PDF), Bluemound Bowl, 13 North Grafton (no drink menu online), Cedar Creek Winery, Circle B, Wanaki Turn Bar, Palmer's Steakhouse, I.d. Delafield, La Estacion, Brewfinity, Spring City Wine House, BelAir Cantina Oak Creek (menu 404), Frank's Diner, Luxe Golf Bays (PDF unreadable; categories alcoholic only).
+
+## Unreadable / blocked (do NOT treat as "no NA menu")
+Toast 403: Foxtown Brewing, Sprecher's Pub, Bavarian Bierhaus ordering, Highland House ordering, Café Hollander ordering, Cafe Corazon Brown Deer, Moonlight Tavern (Port Washington), Mo's. Bot-blocked 403: Juniper 61, Blue's Egg, Story Hill BKC, Three Lions Pub, Thirsty Duck, BSG Coffee Grafton, kenosha.org / museums.kenosha.org (Kenosha Public, Civil War, Dinosaur Discovery museums; streetcar), janboree.org, Waukesha farmers market, Germantown Community Library events, fallsrec.org, Village of Grafton, Cedarburg ThunderTix. Image/PDF menus: Camp Bar Shorewood & Tosa ("Santa Camp" PNGs), Slingshot Bar menu PDF, Luxe Golf Bays PDF, Explorium Greendale tap list (image; cocktail PDF says "See our tap list for NA beer offerings"), Fiddleheads cafe menus, Sprecher taproom menu, Java Dock, Peace Yoga intro offer, Spring City Wine House. JS-only: Lazy Dog Brookfield ("Handcrafted Non Alcoholic Beverages" section label visible, items not — HIGH-VALUE browser follow-up), Marcus cinemas, Inventors Brewpub (age gate), Fermentorium, Twisted Willow, Rhode Center, Public Craft Brewing, Mullett Ice Center schedule, OAC ticketing, Wisconsin State Fair Park calendar, West Allis / Menomonee Falls / Oak Creek / Muskego library calendars, Frank L. Weyenberg Library, Hartland Library. Errors: The Stilt House (SSL), Lynden Sculpture Garden (expired cert), City of Mequon (TLS), Rochester Deli (SSL), Weissgerber's Seven Seas (520), Café Manna (503), Racine Zoo admission page (404). Draft & Vessel Shorewood tap list embedded/unreadable (site states NA options exist).
+
+## Not checked (no official URL inferable without search)
+Harry's Bar & Grill, Ferrante's, Rebellion Brewing, Sahale Ale Works, Von Rothenburg, Rivoli Theatre, Port Exploreum, Niederkorn & USS Liberty libraries, Tap Yard, Kyoto Falls, Steny's, Jittery Bean, Maple Street Café, Cafe Blue, Candle Bar, Ridgestone, Germantown PAC, Mia's, Carroll Street Café, Black Trumpet, Generations at 5 Points, Revere's, Rustic Tap/Fork & Tap, Lake Country Coffee, Mocha Lisa, Kettle Park, Harbor Room, Biloba Brewing (404), X-Golf Tosa/Glendale, Enlightened/Component Brewing, Benno's, Ono Kine Grindz, North Avenue Grill (TLS), Harvey House, 84South tenants, Hidden Kitchen, Umbrella Bar, Greendale Community Theatre, Ricardo's, Tenuta's, Ferch's Malt Shoppe (site 404), Littleport & Rustic Road Brewing (DNS dead — possibly closed), saunas/float/yoga intro offers region-wide (Heat Haven x The Landing at Hoyt Park confirmed as a partnership but no pricing/booking online), escape rooms, pottery/candle studios outside Menomonee Falls & Port Washington, pickleball outside Menomonee Falls, Pewaukee bowling, Rotary Park Mequon, Walter Schroeder Aquatic Center, Germantown Community Pool open swim (not in 2027 rec guide text).
+
+## WATCHLIST — suburban venues with past Dry January / committed NA activity
+| Venue | Town | Evidence | Source | Year |
+|---|---|---|---|---|
+| Slingshot Bar (Bars & Recreation) | West Allis | Named "Frozen N/A Delights" + "N/A Cocktails & Sodas" lineup in Bars & Rec Dry January release; Bars & Rec releases annually (Jan 2, 2025; Jan 5, 2026) | https://urbanmilwaukee.com/pressrelease/bars-recreation-celebrate-dry-january-with-flavor-forward-n-a-cocktails-sodas/ ; https://www.cbs58.com/news/bars-and-rec-caters-to-dry-january-participants-with-new-mocktail-menu | 2025, 2026 |
+| Draft & Vessel | Shorewood | TMJ4 Dry January segment quoting Shorewood bartender; "all Draft MKE locations now feature an extensive menu of non alcoholic beverages" | https://www.tmj4.com/news/milwaukee-county/milwaukee-area-bars-breweries-embrace-dry-january-as-participants-begin-journey | Jan 2026 |
+| Cafe Corazon | Brown Deer | Listed on Visit Milwaukee "Mocktail Trail" (Jan 7, 2026); OnMilwaukee zero-proof margaritas coverage | https://www.visitmilwaukee.org/blog/posts/post/milwaukees-mocktail-trail/ | 2026 |
+| Sprecher Brewery taproom | Glendale | "7 Sprecher Craft Mocktails" blog + Dry January mocktail workshop (CBS58, OnMilwaukee) | https://www.sprecherbrewery.com/7-sprecher-craft-mocktails/ | 2022–2023 |
+| Café Hollander (Lowlands Group) | Wauwatosa, Brookfield, Mequon | OnMilwaukee mocktails guide (Jan 13, 2023) lists Mequon; year-round "Free-Spirited Drinks" | https://onmilwaukee.com/articles/mocktails-guide | 2023 |
+| Camp Bar | Shorewood, Tosa | OnMilwaukee Dry January 2021 mocktail challenge | https://onmilwaukee.com/articles/dry-january-2021-mocktails | 2021 |
+| Buttermint | Shorewood | Milwaukee Magazine mocktail roundup "CosNOpolitan" (venue now possibly closed) | https://www.milwaukeemag.com/where-to-get-mocktails-in-milwaukee/ | 2022 |
+| The Explorium Brewpub | Greendale | Homepage embeds Dry January zero-proof Instagram post | https://www.exploriumbrew.com/ | likely 2026 |
+| Inmoxicated | Racine | Alcohol-free bar/bottle shop in Shepherd Express Dry January guide (Jan 5, 2024); status now doubtful | https://shepherdexpress.com/food/eat-drink/local-options-for-dry%E2%80%94or-damp%E2%80%94january/ | 2024 |
+| Waukesha Public Library | Waukesha | "Dry January Mocktails" adult program Jan 9, 2025 (V Private Bar Services) — watch for a 2027 repeat | https://waukesha.librarycalendar.com/index.php/event/dry-january-mocktails-12722 | 2025 |
+Likely-to-promote (current committed NA programs, no past press verified): Le Rêve, Parkside 23, Highland House, People's Park, The Stillery Grafton, Hop Yard Ale Works – The Falls, Water Street Brewery (all suburban locations), Reefpoint Brew House, Lazy Dog Brookfield, Moonlight Tavern Port Washington (unverified "Mocktails" heading).
+
+## Follow-ups when search budget refills
+1. Browser-read Lazy Dog Brookfield NA items, Slingshot Bar menu PDF (image), Explorium Greendale tap list, Camp Bar menus, Inventors Brewpub drinks.
+2. Phone/IG check: Inmoxicated Racine, Buttermint, The Cheel, Anvil Pub, Ferch's Malt Shoppe, Littleport, Rustic Road, Red Dot Tosa.
+3. Kenosha museums + streetcar (kenosha.org blocked), Racine Zoo admission, Rhode Center January shows.
+4. Search "Dry January" + Café Hollander / Lowlands / Parkside 23 / Le Rêve / Lazy Dog / People's Park / Explorium for 2025–2026 press and January 2027 Instagram posts; check Tosa Village BID, Corners of Brookfield, Drexel Town Square, Mequon Public Market and Cedarburg Chamber feeds for January 2027 events.
+5. Lapham Peak ski-rental prices; Mullett and Ozaukee Ice Center January schedules; Heat Haven sauna pricing at Hoyt Park; Waukesha winter farmers market dates; Tosa winter market existence.
+
+Per-region raw notes (same session) are preserved in the scratchpad: northshore-notes.md, ozaukee-notes.md, west-notes.md, lakecountry-notes.md, south-notes.md.

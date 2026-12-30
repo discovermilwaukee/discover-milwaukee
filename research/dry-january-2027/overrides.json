@@ -1,0 +1,152 @@
+{
+ "guitar-celebration-from-rodrigo-to-zappa-mso-classics-cl-7": {
+  "status": "GREEN",
+  "resolution": "mso.org blocked automated fetches (403 x3). Editor opened https://www.mso.org/concerts/guitar-celebration/ in Chrome: 'Friday, January 22 - Saturday, January 23 at the Bradley Symphony Center, 212 W. Wisconsin Ave., Milwaukee', start 7:30p both nights; weekdays match 2027. Prices not shown (seat map); listing links to the MSO page and omits price.",
+  "editor_facts": {
+   "address": "212 W. Wisconsin Ave.",
+   "city": "Milwaukee",
+   "zip": "53203",
+   "dates": [
+    "2027-01-22",
+    "2027-01-23"
+   ],
+   "start_time": "19:30",
+   "official_url": "https://www.mso.org/concerts/guitar-celebration/"
+  }
+ },
+ "zero-proof-maximum-flavor-the-art-of-non-alcoholic-cocktails-2027-01-20": {
+  "status": "GREEN",
+  "resolution": "All three agents CONFIRMED the Jan 20, 2027 5:30 PM class on the Market's own page; the YELLOW came from a $45 vs $59 price conflict and a 'Sold Out' label on the class-list page. Editor opened the class page in Chrome on Dec 30: price $59, 'limited to 35 people', register online or call, no sold-out notice. Listed at $59 with 'limited seats; confirm availability'. Alcohol is sold during the class (stated on page).",
+  "editor_facts": {
+   "price_text": "$59 per person",
+   "min_price_usd": 59,
+   "max_price_usd": 59
+  }
+ },
+ "zero-proof-pass-milwaukee-2027": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed the 2027 Milwaukee participant list (22 venues) on zeroproofpass.com but the Square shop would not render for them. Editor opened https://zeroproofpass.square.site in Chrome on Dec 30: '2027 Zero Proof Pass Milwaukee $20.00'. No street address (a pass, not a place); listed without a map pin.",
+  "editor_facts": {
+   "price_text": "$20 for the 2027 Milwaukee pass",
+   "min_price_usd": 20,
+   "max_price_usd": 20
+  }
+ },
+ "jewish-museum-milwaukee-chosen-heroes-the-jewish-comics-expe-2027-01-12": {
+  "status": "GREEN",
+  "resolution": "All three agents read the museum's own event page: free screening of 'American Splendor', Tuesday Jan 12, 2027, 7-9 PM, at the Daniel M. Soref Community Hall, JCC, 6255 N. Santa Monica Blvd., Whitefish Bay, registration via the JCC. Two agents marked CONTRADICTED because the packet placed it at the museum. Published with the JCC venue and address; the exhibit itself (at the museum, $9) is mentioned in the description.",
+  "editor_facts": {
+   "venue": "Daniel M. Soref Community Hall, Harry & Rose Samson Family JCC",
+   "address": "6255 N. Santa Monica Blvd.",
+   "city": "Whitefish Bay",
+   "zip": "53217"
+  }
+ },
+ "slice-of-ice-outdoor-skating": {
+  "status": "GREEN",
+  "resolution": "Agents 1 and 2 CONFIRMED on the county's relocated page (county.milwaukee.gov/EN/Parks/Experiences/Slice-of-Ice): free with own skates, rentals $11 adult / $9 youth, open through the season. Agent 3's NOT_CONFIRMED was a 404 on the packet's old URL, not a factual conflict."
+ },
+ "riverwest-winter-indoor-farmers-market-at-amorphic-beer-2027-01-10": {
+  "status": "GREEN",
+  "resolution": "Agents 2 and 3 CONFIRMED Sunday Jan 10, 2027 (and Jan 24), 11 AM-3 PM, on host venue Amorphic Beer's own events page (primary for a market held in its taproom). Agent 1 found only the organizer's 'stay tuned' page. Listing notes the venue is a brewery taproom."
+ },
+ "sans-junipre-boundless-beverages": {
+  "status": "GREEN",
+  "resolution": "All three CONFIRMED. The flagged contradiction is the maker's own two pages: Great Lakes Distillery product page 'Less than 0.5% ABV' vs drink-sans.com '0% Alcohol'. Published with the conservative statement: non-alcoholic, under 0.5% ABV."
+ },
+ "sunburst-winter-sports-park-snow-tubing": {
+  "status": "GREEN",
+  "resolution": "Agents 1 and 2 CONFIRMED: the ticket shop sells January 2027 tubing sessions ($30 advance / $40 day-of; Jan 1-3 and 7-9 on sale). The tubing page's 'We're closed - thanks for a great season!' line is last season's copy left in place. Listing tells readers to check the snow report before driving."
+ },
+ "milwaukee-museum-days-jan-21-31-2027-citywide-free-discount--2027-01-21": {
+  "status": "GREEN",
+  "resolution": "Agent 2 CONFIRMED Jan 21-31, 2027 on VISIT Milwaukee's own Museum Days page (VISIT Milwaukee is the organizer); agents 1 and 3 read the same dates but the participant list did not render for them. Grohmann (free), Jewish Museum (25% off) and Waukesha County Museum ($5) confirmed their own Museum Days offers. Listing names only those confirmed offers and links to the organizer page for the full roster; no map pin."
+ },
+ "indoor-rock-climbing-day-pass": {
+  "status": "GREEN",
+  "resolution": "All three confirmed Adventure Rock Walker's Point is operating at 613 S 2nd St with day-pass climbing; agent 2 CONFIRMED the current rates page (/rates-new/: day pass $20, $25 with gear; reservations recommended, not required). PARTIALs cite 404s on old pricing URLs. The duplicate wellness row for the same location is left YELLOW so the business appears once. Link check Dec. 30: the packet's /make-a-reservation/ URL is a 404; the CTA now points at the rates page agent 2 read.",
+  "editor_facts": {
+   "booking_url": "https://adventurerock.com/rates-new/"
+  }
+ },
+ "sprecher-brewing-co-taproom-gift-shop": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Sprecher brews no NA beer; the offering is its soft root beer and craft sodas on tap in the Glendale taproom, confirmed by all three. Taproom soda prices unreadable (image menu); omitted. Hard Root Beer (5% ABV) is NOT listed."
+ },
+ "top-note-tonic": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Milwaukee-made tonic waters and sodas (mixers) confirmed by all three on the maker's site; no local storefront, so no map pin. ABV not stated; listed as 'alcohol content not stated'."
+ },
+ "discourse-coffee-workshop-downtown": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Agent 1 CONFIRMED; all three read the house 'craft' drink list at 1016 N Broadway. No prices online (omitted). Several drinks use bitters; per-drink alcohol class is 'unknown' and the listing says so."
+ },
+ "dave-buster-s-wauwatosa": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. The nightlife offering is the arcade itself, confirmed by all three; limited-time mocktails are mentioned without prices. Daily hours are JS-rendered and omitted."
+ },
+ "cupping-tasting-the-perfect-cup-public-coffee-class": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Agent 2 CONFIRMED live January dates (Jan 10 and Jan 24, 2027, 8:30 AM, $60); all three confirmed the class on Stone Creek's own page at the Factory, 422 N 5th St."
+ },
+ "private-escape-rooms-the-kidnapping-mystery-mansion-bomb-squ": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Activity, address and operation confirmed by all three on the business's own site (copyright 2026); per-person price and hours are script-rendered and omitted."
+ },
+ "people-s-park": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. All three confirmed the N/A drink list on the restaurant's own drinks page (including an N.A Aperol-style spritz); no prices online (omitted); alcohol served."
+ },
+ "blue-collar-coffee-co-delafield": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Coffee house confirmed by all three; menu lives in a JS ordering app so no prices (omitted)."
+ },
+ "qahwah-house-oak-creek": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Yemeni coffee house confirmed by all three with hours; chain-wide menu, no prices (omitted)."
+ },
+ "cafe-de-arts": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Coffee house confirmed by all three with hours and address; no prices (omitted)."
+ },
+ "wanaki-golf-course-indoor-golf-simulators": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Agent 1 CONFIRMED; agent 2 confirmed $60 per 75-minute simulator booking on the course's own page. Simulator hours unpublished (omitted); booking via foreUP link."
+ },
+ "lapham-peak-unit-kettle-moraine-state-forest-lighted-xc-ski-": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Agent 2 CONFIRMED lighted loops Mon-Sat until 9 PM on the Friends of Lapham Peak page; all three confirmed the DNR unit and vehicle-sticker requirement. Snow conditions change daily and the listing says to check the conditions page. The separate Jan 6 'event' row for the same trails is left YELLOW so the place appears once."
+ },
+ "na-wines-for-dry-january-wine-101-na-study-of-styles-2027-01-11": {
+  "status": "GREEN",
+  "resolution": "All three agents CONFIRMED the Jan 11, 2027 class at Villa Terrace; the packet/organizer address read 2200 N. Terrace Ave. while the museum itself publishes 2220 N. Terrace Ave. (agent 3 note). Published with the museum's own address.",
+  "editor_facts": {
+   "address": "2220 N. Terrace Ave.",
+   "city": "Milwaukee",
+   "zip": "53202"
+  }
+ },
+ "winnie-the-pooh-forever-friends-world-premiere-musical": {
+  "status": "GREEN",
+  "resolution": "All three agents confirmed the First Stage run at the Todd Wehr Theater, Marcus Performing Arts Center; First Stage's pages do not print the venue street address. Address taken from the Marcus Center as geocoded by OpenStreetMap (929 N. Water St.) and noted in agents' discovery notes.",
+  "editor_facts": {
+   "address": "929 N. Water St.",
+   "city": "Milwaukee",
+   "zip": "53202"
+  }
+ },
+ "wilson-park-ice-arena-public-skate-2027-01-01": {
+  "status": "GREEN",
+  "resolution": "Three agents CONFIRMED the Jan. 1 public skate sessions. The county page prints ZIP 53211 for 4001 S. 20th St., which all three flagged as wrong; ZIP omitted rather than corrected to an unverified value.",
+  "editor_facts": {
+   "zip": "-"
+  }
+ },
+ "honeybee-sage-wellness-apothecary-cafe": {
+  "status": "GREEN",
+  "resolution": "GREEN on the matrix; link check Dec. 30 found the /pages/book-an-event URL returns 404, so the booking CTA is dropped and only the website and menu links remain.",
+  "editor_facts": {
+   "booking_url": "-"
+  }
+ }
+}

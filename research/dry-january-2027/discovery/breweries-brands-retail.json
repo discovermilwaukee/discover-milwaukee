@@ -1,0 +1,3736 @@
+[
+  {
+    "name": "Lakefront Brewery",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "1872 N Commerce St",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Riverwest / Brewers Hill",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://lakefrontbrewery.com/",
+    "menu_url": "https://lakefrontbrewery.com/beer",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Thu 3pm-9pm; Fri-Sat 11am-9pm; Sun 11am-5pm (holiday exceptions posted; closed Fri 1/1/2027)",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "Riverwest Stein NA",
+        "type": "NA beer",
+        "maker": "Lakefront Brewery",
+        "house_made": true,
+        "abv_statement": "<0.5%",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Eastside Dark NA",
+        "type": "NA beer",
+        "maker": "Lakefront Brewery",
+        "house_made": true,
+        "abv_statement": "<0.5%",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Extended Play NA",
+        "type": "NA beer",
+        "maker": "Lakefront Brewery",
+        "house_made": true,
+        "abv_statement": "<0.5%",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Box of Cans NA (12-can variety: 4 each of the three NA beers)",
+        "type": "NA beer",
+        "maker": "Lakefront Brewery",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": "Beer Hall counter service; Friday Fish Fry 4-9pm; Friday lunch 11-3; CurdWagon closed for 2026 season",
+    "family_friendly_stated": true,
+    "january_2027_special": "None found on brewery events page as of 12/30/2026. Lakefront is a listed sampling vendor at MobCraft NA Fest (Sat Jan 9, 2027) and was a vendor at Milwaukee Record N/A Day (Jan 3, 2026).",
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "house-brewed NA beer",
+      "family outing",
+      "brewery tour",
+      "fish fry"
+    ],
+    "sources": [
+      {
+        "url": "https://lakefrontbrewery.com/beer/riverwest-stein-na",
+        "retrieved_at": "2026-12-30",
+        "supports": "ABV '<0.5%', style 'Amber Near Beer', 24 IBU",
+        "note": null
+      },
+      {
+        "url": "https://lakefrontbrewery.com/beer/eastside-dark-na",
+        "retrieved_at": "2026-12-30",
+        "supports": "ABV '<0.5%', 'Dark Near Beer', 21 IBU",
+        "note": null
+      },
+      {
+        "url": "https://lakefrontbrewery.com/beer/extended-play-na",
+        "retrieved_at": "2026-12-30",
+        "supports": "ABV '<0.5%', 'Pale Ale Near Beer', 38 IBU",
+        "note": null
+      },
+      {
+        "url": "https://lakefrontbrewery.com/beer/box-of-cans-na",
+        "retrieved_at": "2026-12-30",
+        "supports": "12-can NA variety pack contents",
+        "note": null
+      },
+      {
+        "url": "https://lakefrontbrewery.com/beer",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours incl. holiday hours",
+        "note": null
+      },
+      {
+        "url": "https://lakefrontbrewery.com/beer-hall",
+        "retrieved_at": "2026-12-30",
+        "supports": "'Lakefront is family-friendly, kids are welcome!'; food",
+        "note": null
+      },
+      {
+        "url": "https://lakefrontbrewery.com/events",
+        "retrieved_at": "2026-12-30",
+        "supports": "no Dry January events listed for Jan 2027 (first page of events)",
+        "note": null
+      },
+      {
+        "url": "https://www.mobcraftbeer.com/fests/na-fest/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Lakefront listed as NA Fest 2027 sampling vendor",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2025/12/31/non-alcoholic-beverage-festival-returns/",
+        "retrieved_at": "2026-12-30",
+        "supports": "vendor at N/A Day Jan 3 2026",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Hours page shows 12/29-1/1 holiday hours; sell sheets dated 2026/01",
+    "confidence": "high",
+    "notes": "Only Milwaukee brewery with three year-round house NA beers. Draft vs. can availability in the Beer Hall not confirmed online; beer page does not list a root beer (no 'Golden Maple Root Beer' found)."
+  },
+  {
+    "name": "Eagle Park Brewing Company (Hamilton)",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "823 E Hamilton St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Lower East Side",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.eagleparkbrewing.com/hamilton/",
+    "menu_url": "https://www.beermenus.com/web_menus/251",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Sun 11am-9pm; Mon-Fri 3pm-10pm; Sat 11am-10pm (second taproom: S64 W15640 Commerce Center Pkwy, Muskego; Sun 11-9, Mon-Sat 11-10)",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "Solid State Hazy IPA (N/A)",
+        "type": "NA beer",
+        "maker": "Eagle Park Brewing",
+        "house_made": true,
+        "abv_statement": "classified as non-alcoholic, containing less than 0.5% alcohol by volume",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Solid State Pale Ale (N/A)",
+        "type": "NA beer",
+        "maker": "Eagle Park Brewing",
+        "house_made": true,
+        "abv_statement": "classified as non-alcoholic, containing less than 0.5% alcohol by volume",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Solid State Cran-Orange Sour (N/A)",
+        "type": "NA beer",
+        "maker": "Eagle Park Brewing",
+        "house_made": true,
+        "abv_statement": "classified as non-alcoholic, containing less than 0.5% alcohol by volume",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Solid State Mexican-Style Lager with Lime (N/A)",
+        "type": "NA beer",
+        "maker": "Eagle Park Brewing",
+        "house_made": true,
+        "abv_statement": "classified as non-alcoholic, containing less than 0.5% alcohol by volume",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "New School Sour: Berry (NA) / Demo Track N/A Mixed Berry Sour",
+        "type": "NA beer",
+        "maker": "Eagle Park Brewing",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": "Sampling vendor at MobCraft NA Fest, Sat Jan 9, 2027. Solid State line itself launched Jan 12, 2026 (one-year anniversary falls in Dry January 2027). No 2027 promo found on eagleparkbrewing.com.",
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "house-brewed NA beer",
+      "NA cans to go"
+    ],
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/pressrelease/eagle-park-brewing-introduces-solid-state-a-new-non-alcoholic-beer-line-built-without-compromise/",
+        "retrieved_at": "2026-12-30",
+        "supports": "press release Jan 12 2026: four styles, 'less than 0.5% alcohol by volume', brewed with specialized yeast (no dealcoholization), distributed SE WI by Beer Capitol",
+        "note": null
+      },
+      {
+        "url": "https://www.eagleparkbrewing.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Hamilton & Muskego addresses and hours",
+        "note": null
+      },
+      {
+        "url": "https://www.milwaukeemag.com/eagle-park-has-entered-the-n-a-game-and-we-tried-their-first-four-beers/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Jan 9 2026 tasting; cans; hop bills",
+        "note": null
+      },
+      {
+        "url": "https://www.mobcraftbeer.com/fests/na-fest/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Eagle Park listed as 2027 sampling vendor; Solid State Cran-Orange Sour and New School Sour: Berry (NA) on float menu",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Brewery site posts Black Friday 2026 hours; press release dated 2026-01-12",
+    "confidence": "high",
+    "notes": "eagleparkbrewing.com/beer/ does not list Solid State (only alcoholic lineup); Hamilton beer-to-go menu did not load. Confirm draft availability at the taproom before publishing."
+  },
+  {
+    "name": "Third Space Brewing",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "1505 W St. Paul Ave",
+    "city": "Milwaukee",
+    "zip": "53233",
+    "neighborhood": "Menomonee River Valley",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://thirdspacebrewing.com/",
+    "menu_url": "https://thirdspacebrewing.com/beer/",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Thu 4-9pm; Fri 2-10pm; Sat 12-10pm; Sun 12-6pm",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "Third Space Hop Water (Citra Lemon)",
+        "type": "hop water",
+        "maker": "Third Space Brewing",
+        "house_made": true,
+        "abv_statement": "0.0% ABV (per BeerMenus listing; ~25 calories)",
+        "price": "$6 (12oz can at Up-Down Milwaukee)",
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": "Outside/carry-in food welcome at beer garden; no kitchen described",
+    "family_friendly_stated": null,
+    "january_2027_special": "None found. Vendor at Milwaukee Record N/A Day (Jan 3, 2026).",
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "local hop water"
+    ],
+    "sources": [
+      {
+        "url": "https://thirdspacebrewing.com/the-brewery/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, tap room hours",
+        "note": null
+      },
+      {
+        "url": "https://thirdspacebrewing.com/beer/",
+        "retrieved_at": "2026-12-30",
+        "supports": "official beer page lists NO hop water or NA items (all beers 5.0-6.5% ABV)",
+        "note": null
+      },
+      {
+        "url": "https://www.beermenus.com/beers/497801-third-space-hop-water-citra-lemon",
+        "retrieved_at": "2026-12-30",
+        "supports": "third-party: 'Non-Alcoholic 0.0% ABV ~25 calories', Milwaukee WI; on Up-Down Milwaukee menu updated 11/28/2026",
+        "note": null
+      },
+      {
+        "url": "https://www.cbs58.com/news/third-space-brewery-debuts-non-alcoholic-sparkling-hop-water-happy-water",
+        "retrieved_at": "2026-12-30",
+        "supports": "older 'Happy Water' hop water launch (same hop blend as Happy Place)",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2025/12/31/non-alcoholic-beverage-festival-returns/",
+        "retrieved_at": "2026-12-30",
+        "supports": "vendor at N/A Day 2026",
+        "note": null
+      }
+    ],
+    "currency_evidence": "BeerMenus venue menu updated 11/28/2026; brewery site mentions Beer School 2027 bookings",
+    "confidence": "medium",
+    "notes": "Hop water is confirmed only via third-party listing; not on thirdspacebrewing.com/beer. A 'Mosaic Lime Hop Water' claim appears only on a directory site and could not be verified. No Glendale/Bayshore Third Space location exists on the official site (only Elm Grove and West Allis beer gardens)."
+  },
+  {
+    "name": "Indeed Brewing Company - Milwaukee Taproom",
+    "venue_type": "taproom",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "530 S 2nd St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "hq_city": "Minneapolis, MN",
+    "produced_in": null,
+    "official_url": "https://indeedbrewing.com/milwaukee",
+    "menu_url": "https://order.toasttab.com/online/indeed-milw-to-go",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open (not confirmed; site blocked automated fetch)",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Hoopla Hop Water",
+        "type": "hop water",
+        "maker": "Indeed Brewing",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$7.00+ (to-go, Toast)",
+        "format": "can"
+      },
+      {
+        "name": "Low Beam Caffeinated Hop Water",
+        "type": "hop water",
+        "maker": "Indeed Brewing",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$7.00+ (to-go, Toast)",
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": true,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "hop water",
+      "caffeinated NA option"
+    ],
+    "sources": [
+      {
+        "url": "https://indeedbrewing.com/milwaukee",
+        "retrieved_at": "2026-12-30",
+        "supports": "search-result snippet: NA menu heading lists Low Beam Caffeinated Hop Water and Hoopla Hop Water; address 530 S. 2nd St",
+        "note": "page returned HTTP 403 to fetch; data from search snippets only"
+      },
+      {
+        "url": "https://www.toasttab.com/indeed-milw-to-go/v3",
+        "retrieved_at": "2026-12-30",
+        "supports": "search snippet: Hoopla Hop Water and Lowbeam listed at $7.00+",
+        "note": "Toast redirect not fetched"
+      }
+    ],
+    "currency_evidence": "Search snippets only; no retrieval date on page",
+    "confidence": "low",
+    "notes": "Indeed's gluten-free FAQ (per search snippet) names 'Lowbeam Caffeinated Hop Water' and 'Hoopla Hop Water' as NA gluten-free options produced where they make beer. Verify hours and ABV wording directly; indeedbrewing.com blocks fetches."
+  },
+  {
+    "name": "MobCraft Beer",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "505 S 5th St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.mobcraftbeer.com/",
+    "menu_url": "https://www.mobcraftbeer.com/taprooms/milwaukee-taproom/",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Thu 11am-10pm; Fri-Sat 11am-11pm; Sun 11am-7pm; kitchen closes 1 hr before close",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "Central Waters Mudpuppy Porter (NA) float",
+        "type": "NA beer",
+        "maker": "Central Waters Brewing",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": "draft/float"
+      },
+      {
+        "name": "Go Brewing Sunshine State Tropical IPA (NA) float",
+        "type": "NA beer",
+        "maker": "Go Brewing",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": "float"
+      },
+      {
+        "name": "Eagle Park Solid State: Cran-Orange Sour (NA) float",
+        "type": "NA beer",
+        "maker": "Eagle Park Brewing",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": "float"
+      },
+      {
+        "name": "Eagle Park New School Sour: Berry (NA) float",
+        "type": "NA beer",
+        "maker": "Eagle Park Brewing",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": "float"
+      },
+      {
+        "name": "Guinness 0% (NA) float",
+        "type": "NA beer",
+        "maker": "Guinness",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": "float"
+      },
+      {
+        "name": "HopMist Rickey (NA)",
+        "type": "NA cocktail",
+        "maker": "MobCraft (Bootlegger's Lounge pop-up)",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      },
+      {
+        "name": "Junipre & Tonic (NA)",
+        "type": "NA cocktail",
+        "maker": "MobCraft (Sans Junipre)",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      },
+      {
+        "name": "Lavender Collins (NA) / Elderflower Fizz (NA)",
+        "type": "NA cocktail",
+        "maker": "MobCraft",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": true,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": "Craft pizzas, appetizers, snacks",
+    "family_friendly_stated": null,
+    "january_2027_special": "NA FEST, Sat Jan 9, 2027: doors 11am; FREE NA Sampling Session 12-3pm (vendors: Eagle Park, Great Lakes Distillery, Lakefront, Sprecher, Potosi, Top Note Tonic, Mock & Co, Zero Proof Pass, others); Bootlegger's Lounge speakeasy pop-up 12-9:30pm with NA cocktails; live music 1-9:30pm; free swing dance lesson 5:30-6:30pm; NA beer floats with Purple Door vanilla. Expanded Dry January NA menu runs all January. 2027 Zero Proof Pass participant.",
+    "promo_start": "2027-01-01",
+    "promo_end": "2027-01-31",
+    "where_to_buy": [],
+    "good_for": [
+      "Dry January event",
+      "NA flights/samples",
+      "NA floats",
+      "live music"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mobcraftbeer.com/fests/na-fest/",
+        "retrieved_at": "2026-12-30",
+        "supports": "full NA Fest 2027 schedule, vendors, NA cocktail and float menus",
+        "note": null
+      },
+      {
+        "url": "https://www.mobcraftbeer.com/2026/12/22/dry-january-na-fest-at-mobcraft-2027/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Dec 22 2026 post: Jan 9 2027 date, free sampling, expanded Dry January menu",
+        "note": null
+      },
+      {
+        "url": "https://www.mobcraftbeer.com/taprooms/milwaukee-taproom/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, food, dog-friendly patio",
+        "note": null
+      },
+      {
+        "url": "https://zeroproofpass.com/milwaukee-2027",
+        "retrieved_at": "2026-12-30",
+        "supports": "MobCraft listed as 2027 participating business",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2026/01/11/now-serving-restaurants-offer-dry-january-fundraiser-events/",
+        "retrieved_at": "2026-12-30",
+        "supports": "2026 inaugural NA Fest Jan 17 2026 with 11-item Dry January menu",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Official blog post dated 2026-12-22",
+    "confidence": "high",
+    "notes": "Strongest January 2027 brewery anchor. Press coverage listed MobCraft among 2024 Milwaukee brewery closures; the official site shows the taproom operating with current hours and a Jan 2027 event. Promo start/end inferred from 'throughout January'."
+  },
+  {
+    "name": "Broken Bat Brewing Co.",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "135 E Pittsburgh Ave",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://brokenbatbrewery.com/",
+    "menu_url": "https://brokenbatbrewery.com/our-beers/",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Thu 3pm-10pm; Fri-Sat 12pm-10pm; Sun 12pm-7pm",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "On An Island Non-Alcoholic (Bohemian Lager)",
+        "type": "NA beer",
+        "maker": "Broken Bat Brewing",
+        "house_made": true,
+        "abv_statement": "< 0.5%% ABV (sic, as printed)",
+        "price": null,
+        "format": "draft"
+      },
+      {
+        "name": "Beach Ball Non-Alcoholic (Pineapple Milkshake IPA)",
+        "type": "NA beer",
+        "maker": "Broken Bat Brewing",
+        "house_made": true,
+        "abv_statement": "< 0.5%% ABV (sic, as printed)",
+        "price": null,
+        "format": "draft"
+      },
+      {
+        "name": "Sunday Hop - Lemon/Lime Citra (Non-Alcoholic Sparkling Hop Water)",
+        "type": "hop water",
+        "maker": "Broken Bat Brewing",
+        "house_made": true,
+        "abv_statement": "0.0%",
+        "price": null,
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "house-brewed NA beer on draft",
+      "hop water",
+      "baseball theme"
+    ],
+    "sources": [
+      {
+        "url": "https://brokenbatbrewery.com/our-beers/",
+        "retrieved_at": "2026-12-30",
+        "supports": "two NA beers under ON TAP with '< 0.5%% ABV'; Sunday Hop hop water 0.0% under CANS ONLY",
+        "note": null
+      },
+      {
+        "url": "https://www.brokenbatbrewery.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours; 'craft soda' mentioned as planned",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live tap list page (no date stamp)",
+    "confidence": "high",
+    "notes": "Two house NA beers on draft is rare in Milwaukee; verify Sunday Hop is Broken Bat's own brand (listed on its beer page)."
+  },
+  {
+    "name": "Black Husky Brewing",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "909 E Locust St",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Riverwest",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.blackhuskybrewing.com/",
+    "menu_url": "https://www.blackhuskybrewing.com/other-drinks",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Bitburger 0.0 Pils",
+        "type": "NA beer",
+        "maker": "Bitburger",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$6.50",
+        "format": null
+      },
+      {
+        "name": "Guinness 0",
+        "type": "NA beer",
+        "maker": "Guinness",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$6.50",
+        "format": null
+      },
+      {
+        "name": "Stella NA",
+        "type": "NA beer",
+        "maker": "Stella Artois",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$6.50",
+        "format": null
+      },
+      {
+        "name": "Einbecker NA",
+        "type": "NA beer",
+        "maker": "Einbecker",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$6.50",
+        "format": null
+      },
+      {
+        "name": "Delirium Delirio",
+        "type": "NA beer",
+        "maker": "Delirium (Huyghe)",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$6.50",
+        "format": null
+      },
+      {
+        "name": "La Trappe Nillis",
+        "type": "NA beer",
+        "maker": "La Trappe",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$6.50",
+        "format": null
+      },
+      {
+        "name": "NA Chouffe Belgian",
+        "type": "NA beer",
+        "maker": "Brasserie d'Achouffe",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$6.50",
+        "format": null
+      },
+      {
+        "name": "GO Brewing NA (assorted)",
+        "type": "NA beer",
+        "maker": "Go Brewing",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$5.50",
+        "format": null
+      },
+      {
+        "name": "Kiddie Cocktail (Sprite, grenadine, fruit)",
+        "type": "NA cocktail",
+        "maker": "Black Husky",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$5.00",
+        "format": null
+      },
+      {
+        "name": "Sodas (Coke, Diet Coke, Sprite, A&W Root Beer) / sparkling water",
+        "type": "soda",
+        "maker": "various",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$2.25",
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": true,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "largest NA beer list at a Milwaukee brewery (8 options)",
+      "Belgian/German NA imports"
+    ],
+    "sources": [
+      {
+        "url": "https://www.blackhuskybrewing.com/other-drinks",
+        "retrieved_at": "2026-12-30",
+        "supports": "NA beer list with prices",
+        "note": null
+      },
+      {
+        "url": "https://www.blackhuskybrewing.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address; 'non-alcoholic options' statement",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live menu page (no date)",
+    "confidence": "high",
+    "notes": "Hours not posted on site."
+  },
+  {
+    "name": "Amorphic Beer",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "3700 N Fratney St",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Riverwest",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.amorphicbeer.com/",
+    "menu_url": "https://www.amorphicbeer.com/amorphicmenu",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Thu 4-10pm; Fri 3-10pm; Sat 12-10pm; Sun 12-8pm; opens 11am on Winter Farmers Market days",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "Untitled Art NA Italian Pils or Juicy IPA",
+        "type": "NA beer",
+        "maker": "Untitled Art",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$5",
+        "format": "can"
+      },
+      {
+        "name": "Sprecher Sodas",
+        "type": "soda",
+        "maker": "Sprecher",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$3",
+        "format": "bottle"
+      },
+      {
+        "name": "Island City Kombucha",
+        "type": "kombucha",
+        "maker": "Island City Kombucha",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$5",
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": true,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "Wisconsin-made NA beer and kombucha",
+      "Riverwest Winter Farmers Market"
+    ],
+    "sources": [
+      {
+        "url": "https://www.amorphicbeer.com/amorphicmenu",
+        "retrieved_at": "2026-12-30",
+        "supports": "'SANS ALCOOL' section with prices",
+        "note": null
+      },
+      {
+        "url": "https://www.amorphicbeer.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live menu",
+    "confidence": "high",
+    "notes": "Menu has a dedicated 'Sans Alcool' section; also sells $1 juice boxes (kid-friendly signal)."
+  },
+  {
+    "name": "Dead Bird Brewing Company",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "1726 Dr. William Finlayson St",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://deadbirdbrewing.com/",
+    "menu_url": "https://deadbirdbrewing.com/cocktails",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Wed-Fri 3-9pm; Sat 12-9pm; Sun 12-6pm (Mon-Tue not listed)",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "Butterbeer Soda (homemade butterscotch soda)",
+        "type": "soda",
+        "maker": "Dead Bird Brewing",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$6",
+        "format": "draft"
+      },
+      {
+        "name": "Blueberry Smash (Rishi tea, blackberry compote)",
+        "type": "NA cocktail",
+        "maker": "Dead Bird Brewing",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$6",
+        "format": null
+      },
+      {
+        "name": "Berry Mule (ginger beer, berry compote)",
+        "type": "NA cocktail",
+        "maker": "Dead Bird Brewing",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$6",
+        "format": null
+      },
+      {
+        "name": "Ginger Snap (cold foam, cherry)",
+        "type": "NA cocktail",
+        "maker": "Dead Bird Brewing",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$6",
+        "format": null
+      },
+      {
+        "name": "Shirley Temple",
+        "type": "NA cocktail",
+        "maker": "Dead Bird Brewing",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$5",
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": true,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": "Listed as a 2027 Milwaukee Zero Proof Pass location.",
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "house craft soda",
+      "NA mocktails"
+    ],
+    "sources": [
+      {
+        "url": "https://deadbirdbrewing.com/cocktails",
+        "retrieved_at": "2026-12-30",
+        "supports": "Cocktails & Non-Alc section items and prices",
+        "note": null
+      },
+      {
+        "url": "https://www.deadbirdbrewing.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours",
+        "note": null
+      },
+      {
+        "url": "https://zeroproofpass.com/milwaukee-2027",
+        "retrieved_at": "2026-12-30",
+        "supports": "2027 participating location",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live menu; Zero Proof Pass 2027 page",
+    "confidence": "high",
+    "notes": "Vegan brewery; menu did not list NA beer or hop water."
+  },
+  {
+    "name": "Pilot Project Brewing - Milwaukee",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "1128 N 9th St",
+    "city": "Milwaukee",
+    "zip": "53233",
+    "neighborhood": "Westown (former Milwaukee Brewing Co. site)",
+    "hq_city": "Chicago, IL",
+    "produced_in": null,
+    "official_url": "https://www.pilotprojectbrewing.com/",
+    "menu_url": "https://www.pilotprojectbrewing.com/milwaukee-zero-proof-menu",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Sun brunch 10am-4pm; Mon-Thu 4-10pm; Fri-Sat 11am-10:30pm (kitchen closes ~1 hr earlier)",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "Years NA Pale",
+        "type": "NA beer",
+        "maker": "Years",
+        "house_made": false,
+        "abv_statement": "<0.5%",
+        "price": "$7 here / $10 six-pack to-go",
+        "format": "can"
+      },
+      {
+        "name": "Years NA Pilsner",
+        "type": "NA beer",
+        "maker": "Years",
+        "house_made": false,
+        "abv_statement": "<0.5%",
+        "price": "$7 here / $10 six-pack to-go",
+        "format": "can"
+      },
+      {
+        "name": "Years NA Belgian Wit",
+        "type": "NA beer",
+        "maker": "Years",
+        "house_made": false,
+        "abv_statement": "<0.5%",
+        "price": "$7 here / $10 six-pack to-go",
+        "format": "can"
+      },
+      {
+        "name": "An Occasional Spritz (Occasion N/A Rose)",
+        "type": "NA cocktail",
+        "maker": "Pilot Project",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$9",
+        "format": null
+      },
+      {
+        "name": "Spritzi sodas (Original Espresso, Mandarin Pomelo, Strawberry Dragonfruit)",
+        "type": "soda",
+        "maker": "Spritzi",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$6",
+        "format": null
+      },
+      {
+        "name": "Sprecher Root Beer",
+        "type": "soda",
+        "maker": "Sprecher",
+        "house_made": false,
+        "abv_statement": null,
+        "price": "$6",
+        "format": "bottle 16oz"
+      }
+    ],
+    "dedicated_na_menu": true,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": "Full kitchen incl. Sunday brunch",
+    "family_friendly_stated": null,
+    "january_2027_special": "Listed as a 2027 Zero Proof Pass participating business.",
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "dedicated zero-proof menu",
+      "NA beer six-packs to go",
+      "brunch"
+    ],
+    "sources": [
+      {
+        "url": "https://www.pilotprojectbrewing.com/milwaukee-zero-proof-menu",
+        "retrieved_at": "2026-12-30",
+        "supports": "zero-proof menu with '<0.5%' Years beers and prices",
+        "note": null
+      },
+      {
+        "url": "https://www.pilotprojectbrewing.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours",
+        "note": null
+      },
+      {
+        "url": "https://zeroproofpass.com/milwaukee-2027",
+        "retrieved_at": "2026-12-30",
+        "supports": "2027 participant",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live menu",
+    "confidence": "high",
+    "notes": "Years is an NA beer brand; HQ/production not verified (brand site not reachable)."
+  },
+  {
+    "name": "Sprecher Brewing Co. Taproom & Gift Shop",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "701 W Glendale Ave",
+    "city": "Glendale",
+    "zip": "53209",
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://sprecherbrewery.com/",
+    "menu_url": "https://sprecherbrewery.com/pages/taproom",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Taproom: Mon 11am-7pm; Tue closed; Wed-Thu 11am-8pm; Fri-Sat 11am-9pm; Sun 11am-7pm (kitchen closes 1 hr earlier). Gift shop page lists Tue 11-7 (conflict; verify)",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "Sprecher Root Beer (fire-brewed)",
+        "type": "soda",
+        "maker": "Sprecher",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "draft/bottle/can"
+      },
+      {
+        "name": "Cream Soda / Orange Dream / Cherry Cola / Cranberry Ginger Ale / Maple Root Beer / Toasted Marshmallow Root Beer / Peaches & Cream / Low-Cal Root Beer",
+        "type": "soda",
+        "maker": "Sprecher",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "bottle/can"
+      }
+    ],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": "Taproom kitchen",
+    "family_friendly_stated": true,
+    "january_2027_special": "Sampling vendor at MobCraft NA Fest (Jan 9, 2027); vendor at N/A Day 2026. No Sprecher-hosted Dry January event found.",
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "craft soda flights",
+      "family brewery tour with unlimited soda samples"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sprecherbrewery.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, soda lineup, taproom and gift shop hours, tour (unlimited soda samples all ages; 4 beer samples 21+), 'Shipped directly from our brewery in Milwaukee, Wisconsin'",
+        "note": null
+      },
+      {
+        "url": "https://sprecherbrewery.com/pages/beer",
+        "retrieved_at": "2026-12-30",
+        "supports": "no NA beer or hop water listed",
+        "note": null
+      },
+      {
+        "url": "https://www.mobcraftbeer.com/fests/na-fest/",
+        "retrieved_at": "2026-12-30",
+        "supports": "2027 vendor",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Shop pages live; hard root beer taproom note",
+    "confidence": "high",
+    "notes": "No alcohol-free statement for sodas was found on fetched pages (product pages rate-limited). Sprecher makes no NA beer per its beer page. Family-friendly inferred from tour page ('family-friendly tour ... soda samples for all ages')."
+  },
+  {
+    "name": "The Explorium Brewpub (Third Ward / Greendale / Wauwatosa)",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "143 W St. Paul Ave (Third Ward); 5300 S 76th St Unit 1450A (Greendale); 11200 W Burleigh St (Wauwatosa)",
+    "city": "Milwaukee / Greendale / Wauwatosa",
+    "zip": "53203 / 53129 / 53222",
+    "neighborhood": "Historic Third Ward; Southridge; Mayfair Collection",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.exploriumbrew.com/",
+    "menu_url": "https://www.exploriumbrew.com/thirdwardmenus",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Sun 11am-9pm; Mon-Thu 11am-10pm; Fri-Sat 11am-11pm (all three)",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "House-made root beer (Root Beer Float; BYO float)",
+        "type": "soda",
+        "maker": "Explorium Brewpub",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$6.50 kids float / $7 BYO float",
+        "format": "draft"
+      },
+      {
+        "name": "Zero-proof cocktail menu (handcrafted NA cocktails; ask bartender)",
+        "type": "NA cocktail",
+        "maker": "Explorium Brewpub",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": true,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": "Full brewpub menu (appetizers, pizzas, handhelds, kids meals)",
+    "family_friendly_stated": true,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "house root beer",
+      "family brewpub",
+      "zero-proof cocktails"
+    ],
+    "sources": [
+      {
+        "url": "https://www.exploriumbrew.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "three locations, hours, 'zero-proof menu' post",
+        "note": null
+      },
+      {
+        "url": "https://www.exploriumbrew.com/thirdwardmenus",
+        "retrieved_at": "2026-12-30",
+        "supports": "'our house made root beer' in kids float; BYO float $7",
+        "note": null
+      },
+      {
+        "url": "https://exploriumhospitality.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Explorium Hospitality Group locations incl. Explorium Distilled, 333 W Juneau Ave",
+        "note": null
+      },
+      {
+        "url": "https://onmilwaukee.com/articles/explorium-buys-good-city-brewing",
+        "retrieved_at": "2026-12-30",
+        "supports": "Explorium acquired Good City Brewing taprooms (Jan 2025)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live menus",
+    "confidence": "medium",
+    "notes": "Kids meals on menu imply family-friendly. NA beer not confirmed (tap list page did not render)."
+  },
+  {
+    "name": "Good City Brewing (brand; taprooms now operated by Explorium Hospitality)",
+    "venue_type": "taproom",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": null,
+    "city": "Milwaukee",
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.goodcitybrewing.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "taprooms sold Jan 2025 to The Explorium Brewpub; goodcitybrewing.com redirects to exploriumhospitality.com; Deer District site is now Explorium Distilled, East Side site rebranded Wayfinder MKE, Mequon closed",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.goodcitybrewing.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "302 redirect to exploriumhospitality.com",
+        "note": null
+      },
+      {
+        "url": "https://biztimes.com/qa-good-city-brewing-co-founder-discusses-decision-to-sell-the-business-future-of-the-brand",
+        "retrieved_at": "2026-12-30",
+        "supports": "founders kept brand IP; buyer licensing it",
+        "note": null
+      },
+      {
+        "url": "https://biztimes.com/good-city-brewings-former-east-side-location-rebranded-to-wayfinder-mke",
+        "retrieved_at": "2026-12-30",
+        "supports": "East Side rebrand",
+        "note": null
+      },
+      {
+        "url": "https://biztimes.com/explorium-planning-new-restaurant-concepts-at-two-former-good-city-sites-closing-mequon-location/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Mequon closing",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Redirect observed 2026-12-30",
+    "confidence": "high",
+    "notes": "Do not list 'Good City' taprooms in the guide; point readers to Explorium Brewpub / Explorium Distilled / Wayfinder MKE instead (wayfindermke.com returned 404; verify Wayfinder status separately)."
+  },
+  {
+    "name": "Water Street Brewery",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "1251 Gateway Dr (Grafton); 3191 Golf Rd (Delafield); 140 W Town Square Way (Oak Creek)",
+    "city": "Grafton / Delafield / Oak Creek",
+    "zip": "53024 / 53018 / 53154",
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://waterstreetbrewery.com/",
+    "menu_url": "https://waterstreetbrewery.com/menu",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open (downtown Milwaukee location no longer listed on site)",
+    "hours_text": "Tue-Sat 11am-10pm; Sun 10am-10pm (Mon not listed)",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "WSB Root Beer (house root beer; Root Beer Float)",
+        "type": "soda",
+        "maker": "Water Street Brewery",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$5.50 float",
+        "format": "draft"
+      }
+    ],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": "Full brewpub menu",
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "house root beer",
+      "suburban brewpub"
+    ],
+    "sources": [
+      {
+        "url": "https://www.waterstreetbrewery.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "three locations, hours",
+        "note": null
+      },
+      {
+        "url": "https://waterstreetbrewery.com/menu",
+        "retrieved_at": "2026-12-30",
+        "supports": "Root Beer Float 'WSB root beer, ice cream' $5.50",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live menu",
+    "confidence": "medium",
+    "notes": "No NA beer listed on menu page."
+  },
+  {
+    "name": "Raised Grain Brewing Co.",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "1725 Dolphin Dr",
+    "city": "Waukesha",
+    "zip": "53186",
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.raisedgrainbrewing.com/",
+    "menu_url": "https://www.raisedgrainbrewing.com/lowdown",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Thu 3-10pm; Fri 11:30am-11pm; Sat 11am-11pm; Sun 11am-8pm; kitchen closes 9pm (7pm Sun); NYE 3-8pm",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "LowDown IPA / Hazy IPA / Lager (LOW-alcohol, not NA)",
+        "type": "NA beer",
+        "maker": "Raised Grain",
+        "house_made": true,
+        "abv_statement": "2.5% Alcohol by Volume (IPA 90 cal; Hazy IPA 115 cal; Lager 80 cal)",
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": "Full kitchen (pizzas, handhelds)",
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "low-alcohol 'damp January' option"
+    ],
+    "sources": [
+      {
+        "url": "https://www.raisedgrainbrewing.com/lowdown",
+        "retrieved_at": "2026-12-30",
+        "supports": "LowDown line '2.5% Alcohol by Volume' with calories",
+        "note": null
+      },
+      {
+        "url": "https://www.raisedgrainbrewing.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live page; NYE hours posted",
+    "confidence": "high",
+    "notes": "IMPORTANT: LowDown is 2.5% ABV - do NOT describe as non-alcoholic. No true NA beer or hop water found on menu/beer pages."
+  },
+  {
+    "name": "Great Lakes Distillery Tasting Room",
+    "venue_type": "taproom",
+    "category": "brewery",
+    "secondary_categories": [
+      "distillery",
+      "brand"
+    ],
+    "address": "616 W Virginia St",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://greatlakesdistillery.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Thu 12pm-9pm; Fri 12pm-12am; Sat 11am-12am; Sun 11am-7pm",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "SANS Junipre N/A Botanical Spirit (NA cocktails)",
+        "type": "NA spirit",
+        "maker": "Boundless Beverages (Great Lakes Distillery founder)",
+        "house_made": true,
+        "abv_statement": "Less than 0.5% ABV | 0 Calories | 0 Sugar",
+        "price": null,
+        "format": "bottle"
+      },
+      {
+        "name": "Lakefront NA beers (per third-party guide)",
+        "type": "NA beer",
+        "maker": "Lakefront Brewery",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      },
+      {
+        "name": "Sprecher Root Beer / Cream Soda (per third-party guide)",
+        "type": "soda",
+        "maker": "Sprecher",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": "Sampling vendor at MobCraft NA Fest Jan 9, 2027; participated in Meta House Dry January fundraiser Jan 2026.",
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "Milwaukee-made NA spirit",
+      "NA cocktails"
+    ],
+    "sources": [
+      {
+        "url": "https://greatlakesdistillery.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, SANS Junipre listed",
+        "note": null
+      },
+      {
+        "url": "https://greatlakesdistillery.com/sans-junipre-botanical-spirit/",
+        "retrieved_at": "2026-12-30",
+        "supports": "'Less than 0.5% ABV | 0 Calories | 0 Sugar'; developed by Boundless Beverages; shop at drink-sans.com",
+        "note": null
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/food-drinks/na-drinks",
+        "retrieved_at": "2026-12-30",
+        "supports": "third-party: tasting room serves Sans Junipre, Lakefront NA beers, Sprecher sodas",
+        "note": null
+      },
+      {
+        "url": "https://www.mobcraftbeer.com/fests/na-fest/",
+        "retrieved_at": "2026-12-30",
+        "supports": "2027 vendor",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live site",
+    "confidence": "medium",
+    "notes": "Not a brewery, but the only Milwaukee producer of an NA spirit; tasting room NA menu not published online."
+  },
+  {
+    "name": "Lion's Tail Brewing Co. - Wauwatosa",
+    "venue_type": "taproom",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "8520 W North Ave",
+    "city": "Wauwatosa",
+    "zip": "53226",
+    "neighborhood": null,
+    "hq_city": "Neenah, WI",
+    "produced_in": null,
+    "official_url": "https://www.lionstailbrewing.com/",
+    "menu_url": "https://untappd.com/v/lions-tail-brewing-co-wauwatosa/11597205",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Thu 3pm-9pm; Fri-Sat 12pm-11pm; Sun 12pm-7pm",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "Soda and 'other non-alcoholic beverages' (unspecified)",
+        "type": "soda",
+        "maker": null,
+        "house_made": null,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": "Listed as a 2027 Zero Proof Pass participating business.",
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.lionstailbrewing.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, 'soda, and other non-alcoholic beverages are also available'",
+        "note": null
+      },
+      {
+        "url": "https://untappd.com/v/lions-tail-brewing-co-wauwatosa/11597205",
+        "retrieved_at": "2026-12-30",
+        "supports": "Untappd menu shows heading 'NA | GF To-Go Can Availability' but zero NA items listed (lowest ABV 4.1%) as of 12/30/2026",
+        "note": null
+      },
+      {
+        "url": "https://zeroproofpass.com/milwaukee-2027",
+        "retrieved_at": "2026-12-30",
+        "supports": "2027 participant",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Untappd check-ins dated 12/30/2026",
+    "confidence": "medium",
+    "notes": "Zero Proof Pass participation suggests an NA offer exists in Jan 2027; nothing specific published."
+  },
+  {
+    "name": "Gathering Place Brewing Company (Riverwest + Wauwatosa)",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "811 E Vienna Ave (Riverwest); 7208 W North Ave (Wauwatosa, former Stock House)",
+    "city": "Milwaukee / Wauwatosa",
+    "zip": "53212 / 53213",
+    "neighborhood": "Riverwest; Tosa Village",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.gatheringplacebrewing.com/",
+    "menu_url": "https://www.gatheringplacebrewing.com/beerlineup",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Riverwest: Mon-Fri 4-10pm, Sat 12-10pm, Sun 12-6pm. Wauwatosa: closed Mon; Tue-Fri 4-10pm; Sat 12-10pm; Sun 12-8pm",
+    "open_after_8pm": true,
+    "na_products": [],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.gatheringplacebrewing.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses, hours",
+        "note": null
+      },
+      {
+        "url": "https://www.gatheringplacebrewing.com/beerlineup",
+        "retrieved_at": "2026-12-30",
+        "supports": "no NA beer/hop water/soda listed; lowest 4.5%",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live site",
+    "confidence": "high",
+    "notes": "Checked: no NA option published. Wauwatosa taproom occupies former Stock House Brewing (closed)."
+  },
+  {
+    "name": "Big Head Brewing Co.",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "6204 W State St",
+    "city": "Wauwatosa",
+    "zip": "53213",
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://bigheadbrewingco.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open per official site schedule (MapQuest shows 'Closed'; verify)",
+    "hours_text": "Wed-Thu 4-9pm; Fri 4-10pm; Sat 1-11pm; Sun 12-5pm; closed Mon-Tue",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "Sodas, waters (unspecified; count toward beverage minimum)",
+        "type": "soda",
+        "maker": null,
+        "house_made": null,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://bigheadbrewingco.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, 'non-alcoholic options like sodas, waters, etc.'",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Site mentions Thanksgiving closure; no year",
+    "confidence": "low",
+    "notes": "bigheadbrewing.com domain is parked/for sale; official domain appears to be bigheadbrewingco.com."
+  },
+  {
+    "name": "Supermoon Beer Company",
+    "venue_type": "brewery",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": "3145 S Howell Ave",
+    "city": "Milwaukee",
+    "zip": "53207",
+    "neighborhood": "Bay View",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.supermoonbeer.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "taproom CLOSED (announced Aug 17, 2026); brewery continues producing/distributing",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/2026/08/17/bay-view-brewery-closes-taproom/",
+        "retrieved_at": "2026-12-30",
+        "supports": "taproom closure; shift to distribution",
+        "note": null
+      },
+      {
+        "url": "https://www.supermoonbeer.com/taproommenu",
+        "retrieved_at": "2026-12-30",
+        "supports": "menu image dated 5/23/26 still posted",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Aug 2026 news",
+    "confidence": "high",
+    "notes": "Exclude from venue list."
+  },
+  {
+    "name": "Draft & Vessel - Shorewood",
+    "venue_type": "taproom",
+    "category": "brewery",
+    "secondary_categories": [
+      "beer bar"
+    ],
+    "address": "4417 N Oakland Ave",
+    "city": "Shorewood",
+    "zip": "53211",
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.draftandvessel.com/dvshorewood",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon 3-10pm; Tue-Thu 3-11pm; Fri 2pm-12am; Sat 12pm-12am; Sun 2-9pm",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "NA beer/beverage menu (brands not published online)",
+        "type": "NA beer",
+        "maker": null,
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": true,
+    "entirely_alcohol_free": false,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.draftandvessel.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "'wine, GF, NA, THC and more' at all locations; Draft & Co, D&V Tosa, Pomeroy",
+        "note": null
+      },
+      {
+        "url": "https://www.draftandvessel.com/dvshorewood",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours",
+        "note": null
+      },
+      {
+        "url": "https://www.tmj4.com/news/milwaukee-county/milwaukee-area-bars-breweries-embrace-dry-january-as-participants-begin-journey",
+        "retrieved_at": "2026-12-30",
+        "supports": "Jan 2026: 'All Draft MKE locations now have an extensive non-alcoholic beverage menu'",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live site",
+    "confidence": "medium",
+    "notes": "Not a brewery; craft-beer taproom group with stated NA program. Live menu not retrievable."
+  },
+  {
+    "name": "Central Waters Brewing - Milwaukee Taproom",
+    "venue_type": "taproom",
+    "category": "brewery",
+    "secondary_categories": [],
+    "address": null,
+    "city": "Milwaukee",
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Amherst, WI",
+    "produced_in": null,
+    "official_url": "https://centralwaters.com/milwaukee/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon 3-9pm; Tue-Thu 11am-9pm; Fri-Sat 11am-10pm; Sun 11am-7pm",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "Mudpuppy Porter (NA) - appears on MobCraft NA Fest 2027 float list",
+        "type": "NA beer",
+        "maker": "Central Waters",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://centralwaters.com/milwaukee/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Milwaukee taproom hours (no street address on page)",
+        "note": null
+      },
+      {
+        "url": "http://centralwaters.com/beer",
+        "retrieved_at": "2026-12-30",
+        "supports": "beer page lists Mudpuppy Porter with no NA version",
+        "note": null
+      },
+      {
+        "url": "https://www.mobcraftbeer.com/fests/na-fest/",
+        "retrieved_at": "2026-12-30",
+        "supports": "'Central Waters Mudpuppy Porter (NA)' float",
+        "note": null
+      }
+    ],
+    "currency_evidence": "MobCraft page Dec 2026",
+    "confidence": "low",
+    "notes": "NA Mudpuppy not on Central Waters' own site; verify before listing."
+  },
+  {
+    "name": "Eagle Park Solid State (NA beer line)",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Milwaukee, WI",
+    "produced_in": "Milwaukee, WI (brewed in-house by Eagle Park)",
+    "official_url": "https://www.eagleparkbrewing.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active (launched Jan 12, 2026)",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Solid State Hazy IPA",
+        "type": "NA beer",
+        "maker": "Eagle Park Brewing",
+        "house_made": true,
+        "abv_statement": "less than 0.5% alcohol by volume",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Solid State Pale Ale",
+        "type": "NA beer",
+        "maker": "Eagle Park Brewing",
+        "house_made": true,
+        "abv_statement": "less than 0.5% alcohol by volume",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Solid State Cran-Orange Sour",
+        "type": "NA beer",
+        "maker": "Eagle Park Brewing",
+        "house_made": true,
+        "abv_statement": "less than 0.5% alcohol by volume",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Solid State Mexican-Style Lager with Lime",
+        "type": "NA beer",
+        "maker": "Eagle Park Brewing",
+        "house_made": true,
+        "abv_statement": "less than 0.5% alcohol by volume",
+        "price": null,
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "Eagle Park taprooms (Hamilton St, Muskego)",
+      "retail in Milwaukee, Waukesha, Ozaukee, Washington counties via Beer Capitol Distributing",
+      "MobCraft NA Fest sampling Jan 9 2027"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/pressrelease/eagle-park-brewing-introduces-solid-state-a-new-non-alcoholic-beer-line-built-without-compromise/",
+        "retrieved_at": "2026-12-30",
+        "supports": "ABV wording, distribution, method",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "high",
+    "notes": "Brewed with specialized yeast rather than dealcoholization, per brewery."
+  },
+  {
+    "name": "Lakefront Brewery NA beers",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Milwaukee, WI",
+    "produced_in": "Milwaukee, WI",
+    "official_url": "https://lakefrontbrewery.com/beer",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Riverwest Stein NA",
+        "type": "NA beer",
+        "maker": "Lakefront",
+        "house_made": true,
+        "abv_statement": "<0.5%",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Eastside Dark NA",
+        "type": "NA beer",
+        "maker": "Lakefront",
+        "house_made": true,
+        "abv_statement": "<0.5%",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Extended Play NA",
+        "type": "NA beer",
+        "maker": "Lakefront",
+        "house_made": true,
+        "abv_statement": "<0.5%",
+        "price": null,
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "Lakefront Beer Hall",
+      "Lakefront beer finder (lakefrontbrewery.com/beer-finder)",
+      "Great Lakes Distillery tasting room (third-party report)"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://lakefrontbrewery.com/beer/riverwest-stein-na",
+        "retrieved_at": "2026-12-30",
+        "supports": "<0.5%",
+        "note": null
+      },
+      {
+        "url": "https://lakefrontbrewery.com/beer-finder",
+        "retrieved_at": "2026-12-30",
+        "supports": "retail locator",
+        "note": "not fetched"
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "high",
+    "notes": "See venue entry."
+  },
+  {
+    "name": "Third Space Hop Water",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Milwaukee, WI",
+    "produced_in": "Milwaukee, WI",
+    "official_url": "https://thirdspacebrewing.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active (third-party listing Nov 2026)",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Hop Water (Citra Lemon)",
+        "type": "hop water",
+        "maker": "Third Space Brewing",
+        "house_made": true,
+        "abv_statement": "0.0% ABV (BeerMenus)",
+        "price": "$6/12oz can at Up-Down",
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "Up-Down Milwaukee, 615 E Brady St (BeerMenus, menu updated 11/28/2026)",
+      "Third Space tap room (unconfirmed)"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.beermenus.com/beers/497801-third-space-hop-water-citra-lemon",
+        "retrieved_at": "2026-12-30",
+        "supports": "0.0% ABV; venue listing",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "Not on official beer page."
+  },
+  {
+    "name": "Untitled Art - FLVR! Non-Alcoholic",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": "Wisconsin (third-party: inside Octopi Brewing, Waunakee, WI; not stated on official site)",
+    "official_url": "https://drinkuntitled.com/",
+    "menu_url": "https://drinkuntitled.com/products/categories/flvr/",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "FLVR! NA Juicy IPA",
+        "type": "NA beer",
+        "maker": "Untitled Art",
+        "house_made": true,
+        "abv_statement": "<0.5%ABV",
+        "price": "$12.99 6pk (sale; reg $17.99)",
+        "format": "can"
+      },
+      {
+        "name": "FLVR! NA Italian-Style Pils",
+        "type": "NA beer",
+        "maker": "Untitled Art",
+        "house_made": true,
+        "abv_statement": "<0.5%ABV",
+        "price": "$12.99 6pk (reg $16.99)",
+        "format": "can"
+      },
+      {
+        "name": "FLVR! NA Mango Dragonfruit Sour (GABF Gold)",
+        "type": "NA beer",
+        "maker": "Untitled Art",
+        "house_made": true,
+        "abv_statement": "<0.5%ABV",
+        "price": "$12.99 6pk",
+        "format": "can"
+      },
+      {
+        "name": "FLVR! NA West Coast IPA",
+        "type": "NA beer",
+        "maker": "Untitled Art",
+        "house_made": true,
+        "abv_statement": "<0.5%ABV",
+        "price": "$12.99 6pk",
+        "format": "can"
+      },
+      {
+        "name": "FLVR! NA Chocolate Dark Brew",
+        "type": "NA beer",
+        "maker": "Untitled Art",
+        "house_made": true,
+        "abv_statement": "<0.5%ABV",
+        "price": "$12.99 6pk",
+        "format": "can"
+      },
+      {
+        "name": "FLVR! NA Grapefruit Radler",
+        "type": "NA beer",
+        "maker": "Untitled Art",
+        "house_made": true,
+        "abv_statement": "<0.5%ABV",
+        "price": "$12.99 6pk",
+        "format": "can"
+      },
+      {
+        "name": "FLVR! NA Oktoberfest",
+        "type": "NA beer",
+        "maker": "Untitled Art",
+        "house_made": true,
+        "abv_statement": "<0.5%ABV",
+        "price": "$12.99 6pk",
+        "format": "can"
+      },
+      {
+        "name": "FLVR! NA Chela Con Limon",
+        "type": "NA beer",
+        "maker": "Untitled Art",
+        "house_made": true,
+        "abv_statement": "<0.5%ABV",
+        "price": "$17.99 6pk",
+        "format": "can"
+      },
+      {
+        "name": "FLVR! NA Variety Pack 12pk / Sampler 24pk",
+        "type": "NA beer",
+        "maker": "Untitled Art",
+        "house_made": true,
+        "abv_statement": "<0.5%ABV",
+        "price": "$19.99 / $39.99 (sale)",
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "drinkuntitled.com (ships)",
+      "Amorphic Beer taproom ($5)",
+      "Centraal Grand Cafe (third-party)",
+      "MobCraft NA Fest 2026 vendor"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://drinkuntitled.com/products/categories/flvr/",
+        "retrieved_at": "2026-12-30",
+        "supports": "full FLVR! lineup, '<0.5%ABV', prices, 'brewed to full fermentation before the alcohol is removed'",
+        "note": null
+      },
+      {
+        "url": "https://drinkuntitled.com/about/",
+        "retrieved_at": "2026-12-30",
+        "supports": "no HQ or production city stated",
+        "note": null
+      },
+      {
+        "url": "https://fabulouswisconsin.com/food-drink/wisconsin-non-alcoholic-beers-and-seltzers/",
+        "retrieved_at": "2026-12-30",
+        "supports": "third-party: Waunakee, inside Octopi Brewing (Jan 2024)",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "Largest Wisconsin NA beer range. Origin stated only by third party; untitledartbev.com no longer resolves."
+  },
+  {
+    "name": "Sprecher Brewing Co. sodas",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Glendale, WI",
+    "produced_in": "Glendale (Milwaukee), WI - 'Shipped directly from our brewery in Milwaukee, Wisconsin'",
+    "official_url": "https://sprecherbrewery.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Root Beer",
+        "type": "soda",
+        "maker": "Sprecher",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "from $33.24 (case, online)",
+        "format": "can/bottle"
+      },
+      {
+        "name": "Cream Soda",
+        "type": "soda",
+        "maker": "Sprecher",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$37.49",
+        "format": "bottle"
+      },
+      {
+        "name": "Orange Dream",
+        "type": "soda",
+        "maker": "Sprecher",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$37.49",
+        "format": "bottle"
+      },
+      {
+        "name": "Cherry Cola",
+        "type": "soda",
+        "maker": "Sprecher",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$37.49",
+        "format": "bottle"
+      },
+      {
+        "name": "Maple Root Beer / Toasted Marshmallow Root Beer / Peaches & Cream / Cranberry Ginger Ale / Low-Cal Root Beer",
+        "type": "soda",
+        "maker": "Sprecher",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$37.49-$38.99",
+        "format": "bottle"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "Sprecher taproom & gift shop",
+      "sprecherbrewery.com",
+      "'retail locations nationwide' (store locator)",
+      "Amorphic ($3)",
+      "Pilot Project ($6/16oz)"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.sprecherbrewery.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "lineup, prices, shipping statement, store locator",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "high",
+    "notes": "No explicit alcohol-free statement captured (product pages rate-limited). Sprecher also sells a 5% ABV hard root beer in taproom - distinguish clearly."
+  },
+  {
+    "name": "Stevens Point Brewery (Point) - NA beers & gourmet sodas",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Stevens Point, WI",
+    "produced_in": "Stevens Point, WI (2617 Water St)",
+    "official_url": "https://pointbeer.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Point Amber NA",
+        "type": "NA beer",
+        "maker": "Stevens Point Brewery",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Point Oktoberfest NA",
+        "type": "NA beer",
+        "maker": "Stevens Point Brewery",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Point Great Outdoors NA",
+        "type": "NA beer",
+        "maker": "Stevens Point Brewery",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Point Snow Pilot NA",
+        "type": "NA beer",
+        "maker": "Stevens Point Brewery",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Point Root Beer / Root Beer Zero / Kitty Cocktail / Orange Cream / Black Cherry Cream / Vanilla Cream / Concord Grape",
+        "type": "soda",
+        "maker": "Stevens Point Brewery",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "bottle/can"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "Find Brews locator on pointbeer.com",
+      "vendor at Milwaukee Record N/A Day Jan 3 2026"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://pointbeer.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "HQ address, four NA beers, soda lineup; no ABV text",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2025/12/31/non-alcoholic-beverage-festival-returns/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Point Brewery vendor",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "ABV statements not captured (brew pages 404/429)."
+  },
+  {
+    "name": "Potosi Brewing Company NA",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Potosi, WI",
+    "produced_in": "Potosi, WI (not stated on fetched page)",
+    "official_url": "https://www.potosibrewery.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "NA Golden Brew",
+        "type": "NA beer",
+        "maker": "Potosi Brewing",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "NA Hazy IPA",
+        "type": "NA beer",
+        "maker": "Potosi Brewing",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "Beer Finder on potosibrewery.com",
+      "MobCraft NA Fest sampling Jan 9 2027"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.potosibrewery.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "NA Golden Brew and NA Hazy IPA cans; nonprofit-owned brewery",
+        "note": null
+      },
+      {
+        "url": "https://www.mobcraftbeer.com/fests/na-fest/",
+        "retrieved_at": "2026-12-30",
+        "supports": "2027 vendor",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "ABV wording not found."
+  },
+  {
+    "name": "Badger State Brewing - Hoppy Water NA",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Green Bay, WI",
+    "produced_in": "Green Bay, WI (990 Tony Canadeo Run)",
+    "official_url": "https://www.badgerstatebrewing.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Hoppy Water NA",
+        "type": "hop water",
+        "maker": "Badger State Brewing",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.badgerstatebrewing.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "'Hoppy Water NA' named; address",
+        "note": null
+      },
+      {
+        "url": "https://fabulouswisconsin.com/food-drink/wisconsin-non-alcoholic-beers-and-seltzers/",
+        "retrieved_at": "2026-12-30",
+        "supports": "third-party: gluten-free, zero sugar, 2g carbs",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "low",
+    "notes": "Milwaukee availability unknown."
+  },
+  {
+    "name": "SANS Junipre (Boundless Beverages)",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Milwaukee, WI",
+    "produced_in": null,
+    "official_url": "https://greatlakesdistillery.com/sans-junipre-botanical-spirit/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "SANS Junipre N/A Botanical Spirit",
+        "type": "NA spirit",
+        "maker": "Boundless Beverages",
+        "house_made": true,
+        "abv_statement": "Less than 0.5% ABV | 0 Calories | 0 Sugar",
+        "price": null,
+        "format": "bottle"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "drink-sans.com/shop",
+      "Great Lakes Distillery tasting room, 616 W Virginia St",
+      "MobCraft NA Fest 'Junipre & Tonic (NA)'"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://greatlakesdistillery.com/sans-junipre-botanical-spirit/",
+        "retrieved_at": "2026-12-30",
+        "supports": "ABV statement; developed by Boundless Beverages founded by GLD founder Guy Rehorst",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "high",
+    "notes": "Milwaukee's homegrown NA spirit; production site not stated."
+  },
+  {
+    "name": "Top Note Tonic",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": "'Midwest made' (not specified)",
+    "official_url": "https://store.topnotetonic.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Classic Tonic Water",
+        "type": "soda",
+        "maker": "Top Note",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$31.99 (case)",
+        "format": "bottle/can"
+      },
+      {
+        "name": "Sparkling Grapefruit Soda",
+        "type": "soda",
+        "maker": "Top Note",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$31.99",
+        "format": null
+      },
+      {
+        "name": "Ginger Beer",
+        "type": "soda",
+        "maker": "Top Note",
+        "house_made": true,
+        "abv_statement": null,
+        "price": "$31.99",
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "store.topnotetonic.com",
+      "store locator (not fetched)",
+      "MobCraft NA Fest 2027 vendor; N/A Day 2026 vendor"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://store.topnotetonic.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "products, prices, 'Midwest made', 414 phone",
+        "note": null
+      },
+      {
+        "url": "https://www.mobcraftbeer.com/fests/na-fest/",
+        "retrieved_at": "2026-12-30",
+        "supports": "2027 vendor",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "low",
+    "notes": "Widely described as Milwaukee-based (414 number) but HQ not stated on fetched page."
+  },
+  {
+    "name": "Mock & Co. (canned NA Wisconsin Old Fashioned)",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": "Wisconsin ('Wisconsin made'; Something Special from Wisconsin member)",
+    "official_url": "https://mockandco.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Wisconsin Old Fashioned (Sweet)",
+        "type": "NA cocktail",
+        "maker": "Mock & Co",
+        "house_made": true,
+        "abv_statement": "Non-Alcoholic (no ABV figure)",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Spiced Cranberry Wisconsin Old Fashioned",
+        "type": "NA cocktail",
+        "maker": "Mock & Co",
+        "house_made": true,
+        "abv_statement": "Non-Alcoholic",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Wiscy Tea Sour",
+        "type": "NA cocktail",
+        "maker": "Mock & Co",
+        "house_made": true,
+        "abv_statement": "Non-Alcoholic",
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Wisco Mules",
+        "type": "NA cocktail",
+        "maker": "Mock & Co",
+        "house_made": true,
+        "abv_statement": "Non-Alcoholic",
+        "price": null,
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "80+ Wisconsin retailers incl. Sendik's, Metcalfe's, Piggly Wiggly, Hy-Vee, Steve's Liquor, Willy Street, Barriques",
+      "mockandco.com (free shipping on 4-packs)",
+      "MobCraft NA Fest 2027 vendor"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://mockandco.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "products, 'Non-Alcoholic', retailer logos",
+        "note": null
+      },
+      {
+        "url": "https://mockandco.com/pages/about",
+        "retrieved_at": "2026-12-30",
+        "supports": "'Here in Wisconsin'; small batches",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "HQ city not stated (imagery suggests Madison)."
+  },
+  {
+    "name": "Baumeister Soda",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Green Bay, WI (Triangle Distributing)",
+    "produced_in": "Wisconsin - bottled by Lakeshore Bottling",
+    "official_url": "https://www.baumeistersoda.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Root Beer / Cherry / Orange / Vanilla Cream / Grape",
+        "type": "soda",
+        "maker": "Baumeister",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "bottle"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "Triangle Distributing (Green Bay)",
+      "Lee Beverage (Oshkosh)",
+      "Southern Italy Imports (Madison area)"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.baumeistersoda.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "origin Kewaunee WI; 'made and bottled by Lakeshore Bottling'; caffeine free, cane sugar",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "No Milwaukee distributor listed."
+  },
+  {
+    "name": "Jolly Good Soda (Krier Beverage)",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": "Wisconsin ('where every can is still produced today')",
+    "official_url": "https://jollygoodsoda.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Cherry, Grape, Orange, Sour Pow'r, Cream Soda, Blue Raspberry (+ diet line, Diet Root Beer, LE Strawberry)",
+        "type": "soda",
+        "maker": "Krier Beverage",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "Where To Buy store map on site",
+      "Amazon"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://jollygoodsoda.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "lineup; 'proud Wisconsin product from Krier Beverage'",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "HQ city not on page (Krier is commonly cited as Random Lake, WI - unverified here)."
+  },
+  {
+    "name": "NessAlla Kombucha",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Madison, WI",
+    "produced_in": "Madison, WI (Garver Feed Mill)",
+    "official_url": "https://nessalla.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Kombucha (flavors not listed on home page)",
+        "type": "kombucha",
+        "maker": "NessAlla",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "bottle/draft"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "Odd Duck (Milwaukee) uses NessAlla blueberry mint (third-party)"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://nessalla.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "founded Madison; brewery in Garver Feed Mill",
+        "note": null
+      },
+      {
+        "url": "https://www.northshorefamilyadventures.com/food-drinks/na-drinks",
+        "retrieved_at": "2026-12-30",
+        "supports": "Odd Duck #90 mocktail with NessAlla",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "Kombucha can contain trace alcohol; no ABV statement found."
+  },
+  {
+    "name": "Soul Brew Kombucha",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": "Milwaukee, WI (Bay View, per third-party)",
+    "produced_in": null,
+    "official_url": null,
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active (vendor at N/A Day Jan 2026 and MobCraft NA Fest Jan 2026)",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Kombucha (various)",
+        "type": "kombucha",
+        "maker": "Soul Brew",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "draft"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "on tap at Cactus Club, Goodkind, Strange Town, Company Brewing (third-party, Jan 2026)"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/food-drinks/na-drinks",
+        "retrieved_at": "2026-12-30",
+        "supports": "Bay View producer; tap accounts",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2025/12/31/non-alcoholic-beverage-festival-returns/",
+        "retrieved_at": "2026-12-30",
+        "supports": "vendor",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "low",
+    "notes": "Official website not found (soulbrewkombucha.com does not resolve). Company Brewing closed in 2024, so tap list is stale."
+  },
+  {
+    "name": "Island City Kombucha",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": "in-house (city not stated; Minocqua referenced in hashtags)",
+    "official_url": "https://www.islandcitykombucha.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Hibiscus Mint, Sweet Peach, Strawberry, Apple Orchard, Blueberry, Strawberry Basil, Blackberry Vanilla",
+        "type": "kombucha",
+        "maker": "Island City Kombucha",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": "bottle"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "Amorphic Beer ($5)",
+      "Pick 'n Save / Metro Market / Mariano's promo (per site)"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.islandcitykombucha.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "flavors; retail promo",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "low",
+    "notes": "Site contains spam links; treat as low quality."
+  },
+  {
+    "name": "Years (NA beer)",
+    "venue_type": "brand",
+    "category": "brand",
+    "secondary_categories": [],
+    "address": null,
+    "city": null,
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": null,
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active (on Pilot Project Milwaukee menu)",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Years Pale / Pilsner / Belgian Wit",
+        "type": "NA beer",
+        "maker": "Years",
+        "house_made": true,
+        "abv_statement": "<0.5%",
+        "price": "$7 can / $10 6pk to-go at Pilot Project",
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [
+      "Pilot Project Brewing Milwaukee",
+      "Goodkind (third-party)"
+    ],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.pilotprojectbrewing.com/milwaukee-zero-proof-menu",
+        "retrieved_at": "2026-12-30",
+        "supports": "'<0.5%' and prices",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "low",
+    "notes": "Brand origin not verified; likely not Wisconsin-made - do not label as local."
+  },
+  {
+    "name": "Ray's Wine & Spirits",
+    "venue_type": "retailer",
+    "category": "retail",
+    "secondary_categories": [],
+    "address": "8930 W North Ave (Wauwatosa); 7555 W Mequon Rd (Mequon)",
+    "city": "Wauwatosa / Mequon",
+    "zip": "53226 / 53092",
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.rayswine.com/",
+    "menu_url": "https://www.rayswine.com/collections/non-alcoholic",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Sat 9am-9pm; Sun 9am-6pm; Ray's Bar (Tosa) Tue-Sat 4-10pm",
+    "open_after_8pm": true,
+    "na_products": [
+      {
+        "name": "NA Wine collection",
+        "type": "NA wine",
+        "maker": "various",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": "bottle"
+      },
+      {
+        "name": "NA Spirits collection",
+        "type": "NA spirit",
+        "maker": "various",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": "bottle"
+      },
+      {
+        "name": "NA Beer collection",
+        "type": "NA beer",
+        "maker": "various",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": "can/bottle"
+      }
+    ],
+    "dedicated_na_menu": true,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "largest verified online NA category among Milwaukee liquor stores"
+    ],
+    "sources": [
+      {
+        "url": "https://www.rayswine.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses, hours, NA Wine / NA Spirits / NA Beer collection links",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Live site",
+    "confidence": "high",
+    "notes": "Collection contents not retrieved (HTTP 429)."
+  },
+  {
+    "name": "Discount Liquor",
+    "venue_type": "retailer",
+    "category": "retail",
+    "secondary_categories": [],
+    "address": "5031 W Oklahoma Ave (Milwaukee); 919 N Barstow Ave (Waukesha)",
+    "city": "Milwaukee / Waukesha",
+    "zip": "53219 / 53186",
+    "neighborhood": "Jackson Park (Milwaukee)",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.discountliquorinc.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Sat 9am-9pm; Sun 10am-2pm; NYE 9am-9pm; New Year's Day closed",
+    "open_after_8pm": true,
+    "na_products": [],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.discountliquorinc.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses, hours; no NA section on site",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "Large beer selection in person; NA section not verifiable online."
+  },
+  {
+    "name": "Downer Wine & Spirits",
+    "venue_type": "retailer",
+    "category": "retail",
+    "secondary_categories": [],
+    "address": "2638 N Downer Ave",
+    "city": "Milwaukee",
+    "zip": "53211",
+    "neighborhood": "East Side (Downer Ave)",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.downerwineandspirits.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "9am-9pm",
+    "open_after_8pm": true,
+    "na_products": [],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.downerwineandspirits.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours; no NA section online",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "Contact GM Steve Nord for NA inventory."
+  },
+  {
+    "name": "Thief Wine Shop & Bar (Milwaukee Public Market)",
+    "venue_type": "retailer",
+    "category": "retail",
+    "secondary_categories": [],
+    "address": "400 N Water St",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.thiefwine.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Sat 10am-8pm; Sun 10am-6pm",
+    "open_after_8pm": false,
+    "na_products": [],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.thiefwine.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours; no NA category online",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "Shorewood location not listed on fetched page."
+  },
+  {
+    "name": "Waterford Wine & Spirits",
+    "venue_type": "retailer",
+    "category": "retail",
+    "secondary_categories": [],
+    "address": "2120 N Farwell Ave (Milwaukee); 631 Genesee St (Delafield)",
+    "city": "Milwaukee / Delafield",
+    "zip": "53202 / 53018",
+    "neighborhood": "East Side",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.waterfordwine.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon-Sat 11am-8pm; Sun 12-5pm",
+    "open_after_8pm": false,
+    "na_products": [],
+    "dedicated_na_menu": false,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.waterfordwine.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses, hours; no NA category",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "name": "Outpost Natural Foods Co-op",
+    "venue_type": "retailer",
+    "category": "retail",
+    "secondary_categories": [],
+    "address": "100 E Capitol Dr (Milwaukee); 2826 S Kinnickinnic Ave (Bay View); 7000 W State St (Wauwatosa); 7590 W Mequon Rd (Mequon)",
+    "city": "Milwaukee / Wauwatosa / Mequon",
+    "zip": "53212 / 53207 / 53213 / 53092",
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.outpost.coop/",
+    "menu_url": "http://www.outpost.coop/about/locations/",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.outpost.coop/",
+        "retrieved_at": "2026-12-30",
+        "supports": "four store addresses; no NA/kombucha/Dry January content on home page",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "Likely stocks local kombucha/sodas but not verified online."
+  },
+  {
+    "name": "Sendik's Food Market",
+    "venue_type": "retailer",
+    "category": "retail",
+    "secondary_categories": [],
+    "address": null,
+    "city": "Greater Milwaukee (multiple)",
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.sendiks.com/",
+    "menu_url": "https://www.sendiks.com/my-store/store-locator",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Mock & Co NA Wisconsin Old Fashioned cans",
+        "type": "NA cocktail",
+        "maker": "Mock & Co",
+        "house_made": false,
+        "abv_statement": "Non-Alcoholic",
+        "price": null,
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://mockandco.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Sendik's listed as retail partner",
+        "note": null
+      },
+      {
+        "url": "https://www.sendiks.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "no NA content on home page",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "low",
+    "notes": "Only brand-side evidence."
+  },
+  {
+    "name": "Metcalfe's Market (Wauwatosa)",
+    "venue_type": "retailer",
+    "category": "retail",
+    "secondary_categories": [],
+    "address": null,
+    "city": "Wauwatosa",
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.shopmetcalfes.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open (site errored during fetch)",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Mock & Co NA cocktails",
+        "type": "NA cocktail",
+        "maker": "Mock & Co",
+        "house_made": false,
+        "abv_statement": "Non-Alcoholic",
+        "price": null,
+        "format": "can"
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://mockandco.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Metcalfe's listed as retail partner",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "low",
+    "notes": "Address/hours not retrieved."
+  },
+  {
+    "name": "Scout Wine Merchants",
+    "venue_type": "bottle-shop",
+    "category": "retail",
+    "secondary_categories": [],
+    "address": null,
+    "city": "Shorewood",
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.scoutwinemerchants.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open (per Jan 2026 guide)",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Athletic Brewing NA beer",
+        "type": "NA beer",
+        "maker": "Athletic Brewing",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": "can"
+      },
+      {
+        "name": "Gifted Non-Alcoholic Tequila (NA cocktail)",
+        "type": "NA spirit",
+        "maker": "Gifted",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      },
+      {
+        "name": "Shindig juice",
+        "type": "soda",
+        "maker": "Shindig",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": true,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://www.northshorefamilyadventures.com/food-drinks/na-drinks",
+        "retrieved_at": "2026-12-30",
+        "supports": "third-party guide updated Nov 16 2026: NA stock at Scout",
+        "note": null
+      },
+      {
+        "url": "https://www.scoutwinemerchants.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "page rendered empty",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "low",
+    "notes": "Official site did not render; verify address and NA stock."
+  },
+  {
+    "name": "Zero Proof Pass - Milwaukee 2027",
+    "venue_type": "retailer",
+    "category": "retail",
+    "secondary_categories": [
+      "program"
+    ],
+    "address": null,
+    "city": "Milwaukee",
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://zeroproofpass.com/milwaukee-2027",
+    "menu_url": "https://zeroproofpass.square.site",
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "active for 2027",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": null,
+    "alcohol_served": null,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": "Physical passport booklet unlocking NA specials (discounted signature mocktail, NA spirit, or NA beer) at 2027 Milwaukee locations: Agency, Arte Wine and Painting Studio, Boone and Crockett, Canni Cafe, Cavelier Wine Bar, Cork, Dead Bird Brewing, Dream Lounge Social, Fat Daddy's, Haven Cafe, Hill Valley Dairy Cheese & Cocktail Bar, HoneyBee Sage, Lion's Tail Brewing, Lowlands Hospitality, MobCraft Beer, Pilot Project, Pop, Sugar Maple, The Brass Tap, The Elbow Room, Your Office, Erv's Mug. Price and valid dates not published on page.",
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://zeroproofpass.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "run by Zero Proof Ventures; Milwaukee & Madison 2027 pages",
+        "note": null
+      },
+      {
+        "url": "https://zeroproofpass.com/milwaukee-2027",
+        "retrieved_at": "2026-12-30",
+        "supports": "2027 participant list",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "Not a store; included because it is the only metro-wide Dry January 2027 NA program found. Also a MobCraft NA Fest vendor."
+  },
+  {
+    "name": "HoneyBee Sage Wellness & Apothecary Cafe",
+    "venue_type": "dry-bar",
+    "category": "alcohol-free-bar",
+    "secondary_categories": [
+      "bottle-shop (NA spirits retail)",
+      "tea shop"
+    ],
+    "address": "1819 N Dr. Martin Luther King Jr. Dr (per Shepherd Express, Jan 2024)",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Bronzeville / Halyard Park",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.honeybeesage.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "open (2027 Zero Proof Pass participant)",
+    "hours_text": "Site contact page lists 8:30am-10:30pm daily but address/map fields are garbled - verify",
+    "open_after_8pm": null,
+    "na_products": [
+      {
+        "name": "Alcohol-free craft cocktails (10+; e.g., A Little Bit of Love, Wisconsin New Fashioned, Moonwater)",
+        "type": "NA cocktail",
+        "maker": "HoneyBee Sage",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      },
+      {
+        "name": "NA gin, whiskey, mezcal sold retail (brands unspecified)",
+        "type": "NA spirit",
+        "maker": "various",
+        "house_made": false,
+        "abv_statement": null,
+        "price": null,
+        "format": "bottle"
+      },
+      {
+        "name": "Herbal teas, tisanes, kombucha",
+        "type": "kombucha",
+        "maker": "HoneyBee Sage",
+        "house_made": true,
+        "abv_statement": null,
+        "price": null,
+        "format": null
+      }
+    ],
+    "dedicated_na_menu": true,
+    "entirely_alcohol_free": true,
+    "alcohol_served": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": "Listed 2027 Zero Proof Pass location.",
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [
+      "only verified alcohol-free cocktail lounge in Milwaukee",
+      "NA spirits retail"
+    ],
+    "sources": [
+      {
+        "url": "https://www.honeybeesage.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "herbal tea/apothecary shop; 'Wellness cafe' link; no alcohol-free statement captured",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/2023/04/18/the-rise-of-non-alcoholic-bars/",
+        "retrieved_at": "2026-12-30",
+        "supports": "sells NA gin, whiskey, mezcal to drink at bar or take home",
+        "note": null
+      },
+      {
+        "url": "https://shepherdexpress.com/food/eat-drink/local-options-for-dry%E2%80%94or-damp%E2%80%94january/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address 1819 N. Dr. MLK Jr. Dr; alcohol-free craft cocktails",
+        "note": null
+      },
+      {
+        "url": "https://fabulouswisconsin.com/food-drink/dry-january-and-beyond-non-alcoholic-drinking-in-milwaukee/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Jan 2026: 'city's first alcohol-free cocktail lounge', 10+ NA cocktails",
+        "note": null
+      },
+      {
+        "url": "https://zeroproofpass.com/milwaukee-2027",
+        "retrieved_at": "2026-12-30",
+        "supports": "2027 participant",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Zero Proof Pass 2027 listing",
+    "confidence": "medium",
+    "notes": "Press consistently calls it Milwaukee's first/only alcohol-free cocktail bar; official site does not state hours/address cleanly. OnMilwaukee (search snippet) mentioned a smaller Third Ward spot - unverified."
+  },
+  {
+    "name": "The Counter Day Bar (inside Crossroads Collective)",
+    "venue_type": "dry-bar",
+    "category": "alcohol-free-bar",
+    "secondary_categories": [],
+    "address": "Crossroads Collective food hall, East Side",
+    "city": "Milwaukee",
+    "zip": null,
+    "neighborhood": "East Side",
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": null,
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "LIKELY CLOSED - Crossroads Collective site states 'We're permanently closed'; thecounterdaybar.com does not resolve",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": true,
+    "alcohol_served": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/2023/04/18/the-rise-of-non-alcoholic-bars/",
+        "retrieved_at": "2026-12-30",
+        "supports": "opened Feb 2023 as NA-only cocktail bar inside Crossroads Collective",
+        "note": null
+      },
+      {
+        "url": "https://www.crossroadscollectivemke.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "'We're permanently closed'",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "medium",
+    "notes": "Do not list as open."
+  },
+  {
+    "name": "Inmoxicated",
+    "venue_type": "dry-bar",
+    "category": "alcohol-free-bar",
+    "secondary_categories": [
+      "bottle-shop"
+    ],
+    "address": "329 Main St",
+    "city": "Racine",
+    "zip": null,
+    "neighborhood": null,
+    "hq_city": null,
+    "produced_in": null,
+    "official_url": "https://www.inmoxicated.com/",
+    "menu_url": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "operating_status": "UNKNOWN/LIKELY CLOSED - inmoxicated.com now redirects to an unrelated nail-salon site",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "na_products": [],
+    "dedicated_na_menu": null,
+    "entirely_alcohol_free": true,
+    "alcohol_served": false,
+    "food": null,
+    "family_friendly_stated": null,
+    "january_2027_special": null,
+    "promo_start": null,
+    "promo_end": null,
+    "where_to_buy": [],
+    "good_for": [],
+    "sources": [
+      {
+        "url": "https://shepherdexpress.com/food/eat-drink/local-options-for-dry%E2%80%94or-damp%E2%80%94january/",
+        "retrieved_at": "2026-12-30",
+        "supports": "Jan 2024: alcohol-free bar + NA bottle shop in Racine; mocktail trailer at Milwaukee events",
+        "note": null
+      },
+      {
+        "url": "https://www.inmoxicated.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "redirect to unrelated domain observed 2026-12-30",
+        "note": null
+      }
+    ],
+    "currency_evidence": null,
+    "confidence": "low",
+    "notes": "Was the nearest dedicated NA bottle shop to Milwaukee; outside metro core."
+  }
+]

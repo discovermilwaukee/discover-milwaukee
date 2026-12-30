@@ -1,0 +1,3067 @@
+[
+ {
+  "id": "new-berlin-public-library-january-2027-programs",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "15105 Library Lane",
+  "city": "New Berlin",
+  "zip": "53151",
+  "hours_text": "Sunday 1:00pm-4:00pm; Monday 9:00am-9:00pm; Tuesday 9:00am-9:00pm; Wednesday 9:00am-9:00pm; Thursday Closed; Friday Closed; Saturday 9:00am-5:00pm (as rendered on 2026-12-30; Thu/Fri 'Closed' may reflect the Dec 31/Jan 1 holiday closure rather than the regular week)",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Mon-Wed",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "Adults (Novel Suspects book club)",
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Novel Suspects: A True Crime Book Club, Thursday, January 7, 2027, 6:30pm-7:30pm, Heritage Room (no discussion this month; bring a dish to share). Also Virtual Author Talk: Jeff Kinney, Thu Jan 7, 3:00-4:00pm (virtual).",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.newberlinlibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://www.newberlinlibrary.org/event/novel-suspects-true-crime-book-club-20508",
+  "sources": [
+   {
+    "url": "https://www.newberlinlibrary.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "operating_status",
+     "january_2027_special"
+    ],
+    "note": "Home page: address, weekly hours, Jan 2027 calendar entries, 'closed December 24 & 25, and December 31 & January 1', elevator out of service"
+   },
+   {
+    "url": "https://www.newberlinlibrary.org/event/novel-suspects-true-crime-book-club-20508",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "age_restriction",
+     "address"
+    ],
+    "note": "Event page: 'Thursday, January 7, 2027', '6:30pm-7:30pm', Heritage Room, Adults; cost and registration not stated"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Library site is live with Dec 2026 holiday notices and January 2027 calendar entries; Novel Suspects book club is dated Thursday, January 7, 2027, 6:30-7:30pm in the Heritage Room; address 15105 Library Lane, New Berlin, WI 53151.",
+  "assumptions_or_gaps": "Cost not stated on event page (not assumed free). Weekly hours table showed Thu/Fri 'Closed' which likely reflects this holiday week; regular Thu/Fri hours not seen. Elevator currently out of service (Heritage Room access).",
+  "confidence": "high",
+  "notes": "Closed Dec 31, 2026 and Jan 1, 2027. Not a drinks venue; alcohol fields not applicable.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "oconomowoc-public-library-free-january-2027-adult-programs-2027-01-04",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "200 W. South St.",
+  "city": "Oconomowoc",
+  "zip": "53066",
+  "hours_text": "Regular Hours (Labor Day-Memorial Day): Monday-Thursday 9 am-8 pm; Friday 9 am-5 pm; Saturday 9 am-5 pm; Sunday 1-4 pm",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Library programs, events, and activities are free and open to the public",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "Adults (Writing Group); January Reading Challenge open to Children, Tweens, Teens, Adults",
+  "reservations_required": false,
+  "date": "2027-01-04",
+  "start_time": "18:00",
+  "end_time": "20:00",
+  "availability_status": "open",
+  "january_2027_special": "Writing Group, Monday January 4, 2027, 6:00pm-8:00pm, Spaulding Conference Room (no registration listed); January Reading Challenge begins Jan 4. Later adult programs: Edward Hopper talk Tue Jan 5 6:00-7:30pm (registration required), Drawing & Doodles Wed Jan 6 6-8pm and Thu Jan 7 9-11am (registration required), Papercraft Party Mon Jan 11 6-8pm, StrongBodies Tue Jan 12 12-1pm, Diamond Drop-in Wed Jan 13 12:30-2:30pm.",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.oconomowoclibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://oconomowoc.librarycalendar.com/events/list",
+  "sources": [
+   {
+    "url": "https://oconomowoc.librarycalendar.com/events/list",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "age_restriction",
+     "january_2027_special"
+    ],
+    "note": "Library calendar page 1 of 13: 'Monday, January 4, 2027' Writing Group 6:00pm-8:00pm Adults; disclaimer 'Library programs, events, and activities are free and open to the public'"
+   },
+   {
+    "url": "https://www.oconomowoclibrary.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "operating_status"
+    ],
+    "note": "Home: 200 W. South St., 53066; alert 'The Library will be closed December 31-January 1 for New Year's'"
+   },
+   {
+    "url": "https://www.oconomowoclibrary.org/hours",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "Hours page with regular and summer hours; New Year's closure 'Thursday, December 31; Friday, January 1, 2027'"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Calendar lists Writing Group (Adults) on Monday, January 4, 2027, 6:00-8:00pm in the Spaulding Conference Room, plus additional adult programs through mid-January 2027; all library programs stated free and open to the public.",
+  "assumptions_or_gaps": "Only calendar page 1 read (through Jan 13). Registration not stated for Writing Group.",
+  "confidence": "high",
+  "notes": "Closed Dec 31, 2026 - Jan 1, 2027.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "port-washington-historical-society-resource-center-exhibits",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "205 N Franklin St",
+  "city": "Port Washington",
+  "zip": "53074",
+  "hours_text": "Events page: 'open from 1PM-4PM Wed and Thurs through 2026' (plus summer Fri 1-4PM, Sat 10AM-2PM). Resource Center page: October to June, Monday and Thursday 1:00PM-4:00PM; June to October Wed-Fri 1-4PM, Sat 10AM-2PM.",
+  "open_after_8pm": false,
+  "latest_close_time": "4:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "No Admission Fee! / free and open to the public",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://pwhistory.org/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://pwhistory.org/events",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "offering_confirmed"
+    ],
+    "note": "Events & Exhibits page: '205 N Franklin St, Port Washington, WI 53074'; hours '1PM-4PM Wed and Thurs through 2026'; exhibits 'Port Washington's Many Newspapers' (New Exhibit) and 'Port Washington's Shipwreck Coast'; no January 2027 events; next event Feb 18, 2027 speaker series"
+   },
+   {
+    "url": "https://pwhistory.org/resource-center",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Resource Center page: 'No Admission Fee!'; Oct-June hours Monday and Thursday 1-4PM; current exhibit Shipwreck Coast"
+   },
+   {
+    "url": "https://pwhistory.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "operating_status"
+    ],
+    "note": "Home: only P.O. Box 491 mailing address; 2026 Gala Donors page; no closure notice"
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Winter open days conflict on the Society's own site: events page says Wed and Thu 1-4PM 'through 2026', Resource Center page says Mon and Thu 1-4PM Oct-June. Neither page states 2027 winter hours.",
+    "material": true
+   }
+  ],
+  "confirmed_facts": "Resource Center at 205 N Franklin St is free, with two current exhibits (Shipwreck Coast; Many Newspapers) and a 2027 speaker series starting Feb 18, 2027. Site is maintained (2026 gala, May 2027 dates).",
+  "assumptions_or_gaps": "January 2027 open days unclear (Wed/Thu vs Mon/Thu, and 'through 2026' phrasing). No January events listed. Editor should call 262-268-9150 to confirm winter days before publishing hours.",
+  "confidence": "medium",
+  "notes": "Not a drinks venue.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "port-washington-winter-market-at-inventors-brewpub-edison-ha",
+  "result": "NOT_CONFIRMED",
+  "operating_status": "unknown",
+  "address": "305 E Washington St",
+  "city": "Port Washington",
+  "zip": "53074",
+  "hours_text": "Market (per tourism listing only): Saturday 9:00 am - 12:00 pm. Venue Inventors Brewpub hours: Sun-Thu 11:00 AM-9:00 PM, Fri-Sat 11:00 AM-10:00 PM.",
+  "open_after_8pm": false,
+  "latest_close_time": "12:00 PM (market)",
+  "offering_confirmed": false,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Tourism listing: market 'will begin Saturday, November 28th at Inventors Brewpub-Edison Hall and run through May on select Saturdays'; Jan 2, 2027 occurrence listed 9am-12pm",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.facebook.com/portwashingtonwintermarket/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://visitportwashington.com/event/port-washington-winter-market/2027-01-02/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address"
+    ],
+    "note": "Tourism-bureau aggregator listing (secondary): 'January 2, 2027', 9:00 am-12:00 pm, Inventors Brewpub-Edison Hall, 305 E Washington St; organizer phone 262-497-1783; organizer site is a Facebook page"
+   },
+   {
+    "url": "https://www.facebook.com/portwashingtonwintermarket/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Organizer's Facebook page returned only a title; no readable posts or dates (blocked/JS)"
+   },
+   {
+    "url": "https://edisonhall.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Venue page: Edison Hall Events Center, 305 East Washington Street, Port Washington, WI 53074; no mention of the winter market; NYE event banner only"
+   },
+   {
+    "url": "https://www.inventorsbrewpub.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "alcohol_served"
+    ],
+    "note": "Brewpub page: 305 E Washington St; hours; no mention of the market; no dedicated NA menu"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Venue address (305 E Washington St) and brewpub hours confirmed on venue sites. The market's January 2027 dates appear only on the Visit Port Washington tourism listing; the organizer's own Facebook page could not be read, and neither venue site mentions the market.",
+  "assumptions_or_gaps": "No organizer-owned source read. Which 'select Saturdays' the market runs in January 2027 is unknown. Vendor count, NA drinks and admission not seen.",
+  "confidence": "low",
+  "notes": "Venue is a brewpub (alcohol served on premises). Editor should confirm Jan 2027 Saturdays with organizer (262-497-1783) before listing.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "w-j-niederkorn-library-free-january-programs",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "316 W. Grand Ave.",
+  "city": "Port Washington",
+  "zip": "53074",
+  "hours_text": "Monday through Thursday 9:00 AM to 8:00 PM; Friday 9:00 AM to 6:00 PM; Saturday 9:00 AM to 1:00 PM; Sunday not listed",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Mon-Thu",
+  "offering_confirmed": false,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.wjnlib.org/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.wjnlib.org/visit/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "operating_status"
+    ],
+    "note": "Visit page: 'W J Niederkorn Library', 316 W. Grand Ave., Port Washington, WI 53074; hours; 'New Year's: Thurs, Dec 31 - Fri, Jan 1' closure"
+   },
+   {
+    "url": "https://www.wjnlib.org/events/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "offering_confirmed"
+    ],
+    "note": "Events page rendered 'events not found'; no January 2027 programs visible"
+   },
+   {
+    "url": "https://www.wjnlib.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Home page timed out (60s)"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Library is operating at 316 W. Grand Ave., Port Washington, WI 53074 with posted hours and a Dec 31-Jan 1 holiday closure.",
+  "assumptions_or_gaps": "Packet had no starting URL; official domain found via one web search (wjnlib.org). No January 2027 programs could be read (events page empty, home page timed out). 'Free January programs' not confirmed.",
+  "confidence": "medium",
+  "notes": "Editor could check the library's calendar in a browser or call to confirm January programs.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "shorewood-public-library-dungeon-crawl-classics-for-adults-2027-01-07",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "3920 North Murray Avenue",
+  "city": "Shorewood",
+  "zip": null,
+  "hours_text": "Monday-Thursday 9:30 am - 8:00 pm; Friday 9:30 am - 6:30 pm; Saturday 10:00 am - 3:30 pm; Sunday 11:00 am - 3:30 pm",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "for Adults (per home page listing)",
+  "reservations_required": null,
+  "date": "2027-01-07",
+  "start_time": "18:00",
+  "end_time": "19:45",
+  "availability_status": "open",
+  "january_2027_special": "Intro to Dungeon Crawl Classics, Thursday January 7, 2027, 6:00-7:45 pm, Library Program Room; second session January 14, 6:00 PM (running your own campaign)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.shorewoodlibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://www.shorewoodlibrary.org/connect/events/?eid=5098",
+  "sources": [
+   {
+    "url": "https://www.shorewoodlibrary.org/connect/events/?eid=5098",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "january_2027_special"
+    ],
+    "note": "Event detail: 'Intro to Dungeon Crawl Classics', Thursday January 7 (calendar header 'January, 2027'), 6:00 pm - 7:45 pm, Library Program Room; cost/registration not stated"
+   },
+   {
+    "url": "https://www.shorewoodlibrary.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "operating_status",
+     "age_restriction"
+    ],
+    "note": "Home: 3920 North Murray Avenue; hours; 'Dungeon Crawl Classics for Adults' 'January 7 and 14, 6:00 PM'; closed Dec 31, 2026 and Jan 1, 2027"
+   },
+   {
+    "url": "https://www.shorewoodlibrary.org/connect/events/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Events calendar is a JS widget; unrendered template placeholders only"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Library's own event page lists Intro to Dungeon Crawl Classics on Thursday, January 7 (2027 calendar), 6:00-7:45 pm in the Library Program Room; home page labels it 'for Adults' with a second session Jan 14.",
+  "assumptions_or_gaps": "Cost and registration requirement not stated on the event page (not assumed free). ZIP not on page.",
+  "confidence": "high",
+  "notes": "Packet title 'Dungeon Crawl Classics for Adults' matches the home-page label; event detail is titled 'Intro to Dungeon Crawl Classics'.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "shorewood-winter-farmers-market-2027-01-03",
+  "result": "CONFIRMED",
+  "operating_status": "seasonal",
+  "address": "2107 E. Capitol Dr. (The Atrium)",
+  "city": "Shorewood",
+  "zip": "53211",
+  "hours_text": "Sundays 10am - 2pm, January 3 - March 21 (2027 winter season)",
+  "open_after_8pm": false,
+  "latest_close_time": "2:00 PM Sun",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-01-03",
+  "start_time": "10:00",
+  "end_time": "14:00",
+  "availability_status": "open",
+  "january_2027_special": "2027 WINTER SHOREWOOD FARMERS MARKET | Sundays 10am - 2pm January 3 - March 21 | @ The Atrium",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.shorewoodfarmersmarket.com/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.shorewoodfarmersmarket.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "january_2027_special",
+     "operating_status"
+    ],
+    "note": "Organizer home page banner: '2027 WINTER SHOREWOOD FARMERS MARKET | Sundays 10am - 2pm January 3 - March 21 | @ The Atrium', 2107 E. Capitol Dr., Shorewood, WI 53211; 2027 vendor application linked"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Organizer's site states the 2027 winter market runs Sundays 10am-2pm, January 3 - March 21, at The Atrium, 2107 E. Capitol Dr., Shorewood 53211. Jan 3, 2027 is a Sunday.",
+  "assumptions_or_gaps": "Admission cost not stated (not assumed free). Vendor list and NA drink vendors not seen. Alcohol not mentioned.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "waukesha-county-museum-museum-days-5-admission-coffee-with-t-2027-01-21",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "101 West Main Street",
+  "city": "Waukesha",
+  "zip": "53186-4811",
+  "hours_text": "Wednesday, Thursday & Friday 1:00 p.m. - 4:00 p.m.; Saturday 10:00 a.m. - 4:00 p.m. Closed for holidays: 'closed on Wednesday, December 23rd and will reopen Wednesday, January 6th 2027'",
+  "open_after_8pm": false,
+  "latest_close_time": "4:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Museum Days: admission just $5 per person between January 21-January 30. Regular admission Adult $10, Students $7, Child 6-12 $5, 5 & under free. Coffee with the Curator: 'For the price of regular museum admission'",
+  "min_price_usd": 5,
+  "max_price_usd": 10,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": "2027-01-21",
+  "start_time": "13:00",
+  "end_time": "16:00",
+  "availability_status": "open",
+  "january_2027_special": "Museum Days: $5 admission January 21-30, 2027. Coffee with the Curator (Zac Dickhut): January 9, 2027 @ 10:30 am, regular admission.",
+  "promo_start": "2027-01-21",
+  "promo_end": "2027-01-30",
+  "official_url": "https://www.waukeshacountymuseum.org/",
+  "menu_url": null,
+  "booking_url": "https://waukeshacountymuseum.org/event/museum-days/",
+  "sources": [
+   {
+    "url": "https://www.waukeshacountymuseum.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "january_2027_special",
+     "date"
+    ],
+    "note": "Home: address, hours, 'Museum Days (January 21, 2027)' 'admission for just $5 per person between January 21-January 30'; 'Coffee with the Curator (January 9, 2027 @ 10:30 am)'"
+   },
+   {
+    "url": "https://waukeshacountymuseum.org/event/museum-days/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text",
+     "promo_start",
+     "promo_end"
+    ],
+    "note": "Event page: 'Enjoy admission for just $5 per person between January 21-January 30' (year not printed on this page)"
+   },
+   {
+    "url": "https://waukeshacountymuseum.org/event/coffee-with-the-curator/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Event page: 'For the price of regular museum admission'; coffee and tea provided; no date printed"
+   },
+   {
+    "url": "https://www.waukeshacountymuseum.org/events/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "Events calendar: 'Museum Closure: Happy Holidays!' Dec 23, 2026 - Jan 6, 2027"
+   },
+   {
+    "url": "https://www.waukeshacountymuseum.org/visit/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text",
+     "hours_text"
+    ],
+    "note": "Visit page: regular admission Adult $10, Students $7, Child 6-12 $5, 5 & under free, Members free; hours"
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Packet date 2027-01-21 is the Museum Days start; Coffee with the Curator is a separate event on January 9, 2027 at 10:30 am, not January 21.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Museum Days $5 admission runs January 21-30, 2027 (museum home page carries the 2027 year); Coffee with the Curator is January 9, 2027 at 10:30 am for regular admission; museum reopens from holiday closure on Wednesday, January 6, 2027. Jan 21, 2027 is a Thursday, open 1-4 pm.",
+  "assumptions_or_gaps": "The individual event pages do not print the year; the year came from the home page listing. Coffee with the Curator registration not stated.",
+  "confidence": "medium",
+  "notes": "Guide should list Coffee with the Curator under Jan 9, not Jan 21.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "waukesha-public-library-january-2027-programs-incl-jammin-ja-2027-01-30",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "321 Wisconsin Avenue",
+  "city": "Waukesha",
+  "zip": "53186",
+  "hours_text": "Monday - Thursday 9:00 AM - 8:30 PM; Friday 9:00 AM - 6:00 PM; Saturday 9:00 AM - 5:00 PM; Sunday 1:00 PM - 5:00 PM (Holiday hours may differ)",
+  "open_after_8pm": true,
+  "latest_close_time": "8:30 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "Jammin' JanBoree programs are listed for Children; 'Caregivers are required to attend programming with their participating children under age 11'",
+  "reservations_required": null,
+  "date": "2027-01-30",
+  "start_time": "10:00",
+  "end_time": "15:30",
+  "availability_status": "open",
+  "january_2027_special": "Saturday January 30, 2027: Jammin' JanBoree - Pint-Sized Polka 10:00-11:00am (Program Room A/B); Jammin' JanBoree - DIY Musical Instruments 1:00-3:00pm (Studio 321); Jammin' JanBoree Activities 1:30-3:30pm (Program Room A/B). Adult programs: Monday Movie Matinee Jan 4 10am-12pm; Adult Maker Mondays (18+) Jan 11 6-8pm (registration required, waitlist); Mental Health Matters Jan 12 10:30am; book clubs Jan 12-14.",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshapubliclibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://waukesha.librarycalendar.com/events/upcoming?keywords=JanBoree",
+  "sources": [
+   {
+    "url": "https://waukesha.librarycalendar.com/events/upcoming?keywords=JanBoree",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "age_restriction",
+     "january_2027_special"
+    ],
+    "note": "Library calendar keyword search: three Jammin' JanBoree programs 'Saturday, January 30, 2027'; audience Children; caregiver rule quoted"
+   },
+   {
+    "url": "https://waukesha.librarycalendar.com/events/upcoming",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "january_2027_special"
+    ],
+    "note": "Calendar page 1 (Dec 30, 2026 - Jan 14, 2027): adult programs incl. Monday Movie Matinee Jan 4, Adult Maker Mondays Jan 11 (Registration Required, waitlist)"
+   },
+   {
+    "url": "https://www.waukeshapubliclibrary.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "operating_status"
+    ],
+    "note": "Home: 321 Wisconsin Avenue, Waukesha, WI 53186; hours; 'Holiday Hours (Dec. 21 - Jan. 1)' news item"
+   },
+   {
+    "url": "https://waukesha.librarycalendar.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Starting URL rendered only four adult events through Jan 14; JanBoree not on first view"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Library calendar dates the Jammin' JanBoree programs to Saturday, January 30, 2027 (10am-3:30pm across three sessions); library open and address confirmed.",
+  "assumptions_or_gaps": "Cost not stated for any program (not assumed free). JanBoree programs are children's programs; adult-oriented January programs are separate (listed).",
+  "confidence": "high",
+  "notes": "Flag for editor: JanBoree is a kids/family event, not an adult Dry January activity.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "wauwatosa-public-library-january-2027-adult-programs",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "7635 W. North Avenue",
+  "city": "Wauwatosa",
+  "zip": "53213",
+  "hours_text": "Monday-Thursday 9am - 8pm; Friday 9am - 5pm; Saturday 9am - 5pm; Sunday 1pm - 4pm",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "Adults (age-group filter)",
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Adult events: Yoga at the Library Thu Jan 7 2027 5:00-5:45pm (Firefly Room); Board Game Sat Jan 9 9am-1pm ('Registration is not required'); Come Write In Writer's Group Mon Jan 11 6-7:30pm; Introduction to Drawing with Pencil and Charcoal Mon Jan 11 6-7:30pm ('Registration Required'); Senior Planet: Tips for Responsible Tech Disposal Tue Jan 12 9:30am-12pm; Great Decisions Discussion Group Thu Jan 14 10am-12pm",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.wauwatosalibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://wauwatosa.librarycalendar.com/events/upcoming?age_groups%5B%5D=adults",
+  "sources": [
+   {
+    "url": "https://wauwatosa.librarycalendar.com/events/upcoming?age_groups%5B%5D=adults",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "january_2027_special",
+     "date",
+     "age_restriction"
+    ],
+    "note": "Adults-filtered calendar page 1 of 15: events dated 'Jan 7 2027 Thu' through 'Jan 14 2027 Thu' with rooms and registration labels; no costs shown"
+   },
+   {
+    "url": "https://www.wauwatosalibrary.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "operating_status"
+    ],
+    "note": "Home: 7635 W. North Avenue, Wauwatosa, WI 53213; hours; partial January calendar"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Library is open at 7635 W. North Avenue with posted hours; its calendar lists six adult programs between Jan 7 and Jan 14, 2027 with 2027 dates.",
+  "assumptions_or_gaps": "Costs not shown (not assumed free). Only page 1 of 15 read; later January adult events not captured.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "west-allis-public-library-adult-programs",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "7421 W National Avenue",
+  "city": "West Allis",
+  "zip": "53214",
+  "hours_text": "Monday, Tuesday, Wednesday & Thursday 9:30 a.m. to 8:30 p.m.; Friday & Saturday 9:30 a.m. to 5:30 p.m.; Sunday 1:00 to 5:00 p.m.",
+  "open_after_8pm": true,
+  "latest_close_time": "8:30 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "Adult, Senior (program audience tags)",
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Leisure Learners (eye care talk) Tuesday January 5, 2027 10:30-11:30 AM, Constitution Room; Popcorn & a Movie ('And Then There Were None') Friday January 8, 2027 2:00-5:15 PM, Constitution Room. Recurring adult clubs listed without dates on home page (Shear Joy fiber arts, Cult Classics Movie Club, Whole Body Wellness, Lies & Alibis, Books & Coffee).",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.westallislibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://westallislibrary.libcal.com/",
+  "sources": [
+   {
+    "url": "https://westallislibrary.libcal.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "january_2027_special",
+     "date",
+     "age_restriction"
+    ],
+    "note": "LibCal: 'Tuesday, January 5, 2027' Leisure Learners; 'Friday, January 8, 2027' Popcorn & a Movie; 'Library Closed' Friday January 1, 2027"
+   },
+   {
+    "url": "https://www.westallislibrary.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "operating_status"
+    ],
+    "note": "Home: 7421 W National Avenue, West Allis, WI 53214; hours; Holiday Closings alert"
+   },
+   {
+    "url": "https://www.westallislibrary.org/CivicAlerts.aspx?AID=320",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "Holiday closings: closed Dec 20, Dec 24, Dec 25, Jan 1; closes 5pm Dec 31"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Library open at 7421 W National Avenue; LibCal shows adult programs dated January 5 and January 8, 2027.",
+  "assumptions_or_gaps": "Costs and registration not stated. Only first LibCal view read.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "heat-haven-sauna-park-at-hoyt-park-community-sweat-sessions-2027-01-01",
+  "result": "CONFIRMED",
+  "operating_status": "seasonal",
+  "address": "1800 North Swan Boulevard",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "hours_text": "Sweat The Regret: Friday January 1, 2027 9 AM-9 PM; Saturday January 2, 2027 9 AM-6 PM (75-minute sessions). Recurring Sunday Sauna Social at Hoyt Park 10:30 AM-1:30 PM (Jan 3, 10, 17, 24, 31, 2027).",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Fri Jan 1",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Community sessions around $35/person (home page); private sauna for up to 6 people $150. Event page does not state a price.",
+  "min_price_usd": 35,
+  "max_price_usd": 150,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": "2027-01-01",
+  "start_time": "09:00",
+  "end_time": "21:00",
+  "availability_status": "limited",
+  "january_2027_special": "Sweat The Regret (January 1st & 2nd) - 2027 New Years Day Party: wood-fired saunas, free Rishi tea and s'mores, $500+ gift card drawings each session, grand prize free month of unlimited sauna; 'Each time slot is capped at 20 guests'.",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://heathaven.co",
+  "menu_url": null,
+  "booking_url": "https://heathaven.as.me/HoytPark",
+  "sources": [
+   {
+    "url": "https://heathaven.co/events/sweat-the-regret",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "january_2027_special",
+     "availability_status",
+     "booking_url"
+    ],
+    "note": "Event page: 'Friday, January 1, 2027: 9 AM-9 PM', 'Saturday, January 2, 2027: 9 AM-6 PM'; 1800 North Swan Boulevard, Wauwatosa 53226; 20 guests per slot; 'Book your spot' to heathaven.as.me/HoytPark"
+   },
+   {
+    "url": "https://heathaven.co/events",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "january_2027_special",
+     "hours_text"
+    ],
+    "note": "Events listing: Sweat The Regret Jan 1-2, 2027; Sunday Sauna Social at Hoyt Park 2027 dates Jan 3-31; Nov 1 kickoff mentioned discounted beers"
+   },
+   {
+    "url": "https://heathaven.co",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Home: community sessions 'around $35/person', private $150, 75-minute sessions; Hoyt Park booking link"
+   },
+   {
+    "url": "https://heathaven.as.me/HoytPark",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Acuity booking page is JS-only; only title rendered; not booked"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Heat Haven's own event page dates the New Year's Day sauna sessions to Friday, January 1, 2027, 9 AM-9 PM at 1800 N Swan Blvd, Wauwatosa 53226, with free Rishi tea and s'mores and 20-guest slots.",
+  "assumptions_or_gaps": "Per-session price for Jan 1 not on event page (general ~$35 from home page). Age restriction not stated. Live availability not readable (booking page JS). Whether beer is sold at the park on Jan 1 not stated; a Nov 1, 2026 event advertised discounted beers.",
+  "confidence": "high",
+  "notes": "Packet name 'Community Sweat Sessions' corresponds to the 'Sweat The Regret' community sessions on the organizer's page.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "dry-toasty-fest-dry-january-nonalcoholic-tasting-sauna-2027-01-16",
+  "result": "CONFIRMED",
+  "operating_status": "seasonal",
+  "address": "1800 North Swan Boulevard",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "hours_text": "Saturday, January 16, 2027 | Noon-6 p.m.",
+  "open_after_8pm": false,
+  "latest_close_time": "6:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "NA Sampling $25 (indoor drink sampling noon-6 p.m., one giveaway entry); NA Sampling + Sauna $50 (sampling, wood-fired sauna session, two giveaway entries)",
+  "min_price_usd": 25,
+  "max_price_usd": 50,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": "2027-01-16",
+  "start_time": "12:00",
+  "end_time": "18:00",
+  "availability_status": "open",
+  "january_2027_special": "Dry and Toasty Fest 2027: 'Heat Haven is bringing together brands from across the nonalcoholic beverage world'; kids roast marshmallows for s'mores",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://heathaven.co/events/dry-and-toasty-fest",
+  "menu_url": null,
+  "booking_url": "https://heathaven.as.me/Dryandtoasty2027",
+  "sources": [
+   {
+    "url": "https://heathaven.co/events/dry-and-toasty-fest",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "address",
+     "booking_url",
+     "offering_confirmed"
+    ],
+    "note": "Event page: 'Saturday, January 16, 2027 | Noon-6 p.m.'; NA Sampling $25; NA Sampling + Sauna $50; 1800 North Swan Boulevard Wauwatosa 53226; 'Book your spot' -> heathaven.as.me/Dryandtoasty2027"
+   },
+   {
+    "url": "https://heathaven.co/events",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "price_text"
+    ],
+    "note": "Events listing: Dry & Toasty Fest Sat Jan 16, 2027 12-6 PM, 'Tickets are $25 for tastings or $50 for tastings plus a sauna session'"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Organizer's page dates Dry and Toasty Fest to Saturday, January 16, 2027, noon-6 pm at Heat Haven Sauna Park, Hoyt Park, with $25/$50 tickets for nonalcoholic sampling (+ sauna).",
+  "assumptions_or_gaps": "No brands or ABV statements listed, so na_drinks cannot be filled; no 0.0% claim made by organizer. Age restriction and sold-out status not shown (booking page JS).",
+  "confidence": "high",
+  "notes": "'Nonalcoholic' is the organizer's wording; ABV of sampled products unverified.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "heat-haven-at-blum-coffee-garden-saturday-sauna-socials-2027-01-02",
+  "result": "CONFIRMED",
+  "operating_status": "seasonal",
+  "address": "4930 W. Loomis Rd.",
+  "city": "Greenfield",
+  "zip": "53220",
+  "hours_text": "Saturday Sauna Social at Blum: 9:00 AM-12:00 PM; 2027 dates Jan 2, 9, 16, 23, 30, Feb 6, 13, 27, Mar 6",
+  "open_after_8pm": false,
+  "latest_close_time": "12:00 PM Sat",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Community sessions around $35/person (home page); not listed on the socials listing",
+  "min_price_usd": 35,
+  "max_price_usd": 35,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": "2027-01-02",
+  "start_time": "09:00",
+  "end_time": "12:00",
+  "availability_status": "open",
+  "january_2027_special": "Saturday Sauna Social at Blum every Saturday in January 2027 (Jan 2, 9, 16, 23, 30), 9 AM-12 PM",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://heathaven.co",
+  "menu_url": null,
+  "booking_url": "https://heathaven.as.me/HeatHavenAtBlum",
+  "sources": [
+   {
+    "url": "https://heathaven.co/events",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "january_2027_special"
+    ],
+    "note": "Events listing: 'Saturday Sauna Social at Blum' 9:00 AM-12:00 PM, Blum Coffee Garden, 4930 W. Loomis Rd., Greenfield, WI 53220; 2027 dates incl. Jan 2"
+   },
+   {
+    "url": "https://heathaven.co",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text",
+     "booking_url"
+    ],
+    "note": "Home: 'Find us at Blum Coffee Garden in Greenfield'; ~$35/person; booking heathaven.as.me/HeatHavenAtBlum"
+   },
+   {
+    "url": "https://heathaven.as.me/HeatHavenAtBlum",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Acuity booking page JS-only; not readable; not booked"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Heat Haven's events page lists Saturday Sauna Social at Blum Coffee Garden, 4930 W. Loomis Rd., Greenfield 53220, 9 AM-12 PM on Saturday Jan 2, 2027 and every Saturday in January.",
+  "assumptions_or_gaps": "Price not on the social listing itself; availability and age restriction not readable. Blum Coffee Garden's own drink offerings/alcohol not checked.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "the-hive-wellness-social-bay-view-grand-opening-jan-2-2027-2027-01-02",
+  "result": "PARTIAL",
+  "operating_status": "unknown",
+  "address": null,
+  "city": "Milwaukee",
+  "zip": null,
+  "hours_text": "Monday 6am-9pm; Tuesday Closed; Wednesday-Friday 6am-9pm; Saturday 7am-9pm; Sunday 7am-8pm (posted; unclear if effective before the Jan 2, 2027 opening)",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Mon, Wed-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Pre-sale memberships (15% off Dec 1-31, 2026): Buzz $85/mo (was $100; four 90-min communal sessions), Sweet Spot $127.50/mo (was $150; unlimited), Honey Pot $255/mo (was $300). 'Standard monthly rates return' January 2, 2027. No drop-in price listed.",
+  "min_price_usd": 85,
+  "max_price_usd": 300,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": "2027-01-02",
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Grand opening 'January 2, 2027' (Saturday); pre-sale membership discount 15% OFF December 1-31, 2026",
+  "promo_start": "2026-12-01",
+  "promo_end": "2026-12-31",
+  "official_url": "https://hivemke.com/",
+  "menu_url": null,
+  "booking_url": "https://momence.com/u/the-hive-wellness-&-social-uF2wXo",
+  "sources": [
+   {
+    "url": "https://hivemke.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "hours_text",
+     "price_text",
+     "january_2027_special",
+     "offering_confirmed"
+    ],
+    "note": "Home: 'January 2, 2027' grand opening; 'KinetiK building in Bay View' (no street address); communal saunas (60-person), cold tubs, Private Suite 90-min appointments, Pollinator Lounge 'Refreshments'; membership pricing; 15% off Dec 1-31, 2026"
+   },
+   {
+    "url": "https://hivemke.com/faq",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "FAQ: hours; 'Where will the permanent Hive be located?' has no answer text; no alcohol/age statements"
+   },
+   {
+    "url": "https://hivemke.com/contact",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "Contact: phone (414) 401-9695, hours; no street address"
+   },
+   {
+    "url": "https://momence.com/u/the-hive-wellness-&-social-uF2wXo",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Momence page returned empty content (JS)"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "The Hive's site announces a January 2, 2027 (Saturday) grand opening in the KinetiK building, Bay View, with communal sauna/cold plunge and pre-sale memberships.",
+  "assumptions_or_gaps": "Street address (packet: 2160 S. Kinnickinnic Ave.) is NOT published anywhere readable on the Hive's site. No opening-day time, drop-in price, age policy or alcohol policy found. 'Refreshments' unspecified.",
+  "confidence": "medium",
+  "notes": "Address must be verified elsewhere before publishing; 'momence' booking page unreadable.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "awell-aesthetically-well-contrast-therapy-infrared-sauna",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "222 East Erie Street #150",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "General hours not posted; 'Fitness members can use their key fob to access the gym facilities between the hours of 5:15AM and 10PM, 7 days a week.'",
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Contrast Therapy: Guest single session $50, Member $40, Partner $75; monthly unlimited Guest $425 / Member $325. Infrared Sauna: Guest $30, Member $25, Partner $45; monthly unlimited Guest $270 / Member $200.",
+  "min_price_usd": 30,
+  "max_price_usd": 425,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.aestheticallywell.com",
+  "menu_url": null,
+  "booking_url": "https://apps.apple.com/us/app/mindbody-fitness-salon-spa/id689501356",
+  "sources": [
+   {
+    "url": "https://www.aestheticallywell.com",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "operating_status",
+     "offering_confirmed"
+    ],
+    "note": "Home: AWELL, '222 East Erie Street #150, Milwaukee, WI 53202'; Recovery: 'Immerse yourself in a Cold Plunge between sessions in the Infrared Sauna'; Mindbody booking; 414-331-8852"
+   },
+   {
+    "url": "https://www.aestheticallywell.com/contrast-therapy/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Contrast Therapy page: Member $40 / Guest $50 / Partner $75 single; monthly unlimited $325 member, $425 guest; private space, shower, towels"
+   },
+   {
+    "url": "https://www.aestheticallywell.com/infrared-sauna/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Infrared Sauna page: Guest $30, Member $25, Partner $45; monthly unlimited Guest $270, Member $200"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "AWELL publishes contrast therapy (cold plunge + infrared sauna) and infrared sauna sessions with guest/member pricing at 222 East Erie Street #150, Milwaukee 53202, booked via Mindbody.",
+  "assumptions_or_gaps": "Session durations, recovery-area hours and age restriction not stated. No dated December 2026 content seen (no closure notice either).",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "perspire-sauna-studio-brookfield",
+  "result": "PARTIAL",
+  "operating_status": "unknown",
+  "address": "15455 West Bluemound Road, Suite 230",
+  "city": "Brookfield",
+  "zip": "53005",
+  "hours_text": "Monday-Friday 7:00 AM - 8:00 PM; Saturday-Sunday 8:00 AM - 4:00 PM (as posted)",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Mon-Fri",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Intro session $20 ('up to 50% off'); Single Session $40; 4 Session Pack $130; 8 Session Pack $200; 20 Session Pack $400; memberships IRelax $89 (4/mo), IRecover $149 (8/mo), IRitual $189 (unlimited); 'Guests are welcome to sauna for up to 40 minutes.'",
+  "min_price_usd": 20,
+  "max_price_usd": 400,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.perspiresaunastudio.com/wi/brookfield/",
+  "menu_url": null,
+  "booking_url": "https://www.perspiresaunastudio.com/locations",
+  "sources": [
+   {
+    "url": "https://www.perspiresaunastudio.com/wi/brookfield/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "operating_status"
+    ],
+    "note": "Brookfield page: address, hours, pricing; VIP section: 'Sign up to get the latest updates on our studio opening and to learn more about founding membership rates.' No 'now open' statement; 'Book your next session' buttons are placeholders (#)"
+   },
+   {
+    "url": "https://www.perspiresaunastudio.com/locations",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Locations page is a JS locator; no Brookfield status text rendered"
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Studio page carries hours and prices but also invites sign-ups for 'updates on our studio opening' and 'founding membership rates', which suggests Brookfield may not be open yet (or the page text is stale). Open status unresolved.",
+    "material": true
+   }
+  ],
+  "confirmed_facts": "Perspire's Brookfield page lists 15455 West Bluemound Road, Suite 230, Brookfield, WI 53005, hours, a $20 intro session and $40 single sessions (up to 40 minutes).",
+  "assumptions_or_gaps": "Could not establish whether the studio is currently operating; no dated December 2026 content; booking buttons are placeholders.",
+  "confidence": "low",
+  "notes": "Editor should call (262) 333-2188 to confirm the studio is open before listing.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "plunge-pewaukee-cold-plunge-infrared-sauna-winter-lake-plung",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "145 Park Ave",
+  "city": "Pewaukee",
+  "zip": "53072",
+  "hours_text": "06:00 am - 08:00 pm ('Open today'; per-day schedule not given). Community lake plunges 'every weekday at 7am and Saturday and Sunday 9am' 'When winter returns'.",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "$20 drop-in fee for non-members (indoor 38-degree cold plunge and 165-degree sauna); weekly winter lake plunges included with membership or $10 for non-members; Nova Gym members $39/month unlimited; first visit must be an intro session",
+  "min_price_usd": 10,
+  "max_price_usd": 39,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://plungepewaukee.com",
+  "menu_url": null,
+  "booking_url": "https://square.link/u/KldQzcgv",
+  "sources": [
+   {
+    "url": "https://plungepewaukee.com",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "offering_confirmed",
+     "operating_status"
+    ],
+    "note": "Home: 145 Park Ave, Pewaukee 53072; 'Open today' 6am-8pm; $20 drop-in; lake plunges $10 non-members, weekdays 7am / weekends 9am 'When winter returns'; Nova Gym $39/mo; waiver link"
+   },
+   {
+    "url": "https://square.link/u/KldQzcgv",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Redirects to Square checkout 'First Session - Plunge Pewaukee'; price not rendered; not purchased"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Plunge Pewaukee's site shows it open 6am-8pm at 145 Park Ave with $20 non-member drop-ins for indoor cold plunge and infrared sauna, and winter lake plunges ($10 non-members) on a weekday 7am / weekend 9am schedule.",
+  "assumptions_or_gaps": "No dated statement that the 2026-27 lake-plunge season has started; no January 2027 dates listed. Age restriction not stated. Intro-session price not readable.",
+  "confidence": "medium",
+  "notes": "Lake plunges are weather-dependent; confirm with (262) 264-8895.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "the-salt-spot-brookfield-cold-plunge-infrared-sauna",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "17000 W. Capitol Dr., Ste. 1",
+  "city": "Brookfield",
+  "zip": "53005",
+  "hours_text": "Brookfield: Monday-Thursday 10am-6pm; Friday 10am-4pm; Saturday 10am-12pm; Sunday 10am-2pm ('the store closes at the time listed under store hours if there are no late appointments scheduled')",
+  "open_after_8pm": false,
+  "latest_close_time": "6:00 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Cold Plunge (Brookfield location only): first-time $25 per session, regular $35 per session, additional guests $10 ea; booked in 20 minute increments. Infrared Sauna: first-time $25, regular $35, additional guests $10 ea.",
+  "min_price_usd": 25,
+  "max_price_usd": 35,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.thesaltspotllc.com",
+  "menu_url": null,
+  "booking_url": "https://www.thesaltspotllc.com/book",
+  "sources": [
+   {
+    "url": "https://www.thesaltspotllc.com",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "offering_confirmed"
+    ],
+    "note": "Home: two locations; Brookfield '17000 W. Capitol Dr., Ste. 1, Brookfield'; services incl. Infrared Sauna and Cold Plunge"
+   },
+   {
+    "url": "https://www.thesaltspotllc.com/pricing",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Pricing: Cold Plunge Brookfield only, $25 first-time / $35 regular; Infrared Sauna $25 / $35"
+   },
+   {
+    "url": "https://www.thesaltspotllc.com/cold-plunge",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "'Brookfield Location Only'; 'Sessions are booked in 20 minute increments'"
+   },
+   {
+    "url": "https://www.thesaltspotllc.com/store-hours",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "Store hours for Brookfield and Oconomowoc"
+   },
+   {
+    "url": "https://www.thesaltspotllc.com/contact",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "zip"
+    ],
+    "note": "Contact: 17000 W. Capitol Dr., Ste. 1, Brookfield, WI 53005; 262-838-9839"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "The Salt Spot Brookfield (17000 W. Capitol Dr., Ste. 1, 53005) publishes hours, a cold plunge ($25 first-time/$35) available at Brookfield only, and infrared sauna sessions at the same rates.",
+  "assumptions_or_gaps": "Age restriction not stated; sauna session length not stated; no dated December 2026 content.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "float-oasis-infrared-sauna-cold-plunge-room-brookfield",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "12745 W. Capitol Dr., Lower Level",
+  "city": "Brookfield",
+  "zip": "53005",
+  "hours_text": "7 Days 8:30AM-10PM",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM daily",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Infrared Sauna & Cold Plunge Room, 45-minute sessions: 1 person $60; 2 people $100; 3 people $135. Floats from $45 (30 min).",
+  "min_price_usd": 45,
+  "max_price_usd": 135,
+  "pricing_basis": "per person",
+  "age_restriction": "only people 13 years and older can use the sauna/cold plunge room; ages 13-18 need a parent or guardian present at check-in to sign waivers",
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.floatoasisspa.com",
+  "menu_url": null,
+  "booking_url": "https://booking.mangomint.com/relaxationoasis",
+  "sources": [
+   {
+    "url": "https://www.floatoasisspa.com",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "offering_confirmed"
+    ],
+    "note": "Home: 12745 W. Capitol Dr., Lower Level, Brookfield 53005; '7 Days 8:30AM-10PM'; 'our newest addition... an infrared sauna & cold plunge room!'; footer copyright 2021"
+   },
+   {
+    "url": "https://www.floatoasisspa.com/pricing",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text",
+     "age_restriction"
+    ],
+    "note": "Pricing: sauna & cold plunge room 45 minutes, $60/$100/$135; floats; age 13+"
+   },
+   {
+    "url": "https://www.floatoasisspa.com/infrared-sauna-cold-plunge",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text",
+     "age_restriction",
+     "booking_url"
+    ],
+    "note": "Sauna/plunge page: 6-person cold plunge, 120-140F infrared; booking.mangomint.com/relaxationoasis"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Float Oasis (12745 W. Capitol Dr., Lower Level, Brookfield) lists daily 8:30AM-10PM hours and a 45-minute infrared sauna & cold plunge room at $60 for one person, with a 13+ age rule.",
+  "assumptions_or_gaps": "Footer copyright 2021; no dated 2026 content seen, though booking link is live. Packet's starting booking URL (floathelm) was not fetched; site also lists mangomint.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "adventure-rock-walker-s-point-day-pass-climbing",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "613 S 2nd St",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "hours_text": "Walker's Point regular hours not found. Site-wide holiday/winter break hours: 12/31 New Years Eve 9am-8pm (holiday list) or 9 AM-10 PM (winter break list); Jan 1 9 AM-10 PM; Dec 25 closed. 'Member Hours are not affected'.",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM (winter break schedule)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Day pass '$25 (gear included)'; '10-visit day pass special' $175 (gear included), 'Passes NEVER expire' (holiday offerings page)",
+  "min_price_usd": 25,
+  "max_price_usd": 175,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.adventurerock.com/",
+  "menu_url": null,
+  "booking_url": "https://portal.adventurerock.com/walkerspoint/passes/10VDPO",
+  "sources": [
+   {
+    "url": "https://www.adventurerock.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "reservations_required",
+     "operating_status"
+    ],
+    "note": "Home: Walker's Point 613 S 2nd St, Milwaukee, WI 53204; holiday and winter break hours; 'Reservations are not required, but recommended during the holiday season'; WKP closed Dec 17-19, 2026 for USAC event"
+   },
+   {
+    "url": "https://adventurerock.com/holiday-offerings-new/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text",
+     "address"
+    ],
+    "note": "Holiday offerings: day pass '$25 (gear included)', 10-visit '$175 (gear included)'; 'Bouldering Only' label near location links"
+   },
+   {
+    "url": "https://adventurerock.com/make-a-reservation/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "404"
+   },
+   {
+    "url": "https://www.adventurerock.com/pricing/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "404 (also /walkers-point/, /day-passes/, /locations/, /day-pass/ 404)"
+   },
+   {
+    "url": "https://portal.adventurerock.com/walkerspoint/passes/10VDPO",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Portal: '10 Visit Day Pass', Walkers Point; price not rendered; not purchased"
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Dec 31, 2026 hours listed two ways on the home page (9am-8pm vs 9 AM-10 PM).",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Adventure Rock is operating with December 2026 notices; Walker's Point address 613 S 2nd St, Milwaukee 53204 confirmed; a $25 gear-included day pass and $175 10-visit pass are advertised on the holiday offerings page; reservations not required.",
+  "assumptions_or_gaps": "Walker's Point regular weekly hours and standard (non-holiday) day pass price could not be read (several pages 404; packet's reservation URL 404). Age/waiver rules not seen. 'Bouldering Only' label may refer to Walker's Point.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "pulaski-indoor-pool-lap-swim-and-open-swim-2027-01-01",
+  "result": "CONTRADICTED",
+  "operating_status": "open",
+  "address": "2701 S. 16th St.",
+  "city": "Milwaukee",
+  "zip": null,
+  "hours_text": "Regular: Mon/Wed lap 6-11am, noon-2pm, 5-7:30pm; Tue/Thu lap 9-11am, noon-1pm, 5-7pm, open swim 1-4:45pm; Fri lap 6-11am, noon-2pm, open swim 5-7pm; Sat/Sun lap 10-11:30am, open swim noon-4:45pm. Holiday: Dec 31 open swim 1-3pm; 'Friday, January 1: Closed'.",
+  "open_after_8pm": false,
+  "latest_close_time": "7:30 PM Mon/Wed",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "1-Day Adult (12-59) $4.50, Junior (3-11) $3.50, Senior (60+) $4.50; 12-Visit $45/$35/$35; special December open swim $3 per person; locker $0.50",
+  "min_price_usd": 3,
+  "max_price_usd": 4.5,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-01-01",
+  "start_time": null,
+  "end_time": null,
+  "availability_status": "cancelled",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://county.milwaukee.gov/EN/Parks/Explore/Pools/Indoor/Pulaski",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://county.milwaukee.gov/EN/Parks/Explore/Pools/Indoor/Pulaski",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "date",
+     "availability_status"
+    ],
+    "note": "County Parks page: 2701 S. 16th St.; year-round schedule; holiday hours Dec 21-31 with 'Friday, January 1: Closed' (weekdays match 2026-27); admission table"
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Packet intended_date 2027-01-01: the pool's own page lists Friday, January 1 as Closed. Lap/open swim resumes on the regular schedule afterward.",
+    "material": true
+   }
+  ],
+  "confirmed_facts": "Pulaski Indoor Pool page (Milwaukee County Parks) lists a year-round lap/open swim schedule and $4.50 adult day admission; holiday schedule shows Dec 31 open swim 1-3pm and Jan 1 closed.",
+  "assumptions_or_gaps": "Page does not print the year on the holiday schedule (weekdays match Dec 2026/Jan 2027). ZIP not shown. Post-Jan-1 January hours assumed to be the posted regular schedule but no January-specific statement seen.",
+  "confidence": "high",
+  "notes": "Re-date this listing to Jan 2 or later.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "noyes-indoor-pool-lap-swim-and-open-swim-2027-01-01",
+  "result": "CONTRADICTED",
+  "operating_status": "open",
+  "address": "8235 W. Good Hope Road",
+  "city": "Milwaukee",
+  "zip": null,
+  "hours_text": "Fall hours (Open Monday through Saturday): lap swim Mon/Wed 8-11am, noon-2pm, 5-7pm; Tue/Thu 8-11am, noon-2pm, 5-7:30pm; Fri 8-11am, noon-2pm; Sat 10-11:30am; open swim Fri 5-7pm, Sat noon-4:45pm. Holiday: Dec 31 open swim 1-3pm; 'Fri Jan 1: Closed'.",
+  "open_after_8pm": false,
+  "latest_close_time": "7:30 PM Tue/Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "1-Day Adult (12-59) $4.50, Junior (3-11) $3.50, Senior (60+) $4.50; 12-Visit $45/$35/$35; special open swim $3 per person; locker $0.50",
+  "min_price_usd": 3,
+  "max_price_usd": 4.5,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-01-01",
+  "start_time": null,
+  "end_time": null,
+  "availability_status": "cancelled",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://county.milwaukee.gov/EN/Parks/Explore/Pools/Indoor/Noyes",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://county.milwaukee.gov/EN/Parks/Explore/Pools/Indoor/Noyes",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "date",
+     "availability_status"
+    ],
+    "note": "County Parks page: 8235 W. Good Hope Road; fall schedule Mon-Sat; holiday open swim hours Dec 21-31 and 'Fri Jan 1: Closed'; admission table"
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Packet intended_date 2027-01-01: Noyes' own page lists Friday, January 1 as Closed. Also the pool is closed Sundays under the posted fall schedule.",
+    "material": true
+   }
+  ],
+  "confirmed_facts": "Noyes Indoor Pool page lists a Mon-Sat lap/open swim schedule and $4.50 adult day admission; holiday schedule shows Jan 1 closed.",
+  "assumptions_or_gaps": "Year not printed (weekdays match 2026-27). ZIP not shown. Weekday open-swim table partly unclear.",
+  "confidence": "high",
+  "notes": "Re-date to Jan 2 (Saturday) or later; no Sunday hours.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "wisconsin-athletic-club-downtown-daily-membership-day-pass",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "411 E. Wisconsin Ave, Suite 600",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Club: Monday-Thursday 5AM-9PM; Friday 5AM-8PM; Saturday & Sunday 7AM-6PM. Member Services (guest check-in window): Mon-Thu 7AM-7PM, Fri 7AM-5PM, Sat-Sun 8AM-2PM. New Year's Day Friday, January 1: 6:30am-4:00pm (no Kids' Clubhouse/Group Fitness).",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Mon-Thu (guests may visit only during Member Services hours)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Adult Daily Membership Fee: $40/day; Adult Daily Membership Fee, accompanied by a Member: $20/day; Minor (Under 18) Daily Membership Fee: $15/day",
+  "min_price_usd": 15,
+  "max_price_usd": 40,
+  "pricing_basis": "per person",
+  "age_restriction": "Adult guests 18+; photo ID and completed guest registration form required; 'Guests must be 16 or older to use the fitness center or participate in any Group Fitness classes'; minors supervised",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.thewac.com/location/downtown/",
+  "menu_url": null,
+  "booking_url": "https://www.thewac.com/try-us-out/",
+  "sources": [
+   {
+    "url": "https://www.thewac.com/policies/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text",
+     "age_restriction"
+    ],
+    "note": "Policies: daily membership fees $40/$20/$15; guest ID and registration form; guests visit during Member Services hours; 16+ for fitness center"
+   },
+   {
+    "url": "https://www.thewac.com/location/downtown/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "operating_status"
+    ],
+    "note": "Downtown page: '411 E. Wisconsin Ave, Suite 600, Milwaukee, WI 53202'; club and Member Services hours; Jan 11 and Jan 18, 2027 workshops; NYD hours"
+   },
+   {
+    "url": "https://www.thewac.com/try-us-out/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "booking_url"
+    ],
+    "note": "Try Us Out: guest pass via Member Services inquiry form; no day-pass price here"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "WAC Downtown is at 411 E. Wisconsin Ave, Suite 600 with posted hours and January 2027 workshops; the WAC policies page sets a $40/day adult daily membership fee ($20 with a member, $15 minors) with ID and registration form.",
+  "assumptions_or_gaps": "Whether Downtown-specific restrictions apply to daily memberships not stated; January 2027 promotion none seen.",
+  "confidence": "high",
+  "notes": "Guests limited to Member Services hours (ends 7PM Mon-Thu), so 'open after 8pm' does not apply to day-pass visitors.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "yogasix-milwaukee-intro-offer-3-classes-for-36",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "2227 N Prospect Ave",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": null,
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Intro Offer - 3 Classes for $36 ('Must be redeemed within 14 days at studio of purchase'; 'Valid for first time users that are local residents with proof of I.D.'); Single Class $30.00 (7 Day Expiration)",
+  "min_price_usd": 30,
+  "max_price_usd": 36,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://yogasix.com/milwaukee",
+  "menu_url": null,
+  "booking_url": "https://members.yogasix.com/checkout?location=milwaukee&offer_id=3-classes-for-just-36&clubready_referraltypeid=146834",
+  "sources": [
+   {
+    "url": "https://yogasix.com/milwaukee",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "price_text",
+     "offering_confirmed",
+     "booking_url"
+    ],
+    "note": "Studio page: 2227 N Prospect Ave, Milwaukee 53202; 'Intro Offer - 3 Classes for $36'; Single Class $30; no hours text; no closure notice"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "YogaSix Milwaukee's own page lists the 3 Classes for $36 intro offer (14-day redemption, first-time local residents) and a $30 single class at 2227 N Prospect Ave.",
+  "assumptions_or_gaps": "Studio hours and age restriction not on page; no January 2027 promotion seen.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "tosa-yoga-center-new-student-intro-4-weeks-unlimited-for-49",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "6734 W. North Avenue",
+  "city": "Wauwatosa",
+  "zip": "53213",
+  "hours_text": "Studio 'opens 15 minutes prior to class'; no fixed hours posted",
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "New Student Intro Offer! 4 Weeks of Unlimited Classes for $49",
+  "min_price_usd": 49,
+  "max_price_usd": 49,
+  "pricing_basis": "per person",
+  "age_restriction": "Our weekly classes are recommended for adults and teens from ages 15 and up; under 18 requires parent/guardian waiver",
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.tosayoga.com/new-to-tyc",
+  "menu_url": null,
+  "booking_url": "https://clients.mindbodyonline.com/classic/ws?prodId=421&sTG=26&studioid=9181&stype=41",
+  "sources": [
+   {
+    "url": "https://www.tosayoga.com/new-to-tyc",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "price_text",
+     "age_restriction",
+     "booking_url",
+     "offering_confirmed"
+    ],
+    "note": "New-to-TYC page: 6734 W. North Avenue, Wauwatosa 53213; '4 Weeks of Unlimited Classes for $49'; ages 15+; Mindbody purchase link"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Tosa Yoga Center's page lists the New Student Intro Offer of 4 weeks unlimited for $49 at 6734 W. North Avenue, Wauwatosa 53213.",
+  "assumptions_or_gaps": "Drop-in price and hours not on this page; no dated 2026 content checked.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "healium-hot-yoga-new-student-2-weeks-unlimited-45-yoga-only-",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "2534 S Kinnickinnic Ave.",
+  "city": "Milwaukee",
+  "zip": "53207",
+  "hours_text": null,
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "2 WEEKS UNLIMITED (New Students ONLY), 'Expires 14 Consecutive Days After First Use': 2 Weeks Unlimited - YOGA ONLY $45; HIIT ONLY $45; ALL STUDIOS $60. Single Class $30 (expires 1 month after first visit).",
+  "min_price_usd": 45,
+  "max_price_usd": 60,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.healiumhotyoga.com/pricing",
+  "menu_url": null,
+  "booking_url": "https://clients.mindbodyonline.com/classic/ws?prodId=10455&sTG=69&studioid=246175&stype=41",
+  "sources": [
+   {
+    "url": "https://www.healiumhotyoga.com/pricing",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text",
+     "address",
+     "offering_confirmed"
+    ],
+    "note": "Pricing: $45 yoga-only / $45 HIIT-only / $60 all studios, 14 consecutive days; single class $30; addresses for Bay View, Restore, HIIT, West Allis"
+   },
+   {
+    "url": "https://www.healiumhotyoga.com/new-students",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "booking_url"
+    ],
+    "note": "New Students: 2-week unlimited options, 15% off packages and second month (by email); Mindbody links"
+   },
+   {
+    "url": "https://www.healiumhotyoga.com/happenings",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "operating_status"
+    ],
+    "note": "Happenings page lists events dated through Feb 2027 (active site)"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Healium's pricing page lists the new-student 2 Weeks Unlimited at $45 (yoga only), $45 (HIIT only) and $60 (all studios), expiring 14 consecutive days after first use; Bay View studio at 2534 S Kinnickinnic Ave., 53207.",
+  "assumptions_or_gaps": "Studio hours not read; age restriction not stated.",
+  "confidence": "high",
+  "notes": "Also West Allis studio at 6679 W National Ave.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "new-year-s-day-mala-108-sun-salutations-2027-01-01",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "2534 South Kinnickinnic Avenue",
+  "city": "Milwaukee",
+  "zip": "53207",
+  "hours_text": "Friday, January 1, 2027, 12:00 PM - 2:00 PM",
+  "open_after_8pm": false,
+  "latest_close_time": "2:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Donations of $25, $30, $35, $40 or $50 available (proceeds to Yoga Teacher Training scholarship fund)",
+  "min_price_usd": 25,
+  "max_price_usd": 50,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": "2027-01-01",
+  "start_time": "12:00",
+  "end_time": "14:00",
+  "availability_status": "open",
+  "january_2027_special": "New Year's Day MALA: 108 Sun Salutations; teachers Kate, Chris, Kiera and Jess; 'Class will not be heated'; 24-hour cancellation",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.healiumhotyoga.com/happenings/newyearmala2027",
+  "menu_url": null,
+  "booking_url": "https://clients.mindbodyonline.com/classic/ws?studioid=246175&stype=-110&sTG=212&sView=day&sLoc=0&date=2027-01-01",
+  "sources": [
+   {
+    "url": "https://www.healiumhotyoga.com/happenings/newyearmala2027",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "booking_url"
+    ],
+    "note": "Event page: 'Friday, January 1, 2027', 12:00-2:00 PM, Healium Hot Yoga-Bay View, 2534 South Kinnickinnic Avenue, Milwaukee 53207; donation tiers; Mindbody sign-up dated 2027-01-01"
+   },
+   {
+    "url": "https://www.healiumhotyoga.com/happenings",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "Happenings listing: Fri Jan 1, 2027 12:00-2:00 PM at HHY Bay View"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Healium's event page dates the 108 Sun Salutations mala to Friday, January 1, 2027, 12-2 PM at 2534 S Kinnickinnic Ave, by donation ($25-$50).",
+  "assumptions_or_gaps": "Remaining spots not shown; age restriction not stated.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "ritual-rest-restorative-yoga-sound-bath-w-sineigh-2027-01-02",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "435 East Lincoln Avenue, 2nd Floor",
+  "city": "Milwaukee",
+  "zip": "53207",
+  "hours_text": "Saturday, January 2, 2027, 2:00 PM - 3:45 PM",
+  "open_after_8pm": false,
+  "latest_close_time": "3:45 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "$40 per participant",
+  "min_price_usd": 40,
+  "max_price_usd": 40,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": "2027-01-02",
+  "start_time": "14:00",
+  "end_time": "15:45",
+  "availability_status": "open",
+  "january_2027_special": "Ritual Rest: Restorative Yoga + Sound Bath w/Sineigh (Sineigh Quinn), 105 minutes, begins with tea; 'Event will be canceled and refunded or credited if less than 3 students are enrolled'",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.healiumhotyoga.com/happenings/ritualrest27",
+  "menu_url": null,
+  "booking_url": "https://clients.mindbodyonline.com/classic/ws?studioid=246175&stype=-110&sTG=212&sVT=310&sView=day&sLoc=0&date=2027-01-02",
+  "sources": [
+   {
+    "url": "https://www.healiumhotyoga.com/happenings/ritualrest27",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "booking_url"
+    ],
+    "note": "Event page: Saturday, January 2, 2027, 2:00-3:45 PM, Healium Restore, 435 East Lincoln Avenue, Milwaukee 53207 ('435 E. Lincoln Ave.'); $40"
+   },
+   {
+    "url": "https://www.healiumhotyoga.com/happenings",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "Listing: Sat Jan 2, 2027 2:00-3:45 PM, Restore, Sineigh"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Event page confirms Saturday, January 2, 2027, 2:00-3:45 PM at Healium Restore, 435 E Lincoln Ave, $40.",
+  "assumptions_or_gaps": "Spots remaining not shown; '2nd Floor' appears on the pricing page address, not the event page.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "sound-bath-and-restorative-yoga-w-jordan-sarina-2027-01-17",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "435 East Lincoln Avenue, 2nd Floor",
+  "city": "Milwaukee",
+  "zip": "53207",
+  "hours_text": "Sunday, January 17, 2027, 2:00 PM - 3:30 PM",
+  "open_after_8pm": false,
+  "latest_close_time": "3:30 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "$50/participant",
+  "min_price_usd": 50,
+  "max_price_usd": 50,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": "2027-01-17",
+  "start_time": "14:00",
+  "end_time": "15:30",
+  "availability_status": "open",
+  "january_2027_special": "Sound Bath and Restorative Yoga Experience w/Jordan & Sarina; poses held 7+ minutes; canceled if fewer than 3 enrolled",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.healiumhotyoga.com/happenings/soundbathrestorativejan27",
+  "menu_url": null,
+  "booking_url": "https://clients.mindbodyonline.com/classic/ws?studioid=246175&stype=-110&sTG=212&sVT=294&sView=day&sLoc=0&date=2027-01-17",
+  "sources": [
+   {
+    "url": "https://www.healiumhotyoga.com/happenings/soundbathrestorativejan27",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "booking_url"
+    ],
+    "note": "Event page: Sunday, January 17, 2027, 2:00-3:30 PM, Healium Restore, 435 East Lincoln Avenue ('435 E Lincoln Ave. 2nd FL.'); $50/participant"
+   },
+   {
+    "url": "https://www.healiumhotyoga.com/happenings",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date"
+    ],
+    "note": "Listing: Sun Jan 17, 2027 2:00-3:30 PM, Restore, Jordan & Sarina"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Event page confirms Sunday, January 17, 2027, 2:00-3:30 PM at Healium Restore, $50 per participant.",
+  "assumptions_or_gaps": "Spots remaining not shown.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "community-meditation-w-kelsey-donation-based-2027-01-24",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "435 East Lincoln Avenue, 2nd Floor",
+  "city": "Milwaukee",
+  "zip": "53207",
+  "hours_text": "Sunday, January 24, 2027, 9:00 AM - 10:00 AM",
+  "open_after_8pm": false,
+  "latest_close_time": "10:00 AM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Free, donations of $5 or $10 are welcome (to YTT Scholarship Fund)",
+  "min_price_usd": 0,
+  "max_price_usd": 10,
+  "pricing_basis": "free",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": "2027-01-24",
+  "start_time": "09:00",
+  "end_time": "10:00",
+  "availability_status": "open",
+  "january_2027_special": "Community Meditation w/ Kelsey (January), Kelsey Miller; 'Due to a glitch in MindBody students should EMAIL info@healiumhotyoga.com to get a free sign up'; cancelled if fewer than 3 enrolled",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.healiumhotyoga.com/happenings/communitymeditationjan27",
+  "menu_url": null,
+  "booking_url": "https://www.healiumhotyoga.com/happenings/communitymeditationjan27",
+  "sources": [
+   {
+    "url": "https://www.healiumhotyoga.com/happenings/communitymeditationjan27",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text"
+    ],
+    "note": "Event page: Sunday, January 24, 2027, 9:00-10:00 AM, Healium Restore, 435 East Lincoln Avenue 53207; free, $5/$10 donations welcome; email to register"
+   },
+   {
+    "url": "https://www.healiumhotyoga.com/happenings",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "price_text"
+    ],
+    "note": "Listing: Sun Jan 24, 2027 9:00-10:00 AM; 'FREE or donations of $5, $10 appreciated'"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Event page confirms Sunday, January 24, 2027, 9-10 AM at Healium Restore, free with optional $5/$10 donation; sign up by email.",
+  "assumptions_or_gaps": "None material.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "club-pilates-third-ward-free-30-minute-intro-class",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "340 N. Milwaukee Street",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": null,
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "30-minute guided Intro Class. No credit card, no commitment. (free); also 'Save 20% Off Your First Month'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.clubpilates.com/location/thirdward",
+  "menu_url": null,
+  "booking_url": "https://lp.clubpilates.com/offers?location=thirdward&offer_id=intro-class-promo&clubready_referraltypeid=34876&clubready_referraltypeid_ca=63232&hsLang=en",
+  "sources": [
+   {
+    "url": "https://www.clubpilates.com/location/thirdward",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "price_text",
+     "offering_confirmed",
+     "booking_url"
+    ],
+    "note": "Studio page: 340 N. Milwaukee Street, Milwaukee 53202; '30-minute guided Intro Class. No credit card, no commitment.'; 'Opening hours' heading empty; 20% off first month link contains 'january-promo' without a year"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Club Pilates Third Ward page offers a free 30-minute guided Intro Class (no credit card) at 340 N. Milwaukee Street, Milwaukee 53202.",
+  "assumptions_or_gaps": "Hours not rendered; age restriction and single-class price not stated; the 'january-promo' 20%-off link has no year on the page.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "milwaukee-zen-center-new-year-s-peace-gathering-and-weekly-z-2027-01-01",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "2825 N Stowell Ave",
+  "city": "Milwaukee",
+  "zip": "53211",
+  "hours_text": "Weekly: Mon-Sat 6:15 am informal zazen, 7:00 am zazen, 7:40 service; Mon 12:00 pm zazen; Wed 9:30 am and 6:30 pm zazen (7:10 dharma conversation); Sun 9:30 am zazen, 10:15 dharma talk. New Year's Peace Gathering Friday, January 1, 2027 10:00 AM-12:00 PM; New Year's Eve Sitting Dec 31, 2026 8:00 PM-12:30 AM.",
+  "open_after_8pm": true,
+  "latest_close_time": "12:30 AM Dec 31/Jan 1 (NYE sitting); Wed evening zazen 6:30 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "No fee listed for Peace Gathering or weekly zazen; 'Please consider a generous contribution'",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "free",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-01-01",
+  "start_time": "10:00",
+  "end_time": "12:00",
+  "availability_status": "open",
+  "january_2027_special": "NEW YEAR'S PEACE GATHERING January 1, 2027 10:00 AM-12:00 PM; NEW YEAR'S EVE SITTING December 31, 2026 8:00 PM; Sutra Reading Group (Zoom) Wed Jan 6-Feb 24, 2027; Things As It Is Mon Jan 18-Mar 8, 2027 ($60)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://mkzen.org/",
+  "menu_url": null,
+  "booking_url": "https://mkzen.org/new-events",
+  "sources": [
+   {
+    "url": "https://mkzen.org/new-events",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "january_2027_special"
+    ],
+    "note": "Events page: 'Friday, January 1, 2027' New Year's Peace Gathering 10:00 AM-12:00 PM, 2825 N Stowell Ave; NYE sitting Thu Dec 31, 2026 8 PM-12:30 AM; cost/registration not listed"
+   },
+   {
+    "url": "https://mkzen.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Home: 2825 N Stowell Ave, Milwaukee 53211; weekly schedule; donation language; December 2026 announcements"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Milwaukee Zen Center's events page dates the New Year's Peace Gathering to Friday, January 1, 2027, 10 AM-12 PM at 2825 N Stowell Ave; weekly zazen schedule posted; no fee listed.",
+  "assumptions_or_gaps": "Donation expectation implied, not a stated price. Registration not required per page (none listed).",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "wednesdays-in-the-ward-free-weekly-group-run",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "403 E Buffalo Street",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "hours_text": "Wednesdays, 6 PM, meet at PRO Milwaukee (Historic Third Ward); 3-4 miles. Store hours Mon-Fri 10am-7pm, Sat 10am-5pm, Sun 11am-5pm.",
+  "open_after_8pm": false,
+  "latest_close_time": "7:00 PM store; run starts 6 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "These free runs are open to all paces (including walkers); afterward 'one free drink of your choice at Shake Shack'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.performancerunning.com/pages/group-runs",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.performancerunning.com/pages/group-runs",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "hours_text",
+     "price_text",
+     "offering_confirmed"
+    ],
+    "note": "Group Runs: 'Wednesdays in the Ward' Wednesdays 6 PM at PRO Milwaukee, 3-4 miles, free, post-run free drink at Shake Shack; no winter pause noted (Monday brewery runs are April-October; Saturday Brookfield run 'Schedule changes in winter')"
+   },
+   {
+    "url": "https://www.performancerunning.com/pages/pro-locations",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Locations: PRO Milwaukee, 'Historic Third Ward', '403 E Buffalo Street', 'Milwaukee, WI 53202'; store hours"
+   },
+   {
+    "url": "https://www.performancerunning.com/pages/holiday-2026",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Holiday 2026 gift guide only; no holiday run notes"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "PRO's group-runs page lists Wednesdays in the Ward at 6 PM from PRO Milwaukee, free and open to all paces, with no winter pause stated; the store is at 403 E Buffalo Street, Milwaukee 53202.",
+  "assumptions_or_gaps": "No dated January 2027 confirmation or holiday-week (Dec 30) note; the page is undated. Post-run drink is at Shake Shack (alcohol status not stated).",
+  "confidence": "medium",
+  "notes": "Editor may check the PRO Run Club app/Instagram for Dec 30 and Jan 6 run status.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "samson-stomp-romp-5k-2-mile-1-mile-at-the-zoo-2027-01-17",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "10001 W Bluemound Rd",
+  "city": "Milwaukee",
+  "zip": "53226",
+  "hours_text": "Sunday, January 17, 2027: 5K Competitive Run 9:30 a.m.; 2-Mile Fun Run/Walk 10:15 a.m.; 1-Mile Romp for Children 10:45 a.m.; race-day registration 8-9 a.m.",
+  "open_after_8pm": false,
+  "latest_close_time": "morning event",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Pre-registration 5K/2-Mile $35 per participant; 5K Team Member $30; 1-Mile $20; race-day 5K/2-Mile $40 including parking. 'Entry fees include a long-sleeved T-shirt, Zoo admission, beverage, snack, and parking.' Online pre-registration closes noon Wednesday, January 13, 2027.",
+  "min_price_usd": 20,
+  "max_price_usd": 40,
+  "pricing_basis": "per person",
+  "age_restriction": "Runners and walkers of all ages are invited; 1-Mile is 'Romp for Children'",
+  "reservations_required": true,
+  "date": "2027-01-17",
+  "start_time": "09:30",
+  "end_time": "11:30",
+  "availability_status": "limited",
+  "january_2027_special": "Samson Stomp & Romp presented by Prairie Farms Dairy; 'The 5K race is limited to 1,500 participants'",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://milwaukeezoo.org/visit/upcoming-events/samson-stomp/",
+  "menu_url": null,
+  "booking_url": "https://tickets.milwaukeezoo.org/webstore/shop/viewItems.aspx?cg=61&c=62",
+  "sources": [
+   {
+    "url": "https://milwaukeezoo.org/visit/upcoming-events/samson-stomp/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "address",
+     "booking_url",
+     "availability_status"
+    ],
+    "note": "Zoo event page: race-day registration 'Sunday, January 17, 2027' 8-9 a.m.; start times; fees; online close Wed Jan 13, 2027 noon; 5K cap 1,500; address 10001 W Bluemound Rd 53226"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Milwaukee County Zoo's page dates the Samson Stomp to Sunday, January 17, 2027 with 9:30/10:15/10:45 am starts, $20-$40 fees including zoo admission, and online registration closing Jan 13, 2027.",
+  "assumptions_or_gaps": "End time estimated from start times (not stated). Sold-out status unknown (5K capped at 1,500).",
+  "confidence": "high",
+  "notes": "'Beverage' included is unspecified.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "wilson-park-ice-arena-public-skate-2027-01-01",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "4001 S. 20th St.",
+  "city": "Milwaukee",
+  "zip": "53211 (as printed on page; likely 53221)",
+  "hours_text": "Regular public skate: Monday-Friday Noon-2:30 p.m.; Saturday 2:30-4:30 p.m. Holiday schedule Dec 21, 2026-Jan 3, 2027: Fri Jan 1 Noon-3 p.m. and 3:30-6:30 p.m.; Sat Jan 2 2:30-4:30 p.m.; Sun Jan 3 Closed.",
+  "open_after_8pm": false,
+  "latest_close_time": "6:30 PM Jan 1",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Adult (18-59) $6.75; Junior (17 & under) $5.00; Senior (60+) $5.00; skate rental $3.75 per pair; 10-visit pass $62.15 adult / $44.56 junior-senior",
+  "min_price_usd": 5,
+  "max_price_usd": 10.5,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-01-01",
+  "start_time": "12:00",
+  "end_time": "18:30",
+  "availability_status": "open",
+  "january_2027_special": "Upcoming Extended Open Skate Hours for the holiday period incl. New Year's Day two sessions (Noon-3, 3:30-6:30)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://county.milwaukee.gov/EN/Parks/Explore/Community-Centers/Wilson-Ice-Arena",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://county.milwaukee.gov/EN/Parks/Explore/Community-Centers/Wilson-Ice-Arena",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "hours_text"
+    ],
+    "note": "County Parks page: holiday schedule 'Dec. 21, 2026 to Jan. 3, 2027' with Fri Jan 1 Noon-3 and 3:30-6:30; admission and rental table; address 4001 S. 20th St., Milwaukee, WI 53211"
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Page prints ZIP 53211 for 4001 S. 20th St.; that ZIP is Shorewood/East Side, the arena is in the 53221 area. Not verified elsewhere.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Wilson Ice Arena's page lists public skate on Friday, January 1, 2027, noon-3 pm and 3:30-6:30 pm (holiday schedule), $6.75 adult admission and $3.75 skate rental.",
+  "assumptions_or_gaps": "Regular January schedule after Jan 3 assumed to be the posted weekday noon-2:30 schedule; Sunday regular hours not listed.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "lapham-peak-lighted-cross-country-ski-trails-snowmaking-loop-2027-01-06",
+  "result": "PARTIAL",
+  "operating_status": "seasonal",
+  "address": "W329 N846 County Hwy C",
+  "city": "Delafield",
+  "zip": "53018",
+  "hours_text": "Park 'Open Daily from 6am to 9pm'; 2.5-mile lighted loops lit Monday through Saturday until 9 PM (lights not on Sundays). Snowmaking 'usually starts from mid or late December (once it gets cold enough)'.",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Mon-Sat (lights)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "2027 Annual State Park Vehicle Sticker and 2027 Annual Trail Pass required (prices not on Friends page; '$13/night' daily sticker cited in junior series notes). Rental prices not listed.",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-01-06",
+  "start_time": null,
+  "end_time": "21:00",
+  "availability_status": null,
+  "january_2027_special": "2027 Candlelight Hike & Ski Saturday January 30, 2027, 5:00-8:30 pm (news item Dec 29, 2026); Lapham Loppet January 16, 2027; Wednesday Ski League",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://laphampeakfriends.org/skiing/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://laphampeakfriends.org/skiing/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "hours_text",
+     "address",
+     "price_text",
+     "january_2027_special"
+    ],
+    "note": "Friends ski page: 1.5-1.6 mi machine-made snow near Evergreen Trailhead; lighted loops Mon-Sat until 9 PM; snowmaking mid/late Dec; 2026-27 trail map uploaded Dec 2026; W329 N846 County Hwy C, Delafield 53018"
+   },
+   {
+    "url": "https://laphampeakfriends.org/skirentals/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Ski rentals: Nordic Specialists at the Evergreen Shelter 'When we have snow'; hours/prices on vendor site (not read)"
+   },
+   {
+    "url": "https://laphampeakfriends.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "january_2027_special",
+     "hours_text"
+    ],
+    "note": "Home: Dec 29, 2026 news items (Candlelight Jan 30, 2027; First Day Hike Jan 1); park open daily 6am-9pm"
+   },
+   {
+    "url": "https://laphampeaksnowmaking.org/trail-conditions/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "Trail conditions report did not render ('Loading...'); current snowmaking status unknown"
+   },
+   {
+    "url": "https://laphampeaksnowmaking.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [],
+    "note": "No dated December 2026 status; '2.5mi Lit Night Trails', night skiing to 9pm"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Friends of Lapham Peak pages (updated Dec 29, 2026) describe lighted loops lit Mon-Sat until 9 PM, a snowmaking loop that typically opens mid/late December, on-site rentals by Nordic Specialists when there is snow, and 2027 sticker/trail pass requirements. Jan 6, 2027 is a Wednesday (lights on).",
+  "assumptions_or_gaps": "Whether the snowmaking loop is open as of Dec 30, 2026 could not be read (JS-only conditions page). Rental hours/prices and trail pass prices not seen. Packet's 'Nordic Specialists' vendor matches the Friends page.",
+  "confidence": "medium",
+  "notes": "Season-dependent; editor should check laphampeaksnowmaking.org/trail-conditions in a browser.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "first-day-hike-lapham-peak-ice-age-trail-alliance-2027-01-01",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "Mike Fort Shelter, Homestead Hollow, W329N846 Cty Hwy C",
+  "city": "Delafield",
+  "zip": "53018",
+  "hours_text": "Friday, January 1, 2027, 11:00 am - 2:00 pm",
+  "open_after_8pm": false,
+  "latest_close_time": "2:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Hikes are free; 'a park sticker or day pass is required for entrance to Lapham Peak'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-01-01",
+  "start_time": "11:00",
+  "end_time": "14:00",
+  "availability_status": "open",
+  "january_2027_special": "Three guided loops (1-mile stroller-friendly paved, ~3-mile, ~4-mile), then bonfire, hot chocolate and cookies; organizer Waukesha/Milwaukee Chapter of the Ice Age Trail Alliance; 'Event may be canceled due to inclement weather'",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://dnr.wisconsin.gov/events/132561",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://dnr.wisconsin.gov/events/132561",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "january_2027_special"
+    ],
+    "note": "DNR event page: 'Friday, January 1, 2027', 11:00 am-2:00 pm, Mike Fort Shelter, Homestead Hollow, W329N846 Cty Hwy C, Delafield 53018; free with park sticker/day pass; weather-dependent"
+   },
+   {
+    "url": "https://laphampeakfriends.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time"
+    ],
+    "note": "Friends home news Dec 29, 2026: IATA hikes 'starting at 11am on January 1st' with three length options and bonfire"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Wisconsin DNR event page dates the Lapham Peak First Day Hike to Friday, January 1, 2027, 11 am-2 pm from the Mike Fort Shelter; free with park admission; corroborated by Friends of Lapham Peak news dated Dec 29, 2026.",
+  "assumptions_or_gaps": "Park sticker price not on page. No registration needed (none listed).",
+  "confidence": "high",
+  "notes": "Weather-dependent.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "havenwoods-state-forest-first-day-hikes-and-january-2027-pro-2027-01-01",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "6141 N. Hopkins St.",
+  "city": "Milwaukee",
+  "zip": "53209",
+  "hours_text": "Friday, January 1, 2027: guided hikes 7:00-8:00 am and 10:00-11:00 am",
+  "open_after_8pm": false,
+  "latest_close_time": "11:00 AM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-01-01",
+  "start_time": "07:00",
+  "end_time": "11:00",
+  "availability_status": "open",
+  "january_2027_special": "First Day Hikes - Havenwoods State Forest: 'Celebrate the first day of 2027 with a guided hike'; campfire afterward; led by Havenwoods Staff; weather-dependent",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://dnr.wisconsin.gov/events/132671",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://dnr.wisconsin.gov/events/132671",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "january_2027_special"
+    ],
+    "note": "DNR event page: 'Friday, January 1, 2027', sessions 7:00-8:00 am and 10:00-11:00 am; 6141 N. Hopkins St., Milwaukee 53209; cost not stated; contact DNRHavenwoods@wi.gov"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "DNR event page dates Havenwoods First Day Hikes to Friday, January 1, 2027 at 7 am and 10 am from 6141 N. Hopkins St., Milwaukee 53209.",
+  "assumptions_or_gaps": "Cost not stated (Havenwoods admission not asserted). The packet's other 'January 2027 programs (incl. Winter Break Milwaukee)' were not seen on any page read.",
+  "confidence": "high",
+  "notes": "Only the Jan 1 hikes are confirmed; drop or separately verify the other January programs.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "first-day-hike-harrington-beach-state-park-2027-01-01",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "531 County Highway D (meet at campfire ring behind Ansay Welcome Center)",
+  "city": "Belgium",
+  "zip": "53004",
+  "hours_text": "Friday, January 1, 2027, 12:00 - 2:00 pm",
+  "open_after_8pm": false,
+  "latest_close_time": "2:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'Park admission is required' (fee not stated)",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-01-01",
+  "start_time": "12:00",
+  "end_time": "14:00",
+  "availability_status": "open",
+  "january_2027_special": "Guided 2.5-3 mile hike with Amanda (Harrington Beach Hikers Meetup Group), hot cocoa and snacks at the campfire; organizer Friends of Harrington Beach State Park; weather-dependent",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://dnr.wisconsin.gov/events/132516",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://dnr.wisconsin.gov/events/132516",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "january_2027_special"
+    ],
+    "note": "DNR event page: 'Friday, January 1, 2027', 12:00-2:00 pm; campfire ring behind Ansay Welcome Center; 531 County Highway D, Belgium 53004; 'Park admission is required'"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "DNR event page dates the Harrington Beach First Day Hike to Friday, January 1, 2027, noon-2 pm, meeting behind the Ansay Welcome Center; park admission required.",
+  "assumptions_or_gaps": "Admission fee amount not on page; no registration listed.",
+  "confidence": "high",
+  "notes": "Weather-dependent.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "first-day-hike-kettle-moraine-state-forest-pike-lake-unit-2027-01-01",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "Amphitheater, 3250 Kettle Moraine Rd.",
+  "city": "Hartford",
+  "zip": "53027",
+  "hours_text": "Friday, January 1, 2027, 12:00 - 2:00 pm",
+  "open_after_8pm": false,
+  "latest_close_time": "2:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-01-01",
+  "start_time": "12:00",
+  "end_time": "14:00",
+  "availability_status": "open",
+  "january_2027_special": "Three guided options: 0.5-mile boardwalk loop, 2-mile green trail loop, 3-mile orange trail loop; bonfire at the end; DNR staff and Ice Age Trail Alliance; 'Only extreme (cold) temperatures or unsafe trail conditions would cancel the event'",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://dnr.wisconsin.gov/events/131521",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://dnr.wisconsin.gov/events/131521",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "january_2027_special"
+    ],
+    "note": "DNR event page: Friday, January 1, 2027, 12:00-2:00 pm; 'Meet at the amphitheater', 3250 Kettle Moraine Rd., Hartford 53027; contact Jessica Fossell 262-670-3400"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "DNR event page dates the Pike Lake Unit First Day Hike to Friday, January 1, 2027, noon-2 pm at the amphitheater, 3250 Kettle Moraine Rd., Hartford 53027.",
+  "assumptions_or_gaps": "Page does not mention a fee or vehicle sticker; not asserted either way.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "schlitz-audubon-nature-center-winter-trails-and-january-2027-2027-01-02",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1111 E. Brown Deer Road",
+  "city": "Milwaukee",
+  "zip": "53217",
+  "hours_text": "Building and trails 8:30am - 5:00pm Daily; closed New Year's Day (Jan 1, 2027)",
+  "open_after_8pm": false,
+  "latest_close_time": "5:00 PM (Illuminated Hike runs to 7:00 PM Jan 2)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Admission: Members free; Adult & Teen $12; Seniors 65+ & Military $10; Children 3-12 $8; 2 and under free. Jan 2 programs: Raptor Saturday: Winter Survival (free with membership tag; price not listed); Illuminated Hike $12.00-$18.00 (Sold Out). Guided Bird Hike Jan 10 $17-$23; Photo Club Hike Jan 9 free.",
+  "min_price_usd": 8,
+  "max_price_usd": 34,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": "2027-01-02",
+  "start_time": "13:00",
+  "end_time": "19:00",
+  "availability_status": "limited",
+  "january_2027_special": "Sat Jan 2, 2027: Raptor Saturday: Winter Survival 1:00-2:00 pm; Illuminated Hike 5:00-7:00 pm (SOLD OUT). Winter Sound Waves concerts Sundays Jan 3-Feb 7, 3-4 pm. Guided Bird Hike: Hardy Winter Residents Sun Jan 10 9-10:30 am ($17-$23, 9 tickets left). Photo Club Hike Sat Jan 9 9-10 am (free).",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.schlitzaudubon.org/",
+  "menu_url": null,
+  "booking_url": "https://www.schlitzaudubon.org/event/",
+  "sources": [
+   {
+    "url": "https://www.schlitzaudubon.org/event/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "availability_status",
+     "january_2027_special"
+    ],
+    "note": "Events listing: January 2, 2027 Raptor Saturday 1-2 pm and Illuminated Hike 5-7 pm $12-$18 'Sold Out'; January guided programs with 2027 dates and ticket counts"
+   },
+   {
+    "url": "https://www.schlitzaudubon.org/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Home: 1111 E. Brown Deer Road, Milwaukee 53217; 8:30am-5:00pm daily; admission table; closed New Year's Day; Winter Sound Waves Jan 3, 10, 17, 2027"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Schlitz Audubon's site shows trails open daily 8:30-5 with $12 adult admission and lists January 2, 2027 programs (Raptor Saturday 1-2 pm; Illuminated Hike 5-7 pm, sold out) plus other dated January 2027 guided programs.",
+  "assumptions_or_gaps": "Snowshoe rental not mentioned on pages read. Raptor Saturday price for non-members not shown.",
+  "confidence": "high",
+  "notes": "Illuminated Hike on Jan 2 is sold out; list trails/admission and the open programs instead.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "trails-aglow-night-hikes-at-riveredge-nature-center-2027-01-08",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "4458 County Hwy Y",
+  "city": "Saukville",
+  "zip": "53080",
+  "hours_text": "Fridays 4:30 PM - 8:00 PM ('Arrive anytime before 7:30 PM'); 2027 dates Jan 8 (S'mores Night), Jan 15 (Game Night), Jan 22 (Wolf Moon), Jan 29 (Music in Nature), Feb 5, Feb 12",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Fri",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'The program is free for all.' Snowshoe rental $10 per person per hour for non-members, free for Members (requires 6+ inches of snow). Hot cocoa and campfire included.",
+  "min_price_usd": 0,
+  "max_price_usd": 10,
+  "pricing_basis": "free",
+  "age_restriction": "All ages welcome; children must be accompanied by an adult",
+  "reservations_required": false,
+  "date": "2027-01-08",
+  "start_time": "16:30",
+  "end_time": "20:00",
+  "availability_status": "open",
+  "january_2027_special": "Trails Aglow: S'mores Night, Friday January 8, 2027; 1.5-mile luminary-lit self-guided trail on foot, skis or snowshoes; 'Pre-registration is not required, but helpful'; 'Event may be altered/canceled due to weather conditions'",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.riveredgenaturecenter.org/trails-aglow/",
+  "menu_url": null,
+  "booking_url": "https://riveredgenaturecenter.org/event/trails-aglow-smores-night-2027/",
+  "sources": [
+   {
+    "url": "https://www.riveredgenaturecenter.org/trails-aglow/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "hours_text",
+     "price_text",
+     "address",
+     "january_2027_special"
+    ],
+    "note": "Series page: 2027 Friday dates Jan 8-Feb 12 with themes; 4:30-8:00 PM; free; snowshoe rental $10/hr non-members; 4458 County Hwy Y, Saukville 53080"
+   },
+   {
+    "url": "https://riveredgenaturecenter.org/event/trails-aglow-smores-night-2027/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "age_restriction",
+     "reservations_required"
+    ],
+    "note": "Event page: Friday, January 8, 2027, 4:30-8:00 pm; 'The program is free for all'; pre-registration not required; all ages; hot cocoa and fire"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Riveredge's own pages date Trails Aglow S'mores Night to Friday, January 8, 2027, 4:30-8 pm at 4458 County Hwy Y, Saukville; free for all, with $10/hr snowshoe rental for non-members.",
+  "assumptions_or_gaps": "Snowshoeing depends on 6+ inches of snow; event may be altered by weather.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "retzer-nature-center-snowshoe-rentals-and-trails",
+  "result": "PARTIAL",
+  "operating_status": "seasonal",
+  "address": "S14W28167 Madison St",
+  "city": "Waukesha",
+  "zip": "53188",
+  "hours_text": "Environmental Learning Center: Mon-Fri 8 a.m.-4:30 p.m.; Saturday 10 a.m.-3 p.m.; Sunday Closed. Trails 6:00 a.m.-10:00 p.m. (rules section says sunrise to 10 p.m.). ELC closed Dec 31, Jan 1, Jan 2, Jan 3 (trails remain open).",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM trails",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Snowshoe rental $7 per pair for a 4-hour rental; $11 per pair day rental, 'available daily during the Learning Center Building Hours (pending conditions)', first-come first-served. Park Alerts page currently states 'Snowshoe rentals are not available.' 'Beginning January 1, 2027, all Retzer users must purchase an annual membership or daily permit' (price not stated).",
+  "min_price_usd": 7,
+  "max_price_usd": 11,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "New vehicle permit requirement starts January 1, 2027 at Retzer (annual membership or daily permit; pricing not on pages read)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshacounty.gov/retzer/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/parks-and-trails/winter-activities/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text",
+     "hours_text",
+     "offering_confirmed"
+    ],
+    "note": "Winter Activities: Retzer snowshoe rentals $7/4hr, $11/day, during Learning Center hours Mon-Fri 8-4:30, Sat 10-3, pending conditions; no snow-depth rule stated"
+   },
+   {
+    "url": "https://www.waukeshacounty.gov/retzer/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "january_2027_special"
+    ],
+    "note": "Retzer page: S14W28167 Madison St, Waukesha 53188; office hours; trails 6 a.m.-10 p.m.; 'Beginning January 1, 2027, all Retzer users must purchase an annual membership or daily permit'"
+   },
+   {
+    "url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/parks-and-trails/park-alerts/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "operating_status",
+     "hours_text"
+    ],
+    "note": "Park Alerts: 'Snowshoe rentals are not available' (offered 'as conditions allow'); ELC closed Dec 24-27 and Dec 31-Jan 3 (no year printed); XC ski trails at Menomonee/Minooka 'Closed', last updated 4/1/26"
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Packet lists snowshoe rentals as the offering; the county's Park Alerts page currently says 'Snowshoe rentals are not available' (conditions-dependent). Also a new paid permit requirement begins Jan 1, 2027, so the listing is not fully free.",
+    "material": true
+   }
+  ],
+  "confirmed_facts": "Retzer Nature Center (S14W28167 Madison St, Waukesha 53188) publishes trail hours 6am-10pm, Learning Center hours, snowshoe rental rates ($7/4hr, $11/day) and a notice that rentals are currently not available; a vehicle membership/daily permit is required starting Jan 1, 2027.",
+  "assumptions_or_gaps": "Permit prices not on the pages read. Alerts page dates are not year-stamped. Snow conditions as of Dec 30, 2026 unknown.",
+  "confidence": "medium",
+  "notes": "Verify rental availability and the new 2027 permit cost by phone before publishing.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ },
+ {
+  "id": "sunburst-winter-sports-park-snow-tubing",
+  "result": "PARTIAL",
+  "operating_status": "seasonal",
+  "address": "8355 Prospect Dr",
+  "city": "Kewaskum",
+  "zip": "53040",
+  "hours_text": "Tubing (standard): Sunday 9:30am-7:30pm; Monday-Wednesday Closed; Thursday 4pm-8pm; Friday 12pm-9:30pm; Saturday 9:30am-9:30pm. Holiday (Dec 19-Jan 2): 9:30am-9:30pm daily; NYE 9:30am-8pm with fireworks 9pm. 'Above hours and rates are subject to change with weather and hill conditions.'",
+  "open_after_8pm": true,
+  "latest_close_time": "9:30 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Standard: $30 purchased the day before, $40 day-of (Thu-Sun); Holiday: $30 day-before, $35 day-of; tube and lift included; sessions 3-4 hours. Online shop shows $30 ('Save 25%') for Jan 1-3 and Jan 7-9, 2027, $40 today (Dec 30); Jan 4-6 'Not Available Online'.",
+  "min_price_usd": 30,
+  "max_price_usd": 40,
+  "pricing_basis": "per person",
+  "age_restriction": "All riders are recommended to be 42\" tall; waivers required before ticket purchase",
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://skisunburst.com/snow-tubing/",
+  "menu_url": null,
+  "booking_url": "https://shop.skisunburst.com/tubing",
+  "sources": [
+   {
+    "url": "https://skisunburst.com/snow-tubing/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text",
+     "hours_text",
+     "age_restriction",
+     "address"
+    ],
+    "note": "Snow tubing page: prices, holiday/standard sessions, 42in recommendation, waivers; but page text also says 'We're closed-thanks for a great season!' (appears stale)"
+   },
+   {
+    "url": "https://shop.skisunburst.com/tubing",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "price_text",
+     "operating_status",
+     "date"
+    ],
+    "note": "Ticket shop calendar: Dec 30 (today) $40; Dec 31, Jan 1-3, Jan 7-9, 2027 $30 'Save 25%'; Jan 4-6 'Not Available Online'; JS-driven, time slots not rendered; not purchased"
+   },
+   {
+    "url": "https://skisunburst.com/contact/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "hours_text",
+     "address"
+    ],
+    "note": "Contact/hours: tubing hours by day; ski hours; 8355 Prospect Dr, Kewaskum 53040"
+   },
+   {
+    "url": "https://skisunburst.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "operating_status",
+     "alcohol_served"
+    ],
+    "note": "Home: January 2027 race calendar (Jan 2, 3, 9, 10, 11); NYE fireworks Dec 31 9-10pm; bar mentioned ('Bar opens at 5:30pm' under summer hours)"
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Snow-tubing page text says 'We're closed-thanks for a great season!' while the ticket shop is selling tubing tickets for Dec 30-Jan 9, 2027 and the home page lists January 2027 events. The closed banner appears to be stale copy.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Sunburst (8355 Prospect Dr, Kewaskum 53040) publishes tubing hours and $30-$40 session pricing, and its ticket shop lists tubing dates through Jan 9, 2027 at $30 advance; a bar operates on site.",
+  "assumptions_or_gaps": "Could not read a dated snow report confirming the 2026-27 tubing season is open today; the 'We're closed' sentence on the tubing page conflicts with live ticket sales. Session times not rendered.",
+  "confidence": "medium",
+  "notes": "Editor should confirm season status via phone 262.626.8404 or the shop in a browser.",
+  "verified_at": "2026-12-30T08:50:00-06:00"
+ }
+]

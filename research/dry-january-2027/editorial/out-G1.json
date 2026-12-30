@@ -1,0 +1,903 @@
+[
+ {
+  "id": "brookfield-public-library-january-2027-adult-programs",
+  "name": "Brookfield Public Library",
+  "venue": null,
+  "categoryLabel": "Library programs",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Thu. 9 a.m. to 9 p.m.; Sat. 9 a.m. to 5 p.m.; Sun. 1 to 4 p.m.",
+  "description": "Brookfield Public Library stays open until 9 p.m. Monday through Thursday, which makes it a reliable free weeknight in January. The adult calendar for Jan. 5 to 16 lists At Knit's End, a Libby digital downloads class, three book groups, Fiber Arts Fanatics and an annual magazine sale, with no fees listed. Later in the month come Brain Club on Jan. 21 and a Seed Swap on Jan. 23.",
+  "featured": "At Knit's End on Tue., Jan. 5, noon to 3 p.m., and the Annual Magazine Sale on Sat., Jan. 16, $2 a bundle.",
+  "price": "No fee listed for adult programs; magazine sale $2 a bundle",
+  "duration": null,
+  "age": "Adult programs; the Jan. 15 cocoa Sip & Paint is for ages 10 to 17",
+  "included": null,
+  "reservations": "Drop-in; no registration indicated for adult programs",
+  "alcoholNote": "No alcohol is sold.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Free evenings",
+   "Book clubs",
+   "Fiber arts",
+   "Budget"
+  ],
+  "tip": "Closed Fri., Jan. 1; regular Friday hours were not confirmed online, so check the calendar before a Friday visit.",
+  "statusLabel": null,
+  "special": {
+   "text": "Adult programs Jan. 5 to 16: At Knit's End, Digital Downloads, three book groups, Fiber Arts Fanatics and the Jan. 16 Annual Magazine Sale ($2 a bundle)."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "brown-deer-public-library-january-2027-adult-programs-2027-01-12",
+  "name": "Silent Book Club",
+  "venue": "Brown Deer Public Library",
+  "categoryLabel": "Library program",
+  "dateLabel": "Tue., Jan. 12 · 5:30 to 6:30 p.m.",
+  "time": "5:30 to 6:30 p.m.",
+  "hours": null,
+  "description": "Silent Book Club at Brown Deer Public Library is an hour of reading in company on Tuesday, Jan. 12, from 5:30 to 6:30 p.m., with no fee listed and no RSVP needed. Bring whatever you are reading. The library rounds out the month with Get Organized! on Jan. 7 and a Thrive wellness workshop on Jan. 14, both 5:30 to 6:30 p.m. with RSVP, plus Relax and Refresh Kits on Jan. 8.",
+  "featured": "Silent Book Club: bring your own book and read in company for an hour.",
+  "price": "No fee listed",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Drop-in for Silent Book Club; RSVP for the Jan. 7 and Jan. 14 workshops",
+  "alcoholNote": "No alcohol is served.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Silent reading",
+   "Wellness",
+   "Free evening",
+   "Solo"
+  ],
+  "tip": "RSVP for the Jan. 7 and Jan. 14 workshops; holiday closures were not posted, so check the calendar.",
+  "statusLabel": null,
+  "special": {
+   "text": "Silent Book Club Jan. 12, 5:30 to 6:30 p.m.; Get Organized! Jan. 7 and Thrive wellness workshop Jan. 14, both 5:30 to 6:30 p.m. with RSVP; Relax and Refresh Kits Jan. 8."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "cedarburg-art-museum",
+  "name": "Cedarburg Art Museum",
+  "venue": null,
+  "categoryLabel": "Art museum",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Wed. to Sat. 10 a.m. to 4 p.m.; Sun. noon to 4 p.m.",
+  "description": "Cedarburg Art Museum fills a historic mansion in downtown Cedarburg with rotating exhibitions, and admission is free during regular exhibitions with a suggested $10 donation. It is a quiet daytime date or solo stop, open Wednesday through Saturday 10 a.m. to 4 p.m. and Sunday noon to 4 p.m. January is tight: the museum is closed Jan. 1 and again Jan. 6 to 17 for exhibition changeover, so the open days are Jan. 2 and 3 and Jan. 20 to 31.",
+  "featured": "'Twas the Night Before Christmas, on view through Jan. 3 (ticketed admission reservations).",
+  "price": "Free during regular exhibitions; $10 suggested donation per person",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in; the holiday exhibit through Jan. 3 uses admission reservations",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Daytime date",
+   "Solo",
+   "Art",
+   "Free"
+  ],
+  "tip": "Closed Jan. 1 and Jan. 6 to 17; open January days are Jan. 2 and 3 and Jan. 20 to 31, so plan for the back half of the month.",
+  "statusLabel": "Closed Jan. 6 to 17",
+  "special": {
+   "text": "'Twas the Night Before Christmas exhibition runs through Jan. 3; the museum closes Jan. 6 to 17 for exhibition changeover and building maintenance."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "cedarburg-public-library-winter-reading-program-2027",
+  "name": "Cedarburg Public Library",
+  "venue": null,
+  "categoryLabel": "Winter reading program",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Wed. 9:30 a.m. to 8 p.m.; Sat. 9:30 a.m. to 4 p.m.; Sun. noon to 4 p.m.",
+  "description": "Cedarburg Public Library's all-ages Winter Reading Program runs Jan. 2 to Feb. 28 and asks nothing of adults but reading. There is no registration for the adult track; turn in a Patron Pick review sheet and you are entered in the weekly Monday drawing for a $5 Fiddleheads gift card, with a grand prize drawing March 1. The library is open until 8 p.m. Monday through Wednesday, a free evening anchor for the month.",
+  "featured": "Turn in a Patron Pick Review Sheet for the Monday $5 Fiddleheads gift card drawing.",
+  "price": "No cost listed; adults need no registration",
+  "duration": null,
+  "age": "All ages; tracks for 0 to 5, 6 to 11, teens 12 to 18 and adults",
+  "included": null,
+  "reservations": "No registration for adults; just read and share",
+  "alcoholNote": "No alcohol is sold.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Solo",
+   "Readers",
+   "Families",
+   "Free"
+  ],
+  "tip": "Closed Dec. 31 and Jan. 1; Thursday and Friday hours were not posted during the holiday week.",
+  "statusLabel": null,
+  "special": {
+   "text": "Winter Reading Program Jan. 2 to Feb. 28: adults turn in Patron Pick review sheets for weekly $5 Fiddleheads gift card drawings on Mondays; grand prize drawing March 1."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "elm-grove-public-library-january-2027-programs",
+  "name": "Elm Grove Public Library",
+  "venue": null,
+  "categoryLabel": "Library programs",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Thu. 10 a.m. to 8:30 p.m.",
+  "description": "Elm Grove Public Library offers a free matinee and an evening art talk in the first half of January, plus a Winter Reading Program that runs Jan. 11 to March 5. First Friday Films screens Pressure on Jan. 8 from 1 to 3 p.m., free with popcorn and water provided and no RSVP. On Tuesday, Jan. 12, a 6:30 p.m. talk covers Bruegel's seasonal portrayals of life, and teens and adults in the reading program aim for 32 hours.",
+  "featured": "First Friday Films: Pressure, Fri., Jan. 8, 1 to 3 p.m., with popcorn and water provided.",
+  "price": "First Friday Films free admission; no fees listed for other programs",
+  "duration": "Film runs 100 minutes",
+  "age": "Film and art talk are adult programs; Winter Reading Program is all ages",
+  "included": null,
+  "reservations": "Drop-in; First Friday Films need no RSVP",
+  "alcoholNote": "No alcohol is sold.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Free matinee",
+   "Art talk",
+   "Families",
+   "Budget"
+  ],
+  "tip": "Closed Jan. 1 and 2, reopening Mon., Jan. 4 at 10 a.m.; weekend hours were not confirmed online, so call (262) 782-6717 first.",
+  "statusLabel": "Reopens Jan. 4",
+  "special": {
+   "text": "Winter Reading Program Jan. 11 to March 5 (teens and adults aim for 32 hours); First Friday Films shows Pressure Jan. 8, 1 to 3 p.m.; Bruegel art talk Jan. 12, 6:30 p.m."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "franklin-public-library-january-2027-programs",
+  "name": "Franklin Public Library",
+  "venue": null,
+  "categoryLabel": "Library programs",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Thu. 9 a.m. to 8 p.m.; Fri. 9 a.m. to 5 p.m.; Sat. 9 a.m. to 4 p.m.; Sun. 1 to 4 p.m.",
+  "description": "Franklin Public Library states plainly that its events are free and open to the public, and the first full week of January is busy. Color Club meets Tuesday, Jan. 5, from 6 to 7:30 p.m. in the CreateSpace, a classic movie matinee shows Gaslight on Thursday, Jan. 7, from 1 to 3 p.m., Sewing with Barb follows that afternoon, and the English Conversation Club gathers Saturday, Jan. 9, from 10 to 11:30 a.m. The building is open until 8 p.m. Monday through Thursday.",
+  "featured": "Classic Movie Matinee: Gaslight, Thu., Jan. 7, 1 to 3 p.m.",
+  "price": "Free; events are free and open to the public",
+  "duration": null,
+  "age": "Mixed; Teen Nerf Wars is grades 6 to 12",
+  "included": null,
+  "reservations": "Drop-in; registration sometimes requested",
+  "alcoholNote": "No alcohol is sold.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Weeknight",
+   "Crafts",
+   "Teens",
+   "Families"
+  ],
+  "tip": "Closed Dec. 31 and Jan. 1; the online calendar only showed through Jan. 9, so check the January PDF calendar for later dates.",
+  "statusLabel": null,
+  "special": {
+   "text": "Color Club Jan. 5, 6 to 7:30 p.m.; Gaslight matinee Jan. 7, 1 to 3 p.m.; Sewing with Barb Jan. 7, 1:30 to 4 p.m.; English Conversation Club Jan. 9, 10 to 11:30 a.m."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "boerner-botanical-gardens-off-season-whitnall-park",
+  "name": "Boerner Botanical Gardens and Whitnall Park",
+  "venue": null,
+  "categoryLabel": "Botanical garden",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Gardens Mon. to Fri. 9 a.m. to 3 p.m.; closed Sat. and Sun. through April 30",
+  "description": "Boerner Botanical Gardens runs on off-season hours through April 30: Monday through Friday 9 a.m. to 3 p.m., closed weekends. The county page lists admission only for May through October, so the winter price is not posted. Surrounding Whitnall Park is the weekend play: a daytime sledding hill near the clubhouse at 6751 S. 92nd St., and cross-country ski and snowshoe rentals there Saturday and Sunday 10 a.m. to 5 p.m. when trails are open, with a fire and hot chocolate.",
+  "featured": "Hot chocolate by the fire at the Whitnall Park Clubhouse, weekends when the trails are open.",
+  "price": null,
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in",
+  "alcoholNote": null,
+  "naOptions": [
+   {
+    "name": "Hot chocolate",
+    "price": null,
+    "note": "At Whitnall Park Clubhouse, weekends when trails are open",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": null,
+  "goodFor": [
+   "Winter walk",
+   "Quiet",
+   "Budget"
+  ],
+  "tip": "The gardens are closed weekends all winter and the Garden House locks an hour before closing; off-season admission is not posted, so ask before you go.",
+  "statusLabel": "Weekdays only",
+  "special": null,
+  "ctaLabels": {
+   "official": "Details",
+   "booking": null
+  }
+ },
+ {
+  "id": "kenosha-harbormarket-indoor-winter-market",
+  "name": "Kenosha HarborMarket",
+  "venue": null,
+  "categoryLabel": "Indoor winter market",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Saturdays 9 a.m. to 1 p.m., Jan. 9 to April 17",
+  "description": "Kenosha HarborMarket moves indoors to the Reuther High School gymnasium for its 2026-27 season, Saturdays 9 a.m. to 1 p.m. from Jan. 9 through April 17. January dates are Jan. 9, 16, 23 and 30, with food, produce and artisan vendors filling the gym. Admission is not stated on the market's site. It is a drive from Milwaukee, which makes it a solid Saturday-morning outing for families who want somewhere to be.",
+  "featured": null,
+  "price": null,
+  "duration": "4 hours per Saturday",
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Saturday morning",
+   "Families",
+   "Local food",
+   "Drive-worthy"
+  ],
+  "tip": "Check the market's Facebook page on inclement-weather Saturdays before driving down.",
+  "statusLabel": "Weather dependent",
+  "special": {
+   "text": "Indoor market Saturdays Jan. 9, 16, 23 and 30, 9 a.m. to 1 p.m.; the season runs through April 17. Check Facebook on bad-weather days."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "mequon-nature-preserve",
+  "name": "Mequon Nature Preserve",
+  "venue": null,
+  "categoryLabel": "Nature preserve",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Trails sunup to sundown daily; Education Center Mon. to Fri. 10 a.m. to 2 p.m. (Nov. to March)",
+  "description": "Mequon Nature Preserve is free, with six miles of trails open sunup to sundown every day of the year from three parking lots. In winter the Education Center is open Monday through Friday 10 a.m. to 2 p.m. Dogs are welcome on leash, and free all-terrain wheelchairs, including winter ski attachments, make the trails accessible. No January programs were posted, so this is a come-as-you-are winter hike rather than an event.",
+  "featured": "The six miles of trails from three lots, sunup to sundown.",
+  "price": "Free admission",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in; trails open daily",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Free winter hike",
+   "Accessible trails",
+   "Families",
+   "Dogs on leash"
+  ],
+  "tip": "Dogs are welcome on leash; free all-terrain wheelchairs with winter ski attachments are available. No snowshoe rental is mentioned.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "new-berlin-public-library-january-2027-programs",
+  "name": "New Berlin Public Library",
+  "venue": null,
+  "categoryLabel": "Library programs",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Wed. 9 a.m. to 9 p.m.; Sat. 9 a.m. to 5 p.m.; Sun. 1 to 4 p.m.",
+  "description": "New Berlin Public Library is open until 9 p.m. Monday through Wednesday, and its early-January calendar carries two programs on Thursday, Jan. 7, with no cost listed. Novel Suspects, a true crime book club for adults, meets 6:30 to 7:30 p.m. in the Heritage Room; there is no discussion this month, so bring a dish or treat to share. Earlier that day, a virtual author talk with Jeff Kinney runs 3 to 4 p.m. for children through adults.",
+  "featured": "Novel Suspects on Jan. 7; bring a dish or treat to share, since there is no discussion this month.",
+  "price": "No cost listed",
+  "duration": null,
+  "age": "Adults for Novel Suspects; the Jeff Kinney virtual talk is for children through adults",
+  "included": null,
+  "reservations": null,
+  "alcoholNote": "No alcohol is sold.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Free weeknight",
+   "Book club",
+   "Families"
+  ],
+  "tip": "Closed Dec. 31 and Jan. 1; the elevator is out of service (Heritage Room access), and posted Thursday hours conflict with the Jan. 7 club, so confirm first.",
+  "statusLabel": null,
+  "special": {
+   "text": "Novel Suspects true crime book club Jan. 7, 6:30 to 7:30 p.m., Heritage Room (no discussion this month; bring a dish to share); Jeff Kinney virtual talk Jan. 7, 3 p.m."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "oconomowoc-public-library-free-january-2027-adult-programs-2027-01-04",
+  "name": "Adult Writing Group",
+  "venue": "Oconomowoc Public Library",
+  "categoryLabel": "Library program",
+  "dateLabel": "Mon., Jan. 4 · 6 to 8 p.m.",
+  "time": "6 to 8 p.m.",
+  "hours": null,
+  "description": "Oconomowoc Public Library states that its programs are free and open to the public, and January opens with an adult Writing Group on Monday, Jan. 4, from 6 to 8 p.m. in the Spaulding Conference Room, with no registration marked. The January Reading Challenge begins the same day for children through adults. The first two weeks stay full: an Edward Hopper talk Jan. 5, Drawing & Doodles Jan. 6 and 7, Papercraft Party Jan. 11, StrongBodies Jan. 12 and Diamond Drop-in Jan. 13.",
+  "featured": "Writing Group, Mon., Jan. 4, 6 to 8 p.m., with no registration marked.",
+  "price": "Free; library programs are free and open to the public",
+  "duration": null,
+  "age": "Adults; the January Reading Challenge is open to children, tweens, teens and adults",
+  "included": null,
+  "reservations": "Writing Group lists no registration; some January classes require it",
+  "alcoholNote": "No alcohol is sold.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Free weeknight",
+   "Creative classes",
+   "Book clubs",
+   "Sober evenings"
+  ],
+  "tip": "Closed Dec. 31 and Jan. 1; the Hopper talk, Drawing & Doodles and StrongBodies require registration and some classes are already waitlisted, so sign up early.",
+  "statusLabel": null,
+  "special": {
+   "text": "Writing Group Jan. 4, 6 to 8 p.m.; January Reading Challenge starts Jan. 4; Edward Hopper talk Jan. 5 and Drawing & Doodles Jan. 6 and 7 (registration required)."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "shorewood-public-library-dungeon-crawl-classics-for-adults-2027-01-07",
+  "name": "Intro to Dungeon Crawl Classics",
+  "venue": "Shorewood Public Library",
+  "categoryLabel": "Tabletop RPG night",
+  "dateLabel": "Thu., Jan. 7 · 6 to 7:45 p.m.",
+  "time": "6 to 7:45 p.m.",
+  "hours": null,
+  "description": "Intro to Dungeon Crawl Classics is a tabletop role-playing night for adults at Shorewood Public Library on Thursday, Jan. 7, from 6 to 7:45 p.m. in the Library Program Room. It is an introductory session, and a follow-up on Jan. 14 at 6 p.m. covers running your own campaign. The event page lists no cost or registration requirement, so plan to arrive with an open evening and nothing to buy.",
+  "featured": "The Jan. 14 follow-up at 6 p.m. on running your own campaign.",
+  "price": null,
+  "duration": null,
+  "age": "Adults",
+  "included": null,
+  "reservations": null,
+  "alcoholNote": "No alcohol is sold.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Tabletop RPG",
+   "Adults",
+   "Weeknight"
+  ],
+  "tip": "Registration, cost and capacity were not posted; check the event page before you go. Library closed Dec. 31 and Jan. 1.",
+  "statusLabel": null,
+  "special": {
+   "text": "Intro to Dungeon Crawl Classics Jan. 7, 6 to 7:45 p.m.; follow-up session Jan. 14 at 6 p.m. on running your own campaign."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "shorewood-winter-farmers-market-2027-01-03",
+  "name": "Shorewood Winter Farmers Market",
+  "venue": "The Atrium",
+  "categoryLabel": "Winter farmers market",
+  "dateLabel": "Sun., Jan. 3 · 10 a.m. to 2 p.m.",
+  "time": "10 a.m. to 2 p.m.",
+  "hours": null,
+  "description": "Shorewood Winter Farmers Market returns to The Atrium at 2107 E. Capitol Dr. for its 2027 season, Sundays 10 a.m. to 2 p.m. from Jan. 3 through March 21. It is an indoor Sunday outing for local food, and the organizer's newsletter carries weekly musician updates. Admission is not stated, and the 2027 vendor list had not been posted when we checked.",
+  "featured": null,
+  "price": null,
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Sunday outing",
+   "Budget",
+   "Local food",
+   "Live music"
+  ],
+  "tip": "The market repeats every Sunday through March 21; the 2027 vendor list was not posted yet, so check the site the week you go.",
+  "statusLabel": null,
+  "special": {
+   "text": "2027 winter market runs Sundays Jan. 3 to March 21, 10 a.m. to 2 p.m., at The Atrium."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "waukesha-county-museum-museum-days-5-admission-coffee-with-t-2027-01-21",
+  "name": "Museum Days",
+  "venue": "Waukesha County Museum",
+  "categoryLabel": "Museum discount days",
+  "dateLabel": "Thu., Jan. 21 · 1 to 4 p.m.",
+  "time": "1 to 4 p.m.",
+  "hours": null,
+  "description": "Waukesha County Museum runs Museum Days from Thursday, Jan. 21, through Saturday, Jan. 30, with admission $5 per person against a regular adult rate of $10. It is a cheap, warm culture stop in downtown Waukesha, home to the Les Paul exhibit, open Wednesday through Friday 1 to 4 p.m. and Saturday 10 a.m. to 4 p.m. Earlier in the month, Coffee with the Curator runs Saturday, Jan. 9, 10:30 to 11:30 a.m., for the price of regular admission.",
+  "featured": "The Les Paul exhibit during $5 Museum Days, Jan. 21 to 30.",
+  "price": "$5 per person Jan. 21 to 30; regular admission $10 adults, $7 students, $5 ages 6 to 12, 5 and under free",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Cold-day date",
+   "Les Paul exhibit",
+   "Cheap culture"
+  ],
+  "tip": "The museum is closed for the holidays until it reopens Wed., Jan. 6; Jan. 30 is also Janboree, which lists free admission.",
+  "statusLabel": "$5 days Jan. 21 to 30",
+  "special": {
+   "text": "Museum Days: $5 admission Jan. 21 to 30; Coffee with the Curator Jan. 9, 10:30 to 11:30 a.m., for regular admission; Janboree Jan. 30 lists free admission."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Tickets"
+  }
+ },
+ {
+  "id": "waukesha-public-library-january-2027-programs-incl-jammin-ja-2027-01-30",
+  "name": "Jammin' JanBoree",
+  "venue": "Waukesha Public Library",
+  "categoryLabel": "Family library event",
+  "dateLabel": "Sat., Jan. 30 · 10 a.m. to 3:30 p.m.",
+  "time": "10 a.m. to 3:30 p.m.",
+  "hours": null,
+  "description": "Jammin' JanBoree at Waukesha Public Library is a Saturday of children's music programs on Jan. 30: Pint-Sized Polka 10 to 11 a.m. in Program Room A/B, DIY Musical Instruments 1 to 3 p.m. in Studio 321 and JanBoree Activities 1:30 to 3:30 p.m. Caregivers attend with children under 11. Adults have their own January slate, including Mental Health Matters and a lunch book club Jan. 12, Flirty Fiction Jan. 13, Quiet Book Club Jan. 19 and an 18+ Tabletop Gaming Night Jan. 20 with registration.",
+  "featured": "Pint-Sized Polka, 10 to 11 a.m. in Program Room A/B.",
+  "price": null,
+  "duration": null,
+  "age": "Children's programs; caregivers must attend with children under 11",
+  "included": [
+   "Pint-Sized Polka 10 to 11 a.m.",
+   "DIY Musical Instruments 1 to 3 p.m.",
+   "JanBoree Activities 1:30 to 3:30 p.m."
+  ],
+  "reservations": null,
+  "alcoholNote": "No alcohol is sold.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Kids",
+   "JanBoree weekend",
+   "Book clubs",
+   "Open late"
+  ],
+  "tip": "JanBoree is a children's event; caregivers must attend with kids under 11. Chef-in-Residence on Jan. 25 is already full. Closed Dec. 31 and Jan. 1.",
+  "statusLabel": "Family event",
+  "special": {
+   "text": "Jammin' JanBoree Jan. 30: Pint-Sized Polka 10 a.m., DIY Musical Instruments 1 p.m., activities 1:30 to 3:30 p.m. Adult book clubs Jan. 12 to 19; Tabletop Gaming Jan. 20."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "wauwatosa-public-library-january-2027-adult-programs",
+  "name": "Wauwatosa Public Library",
+  "venue": null,
+  "categoryLabel": "Library programs",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Thu. 9 a.m. to 8 p.m.; Fri. and Sat. 9 a.m. to 5 p.m.; Sun. 1 to 4 p.m.",
+  "description": "Wauwatosa Public Library's adult calendar for Jan. 7 to 14 reads like a dry-January starter kit: Yoga at the Library Thursday, Jan. 7, 5 to 5:45 p.m.; a drop-in Board Game morning Saturday, Jan. 9, 9 a.m. to 1 p.m.; the Come Write In writers' group and Intro to Drawing (registration required), both Monday, Jan. 11, 6 to 7:30 p.m.; and Great Decisions Thursday, Jan. 14, 10 a.m. to noon. No cost is listed, and the building is open until 8 p.m. Monday through Thursday.",
+  "featured": "Yoga at the Library, Thu., Jan. 7, 5 to 5:45 p.m.",
+  "price": null,
+  "duration": null,
+  "age": "Adults; Board Game day is ages 13 and up",
+  "included": null,
+  "reservations": "Board Game day is drop-in; Intro to Drawing requires registration",
+  "alcoholNote": "No alcohol is sold.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Yoga",
+   "Board games",
+   "Writers",
+   "Weeknight"
+  ],
+  "tip": "Intro to Drawing on Jan. 11 requires registration; only the first calendar page was read, so check the adult calendar for later January dates.",
+  "statusLabel": null,
+  "special": {
+   "text": "Yoga at the Library Jan. 7, 5 to 5:45 p.m.; Board Game day Jan. 9, 9 a.m. to 1 p.m.; writers' group and Intro to Drawing Jan. 11, 6 p.m.; Great Decisions Jan. 14, 10 a.m."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "west-allis-public-library-adult-programs",
+  "name": "West Allis Public Library",
+  "venue": null,
+  "categoryLabel": "Library programs",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Thu. 9:30 a.m. to 8:30 p.m.; Fri. and Sat. 9:30 a.m. to 5:30 p.m.; Sun. 1 to 5 p.m.",
+  "description": "West Allis Public Library is open until 8:30 p.m. Monday through Thursday and lists adult and senior programs in early January with no cost shown. Leisure Learners hosts Dr. Hribar on eye exams Tuesday, Jan. 5, 10:30 to 11:30 a.m. in the Constitution Room, and Popcorn & a Movie screens And Then There Were None on Friday, Jan. 8, 2 to 5:15 p.m. The Shear Joy fiber meetup (select Mondays, 6:30 p.m.) and Cult Classics Movie Club (select Mondays, 6 p.m.) recur through the month.",
+  "featured": "Popcorn & a Movie: And Then There Were None, Fri., Jan. 8, 2 to 5:15 p.m.",
+  "price": null,
+  "duration": null,
+  "age": "Adults and seniors",
+  "included": null,
+  "reservations": null,
+  "alcoholNote": "No alcohol is sold.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Movie club",
+   "Crafting meetup",
+   "Seniors",
+   "Open late"
+  ],
+  "tip": "Closes at 5 p.m. Dec. 31 and is closed Fri., Jan. 1; registration details were not shown on the calendar list, so check LibCal before you go.",
+  "statusLabel": null,
+  "special": {
+   "text": "Leisure Learners Jan. 5, 10:30 to 11:30 a.m.; Popcorn & a Movie (And Then There Were None) Jan. 8, 2 to 5:15 p.m.; fiber and movie clubs on select Mondays."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "milwaukee-art-museum-thursday-nights-at-mam-pay-what-you-wis-2027-01-07",
+  "name": "Thursday Nights at MAM",
+  "venue": "Milwaukee Art Museum",
+  "categoryLabel": "Pay-what-you-wish night",
+  "dateLabel": "Thu., Jan. 7 · 4 to 8 p.m.",
+  "time": "4 to 8 p.m.",
+  "hours": null,
+  "description": "Milwaukee Art Museum makes admission pay what you wish every Thursday from 4 to 8 p.m., and Jan. 7 is the first Thursday of the year. Regular adult admission is $27, so a weeknight of galleries on the lakefront for whatever you choose to pay is a budget culture night; kids 12 and under are free every day. The Lakeshore Cafe serves beer, wine and cocktails, and Thursday Nights has a bar in Windhover Hall.",
+  "featured": "Pay what you wish at the door, then take the galleries at your own pace until 8 p.m.",
+  "price": "Pay what you wish Thursdays 4 to 8 p.m.; regular $27 adults, $20 students, seniors 65+ and military, 12 and under free",
+  "duration": "Self-paced",
+  "age": "No age limit stated; kids 12 and under are free",
+  "included": [
+   "Pay-what-you-wish admission 4 to 8 p.m.",
+   "Kids 12 and under free"
+  ],
+  "reservations": "Walk-in; tickets also sold online",
+  "alcoholNote": "Alcohol is sold: the Lakeshore Cafe serves beer, wine and cocktails, and Thursday Nights has a bar.",
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Date night",
+   "Solo reset",
+   "Budget culture",
+   "Kids free"
+  ],
+  "tip": "Closed Jan. 1; no minimum donation is stated for pay-what-you-wish Thursdays, and the standing policy is not a dated event, so confirm on the visit page.",
+  "statusLabel": "Pay what you wish",
+  "special": {
+   "text": "Admission is pay what you wish every Thursday from 4 to 8 p.m."
+  },
+  "ctaLabels": {
+   "official": "Details",
+   "booking": "Tickets"
+  }
+ },
+ {
+  "id": "harley-davidson-museum-incl-free-marquette-thursdays-radio-s-2027-01-14",
+  "name": "Marquette Thursdays Radio Show",
+  "venue": "MOTOR Restaurant, Harley-Davidson Museum",
+  "categoryLabel": "Free radio show",
+  "dateLabel": "Thu., Jan. 14 · 6 to 7 p.m.",
+  "time": "6 to 7 p.m.",
+  "hours": null,
+  "description": "Marquette Thursdays Radio Show is a free, family-friendly live broadcast at MOTOR Restaurant on the Harley-Davidson Museum campus, Thursday, Jan. 14, 6 to 7 p.m., with repeats Jan. 21 and 28. Only the radio show is free; museum admission is paid, and the museum itself is open daily 10 a.m. to 5 p.m. MOTOR is a restaurant, and the event pages do not state whether a bar operates during the show.",
+  "featured": "The free radio show, 6 to 7 p.m. at MOTOR; shows repeat Jan. 21 and 28.",
+  "price": "Radio show free; museum admission is separate and paid (prices not posted)",
+  "duration": "Self-paced; radio show 1 hour",
+  "age": "No age limit stated; tagged family-friendly",
+  "included": [
+   "Free radio show at MOTOR",
+   "Free parking"
+  ],
+  "reservations": "Walk-in; no registration listed",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Free night out",
+   "Sports fans",
+   "Budget date",
+   "Families"
+  ],
+  "tip": "Only the radio show is free; museum admission is paid. The campus goes cashless Jan. 4, and parking stays free.",
+  "statusLabel": "Free show",
+  "special": {
+   "text": "Marquette Thursdays Radio Show at MOTOR Restaurant Jan. 14, 21 and 28, 6 to 7 p.m., free. The campus goes cashless Jan. 4."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "grohmann-museum-msoe-free-days-in-january-2027-01-15",
+  "name": "Gallery Night and January Free Days",
+  "venue": "Grohmann Museum",
+  "categoryLabel": "Free museum days",
+  "dateLabel": "Fri., Jan. 15 · 5 to 9 p.m.",
+  "time": "5 to 9 p.m.",
+  "hours": null,
+  "description": "Grohmann Museum, MSOE's Man at Work collection, normally charges $5 but opens free four times in January. Gallery Night on Friday, Jan. 15, runs 5 to 9 p.m. with a gallery talk at 6:30, followed by Gallery Day Saturday, Jan. 16, noon to 6 p.m., MLK Day Monday, Jan. 18, 9 a.m. to 5 p.m., and Milwaukee Museum Days Jan. 21 to 31, free for all guests. Kids' Art Day on Jan. 18 is for ages 3 and up with adult supervision.",
+  "featured": "Gallery Night's 6:30 p.m. gallery talk during the free 5 to 9 p.m. window on Jan. 15.",
+  "price": "Free Jan. 15, 16, 18 and 21 to 31; otherwise $5 general, $3 students and seniors, under 12 free",
+  "duration": "Self-paced",
+  "age": "No age limit stated; Kids' Art Day Jan. 18 is for ages 3 and up with adult supervision",
+  "included": [
+   "Free admission 5 to 9 p.m.",
+   "Gallery talk at 6:30 p.m."
+  ],
+  "reservations": "Walk-in",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Free art",
+   "Solo reset",
+   "Kids art day",
+   "Date night"
+  ],
+  "tip": "Closed through Jan. 1 and reopens Sat., Jan. 2; regular admission is cashless, and the rooftop sculpture garden is closed for construction.",
+  "statusLabel": "Free Jan. 21 to 31",
+  "special": {
+   "text": "Free admission: Gallery Night Jan. 15 (5 to 9 p.m., gallery talk 6:30), Gallery Day Jan. 16 (noon to 6), MLK Day Jan. 18 (9 to 5) and Museum Days Jan. 21 to 31."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "haggerty-museum-of-art-marquette-university",
+  "name": "Haggerty Museum of Art",
+  "venue": null,
+  "categoryLabel": "Free art museum",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Sat. 10 a.m. to 4:30 p.m.; closed Sun.",
+  "description": "Haggerty Museum of Art on Marquette's campus is free and open to the public, a quiet solo reset or lunch-break culture stop on the Near West Side. Hours are Monday through Saturday 10 a.m. to 4:30 p.m., closed Sundays, with current exhibitions on view through March 20, 2027. The museum reopens Monday, Jan. 4, after its winter closure and is closed again Jan. 18 for MLK Day; parking in Lot J is free.",
+  "featured": "The exhibitions on view through March 20, 2027, free.",
+  "price": "Free",
+  "duration": "Self-paced",
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Free art",
+   "Lunch break",
+   "Solo reset"
+  ],
+  "tip": "Closed through Jan. 3 and on MLK Day, Jan. 18; free parking in Lot J.",
+  "statusLabel": "Reopens Jan. 4",
+  "special": {
+   "text": "Reopens Mon., Jan. 4 after the winter closure; closed Jan. 18 for MLK Day."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "jewish-museum-milwaukee-chosen-heroes-the-jewish-comics-expe-2027-01-12",
+  "name": "American Splendor: Film Screening and Talkback",
+  "venue": "Daniel M. Soref Community Hall, Harry & Rose Samson Family JCC",
+  "categoryLabel": "Free film screening",
+  "dateLabel": "Tue., Jan. 12 · 7 to 9 p.m.",
+  "time": "7 to 9 p.m.",
+  "hours": null,
+  "description": "American Splendor: Film Screening and Talkback is a free evening from Jewish Museum Milwaukee on Tuesday, Jan. 12, 7 to 9 p.m., at the Daniel M. Soref Community Hall in the Harry & Rose Samson Family JCC, 6255 N. Santa Monica Blvd. in Whitefish Bay, with registration through the JCC. The exhibit it ties to, Chosen Heroes: The Jewish Comics Experience, runs at the museum on Prospect Avenue through May 16 ($9 adults), with 25 percent off during Museum Days Jan. 21 to 31.",
+  "featured": "The post-film talkback; the film itself is rated R.",
+  "price": "Screening free; museum admission $9 adults, $8 seniors 60+, $6 students, 6 and under free; 25% off Jan. 21 to 31",
+  "duration": "Self-paced",
+  "age": "No age limit stated; the film is rated R",
+  "included": [
+   "Film screening",
+   "Talkback"
+  ],
+  "reservations": "Register through the JCC",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Comics fans",
+   "Budget culture",
+   "Solo",
+   "Film"
+  ],
+  "tip": "The screening is at the JCC in Whitefish Bay, not the museum on Prospect Avenue; register through the JCC.",
+  "statusLabel": "Free screening",
+  "special": {
+   "text": "Free American Splendor screening Jan. 12 at the JCC; Museum Days 25% off admission Jan. 21 to 31; Chosen Heroes exhibit runs through May 16 at the museum."
+  },
+  "ctaLabels": {
+   "official": "Event page",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "charles-allis-art-museum-free-first-thursday-jan-7-winter-ga-2027-01-07",
+  "name": "Free Admission Thursday",
+  "venue": "Charles Allis Art Museum",
+  "categoryLabel": "Free museum day",
+  "dateLabel": "Thu., Jan. 7 · 11 a.m. to 5 p.m.",
+  "time": "11 a.m. to 5 p.m.",
+  "hours": null,
+  "description": "Charles Allis Art Museum, the 1801 N. Prospect Ave. mansion on Museum Mile, is free on the first Thursday of every month, which lands on Jan. 7 with doors open 11 a.m. to 5 p.m. and last entry at 4:30. Regular admission is $15, so this is the day to wander the house. Winter Gallery Night follows Friday, Jan. 15, 5 to 8 p.m., free and open to all, with Winter Gallery Day Saturday, Jan. 16, noon to 4 p.m.",
+  "featured": "The Jan. 7 free day, 11 a.m. to 5 p.m., with last entry at 4:30.",
+  "price": "Free Jan. 7 and at Gallery Night Jan. 15; regular $15 adults and ages 12+, $12 seniors, students and military",
+  "duration": "Self-paced",
+  "age": null,
+  "included": [
+   "Free admission 11 a.m. to 5 p.m."
+  ],
+  "reservations": "Walk-in; RSVP link for Gallery Night",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Free first Thursday",
+   "Gallery night",
+   "Date night"
+  ],
+  "tip": "Closed New Year's Eve and Day; last entry is 4:30 p.m. The hours page lists a closure through Jan. 2, so call (414) 296-1101 for a Jan. 2 visit.",
+  "statusLabel": "Free first Thursday",
+  "special": {
+   "text": "Free Admission Thursday Jan. 7, 11 a.m. to 5 p.m.; Winter Gallery Night Jan. 15, 5 to 8 p.m., free with RSVP link; Winter Gallery Day Jan. 16, noon to 4 p.m."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Register"
+  }
+ },
+ {
+  "id": "mitchell-park-domes-domes-after-dark-jan-2-2027-train-show-o-2027-01-02",
+  "name": "Domes After Dark",
+  "venue": "Mitchell Park Domes",
+  "categoryLabel": "Conservatory late night",
+  "dateLabel": "Sat., Jan. 2 · 9 a.m. to 8 p.m.",
+  "time": "9 a.m. to 8 p.m.",
+  "hours": null,
+  "description": "Domes After Dark keeps Mitchell Park Domes open until 8 p.m. on Saturday, Jan. 2, with Latin Sound System playing 6:30 to 7:45 p.m., all included with regular admission ($10 adults, $9 Milwaukee County residents, $6.50 juniors 3 to 12). It is a warm tropical escape and a budget date, with tickets at the door only. The 2027 Train Show opens Jan. 16 and runs through May 31, with a member preview Friday, Jan. 15, 6 to 8 p.m.",
+  "featured": "Latin Sound System, 6:30 to 7:45 p.m., included with admission.",
+  "price": "$10 adults ($9 county residents); $6.50 juniors 3 to 12, students, military and seniors 60+ residents; 2 and under free",
+  "duration": "Self-paced",
+  "age": "No age limit stated; children 2 and under free",
+  "included": [
+   "Latin Sound System 6:30 to 7:45 p.m.",
+   "Evening entertainment with admission"
+  ],
+  "reservations": "Tickets at the door only",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Tropical escape",
+   "Kids",
+   "Budget date"
+  ],
+  "tip": "Last admission is 7 p.m. on Jan. 2; the 27th Street Viaduct is closed long-term, so detour via 35th Street.",
+  "statusLabel": "Open late Jan. 2",
+  "special": {
+   "text": "Domes After Dark Jan. 2: open until 8 p.m. with Latin Sound System 6:30 to 7:45 p.m., included with admission. The 2027 Train Show opens Jan. 16 and runs to May 31."
+  },
+  "ctaLabels": {
+   "official": "Details",
+   "booking": "Tickets"
+  }
+ },
+ {
+  "id": "milwaukee-county-zoo-family-free-day-sat-jan-2-2027-2027-01-02",
+  "name": "Family Free Day",
+  "venue": "Milwaukee County Zoo",
+  "categoryLabel": "Zoo free day",
+  "dateLabel": "Sat., Jan. 2 · 9:30 a.m. to 4:30 p.m.",
+  "time": "9:30 a.m. to 4:30 p.m.",
+  "hours": null,
+  "description": "Milwaukee County Zoo opens free to all guests on Saturday, Jan. 2, its only Family Free Day of the month, during winter hours of 9:30 a.m. to 4:30 p.m. Parking ($15 plus service fee and tax) and regular attraction fees still apply. It is a cold-weather walk with kids that costs nothing at the gate, and later 2027 free days fall Feb. 6 and March 6.",
+  "featured": "Free gate admission for everyone; budget $15 plus fees for parking.",
+  "price": "Free admission; parking $15 plus service fee and tax; attraction fees still apply",
+  "duration": "Self-paced",
+  "age": null,
+  "included": [
+   "Free admission for all guests"
+  ],
+  "reservations": "Walk-in; register parking on site via QR code",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "Kids",
+   "Free family day",
+   "Winter walk"
+  ],
+  "tip": "Parking ($15 plus fees) and attraction fees still apply; the zoo is closed Jan. 1, and lots open at 8 a.m.",
+  "statusLabel": "Free admission Jan. 2",
+  "special": {
+   "text": "Family Free Day Jan. 2, the only one in January; later 2027 dates are Feb. 6, March 6, Oct. 2, Nov. 6 and Dec. 4."
+  },
+  "ctaLabels": {
+   "official": "Details",
+   "booking": "Tickets"
+  }
+ },
+ {
+  "id": "america-s-black-holocaust-museum",
+  "name": "America's Black Holocaust Museum",
+  "venue": null,
+  "categoryLabel": "History museum",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Tue. to Thu. 10 a.m. to 5 p.m.; Fri. and Sat. 10 a.m. to 3 p.m.; closed Sun. and Mon.",
+  "description": "America's Black Holocaust Museum in Bronzeville charges $7 for adults and $5 for ages 3 to 17, under 3 free, with no timed ticket required for a general visit. It is a budget history visit and a fitting stop for MLK weekend reflection, open Tuesday through Thursday 10 a.m. to 5 p.m. and Friday and Saturday 10 a.m. to 3 p.m. Guided tours with a Griot run $10 per person for groups of 10 or more, discounted to $7 every Wednesday through May 17.",
+  "featured": "The $7 Wednesday guided tour with a Griot, through May 17 (groups of 10 or more).",
+  "price": "$7 adults, $5 ages 3 to 17, under 3 free; guided tours $7 per person on Wednesdays through May 17",
+  "duration": "Self-paced",
+  "age": "Adult rate 18 and up; child rate ages 3 to 17; under 3 free",
+  "included": null,
+  "reservations": "Walk-in; no timed ticket for general visits; book guided tours",
+  "alcoholNote": null,
+  "naOptions": null,
+  "naBeer": null,
+  "goodFor": [
+   "MLK weekend",
+   "Budget history",
+   "Solo"
+  ],
+  "tip": "No January closures were listed; the $7 Wednesday guided-tour rate applies to groups of 10 or more.",
+  "statusLabel": "$7 Wednesday tours",
+  "special": {
+   "text": "Discounted guided tours $7 per person every Wednesday through May 17 (groups of 10 or more)."
+  },
+  "ctaLabels": {
+   "official": "Details",
+   "booking": "Book"
+  }
+ }
+]

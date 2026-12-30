@@ -1,0 +1,5485 @@
+[
+ {
+  "id": "caf-coraz-n",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "3129 N Bremen St, Milwaukee, WI 53212 (Riverwest); 4102 West Bradley Road, Brown Deer, WI 53209 (Brown Deer)",
+  "city": "Milwaukee / Brown Deer",
+  "zip": "53212 / 53209",
+  "hours_text": null,
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "N/A House Margarita",
+    "price": "$5.00",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Flavored Margarita",
+    "price": "$7.00",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Bloody",
+    "price": "$5.00",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Michelada",
+    "price": "$9.00",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Strawberry Lemonade",
+    "price": "$5.00",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Heineken 0.0",
+    "price": "$5.00",
+    "menu_label": "Cervesas",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Horchata (contains dairy)",
+    "price": "$5.00",
+    "menu_label": "Other",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Bottles: Mexican Coke, Ginger Beer, Jarritos (Fruit Punch, Mandarin, Pineapple, Tamarind)",
+    "price": "$4.00",
+    "menu_label": "N/A Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "On the Gun: Coke, Diet Coke, Cherry Coke, Sprite, Squirt, Lemonade, Seltzer, Tonic (one free refill)",
+    "price": "$3.50",
+    "menu_label": "N/A Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Heineken 0.0"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "$3.50-$9.00 per drink; mocktails $5-$9; add N/A tequila +$3",
+  "min_price_usd": 3.5,
+  "max_price_usd": 9.0,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.corazonmilwaukee.com/",
+  "menu_url": "https://www.corazonmilwaukee.com/milwaukee-bay-view-cafe-corazon-bay-view-drink-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.corazonmilwaukee.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "alcohol_served",
+     "january_2027_special"
+    ],
+    "note": "Home page lists two locations (Riverwest, Brown Deer) with addresses; 'December Specials' heading (no year); no hours published; drink specials are alcoholic; no closure or move notice."
+   },
+   {
+    "url": "https://www.corazonmilwaukee.com/milwaukee-bay-view-cafe-corazon-bay-view-drink-menu",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Drink menu page (URL slug says 'bay-view' but body names no location). Sections 'N/A Drinks', 'Mocktails' ('Add N/A Tequila to any drink +$3.00'), 'Other', 'Cervesas' incl. 'N/A Heineken 0.0 $5'. No ABV statements, no dates."
+   },
+   {
+    "url": "https://www.corazonmilwaukee.com/milwaukee-bay-view-cafe-corazon-bay-view-happy-hours-specials",
+    "retrieved_at": "2026-12-30T08:57:00-06:00",
+    "supports": [
+     "january_2027_special",
+     "operating_status"
+    ],
+    "note": "Specials calendar shows Happy Hour 3-6 PM on Dec 30, Dec 31, Jan 1, Jan 4, Jan 5 (no year shown; weekdays match 2026-27); Vegan Thursday Dec 31 11am-8pm. No Dry January or mocktail special."
+   },
+   {
+    "url": "https://order.toasttab.com/online/cafe-corazon-brown-deer-4102-n-bradley-road",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [],
+    "note": "HTTP 403; could not read Toast page for hours."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Drink-menu URL slug says 'bay-view' and the catering link is 'cafe-corazon-bayview', but the site lists only Riverwest and Brown Deer locations; one Instagram link is labeled 'Mequon'. Not a packet contradiction; the menu page is location-agnostic.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Site lists Riverwest (3129 N Bremen St, 53212) and Brown Deer (4102 West Bradley Road, 53209); drink menu has a 'Mocktails' section ($5-$9) plus N/A Heineken 0.0 $5; specials calendar runs through Jan 5 (weekdays match 2027).",
+  "assumptions_or_gaps": "Business hours are not published anywhere on the site and Toast ordering pages returned 403; could not read Instagram/Facebook. Mocktail ingredients are not listed. The drink menu is not labeled per location.",
+  "confidence": "medium",
+  "notes": "Packet address matches. No Dry January / January 2027 promotion visible. No closure, move or ownership news found.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "belair-cantina",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "1935 N Water Street, Milwaukee 53202; 6817 North Avenue, Wauwatosa 53213; 2625 N. Downer Avenue, Milwaukee 53211; 410 West Town Square Way, Oak Creek 53154; 250 High Street, Brookfield 53045 (locations page). NOTE: Brookfield menu page header instead shows '3270 North 126th Street, Brookfield'.",
+  "city": "Milwaukee / Wauwatosa / Oak Creek / Brookfield",
+  "zip": "53202 / 53213 / 53211 / 53154 / 53045",
+  "hours_text": "Locations page: 'Open at 11 am Monday - Friday; Open at 10 am Saturday & Sunday' (Downer: 'Open at 11 am everyday'); brunch weekends until 3 pm; close times not given. Brookfield menu page: Sunday-Thursday 11:00am - 10:00pm; Friday-Saturday 11:00am - 11:00pm; Christmas Eve closing at 6pm; Christmas closed.",
+  "open_after_8pm": true,
+  "latest_close_time": "11:00 PM Fri-Sat (Brookfield menu page); other locations' close times not published",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Jarritos",
+    "price": null,
+    "menu_label": "Non Alcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Mexican Coke",
+    "price": null,
+    "menu_label": "Non Alcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Dirty Lemonades",
+    "price": null,
+    "menu_label": "Non Alcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Fountain Soda",
+    "price": null,
+    "menu_label": "Non Alcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Horchata (can be spiked with Captain and Baileys for an additional charge)",
+    "price": null,
+    "menu_label": "Non Alcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Cucumber Mint Aqua Fresca",
+    "price": null,
+    "menu_label": "Non Alcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Dirty Strawberries & Cream Jarritos",
+    "price": null,
+    "menu_label": "Non Alcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Dirty Dreamsicle Jarritos (Tuesdays and Thursdays)",
+    "price": null,
+    "menu_label": "Non Alcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://belaircantina.com/",
+  "menu_url": "https://belaircantina.com/brookfield-belair-cantina-food-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://belaircantina.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "operating_status",
+     "hours_text"
+    ],
+    "note": "Home page (Brookfield instance) shows Brookfield hours and holiday hours; address shown as 3270 North 126th Street, Brookfield; no NA/Dry January mention."
+   },
+   {
+    "url": "https://belaircantina.com/brookfield-belair-cantina-food-menu",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "alcohol_served"
+    ],
+    "note": "Menu tabs include a 'Non Alcoholic' section (soft drinks, agua fresca, horchata; no prices, no mocktails) alongside Margaritas, Other Drinks, On Draft, Bottles & Cans."
+   },
+   {
+    "url": "https://belaircantina.com/brookfield-belair-cantina-locations",
+    "retrieved_at": "2026-12-30T08:57:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Locations page lists six locations with addresses and opening times; Brookfield = 250 High Street, 53045; no location marked closed."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Two of the business's own pages give different Brookfield addresses: locations page '250 High Street, Brookfield, WI 53045' (matches packet) vs. home/menu page header '3270 North 126th Street, Brookfield'.",
+    "material": true
+   }
+  ],
+  "confirmed_facts": "All five packet addresses appear on the business's locations page (plus Green Bay); a 'Non Alcoholic' drink section exists but lists only soft drinks/agua fresca/horchata with no prices; no mocktail program.",
+  "assumptions_or_gaps": "No prices for NA items; close times only published for Brookfield; Brookfield address conflict on the business's own site unresolved; could not read Instagram.",
+  "confidence": "medium",
+  "notes": "For a Dry January listing the NA offering is thin (no mocktails, no NA beer on the menu read). Editor should phone to confirm the Brookfield street address.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "la-dama-mexican-kitchen",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "839 South 2nd Street",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "hours_text": "Sunday 4:30-8 p.m.; Monday Closed; Tuesday-Thursday 5-8:30 p.m.; Friday-Saturday 5-9:30 p.m. Last seatings at closing time. Kitchen and bar share these hours. Open New Year's Eve and New Year's Day (call for New Year's hours).",
+  "open_after_8pm": true,
+  "latest_close_time": "9:30 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Athletic Brewing Run Wild IPA",
+    "price": "$6",
+    "menu_label": "Nonalcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Brewing Cerveza Atletica",
+    "price": "$6",
+    "menu_label": "Nonalcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Jarritos Sparkling Water",
+    "price": "$4",
+    "menu_label": "Nonalcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Jarritos Mandarin",
+    "price": "$4",
+    "menu_label": "Nonalcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Athletic Brewing Run Wild IPA",
+   "Athletic Brewing Cerveza Atletica"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "$4-$6 per drink",
+  "min_price_usd": 4,
+  "max_price_usd": 6,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.ladamamke.com/",
+  "menu_url": "https://www.ladamamke.com/menu#drinks",
+  "booking_url": "https://www.exploretock.com/la-dama-milwaukee/",
+  "sources": [
+   {
+    "url": "https://www.ladamamke.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "booking_url"
+    ],
+    "note": "Home page: address, hours, 2026-27 holiday hours, '© 2026 La Dama', gift-card bonus usable Jan 1-Feb 13, 2027; Tock reservations link."
+   },
+   {
+    "url": "https://www.ladamamke.com/menu",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Menu page 'Nonalcoholic' section with four items and prices; alcoholic sections present (Craft cocktails, Tequila & mezcal, Beer, Wine)."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, current 2026-27 hours and a 'Nonalcoholic' section (two Athletic NA beers $6, two Jarritos $4) are on the business's own pages.",
+  "assumptions_or_gaps": "No mocktails or zero-proof cocktails; no ABV statements. Did not read Instagram.",
+  "confidence": "high",
+  "notes": "No Dry January promotion; only January 2027 item is a gift-card bonus window (Jan 1-Feb 13, 2027).",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "bar-centro-centro-cafe",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "804 E. Center St.",
+  "city": "Milwaukee",
+  "zip": null,
+  "hours_text": "Thursday 6PM - Midnight; Friday 6PM - Midnight; Saturday 6PM - Midnight. Closed New Year's Eve (Dec 31, 2026) and New Year's Day (Jan 1, 2027).",
+  "open_after_8pm": true,
+  "latest_close_time": "Midnight Thu-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Fellini - grapefruit juice, rosemary simple syrup, Jamaican No. 2 bitters, seltzer",
+    "price": "8",
+    "menu_label": "VERGINALE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": [
+     "Jamaican No. 2 bitters"
+    ]
+   },
+   {
+    "name": "Rossellini - spiced cranberry shrub, simple syrup, seltzer",
+    "price": null,
+    "menu_label": "VERGINALE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Bertolucci - pear ginger sage shrub, simple syrup, seltzer",
+    "price": null,
+    "menu_label": "VERGINALE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Amoroso - cherry thyme shrub, simple syrup, seltzer",
+    "price": null,
+    "menu_label": "VERGINALE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Donaggio - date fig balsamic shrub, spiced cacao bitters, seltzer",
+    "price": null,
+    "menu_label": "VERGINALE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": [
+     "spiced cacao bitters"
+    ]
+   },
+   {
+    "name": "Athletic Brewing Run Wild NA IPA",
+    "price": "5",
+    "menu_label": "BEER | CIDER",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Brewing Upside Dawn NA Golden",
+    "price": "5",
+    "menu_label": "BEER | CIDER",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Athletic Brewing Run Wild NA IPA",
+   "Athletic Brewing Upside Dawn NA Golden"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Verginale (zero-proof) 8 (price printed once at top of section); 'GIVE IT A KICK with the spirit of your choice +6'; Athletic NA beers 5",
+  "min_price_usd": 5,
+  "max_price_usd": 8,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://barcentromilwaukee.com/",
+  "menu_url": "https://barcentromilwaukee.com/wp-content/uploads/2025/10/bar-centro_Menu_web.pdf",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://barcentromilwaukee.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "hours_text"
+    ],
+    "note": "Home page: footer 'bar centro 804 E. Center St. Milwaukee, WI' and 'centro cafe riverwest 808 E. Center St'; hours Thu-Sat 6PM-Midnight; events calendar Dec 31, 2026 - Jan 28, 2027; '© 2026'."
+   },
+   {
+    "url": "https://barcentromilwaukee.com/bar-centro/",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "menu_url",
+     "operating_status"
+    ],
+    "note": "Bar page links the menu PDF; lists closed Dec 31, 2026 and Jan 1, 2027; Mike Kubicki Trio Jan 02, 2027 $10; live music Fri-Sat 8:00-10:30 pm."
+   },
+   {
+    "url": "https://barcentromilwaukee.com/wp-content/uploads/2025/10/bar-centro_Menu_web.pdf",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "PDF (metadata created 2025-10-17), text extracted locally with pypdf. 'VERGINALE' section of five zero-proof drinks; Athletic NA beers; also a 'THC / CBD SELTZERS' section (Kind Oasis 2.5 mg / 10 mg Delta 9 THC, Goodland 20 mg CBD) separate from the Verginale drinks."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Footer lists two addresses: 'bar centro 804 E. Center St.' and 'centro cafe riverwest 808 E. Center St' (sister restaurant next door); phone appears as (414) 455-3751 and 414-355-3751.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Bar centro at 804 E. Center St., open Thu-Sat 6PM-midnight, closed Dec 31 and Jan 1, events listed through Jan 28, 2027; menu PDF has a 'VERGINALE' zero-proof section and Athletic NA beers.",
+  "assumptions_or_gaps": "ZIP not printed. Only the first Verginale drink carries the '8' price; the others are presumably the same section price but that is not explicit. Menu PDF is dated Oct 2025 (could have changed). Two Verginale drinks use bitters.",
+  "confidence": "high",
+  "notes": "Menu also sells THC/CBD seltzers (not part of the zero-proof section); worth a caution line in the guide.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "caf-hollander-wauwatosa-village",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "7677 W State St",
+  "city": "Wauwatosa",
+  "zip": "53213",
+  "hours_text": "Mon-Thu 8am-10pm; Fri-Sat 8am-11pm; Sun 8am-10pm",
+  "open_after_8pm": true,
+  "latest_close_time": "11:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Zero Reservations Sangria - Töst NA Sangria, ginger beer, lime juice, orange",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Spiced Hawaiian Mule - Undone Not rum, chai, pineapple, lime, ginger beer",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Mimosa - N/A sparkling brut, orange juice",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "White Peach Bellini - NA sparkling brut, white peach puree",
+    "price": "11",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Postcards, Not Proof - Undone Not Gin, Thomas Henry tonic, grapefruit, thyme, raspberry",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Faux-Fashioned - Kentucky 74, Fee Brothers aromatic bitters, simple syrup, orange, cherry",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": [
+     "Fee Brothers aromatic bitters",
+     "Kentucky 74 (spirit alternative; ABV not stated on page)"
+    ]
+   },
+   {
+    "name": "Spritz in the Sun - Undone Not Italian Apéro, NA sparkling brut, seltzer, orange",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Les Vignerons NA White / NA Rosé / NA Sparkling Brut",
+    "price": "10 glass / 40 bottle",
+    "menu_label": "N/A Wine from Luxembourg",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Zilch Sparkling NA Brut (California)",
+    "price": "10 glass / 40 bottle",
+    "menu_label": "Zero Proof Wines",
+    "abv_statement": "*contains less than 0.5% of alcohol",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Serena 0.0 Sauvignon Blanc (Chile)",
+    "price": "10 glass / 40 bottle",
+    "menu_label": "Zero Proof Wines",
+    "abv_statement": "*contains less than 0.5% of alcohol",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Hoplark Sparkling Citra",
+    "price": "6",
+    "menu_label": "Hop Waters",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Lagunitas Hoppy Refresher",
+    "price": "6",
+    "menu_label": "Hop Waters",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Sportzot",
+    "price": "8",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.4%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "NA Chouffe",
+    "price": "8",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.4%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Delirio",
+    "price": "8",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.3%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "La Trappe Nillis",
+    "price": "9",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "0.0%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Riverwest Stein Non-Alcoholic",
+    "price": "6",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.5%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Free Wave",
+    "price": "6",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "0.5%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Stella Artois Liberté",
+    "price": "6",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "0.0%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Heineken 0.0",
+    "price": "5",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "0.0%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Nessalla Kombucha (Lavender Mint or Berry Sangria)",
+    "price": "6",
+    "menu_label": "Rise & Refresh",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Craft Sodas (Sprecher Root Beer; Thomas Henry Vivid Watermelon, Mystic Mango, Pink Grapefruit)",
+    "price": "5",
+    "menu_label": "Rise & Refresh",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Sportzot",
+   "NA Chouffe",
+   "Delirio",
+   "La Trappe Nillis",
+   "Riverwest Stein Non-Alcoholic",
+   "Athletic Free Wave",
+   "Stella Artois Liberté",
+   "Heineken 0.0"
+  ],
+  "na_wine": true,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Free-Spirited Drinks $10-$11; NA wines $10 glass / $40 bottle; NA bier $5-$9; hop waters $6",
+  "min_price_usd": 5,
+  "max_price_usd": 11,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.cafehollander.com/",
+  "menu_url": "https://cafehollander.com/menus/wauwatosa",
+  "booking_url": "https://cafehollander.com/menus",
+  "sources": [
+   {
+    "url": "https://www.cafehollander.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Lowlands home page lists all five Café Hollander locations with addresses, phones and identical hours; '© Lowlands Hospitality Group, 2026'; mentions 'zero proofs' in beverage program; no closure news."
+   },
+   {
+    "url": "https://cafehollander.com/menus/wauwatosa",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "na_wine",
+     "price_text",
+     "alcohol_served",
+     "address",
+     "hours_text"
+    ],
+    "note": "Location menu page: 'Free-Spirited Drinks', 'N/A Wine from Luxembourg', 'Zero Proof Wines' (footnote 'contains less than 0.5% of alcohol'), 'Hop Waters', 'N/A Bier' (refers to bier menu), bier 'Non-Alcoholic' bottles with ABV in parentheses, 'Rise & Refresh'; also 'Seltzers' (Carbliss, Sun Cruiser) which are alcoholic and not labeled NA."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours (Mon-Thu/Sun 8am-10pm, Fri-Sat 8am-11pm) and an extensive NA program (seven 'Free-Spirited Drinks' $10-11, NA wines, eight NA biers with ABV statements) are on the location's own menu page.",
+  "assumptions_or_gaps": "Faux-Fashioned uses Kentucky 74 and Fee Brothers aromatic bitters with no ABV stated. Menu pages are shared across the Lowlands template; prices read from the location page. No Dry January promotion seen; did not read Instagram.",
+  "confidence": "high",
+  "notes": "Winter Globe/Igloo private dining promoted without dates.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "caf-hollander-brookfield-corners",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "20150 Union Street",
+  "city": "Brookfield",
+  "zip": "53045",
+  "hours_text": "Mon-Thu 8am-10pm; Fri-Sat 8am-11pm; Sun 8am-10pm",
+  "open_after_8pm": true,
+  "latest_close_time": "11:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Zero Reservations Sangria - Töst NA Sangria, ginger beer, lime juice, orange",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Spiced Hawaiian Mule - Undone Not rum, chai, pineapple, lime, ginger beer",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Mimosa - N/A sparkling brut, orange juice",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "White Peach Bellini - NA sparkling brut, white peach puree",
+    "price": "11",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Postcards, Not Proof - Undone Not Gin, Thomas Henry tonic, grapefruit, thyme, raspberry",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Faux-Fashioned - Kentucky 74, Fee Brothers aromatic bitters, simple syrup, orange, cherry",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": [
+     "Fee Brothers aromatic bitters",
+     "Kentucky 74 (spirit alternative; ABV not stated on page)"
+    ]
+   },
+   {
+    "name": "Spritz in the Sun - Undone Not Italian Apéro, NA sparkling brut, seltzer, orange",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Les Vignerons NA White / NA Rosé / NA Sparkling Brut",
+    "price": "10 glass / 40 bottle",
+    "menu_label": "N/A Wine from Luxembourg",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Zilch Sparkling NA Brut (California)",
+    "price": "10 glass / 40 bottle",
+    "menu_label": "Zero Proof Wines",
+    "abv_statement": "*contains less than 0.5% of alcohol",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Serena 0.0 Sauvignon Blanc (Chile)",
+    "price": "10 glass / 40 bottle",
+    "menu_label": "Zero Proof Wines",
+    "abv_statement": "*contains less than 0.5% of alcohol",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Hoplark Sparkling Citra",
+    "price": "6",
+    "menu_label": "Hop Waters",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Lagunitas Hoppy Refresher",
+    "price": "6",
+    "menu_label": "Hop Waters",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Sportzot",
+    "price": "8",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.4%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "NA Chouffe",
+    "price": "9",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.4%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Delirio",
+    "price": "8",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.3%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "La Trappe Nillis",
+    "price": "9",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "0.0%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Riverwest Stein Non-Alcoholic",
+    "price": "6",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.5%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Free Wave",
+    "price": "6",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "0.5%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Stella Artois Liberté",
+    "price": "6",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "0.0%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Heineken 0.0",
+    "price": "5",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "0.0%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Nessalla Kombucha (Lavender Mint or Berry Sangria)",
+    "price": "6",
+    "menu_label": "Rise & Refresh",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Craft Sodas (Sprecher Root Beer; Thomas Henry Vivid Watermelon, Mystic Mango, Pink Grapefruit)",
+    "price": "5",
+    "menu_label": "Rise & Refresh",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Sportzot",
+   "NA Chouffe",
+   "Delirio",
+   "La Trappe Nillis",
+   "Riverwest Stein Non-Alcoholic",
+   "Athletic Free Wave",
+   "Stella Artois Liberté",
+   "Heineken 0.0"
+  ],
+  "na_wine": true,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Free-Spirited Drinks $10-$11; NA wines $10 glass / $40 bottle; NA bier $5-$9; hop waters $6",
+  "min_price_usd": 5,
+  "max_price_usd": 11,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.cafehollander.com/",
+  "menu_url": "https://cafehollander.com/menus/brookfield",
+  "booking_url": "https://cafehollander.com/menus",
+  "sources": [
+   {
+    "url": "https://www.cafehollander.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Lowlands home page lists all five Café Hollander locations with addresses, phones and identical hours; '© Lowlands Hospitality Group, 2026'; mentions 'zero proofs' in beverage program; no closure news."
+   },
+   {
+    "url": "https://cafehollander.com/menus/brookfield",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "na_wine",
+     "price_text",
+     "alcohol_served",
+     "address",
+     "hours_text"
+    ],
+    "note": "Location menu page: 'Free-Spirited Drinks', 'N/A Wine from Luxembourg', 'Zero Proof Wines' (footnote 'contains less than 0.5% of alcohol'), 'Hop Waters', 'N/A Bier' (refers to bier menu), bier 'Non-Alcoholic' bottles with ABV in parentheses, 'Rise & Refresh'; also 'Seltzers' (Carbliss, Sun Cruiser) which are alcoholic and not labeled NA."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours (Mon-Thu/Sun 8am-10pm, Fri-Sat 8am-11pm) and an extensive NA program (seven 'Free-Spirited Drinks' $10-11, NA wines, eight NA biers with ABV statements) are on the location's own menu page.",
+  "assumptions_or_gaps": "Faux-Fashioned uses Kentucky 74 and Fee Brothers aromatic bitters with no ABV stated. Menu pages are shared across the Lowlands template; prices read from the location page. No Dry January promotion seen; did not read Instagram.",
+  "confidence": "high",
+  "notes": "Winter Globe/Igloo private dining promoted without dates.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "caf-hollander-mequon",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "5900 W Mequon Rd",
+  "city": "Mequon",
+  "zip": "53092",
+  "hours_text": "Mon-Thu 8am-10pm; Fri-Sat 8am-11pm; Sun 8am-10pm",
+  "open_after_8pm": true,
+  "latest_close_time": "11:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Zero Reservations Sangria - Töst NA Sangria, ginger beer, lime juice, orange",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Spiced Hawaiian Mule - Undone Not rum, chai, pineapple, lime, ginger beer",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Mimosa - N/A sparkling brut, orange juice",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "White Peach Bellini - NA sparkling brut, white peach puree",
+    "price": "11",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Postcards, Not Proof - Undone Not Gin, Thomas Henry tonic, grapefruit, thyme, raspberry",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Faux-Fashioned - Kentucky 74, Fee Brothers aromatic bitters, simple syrup, orange, cherry",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": [
+     "Fee Brothers aromatic bitters",
+     "Kentucky 74 (spirit alternative; ABV not stated on page)"
+    ]
+   },
+   {
+    "name": "Spritz in the Sun - Undone Not Italian Apéro, NA sparkling brut, seltzer, orange",
+    "price": "10",
+    "menu_label": "Free-Spirited Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Les Vignerons NA White / NA Rosé / NA Sparkling Brut",
+    "price": "10 glass / 40 bottle",
+    "menu_label": "N/A Wine from Luxembourg",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Zilch Sparkling NA Brut (California)",
+    "price": "10 glass / 40 bottle",
+    "menu_label": "Zero Proof Wines",
+    "abv_statement": "*contains less than 0.5% of alcohol",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Serena 0.0 Sauvignon Blanc (Chile)",
+    "price": "10 glass / 40 bottle",
+    "menu_label": "Zero Proof Wines",
+    "abv_statement": "*contains less than 0.5% of alcohol",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Hoplark Sparkling Citra",
+    "price": "6",
+    "menu_label": "Hop Waters",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Lagunitas Hoppy Refresher",
+    "price": "6",
+    "menu_label": "Hop Waters",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Sportzot",
+    "price": "8",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.4%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "NA Chouffe",
+    "price": "9",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.4%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Delirio",
+    "price": "8",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.3%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "La Trappe Nillis",
+    "price": "9",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "0.0%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Riverwest Stein Non-Alcoholic",
+    "price": "6",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.5%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Free Wave",
+    "price": "6",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "<0.5%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Stella Artois Liberté",
+    "price": "6",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "0.0%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Heineken 0.0",
+    "price": "5",
+    "menu_label": "Bier - Bottles & Cans - Non-Alcoholic",
+    "abv_statement": "0.0%",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Nessalla Kombucha (Lavender Mint or Berry Sangria)",
+    "price": "6",
+    "menu_label": "Rise & Refresh",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Craft Sodas (Sprecher Root Beer; Thomas Henry Vivid Watermelon, Mystic Mango, Pink Grapefruit)",
+    "price": "5",
+    "menu_label": "Rise & Refresh",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Sportzot",
+   "NA Chouffe",
+   "Delirio",
+   "La Trappe Nillis",
+   "Riverwest Stein Non-Alcoholic",
+   "Athletic Free Wave",
+   "Stella Artois Liberté",
+   "Heineken 0.0"
+  ],
+  "na_wine": true,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Free-Spirited Drinks $10-$11; NA wines $10 glass / $40 bottle; NA bier $5-$9; hop waters $6",
+  "min_price_usd": 5,
+  "max_price_usd": 11,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.cafehollander.com/",
+  "menu_url": "https://cafehollander.com/menus/mequon",
+  "booking_url": "https://cafehollander.com/menus",
+  "sources": [
+   {
+    "url": "https://www.cafehollander.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Lowlands home page lists all five Café Hollander locations with addresses, phones and identical hours; '© Lowlands Hospitality Group, 2026'; mentions 'zero proofs' in beverage program; no closure news."
+   },
+   {
+    "url": "https://cafehollander.com/menus/mequon",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "na_wine",
+     "price_text",
+     "alcohol_served",
+     "address",
+     "hours_text"
+    ],
+    "note": "Location menu page: 'Free-Spirited Drinks', 'N/A Wine from Luxembourg', 'Zero Proof Wines' (footnote 'contains less than 0.5% of alcohol'), 'Hop Waters', 'N/A Bier' (refers to bier menu), bier 'Non-Alcoholic' bottles with ABV in parentheses, 'Rise & Refresh'; also 'Seltzers' (Carbliss, Sun Cruiser) which are alcoholic and not labeled NA."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours (Mon-Thu/Sun 8am-10pm, Fri-Sat 8am-11pm) and an extensive NA program (seven 'Free-Spirited Drinks' $10-11, NA wines, eight NA biers with ABV statements) are on the location's own menu page.",
+  "assumptions_or_gaps": "Faux-Fashioned uses Kentucky 74 and Fee Brothers aromatic bitters with no ABV stated. Menu pages are shared across the Lowlands template; prices read from the location page. No Dry January promotion seen; did not read Instagram.",
+  "confidence": "high",
+  "notes": "Winter Globe/Igloo private dining promoted without dates.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "buckatabon-tavern-supper-club",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "7700 Harwood Ave",
+  "city": "Wauwatosa",
+  "zip": "53213",
+  "hours_text": "Monday-Thursday 11am-10pm; Friday 11am-11pm; Saturday 9am-11pm; Sunday 9am-10pm",
+  "open_after_8pm": true,
+  "latest_close_time": "11:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "We're All Going Stag - hot cocoa, cinnamon, peppermint syrup, marshmallows",
+    "price": "7",
+    "menu_label": "Zero Degree Libations",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Faux-Fashioned - Kentucky 74, Fee Brothers aromatic bitters, simple syrup, orange, cherry",
+    "price": "10",
+    "menu_label": "Zero Degree Libations",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": [
+     "Fee Brothers aromatic bitters",
+     "Kentucky 74 (spirit alternative; ABV not stated)"
+    ]
+   },
+   {
+    "name": "Dockside Spritz - Undone Not Italian Apero, Zilch NA Sparkling, seltzer, orange",
+    "price": "10",
+    "menu_label": "Zero Degree Libations",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "The 'Other' Beer Float - vanilla ice cream, Sprecher root beer",
+    "price": "6",
+    "menu_label": "Zero Degree Libations",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Side Salad - bloody mary mix, celery juice, dill pickle, Muenster cheese curd, celery",
+    "price": "8",
+    "menu_label": "Zero Degree Libations",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Midday Mule - raspberry-blackberry syrup, lime, ginger beer",
+    "price": "7",
+    "menu_label": "Zero Degree Libations",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Zilch Sparkling NA Brut",
+    "price": "10 glass / 40 bottle",
+    "menu_label": "Zero Degree Libations",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Serena 0.0 Sauvignon Blanc",
+    "price": "10 glass / 40 bottle",
+    "menu_label": "Zero Degree Libations",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Brewing Upside Dawn",
+    "price": "6",
+    "menu_label": "N/A Beer*",
+    "abv_statement": "*less than 0.5% alcohol (page footnote)",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Heineken 0.0",
+    "price": "5",
+    "menu_label": "N/A Beer*",
+    "abv_statement": "*less than 0.5% alcohol (page footnote)",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Guinness 0.0",
+    "price": "7",
+    "menu_label": "N/A Beer*",
+    "abv_statement": "*less than 0.5% alcohol (page footnote)",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Lakefront Riverwest Stein NA",
+    "price": "6",
+    "menu_label": "N/A Beer*",
+    "abv_statement": "*less than 0.5% alcohol (page footnote)",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Free Wave Hazy",
+    "price": "6",
+    "menu_label": "N/A Beer* (Beer menu)",
+    "abv_statement": "*less than 0.5% alcohol (page footnote)",
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Athletic Brewing Upside Dawn",
+   "Athletic Free Wave Hazy",
+   "Heineken 0.0",
+   "Guinness 0.0",
+   "Lakefront Riverwest Stein NA"
+  ],
+  "na_wine": true,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Zero Degree Libations $6-$10; NA beer $5-$7; NA wine $10 glass / $40 bottle",
+  "min_price_usd": 5,
+  "max_price_usd": 10,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://thebuckatabon.com/",
+  "menu_url": "https://thebuckatabon.com/menus/#cocktails",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://thebuckatabon.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Home page: address, hours, '© Lowlands Hospitality Group, 2026'; no closure news; no NA mention."
+   },
+   {
+    "url": "https://thebuckatabon.com/menus/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "na_wine",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Menus page: 'Zero Degree Libations' within Cocktails; 'N/A Beer*' with footnote that asterisked N/A drinks contain less than 0.5% alcohol; Beer of the Month 'December: Santa Rampage' (current)."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours and a dedicated 'Zero Degree Libations' section plus five NA beers with a <0.5% footnote are on the business's own menu page; December beer-of-the-month shows the page is current.",
+  "assumptions_or_gaps": "Faux-Fashioned includes Fee Brothers bitters; Kentucky 74 ABV not stated. No Dry January promotion seen.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "tofte-s-table",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "331 Riverfront Street",
+  "city": "Waukesha",
+  "zip": "53189",
+  "hours_text": "Mon: Closed; Tue-Sat: 5:00 PM - 9:00 PM; Sun: Closed",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Tue-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "N/A The 'NO' Fashioned (Ritual zero-proof whiskey alternative)",
+    "price": "$12",
+    "menu_label": "ZERO PROOF COCKTAILS",
+    "abv_statement": "Our Zero-Proof cocktails may include a very small amount of alcohol - up to 0.5% ABV.",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Sour Cherry Whiskey 'NO' Kick Mule (Ritual whiskey alternative, cherry juice, lime, ginger beer)",
+    "price": "$12",
+    "menu_label": "ZERO PROOF COCKTAILS",
+    "abv_statement": "Our Zero-Proof cocktails may include a very small amount of alcohol - up to 0.5% ABV.",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A The Hive Keeper (Ritual gin alternative, honey syrup, lime, alcohol-removed prosecco)",
+    "price": "$12",
+    "menu_label": "ZERO PROOF COCKTAILS",
+    "abv_statement": "Our Zero-Proof cocktails may include a very small amount of alcohol - up to 0.5% ABV.",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A 'NO'loma Paloma (Ritual agave alternative, grapefruit syrup, lime, sour soda)",
+    "price": "$12",
+    "menu_label": "ZERO PROOF COCKTAILS",
+    "abv_statement": "Our Zero-Proof cocktails may include a very small amount of alcohol - up to 0.5% ABV.",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Berry-NO-Tini",
+    "price": "$8",
+    "menu_label": "CRAFT 'MOCK'TAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Blueberry Smash Thyme",
+    "price": "$8",
+    "menu_label": "CRAFT 'MOCK'TAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Mango Mule",
+    "price": "$8",
+    "menu_label": "CRAFT 'MOCK'TAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Mango-NO-Gini",
+    "price": "$12",
+    "menu_label": "CRAFT 'MOCK'TAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Giesen Sauvignon Blanc (New Zealand)",
+    "price": "$10 glass / $38 bottle",
+    "menu_label": "DE-ALCOHOLIZED WINES",
+    "abv_statement": "De-Alcoholized Wines may include a very small amount of alcohol - up to 0.5% ABV.",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Giesen Red Blend (New Zealand)",
+    "price": "$10 glass / $38 bottle",
+    "menu_label": "DE-ALCOHOLIZED WINES",
+    "abv_statement": "De-Alcoholized Wines may include a very small amount of alcohol - up to 0.5% ABV.",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Mionetto Prosecco (Italy)",
+    "price": "$10 per 200 mL",
+    "menu_label": "DE-ALCOHOLIZED WINES",
+    "abv_statement": "De-Alcoholized Wines may include a very small amount of alcohol - up to 0.5% ABV.",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Pabst Blue Ribbon N/A",
+    "price": "$4.00",
+    "menu_label": "N/A BEER",
+    "abv_statement": "The N/A beers do contain 0.5% ABV therefore are legally categorized as an alcoholic beverage. You must be 21 or older to order the N/A Beer.",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Riverwest Stein N/A",
+    "price": "$4.00",
+    "menu_label": "N/A BEER",
+    "abv_statement": "The N/A beers do contain 0.5% ABV therefore are legally categorized as an alcoholic beverage. You must be 21 or older to order the N/A Beer.",
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Pabst Blue Ribbon N/A",
+   "Riverwest Stein N/A"
+  ],
+  "na_wine": true,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": true,
+  "thc_or_cbd": false,
+  "price_text": "Zero proof cocktails $12; mocktails $8-$12; de-alcoholized wines $10 glass / $38 bottle; N/A beer $4",
+  "min_price_usd": 4,
+  "max_price_usd": 12,
+  "pricing_basis": "per drink",
+  "age_restriction": "21+ to order the N/A beer (menu statement)",
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://toftestable.com/",
+  "menu_url": "https://toftestable.com/waukesha-downtown-waukesha-tofte-s-table-drink-menu",
+  "booking_url": "https://resy.com/cities/waukesha-wi/venues/toftes-table",
+  "sources": [
+   {
+    "url": "https://toftestable.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "booking_url"
+    ],
+    "note": "Home page: address, hours Tue-Sat 5-9, '2026 nye WINE DINNER' banner, 'In August 2026, we celebrated ten years'; Resy link."
+   },
+   {
+    "url": "https://toftestable.com/waukesha-downtown-waukesha-tofte-s-table-drink-menu",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "na_wine",
+     "price_text",
+     "offering_contains_alcohol",
+     "age_restriction"
+    ],
+    "note": "Drink menu 'Simply N/A' sections: ZERO PROOF COCKTAILS, CRAFT 'MOCK'TAILS, DE-ALCOHOLIZED WINES, N/A BEER with explicit ABV disclaimers (second fetch at 09:03 captured verbatim wording)."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours and a full 'Simply N/A' program with prices are on the business's own menu; the menu itself states the N/A beers 'do contain 0.5% ABV' and are legally alcoholic (21+), while zero-proof cocktails and de-alcoholized wines 'may include ... up to 0.5% ABV'.",
+  "assumptions_or_gaps": "offering_contains_alcohol is set true solely because of the menu's own 0.5% statement for the two N/A beers; the mocktails list no alcohol. Reservation requirement not stated.",
+  "confidence": "high",
+  "notes": "Best-documented ABV disclosures in this batch; quote them in the guide.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "people-s-park",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "337 W Main Street",
+  "city": "Waukesha",
+  "zip": "53186",
+  "hours_text": "Bar: 11am-2am Mon-Fri; 10am-2am Sat & Sun. Food until 11pm Sun-Thu and midnight Fri & Sat. Brunch 10am-2pm Sat & Sun.",
+  "open_after_8pm": true,
+  "latest_close_time": "2:00 AM daily (bar)",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "N.A APEROL SPRiTZ - Spritz Del Conte Classic served over ice, garnished with an orange slice",
+    "price": null,
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "HEY! MOCKARiTA - Lemon-Lime Mock, on the rocks with a salt or sugar rim",
+    "price": null,
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "THE SPiCY NiCKY - house jalapeño simple syrup, pineapple juice, lime juice, Gosling's ginger beer",
+    "price": null,
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "MiNT TO BE GiN-FREE - Clean Co. Zero-Proof Gin, lemonade, press, mint, cucumber",
+    "price": null,
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "CORONA N.A",
+    "price": null,
+    "menu_label": "N.A BEER OPTIONS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "BLUE MOON N.A",
+    "price": null,
+    "menu_label": "N.A BEER OPTIONS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "GUINESS N/A (16oz)",
+    "price": null,
+    "menu_label": "N.A BEER OPTIONS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "ATHLETIC RUN WILD IPA N.A",
+    "price": null,
+    "menu_label": "N.A BEER OPTIONS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "ATHLETIC UPSIDE DAWN GOLDEN ALE N.A",
+    "price": null,
+    "menu_label": "N.A BEER OPTIONS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Corona N.A",
+   "Blue Moon N.A",
+   "Guinness N/A",
+   "Athletic Run Wild IPA",
+   "Athletic Upside Dawn Golden Ale"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.peoplesparkwaukesha.com/",
+  "menu_url": "https://www.peoplesparkwaukesha.com/waukesha-cocktails",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.peoplesparkwaukesha.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Home page: address, bar/food hours, 'Taylor's People's Park © 2026', NYE promo image named NYE2027pic.jpg; happy hour times inconsistent (2-6pm vs 4-8pm)."
+   },
+   {
+    "url": "https://www.peoplesparkwaukesha.com/waukesha-cocktails",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands"
+    ],
+    "note": "Drink menu: 'MOCKTAILS' (4 items) and 'N.A BEER OPTIONS' (5 items); no prices or ABV statements on the page; '© 2026'."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours and named mocktails/NA beers are on the business's own pages.",
+  "assumptions_or_gaps": "No prices published for any drink; no ABV statements. Did not read Instagram.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "parkside-23",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "2300 Pilgrim Square Dr",
+  "city": "Brookfield",
+  "zip": "53005",
+  "hours_text": "Mon - Sat: 11:00 am - 9:00 pm, Sunday: Closed; 'Bar Open Later'",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Mon-Sat (bar open later)",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Winter Citrus Faux-jito - Winter Citrus, Lemon, Mint, Seltzer",
+    "price": "$9",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Evil Queen Spritz - Apple Cider, Lemon, Lyre's NA Bubbles, Apple",
+    "price": "$10",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Ciao Bella - NA Bitter Orange, Orange, Ginger, Thyme, Lyre's NA Bubbles, Seltzer",
+    "price": "$10",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Velvet Hour - Caramel, Chocolate, Espresso, Sea Salt",
+    "price": "$10",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Main Squeeze - NA Giffard Pamplemousse, Grapefruit, Lemon, Tonic, Rosemary",
+    "price": "$10",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Mocktails $9-$10",
+  "min_price_usd": 9,
+  "max_price_usd": 10,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.parkside23.com/",
+  "menu_url": "https://www.parkside23.com/Menus/DrinksMenu",
+  "booking_url": "https://www.opentable.com/r/parkside-23-brookfield",
+  "sources": [
+   {
+    "url": "https://www.parkside23.com/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "booking_url"
+    ],
+    "note": "Home page: address, hours, '© Copyright 2026 DeRosa Corporation', '54 years' anniversary, BOTB-2026 badge, OpenTable link."
+   },
+   {
+    "url": "https://www.parkside23.com/Menus/DrinksMenu",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Drinks menu sections Draft, Cocktails, Mocktails, White Wine, Red Wine; five mocktails with prices; linked PDF named 'PS23WinterDrinkMenu'."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours and a five-item 'Mocktails' section ($9-$10) are on the business's own pages.",
+  "assumptions_or_gaps": "No NA beer section seen; no ABV statements. 'Bar Open Later' has no times.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "highland-house",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "12741 North Port Washington Road",
+  "city": "Mequon",
+  "zip": "53092",
+  "hours_text": "Fri, Sat: 11:00 AM - 10:00 PM; Sun, Mon, Tue, Wed, Thu: 11:00 AM - 9:00 PM",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "NA Margarita On The Rocks - agave nectar, orange juice, fresh lime, sparkling water",
+    "price": "$7.00",
+    "menu_label": "Zero Proofs",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "NA Watermelon Mule - botanical spirit, fresh lime juice, watermelon syrup, ginger beer",
+    "price": "$7.00",
+    "menu_label": "Zero Proofs",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Joan's Jubilation - coconut creme, lime, cranberry, seltzer",
+    "price": "$7.00",
+    "menu_label": "Zero Proofs",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "The Promotion - pomegranate, GLD Juniper N/A Botanical Spirit, lime juice, ginger beer",
+    "price": "$7.00",
+    "menu_label": "Zero Proofs",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "NA Beers: Athletic Run Wild IPA, Athletic Cerveza Athletica, Coors Edge",
+    "price": "$6.00",
+    "menu_label": "NA Beers",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Liquid Death (Still, Carbonated, Lime Seltzer, Dr. Death)",
+    "price": "$5.00",
+    "menu_label": "Liquid Death",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Athletic Run Wild IPA",
+   "Athletic Cerveza Athletica",
+   "Coors Edge"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Zero Proofs $7; NA beers $6",
+  "min_price_usd": 5,
+  "max_price_usd": 7,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://highlandhouse.com/",
+  "menu_url": "https://highlandhouse.com/drink-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://highlandhouse.com/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Home page: address, hours, NYE event 'Dec 31st' (no year), Toast ordering link; no closure news; no copyright year."
+   },
+   {
+    "url": "https://highlandhouse.com/drink-menu",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Drink menu 'Zero Proofs' section (4 x $7), 'NA Beers' $6, Liquid Death $5; no ABV statements; no dates."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours and a 'Zero Proofs' section with prices plus NA beers are on the business's own pages.",
+  "assumptions_or_gaps": "No dated content on the site beyond an undated 'Dec 31st' NYE event; no ABV statements.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "cooper-s-hawk-winery-restaurant-brookfield",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "15 S Moorland Rd",
+  "city": "Brookfield",
+  "zip": "53005",
+  "hours_text": "Restaurant & Tasting Room: Monday-Thursday 11:00am-9:00pm; Friday 11:00am-10:00pm; Saturday 10:00am-10:00pm; Sunday 10:00am-9:00pm. Holiday Hours December 31 & January 1: 11am-10pm.",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Passion & Spice - pineapple, passion fruit, jalapeño, lime, soda, Tajín rim",
+    "price": "$8.99",
+    "menu_label": "Non-Alcoholic > Spirit-Free Cocktails & NA Beer",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "The Spa - cucumber, lime, jalapeño, mint, soda",
+    "price": "$8.99",
+    "menu_label": "Non-Alcoholic > Spirit-Free Cocktails & NA Beer",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Night Lite - Seedlip Spice 94 non-alcoholic spirit, cold brew, black sugar syrup, vanilla, half & half",
+    "price": "$12.99",
+    "menu_label": "Non-Alcoholic > Spirit-Free Cocktails & NA Beer",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Heineken 0.0",
+    "price": "$6.25",
+    "menu_label": "Non-Alcoholic > Spirit-Free Cocktails & NA Beer",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Brewing Run Wild NA IPA",
+    "price": "$6.75",
+    "menu_label": "Non-Alcoholic > Spirit-Free Cocktails & NA Beer",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Vivanté! (Bubbly Blanc, Strawberry Elderflower, Peach) - fruit- and tea-based sparkling",
+    "price": "$10.75 glass / $29.99 bottle",
+    "menu_label": "Non-Alcoholic > Vivanté!",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Iced Specialty Coffees (Brown Butter Caramel Cold Brew, Nutty White Chocolate Chai, Pistachio Matcha Dream)",
+    "price": "$8.99 (boozy version $14.99)",
+    "menu_label": "Non-Alcoholic > Iced Specialty Coffees",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Heineken 0.0",
+   "Athletic Brewing Run Wild NA IPA"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Spirit-free cocktails $8.99-$12.99; NA beer $6.25-$6.75; Vivanté $10.75 glass / $29.99 bottle",
+  "min_price_usd": 6.25,
+  "max_price_usd": 12.99,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://chwinery.com/locations/brookfield",
+  "menu_url": "https://chwinery.com/menus/dine-in-carryout",
+  "booking_url": "https://chwinery.com/reservations",
+  "sources": [
+   {
+    "url": "https://chwinery.com/locations/brookfield",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "booking_url"
+    ],
+    "note": "Location page: address, hours, holiday hours Dec 31 & Jan 1 11am-10pm, holiday happy hour menu PDF named '1226', '© 2026'."
+   },
+   {
+    "url": "https://chwinery.com/menus/dine-in-carryout",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Chain-wide dine-in menu: 'Non-Alcoholic' section with Spirit-Free Cocktails & NA Beer, Vivanté!, Iced Specialty Coffees, Refreshments; no ABV figures; '© 2026'."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Brookfield address and hours (incl. Dec 31/Jan 1) on the location page; chain menu has a 'Non-Alcoholic' section with prices.",
+  "assumptions_or_gaps": "Menu is the national Cooper's Hawk menu, not Brookfield-specific; local availability/prices assumed identical. No ABV statements.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "eddie-martini-s",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "8612 W Watertown Plank Rd",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "hours_text": "Dinner nightly at 5 PM; last seatings approximately 8:00 PM Monday-Thursday and 9:00 PM Friday-Saturday; bar opens 4:30 PM; closed Sundays. 'Eddie's will be closed Friday, January 1st, 2027.'",
+  "open_after_8pm": true,
+  "latest_close_time": "last seating ~9:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Paloma (NA) - Ritual Tequila, Grapefruit Juice, Seltzer, Lime",
+    "price": "9.95",
+    "menu_label": "Cocktails (items marked '(NA)')",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Cosmo-not (NA) - 'No Proof to be Seen in this Classic'",
+    "price": "8.95",
+    "menu_label": "Cocktails (items marked '(NA)')",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Just in Thyme (NA) - Lavender, Thyme, Hibiscus, Lemon",
+    "price": "8.95",
+    "menu_label": "Cocktails (items marked '(NA)')",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Spiced Orange Margarita (NA) - Ritual Tequila, Orange Extract, Lime",
+    "price": "9.95",
+    "menu_label": "Cocktails (items marked '(NA)')",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "NA cocktails $8.95-$9.95",
+  "min_price_usd": 8.95,
+  "max_price_usd": 9.95,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://eddiemartinis.com/",
+  "menu_url": "https://eddiemartinis.com/wine/",
+  "booking_url": "https://eddiemartinis.com/contact/",
+  "sources": [
+   {
+    "url": "https://eddiemartinis.com/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Home page: address, hours, '© 2026', closure notice for Friday, January 1st, 2027."
+   },
+   {
+    "url": "https://eddiemartinis.com/wine/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Wine & cocktails page: four cocktails marked '(NA)' with prices inside the Cocktails list; no separate NA section; no ABV statements; '© 2026'."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours, a dated Jan 1, 2027 closure notice and four '(NA)' cocktails with prices are on the business's own pages.",
+  "assumptions_or_gaps": "No NA beer/wine listed; reservations by phone (no online booking). No ABV statements.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "joey-gerard-s-a-bartolotta-supper-club",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "5601 Broad Street",
+  "city": "Greendale",
+  "zip": null,
+  "hours_text": "Open Monday - Saturday 5 - 9 PM; November 27 - December 30 4 - 9 PM; New Year's Eve 4 - 10 PM; closed Christmas Eve, Christmas Day & New Year's Day; happy hour Monday-Friday 4-6 PM. Sunday not listed.",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Mon-Sat (10 PM New Year's Eve)",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Baby Bee - Lyre's Dry London Spirit Alternative, house-made honey syrup, fresh lemon juice",
+    "price": "14",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Fashionably Late - Lyre's American Malt Spirit Alternative, Fee Brothers Aromatic Alcoholic Free Bitters, muddled cherry & orange, sugar, sweet or sour",
+    "price": "11",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": [
+     "Fee Brothers Aromatic Alcoholic Free Bitters (menu says alcohol-free)"
+    ]
+   },
+   {
+    "name": "No Pain, All Gain - Lyre's Dark Cane Spirit Alternative, coconut cream, fresh pineapple & orange juices",
+    "price": "14",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Untitled Art FLVR! NA, Rotating",
+    "price": "8",
+    "menu_label": "Midwest Draught Beer - Specialty",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "NA Pinot Noir, Leitz 'Zero Point Five', Germany",
+    "price": "15",
+    "menu_label": "Alcohol-Removed Wine by the Glass",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "NA Sauvignon Blanc, Leitz 'Zero Point Five', Germany",
+    "price": "15",
+    "menu_label": "Alcohol-Removed Wine by the Glass",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Untitled Art FLVR! NA (rotating)"
+  ],
+  "na_wine": true,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Mocktails $11-$14; NA beer $8; alcohol-removed wine $15 glass",
+  "min_price_usd": 8,
+  "max_price_usd": 15,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.bartolottas.com/joey-gerards",
+  "menu_url": "https://www.bartolottas.com/application/files/1617/8050/0078/JG-Drink_Menu_Pages-2026-0605.pdf",
+  "booking_url": "https://www.bartolottas.com/joey-gerards/make-a-reservation",
+  "sources": [
+   {
+    "url": "https://www.bartolottas.com/joey-gerards",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "hours_text",
+     "booking_url"
+    ],
+    "note": "Restaurant page: address (no ZIP), hours incl. Nov 27-Dec 30 and NYE, 'Ring in 2027', Feb 4 and Feb 14 events, '© 2026'."
+   },
+   {
+    "url": "https://www.bartolottas.com/joey-gerards/bar",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "menu_url"
+    ],
+    "note": "Bar page links the drink menu PDF (filename dated 2026-06-05) and wine list (2026-08-08)."
+   },
+   {
+    "url": "https://www.bartolottas.com/application/files/1617/8050/0078/JG-Drink_Menu_Pages-2026-0605.pdf",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "na_wine",
+     "price_text"
+    ],
+    "note": "PDF 'JG-Drink Menu-2026-0605' (metadata modified 2026-06-03), text extracted locally with pypdf; extraction order is jumbled but 'Mocktails' heading, 'Alcohol-Removed Wine by the Glass' and 'NA, Rotating' Untitled Art FLVR! are legible."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address and current holiday-season hours on the Bartolotta page; the linked June 2026 drink PDF lists three Lyre's mocktails, a rotating Untitled Art NA beer and two Leitz 'Zero Point Five' alcohol-removed wines with prices.",
+  "assumptions_or_gaps": "ZIP not printed. PDF text extraction interleaved columns, so section membership of the three mocktails was inferred from the 'Mocktails' heading and Lyre's ingredients. 'Zero Point Five' is a brand name, not an explicit ABV statement.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "fleming-s-prime-steakhouse-wine-bar-brookfield",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "15665 West Bluemound Road",
+  "city": "Brookfield",
+  "zip": "53005",
+  "hours_text": "Main Dining Room: Mon-Sat 11AM-10PM; Sun 11AM-9PM; Social Hour daily 3PM-6:30PM; New Year's Eve Dec 31 11AM-11PM",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Mon-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "GOLDEN STATE OF MIND - Seedlip Grove 42, pineapple, Monin Golden Turmeric syrup, Fever-Tree Ginger Beer (90 calories)",
+    "price": "$13",
+    "menu_label": "Zero-Proof Beverages",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "HERB YOUR ENTHUSIASM - Lyre's Gin Alternative, fresh herbs, muddled cucumber, Fever-Tree Sparkling Lime & Yuzu (70 calories)",
+    "price": "$13",
+    "menu_label": "Zero-Proof Beverages",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "ESPRESSO YOURSELF - Seedlip Notas de Agave, house-made vanilla-sage syrup, espresso (120 calories)",
+    "price": "$13",
+    "menu_label": "Zero-Proof Beverages",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "MISSING THORN by AARON POTT - Sparkling Rosé Alcohol Removed, California",
+    "price": "$15 glass / $60 bottle",
+    "menu_label": "Zero-Proof Beverages",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "TÖST - sparkling white tea with notes of cranberry and ginger (50 calories)",
+    "price": "$13",
+    "menu_label": "Zero-Proof Beverages",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": true,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Zero-proof $13-$15 per drink ($60 bottle for Missing Thorn); cocktail 'upgrade' versions with spirits $17",
+  "min_price_usd": 13,
+  "max_price_usd": 15,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.flemingssteakhouse.com/locations/wi/milwaukee-brookfield",
+  "menu_url": "https://www.flemingssteakhouse.com/menus/wines-and-cocktails",
+  "booking_url": "https://www.flemingssteakhouse.com/reservations",
+  "sources": [
+   {
+    "url": "https://www.flemingssteakhouse.com/locations/wi/milwaukee-brookfield",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "booking_url"
+    ],
+    "note": "Location page: address, hours, NYE hours, '© 2026 Bloomin' Brands'."
+   },
+   {
+    "url": "https://www.flemingssteakhouse.com/menus/wines-and-cocktails",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_wine",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Wines & Cocktails page with header 'Milwaukee/ Brookfield, WI 15665 West Bluemound Road'; 'Zero-Proof Beverages' section with calories and prices; no ABV statements."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Brookfield address/hours and a five-item 'Zero-Proof Beverages' section with prices on the business's own (location-tagged) menu page.",
+  "assumptions_or_gaps": "Chain menu; no ABV statements; the alcohol-removed rosé has no ABV figure.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "jake-s-restaurant",
+  "result": "CLOSED",
+  "operating_status": "closed",
+  "address": "21445 Gumina Road (per archived site)",
+  "city": "Brookfield (site); packet says Pewaukee",
+  "zip": "53072",
+  "hours_text": "Archived site lists Mon-Thu 4:30pm-9:00pm, Fri-Sat 4:30pm-9:30pm, Sun closed (not believed current).",
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": false,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://jakes-restaurant-archive.getbento.com/",
+  "menu_url": "https://jakes-restaurant-archive.getbento.com/menu/",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://jakes-restaurant-archive.getbento.com/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip"
+    ],
+    "note": "BentoBox 'archive' subdomain; no copyright year, no dated content, no closure notice; Yelp link slug says 'pewaukee'."
+   },
+   {
+    "url": "https://jakes-restaurant-archive.getbento.com/menu/",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [],
+    "note": "Archived menu with 'Mocktails' (Cucumber Spritz $7, Cherry Limeade $7) and Heineken 0.0 NA $5; not treated as a current offering."
+   },
+   {
+    "url": "https://jakes-restaurant-archive.getbento.com/location/jakes-restaurant/",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "Hours page; Tock widget token issued Oct 2024; no dates."
+   },
+   {
+    "url": "https://www.aol.com/jakes-restaurant-brookfield-steakhouse-faces-205328518.html",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [
+     "operating_status"
+    ],
+    "note": "Secondary: Milwaukee Journal Sentinel story republished July 11, 2024 - Jake's 'temporarily closed' per its Facebook page, facing $1.2M foreclosure and $74K sales-tax debt."
+   },
+   {
+    "url": "https://www.tmj4.com/news/waukesha-county/jakes-restaurant-in-brookfield-faces-foreclosure-sale",
+    "retrieved_at": "2026-12-30T09:03:00-06:00",
+    "supports": [
+     "operating_status"
+    ],
+    "note": "Secondary: TMJ4 says the restaurant 'is now closed'; sheriff's foreclosure sale scheduled Aug. 14 (year not shown); no reopening mentioned."
+   },
+   {
+    "url": "https://www.opentable.com/r/jakes-restaurant-brookfield",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [
+     "operating_status"
+    ],
+    "note": "Fetch timed out twice; search snippet reported the OpenTable listing as permanently closed (not read directly)."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Packet city 'Pewaukee'; the business's own (archived) site prints 'Brookfield, WI 53072' (53072 is a Pewaukee ZIP). Immaterial given closure.",
+    "material": false
+   },
+   {
+    "what": "Packet treats Jake's as an operating restaurant with an NA offering; press (July 2024 onward) reports it closed amid foreclosure and the only site is a BentoBox archive.",
+    "material": true
+   }
+  ],
+  "confirmed_facts": "Only an archived BentoBox site exists; July 2024 Journal Sentinel/TMJ4 coverage reports the restaurant closed with a foreclosure sale scheduled; no source shows it reopened by December 2026.",
+  "assumptions_or_gaps": "Closure is established from secondary press plus the 'archive' domain, not from a statement on the business's own page; the Facebook page was not readable and OpenTable timed out. A third WebSearch for a 2025-26 reopening or sale found none.",
+  "confidence": "medium",
+  "notes": "Recommend dropping from the guide. If retained, a phone call to 262-781-7995 would settle it.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "mr-b-s-a-bartolotta-steakhouse-mequon",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "11120 N Cedarburg Road",
+  "city": "Mequon",
+  "zip": null,
+  "hours_text": "Monday-Saturday 5-9 PM; Sunday 4-8 PM; Happy Hour (bar only) Monday-Friday 4-5:30 PM; November 30-December 30: Mon-Sat 4-9 PM, Sun 4-8 PM; New Year's Eve 4-10 PM; closed Christmas Eve, Christmas Day & New Year's Day",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Mon-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Rosemary Peach Mocktail (happy hour, Mon-Fri 4-5:30 PM, bar and high-top tables only)",
+    "price": "$10",
+    "menu_label": "Happy Hour Cocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "$10 happy-hour mocktail",
+  "min_price_usd": 10,
+  "max_price_usd": 10,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.bartolottas.com/mr-b-s-steakhouse/mequon",
+  "menu_url": "https://www.bartolottas.com/mr-b-s-steakhouse/mequon/specials/happy-hour",
+  "booking_url": "https://www.bartolottas.com/mr-b-s-steakhouse/mequon/make-a-reservation",
+  "sources": [
+   {
+    "url": "https://www.bartolottas.com/mr-b-s-steakhouse/mequon",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "hours_text",
+     "booking_url"
+    ],
+    "note": "Restaurant page: address (no ZIP), hours incl. Nov 30-Dec 30 and NYE, 'Ring in 2027', '© 2026'; TripAdvisor link points to Joey Gerard's (site error)."
+   },
+   {
+    "url": "https://www.bartolottas.com/mr-b-s-steakhouse/mequon/specials/happy-hour",
+    "retrieved_at": "2026-12-30T08:44:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text"
+    ],
+    "note": "Happy hour page: cocktails $10 incl. 'Rosemary Peach Mocktail' (only NA item); no ingredients, no ABV; no validity dates."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, current hours and one $10 'Rosemary Peach Mocktail' on the happy-hour menu are on the business's own pages.",
+  "assumptions_or_gaps": "Only one NA drink, limited to weekday happy hour at the bar; no regular NA menu seen (dinner menu/wine list not checked for NA items). ZIP not printed. A search result headline referenced Mr. B's reopening after a 2025 chimney fire (not read).",
+  "confidence": "medium",
+  "notes": "Thin NA offering for a Dry January listing.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "zarletti-mequon",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1515 W Mequon Rd.",
+  "city": "Mequon",
+  "zip": "53092",
+  "hours_text": "Mon: Closed; Tues-Sat: 4:00 PM - 9:00 PM; Sun: 4:00 PM - 8:00 PM",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Tue-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Raspberry Fresco - raspberries, mint, lime juice, simple syrup, Sprite & seltzer",
+    "price": "7",
+    "menu_label": "N/A DRINKS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Apple Moscow Mocktail - apple juice, lime juice, simple syrup, Top Note ginger beer",
+    "price": "7",
+    "menu_label": "N/A DRINKS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Cherry Limeade - lime juice, cherry juice, simple syrup",
+    "price": "6",
+    "menu_label": "N/A DRINKS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Sprecher Root Beer Bottle",
+    "price": "5",
+    "menu_label": "N/A DRINKS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Upside Dawn N/A - Athletic Brewing Co | CA | golden citrus honey",
+    "price": "4",
+    "menu_label": "BEER",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Athletic Brewing Upside Dawn N/A"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "N/A drinks $6-$7; NA beer $4; root beer $5",
+  "min_price_usd": 4,
+  "max_price_usd": 7,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.zarlettimequon.com/",
+  "menu_url": "https://www.zarlettimequon.com/drinks",
+  "booking_url": "https://www.opentable.com/zarletti-reservations-mequon",
+  "sources": [
+   {
+    "url": "https://www.zarlettimequon.com/",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "booking_url"
+    ],
+    "note": "Home page: address, hours, OpenTable link; no copyright year or dated news."
+   },
+   {
+    "url": "https://www.zarlettimequon.com/drinks",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Drinks page embeds image menus; the image file 'Zarletti Mequon Food Menu_Page_2.png' (downloaded and read visually) shows Wine by the Glass, Seasonal Cocktails $14, Beer and an 'N/A DRINKS' section with prices; wine-list images are labeled '2025 WINE LIST'."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours and an 'N/A DRINKS' section (three mocktails $6-7, Sprecher root beer $5) plus Athletic Upside Dawn N/A $4 read from the image menu on the business's own drinks page.",
+  "assumptions_or_gaps": "Menu images carry no date (wine list labeled 2025); the site has no dated content, so currency is inferred from the seasonal cocktail list.",
+  "confidence": "medium",
+  "notes": "Image menu read visually.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "jack-pandl-s-whitefish-bay-inn",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1319 East Henry Clay Street",
+  "city": "Milwaukee (site); Whitefish Bay (packet)",
+  "zip": "53217",
+  "hours_text": "Tue, Wed, Thu: 11:30 AM - 8:30 PM; Fri, Sat: 11:30 AM - 9:30 PM; Sun: 10:30 AM - 8:00 PM; Monday not listed",
+  "open_after_8pm": true,
+  "latest_close_time": "9:30 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "O'Douls and O'Douls Amber",
+    "price": "$3.50",
+    "menu_label": "Non-Alcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Clausthaler",
+    "price": "$3.75",
+    "menu_label": "Non-Alcoholic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "O'Doul's",
+   "O'Doul's Amber",
+   "Clausthaler"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "NA beer $3.50-$3.75",
+  "min_price_usd": 3.5,
+  "max_price_usd": 3.75,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.jackpandls.com/",
+  "menu_url": "https://jackpandls.com/milwaukee-whitefish-bay-jack-pandl-s-whitefish-bay-inn-drink-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.jackpandls.com/",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Home page: address 'Milwaukee, WI 53217', hours, undated NYE notice, OpenTable mentioned; no copyright year."
+   },
+   {
+    "url": "https://jackpandls.com/milwaukee-whitefish-bay-jack-pandl-s-whitefish-bay-inn-drink-menu",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Drink menu 'Non-Alcoholic' section: O'Douls/O'Douls Amber $3.50, Clausthaler $3.75; no mocktails; no dates."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Site prints the city as 'Milwaukee, WI 53217'; packet says Whitefish Bay (ZIP 53217 is Whitefish Bay's).",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Address, hours and a two-item 'Non-Alcoholic' beer list with prices are on the business's own pages.",
+  "assumptions_or_gaps": "No mocktails or zero-proof cocktails; site has no dated content. NA offering is NA beer only.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "five-o-clock-steakhouse",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "2416 W. State Street",
+  "city": "Milwaukee",
+  "zip": "53233",
+  "hours_text": null,
+  "open_after_8pm": true,
+  "latest_close_time": "not published; live music listed 8:30-10:30 pm on Dec 31 and Jan 2, 2027",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Athletic Athletica Cooper (Non-Alcoholic)",
+    "price": null,
+    "menu_label": "CRAFT BEER",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Run Wild IPA (Non-Alcoholic)",
+    "price": null,
+    "menu_label": "CRAFT BEER",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Upside Dawn Golden (Non-Alcoholic)",
+    "price": null,
+    "menu_label": "CRAFT BEER",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Athletic Athletica Cooper",
+   "Athletic Run Wild IPA",
+   "Athletic Upside Dawn Golden"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Charity: 'donating a portion of all January sales to MADACC' (not an NA special)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://fiveoclocksteakhouse.com/",
+  "menu_url": "https://fiveoclocksteakhouse.com/menus/beer/",
+  "booking_url": "https://www.opentable.com/five-oclock-steakhouse-reservations-milwaukee",
+  "sources": [
+   {
+    "url": "https://fiveoclocksteakhouse.com/",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "january_2027_special",
+     "booking_url"
+    ],
+    "note": "Home page: address, events Dec 31, Jan 2, 2027 and Jan 7, 2027 (8:30-10:30 pm / 6-9:30 pm), January MADACC charity note; copyright year blank; no hours."
+   },
+   {
+    "url": "https://fiveoclocksteakhouse.com/menus/beer/",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands"
+    ],
+    "note": "Beer menu lists three Athletic beers marked '(Non-Alcoholic)' under CRAFT BEER; no prices."
+   },
+   {
+    "url": "https://fiveoclocksteakhouse.com/menus/cocktails/",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [],
+    "note": "Cocktails page has no NA section."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address and three Athletic NA beers are on the business's own pages; events dated January 2027 show the site is current.",
+  "assumptions_or_gaps": "No hours published; no prices; no mocktails. open_after_8pm inferred from evening live-music listings.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "mader-s",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "1041 N Old World 3rd St",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "hours_text": "Monday-Thursday 11:30am - 9pm; Friday-Saturday 11:30am - 10pm; Sunday 11:30am - 8pm",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "N/A Sparkling Riesling, Leitz Eins Zwei Zero",
+    "price": null,
+    "menu_label": "House Wines - SPARKLING WINES",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Clausthaler Amber & Premium",
+    "price": null,
+    "menu_label": "Bottled Beer - GERMAN BOTTLED",
+    "abv_statement": "N/A (ABV column)",
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Clausthaler Amber",
+   "Clausthaler Premium"
+  ],
+  "na_wine": true,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://madersrestaurant.com/",
+  "menu_url": "https://cdn.shopify.com/s/files/1/0697/6821/6791/files/Current_Drink_Menu_10.1.24.pdf?v=1727727239",
+  "booking_url": "https://resy.com/cities/milwaukee-wi/venues/maders-restaurant",
+  "sources": [
+   {
+    "url": "https://madersrestaurant.com/",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "booking_url"
+    ],
+    "note": "Home page: address, hours, Resy link; no copyright year or dated news."
+   },
+   {
+    "url": "https://madersrestaurant.com/pages/knights-bar",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "menu_url"
+    ],
+    "note": "Knights Bar page links the drink menu PDF named 'Current_Drink_Menu_10.1.24.pdf'; page itself lists cocktails only (no NA items)."
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0697/6821/6791/files/Current_Drink_Menu_10.1.24.pdf?v=1727727239",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "na_wine"
+    ],
+    "note": "PDF (filename 10.1.24) text extracted locally with pypdf: 'N/A Sparkling Riesling, Leitz Eins Zwei Zero' and 'Clausthaler Amber & Premium' with 'N/A' in the ABV column; no prices anywhere on the menu."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address and hours on the site; the linked drink menu (dated Oct 1, 2024 in its filename) lists an N/A sparkling Riesling and Clausthaler NA beers.",
+  "assumptions_or_gaps": "Drink menu is over two years old and carries no prices; no mocktails. Site has no dated content.",
+  "confidence": "low",
+  "notes": "Menu currency is the concern; a phone check is advisable.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "cafe-corazon-brown-deer",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "4102 West Bradley Road",
+  "city": "Brown Deer",
+  "zip": "53209",
+  "hours_text": null,
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "N/A House Margarita",
+    "price": "$5.00",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Flavored Margarita",
+    "price": "$7.00",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Bloody",
+    "price": "$5.00",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Michelada",
+    "price": "$9.00",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Strawberry Lemonade",
+    "price": "$5.00",
+    "menu_label": "Mocktails",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "N/A Heineken 0.0",
+    "price": "$5.00",
+    "menu_label": "Cervesas",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Horchata (contains dairy)",
+    "price": "$5.00",
+    "menu_label": "Other",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Bottles: Mexican Coke, Ginger Beer, Jarritos (Fruit Punch, Mandarin, Pineapple, Tamarind)",
+    "price": "$4.00",
+    "menu_label": "N/A Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "On the Gun: Coke, Diet Coke, Cherry Coke, Sprite, Squirt, Lemonade, Seltzer, Tonic (one free refill)",
+    "price": "$3.50",
+    "menu_label": "N/A Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Heineken 0.0"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Mocktails $5-$9; add N/A tequila +$3; N/A Heineken 0.0 $5",
+  "min_price_usd": 3.5,
+  "max_price_usd": 9.0,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.corazonmilwaukee.com/",
+  "menu_url": "https://www.corazonmilwaukee.com/milwaukee-bay-view-cafe-corazon-bay-view-drink-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.corazonmilwaukee.com/",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "alcohol_served",
+     "january_2027_special"
+    ],
+    "note": "Home page lists two locations (Riverwest, Brown Deer) with addresses; 'December Specials' heading (no year); no hours published; drink specials are alcoholic; no closure or move notice."
+   },
+   {
+    "url": "https://www.corazonmilwaukee.com/milwaukee-bay-view-cafe-corazon-bay-view-drink-menu",
+    "retrieved_at": "2026-12-30T08:40:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Drink menu page (URL slug says 'bay-view' but body names no location). Sections 'N/A Drinks', 'Mocktails' ('Add N/A Tequila to any drink +$3.00'), 'Other', 'Cervesas' incl. 'N/A Heineken 0.0 $5'. No ABV statements, no dates."
+   },
+   {
+    "url": "https://www.corazonmilwaukee.com/milwaukee-bay-view-cafe-corazon-bay-view-happy-hours-specials",
+    "retrieved_at": "2026-12-30T08:57:00-06:00",
+    "supports": [
+     "january_2027_special",
+     "operating_status"
+    ],
+    "note": "Specials calendar shows Happy Hour 3-6 PM on Dec 30, Dec 31, Jan 1, Jan 4, Jan 5 (no year shown; weekdays match 2026-27); Vegan Thursday Dec 31 11am-8pm. No Dry January or mocktail special."
+   },
+   {
+    "url": "https://order.toasttab.com/online/cafe-corazon-brown-deer-4102-n-bradley-road",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [],
+    "note": "HTTP 403; could not read Toast page for hours."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Toast ordering slug reads 'cafe-corazon-brown-deer-4102-n-bradley-road' (N vs. W Bradley); the site text says '4102 West Bradley Road'.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Brown Deer location (4102 West Bradley Road, 53209) is listed on the business's site with its own ordering link and Instagram/Facebook; the shared drink menu has a 'Mocktails' section ($5-$9) and N/A Heineken 0.0 $5.",
+  "assumptions_or_gaps": "Hours not published; Toast page 403; the drink menu is not labeled per location, so Brown Deer availability is assumed from the shared menu. Mocktail ingredients not listed.",
+  "confidence": "medium",
+  "notes": "Same business as row caf-coraz-n; duplicate listing in two sections.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "the-stillery-grafton",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1304 12th Ave",
+  "city": "Grafton",
+  "zip": "53024",
+  "hours_text": "Sun-Thurs: 11 AM - 9 PM; Fri & Sat: 11 AM - 10 PM; New Year's Eve (Thu, Dec 31) 11 AM - 9 PM; New Year's Day (Fri, Jan 1) 11 AM - 10 PM",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "NA Blackberry Pomegranate Mule - choice of zero-proof vodka, tequila or whiskey, lime, blackberry purée, pomegranate juice, ginger beer",
+    "price": "$10.00",
+    "menu_label": "Seasonal Sips (Grafton)",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "NA Not Toddy - zero-proof whiskey, green tea, fresh lemon, maple honey syrup, cinnamon",
+    "price": "$10.00",
+    "menu_label": "Seasonal Sips (Grafton)",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Not So Old Fashioned - zero-proof whiskey, coconut syrup, brown sugar syrup, Angostura and cherry vanilla bark bitters, orange, cherry, sour press",
+    "price": "$10.00",
+    "menu_label": "Seasonal Sips (Grafton)",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": [
+     "Angostura bitters",
+     "cherry vanilla bark bitters"
+    ]
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Zero-proof seasonal sips $10",
+  "min_price_usd": 10,
+  "max_price_usd": 10,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.thestillerywi.com/",
+  "menu_url": "https://www.thestillerywi.com/menu/",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.thestillerywi.com/",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Home page: Richfield and Grafton addresses, hours, holiday hours whose weekdays (Thu Dec 31, Fri Jan 1) match 2026-27, 'Join Whiskey Club 2027', '©2026'."
+   },
+   {
+    "url": "https://www.thestillerywi.com/menu/",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Menu page: text 'Seasonal Sips' for each location with three zero-proof drinks at Grafton; full cocktail menus are images (unread); no ABV statements."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Grafton address, hours (incl. Dec 31/Jan 1 2026-27) and three $10 zero-proof 'Seasonal Sips' are on the business's own pages.",
+  "assumptions_or_gaps": "Full drink menus are images and were not read; NA beer availability unknown. Not So Old Fashioned uses bitters.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "the-explorium-brewpub-greendale-southridge",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "5300 S. 76th Street, Unit 1450A (Southridge Mall)",
+  "city": "Greendale",
+  "zip": "53129",
+  "hours_text": "Bar: Sunday 11 AM-9 PM; Monday-Thursday 11 AM-10 PM; Friday-Saturday 11 AM-11 PM. Kitchen closes one hour earlier. New Year's Eve and New Year's Day 11 AM-10 PM.",
+  "open_after_8pm": true,
+  "latest_close_time": "11:00 PM Fri-Sat (bar)",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Pina Colada - pineapple and coconut flavors",
+    "price": "8",
+    "menu_label": "NON ALCOHOLIC",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Italian Spritz - bittersweet blend of citrus and botanicals",
+    "price": "8",
+    "menu_label": "NON ALCOHOLIC",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "No-Jito - muddled lime and mint, topped with club soda",
+    "price": "8",
+    "menu_label": "NON ALCOHOLIC",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Re-Fashion - Wisco old fashioned with the brandy replaced by cranberry",
+    "price": "8",
+    "menu_label": "NON ALCOHOLIC",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "The Llama - lime, club soda, ginger beer",
+    "price": "8",
+    "menu_label": "NON ALCOHOLIC",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Cranberry Ginger Fizz - cranberry, ginger ale, lime",
+    "price": "8",
+    "menu_label": "NON ALCOHOLIC",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "House made root beer (Kids Root Beer Float 6.5; BYO Float root beer 7)",
+    "price": "6.5-7",
+    "menu_label": "Menu - Desserts / Kids",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "NA cocktails $8",
+  "min_price_usd": 8,
+  "max_price_usd": 8,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Dry January post on home page: 'Our bars have a zero-proof menu, not a sad corner of one' - no dates or discount stated",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.exploriumbrew.com/greendale",
+  "menu_url": "https://www.exploriumbrew.com/_files/ugd/1f9a66_2fc251fd0fb345f7a2eea6741c91d0d2.pdf",
+  "booking_url": "https://www.exploriumbrew.com/reserve",
+  "sources": [
+   {
+    "url": "https://www.exploriumbrew.com/",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "operating_status",
+     "hours_text",
+     "january_2027_special"
+    ],
+    "note": "Home page posts: holiday hours Dec 24-Jan 1, Dry January zero-proof post, 10th Anniversary Dinner at Southridge Jan 26, 2027, Winter Wonderland dinner Jan 21, 2027; Wauwatosa location added Jan 2025; '© 2026'."
+   },
+   {
+    "url": "https://www.exploriumbrew.com/greendale",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "booking_url"
+    ],
+    "note": "Greendale page: 5300 S. 76th Street (Unit 1450A, 53129 in structured data), bar/kitchen hours, reservations link; dateModified 2026-12-21."
+   },
+   {
+    "url": "https://www.exploriumbrew.com/greendalemenus",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "menu_url"
+    ],
+    "note": "Greendale menus page links 'COCKTAILS AND NA' PDF (same file as packet) plus BEER AND NA BEER and LIQUOR pages; root beer float prices."
+   },
+   {
+    "url": "https://www.exploriumbrew.com/_files/ugd/1f9a66_2fc251fd0fb345f7a2eea6741c91d0d2.pdf",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text"
+    ],
+    "note": "PDF 'Cocktails & Mocktails' rendered to image and read visually: 'NON ALCOHOLIC' section of six $8 drinks; 'See our tap list for NA beer offerings.'"
+   },
+   {
+    "url": "https://www.exploriumbrew.com/greendaletaplist",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [],
+    "note": "Tap list renders as an embed ('GDTapList'); NA beers not readable."
+   },
+   {
+    "url": "https://www.opentable.com/r/the-explorium-brewpub-greendale",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [],
+    "note": "Timed out."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Greendale address/hours and a six-item 'NON ALCOHOLIC' $8 section on the Greendale 'Cocktails and NA' PDF; home page carries a Dry January zero-proof post and January 2027 events.",
+  "assumptions_or_gaps": "NA beer list is on an unreadable tap-list embed; PDF has no date. The Dry January post is undated and has no promo terms.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "le-r-ve-patisserie-caf",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "7610 Harwood Avenue",
+  "city": "Wauwatosa",
+  "zip": "53213",
+  "hours_text": "Monday: Lunch 11am-2pm, Dinner 5pm-9pm; Tuesday: CLOSED; Wednesday-Thursday: Lunch 11am-2pm, Dinner 5pm-9pm; Friday: Lunch 11am-2pm, Dinner 5pm-10pm; Saturday: Brunch 9am-2pm, Dinner 5pm-10pm; Sunday: CLOSED",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "FAIRE LE MÉNAGE - NA lyre's gin, lemon, simple syrup, alcohol removed brut",
+    "price": "13",
+    "menu_label": "SANS BOISSON ALCOOLISÉE (spirit free cocktails)",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "ELDERFLOWER SPRITZ - giffard's NA elderflower liqueur, lemon, alcohol removed brut",
+    "price": "13",
+    "menu_label": "SANS BOISSON ALCOOLISÉE (spirit free cocktails)",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "FRISSON D'ÉTÉ - NA lyre's gin, raspberry syrup, fresh lime, club soda",
+    "price": "12",
+    "menu_label": "SANS BOISSON ALCOOLISÉE (spirit free cocktails)",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "SANS CHALEUR - NA lyre's NA bourbon, apricot, spiced pineapple, lemon, ginger ale",
+    "price": "12",
+    "menu_label": "SANS BOISSON ALCOOLISÉE (spirit free cocktails)",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "DIABLO SIN FUEGO - NA lyre's NA tequila, blackberry, lime, ginger beer",
+    "price": "12",
+    "menu_label": "SANS BOISSON ALCOOLISÉE (spirit free cocktails)",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "ATHLETIC BREWING GOLDEN (non-alcoholic)",
+    "price": "6",
+    "menu_label": "BEER",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "ATHLETIC BREWING RUN WILD IPA (non-alcoholic)",
+    "price": "6",
+    "menu_label": "BEER",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Athletic Brewing Golden",
+   "Athletic Brewing Run Wild IPA"
+  ],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Spirit-free cocktails $12-$13; NA beer $6",
+  "min_price_usd": 6,
+  "max_price_usd": 13,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.lerevecafe.com/",
+  "menu_url": "https://www.lerevecafe.com/s/Wine-List-Winter-2026-3.pdf",
+  "booking_url": "https://www.lerevecafe.com/visit",
+  "sources": [
+   {
+    "url": "https://www.lerevecafe.com/",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "menu_url",
+     "booking_url"
+    ],
+    "note": "Home page: address, hours, links 'Wine-List-Winter-2026-3.pdf' and 'New-Years-Menu-2027-2.pdf'; NYE prix fixe; no closure news."
+   },
+   {
+    "url": "https://static1.squarespace.com/static/5ee170099c15ba12610b0f14/t/6ad92217dba5360aac1f42f2/1792614936200/Wine+List+Winter+2026-3.pdf",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "PDF (redirect target of the site's wine-list link; metadata Oct 15, 2026; footer 'fall/winter 2026') rendered to image and read visually: 'SANS BOISSON ALCOOLISÉE (spirit free cocktails)' five items; two Athletic NA beers."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours and a fall/winter 2026 drink list with five spirit-free cocktails ($12-13) and two Athletic NA beers ($6) on the business's own PDF.",
+  "assumptions_or_gaps": "No ABV statements; two drinks use 'alcohol removed brut'. Reservation requirement not stated.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "cubanitas-drexel-town-square",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "7973 S Main St.",
+  "city": "Oak Creek",
+  "zip": "53154",
+  "hours_text": "'Open 7 Days A Week!' 11 AM - 9 PM; Happy Hour Mon-Friday 4-6 PM (50% off specialty drinks)",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM daily",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Mocktail Version Available (starred items): Mojito, Daiquiri, Piña Colada, Planter's Punch - mocktail price not printed",
+    "price": null,
+    "menu_label": "SPECIALTY DRINKS - 'Mocktail Version Avaliable'",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "HAND-SHAKEN LEMONADE - made to order with fresh mint; add house flavor +1",
+    "price": "5",
+    "menu_label": "BEVERAGES",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "CUBAN SODA - Jupina, Materva, Iron Beer",
+    "price": "5",
+    "menu_label": "BEVERAGES",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "'BATIDOS' MILK SHAKES - chocolate, strawberry, coconut, mango, raspberry, mamey",
+    "price": "6",
+    "menu_label": "BEVERAGES",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "LAS VILLAS SUNRISE - smoothie of mango, peach, strawberry, OJ, milk, agave nectar",
+    "price": "6",
+    "menu_label": "BEVERAGES",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "'JUGOS' JUICES",
+    "price": "6",
+    "menu_label": "BEVERAGES",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "ROOTBEER",
+    "price": "4",
+    "menu_label": "BEVERAGES",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "FOUNTAIN DRINKS (free refills)",
+    "price": "4",
+    "menu_label": "BEVERAGES",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "NA beverages $3-$6; mocktail versions of starred cocktails (price not printed; full cocktails $12)",
+  "min_price_usd": 3,
+  "max_price_usd": 6,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.getbianchini.com/cubanitas-dts",
+  "menu_url": "https://www.getbianchini.com/s/Cubanitas_Drink_Menu_2026.pdf",
+  "booking_url": "https://tables.toasttab.com/restaurants/5c1ba6cd-2a5e-4f53-9ce6-62e9f548be73/findTime",
+  "sources": [
+   {
+    "url": "https://www.getbianchini.com/cubanitas-dts",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "booking_url"
+    ],
+    "note": "Location page: 'Cubanitas - Oak Creek', address, hours, 2026 menus, '© 2026 Bianchini Hospitality Group'."
+   },
+   {
+    "url": "https://static1.squarespace.com/static/5988f41ef7e0abe5488cfee6/t/6967c5b3b153d257be25930a/1768408507051/Cubanitas_Drink_Menu_2026.pdf",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "PDF 'Cubanitas_Drink_Menu_2026' (metadata 2026-01-07) rendered and read visually: star marker 'Mocktail Version Avaliable' on Mojito, Daiquiri, Piña Colada, Planter's Punch; BEVERAGES section with prices; no NA beer."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Oak Creek address/hours and the 2026 drink menu showing 'Mocktail Version Available' on four cocktails plus priced NA beverages.",
+  "assumptions_or_gaps": "Mocktail prices not printed; the drink PDF is brand-wide, not labeled for Drexel Town Square. No ABV statements.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "artisan-179",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "179 W. Wisconsin Ave",
+  "city": "Pewaukee",
+  "zip": "53072",
+  "hours_text": "Monday-Thursday 11am-9pm; Friday & Saturday 11am-10pm; Sunday Closed",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Heineken (listed under NON - ALCOHOLIC; '0.0' not printed)",
+    "price": "$6.00",
+    "menu_label": "Beers > NON - ALCOHOLIC",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Upside Dawn",
+    "price": "$6.00",
+    "menu_label": "Beers > NON - ALCOHOLIC",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Heineken (presumably 0.0)",
+   "Athletic Upside Dawn"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "NA beer $6",
+  "min_price_usd": 6,
+  "max_price_usd": 6,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.artisan179.com/",
+  "menu_url": "https://artisan179.com/pewaukee-pewaukee-artisan-179-drink-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.artisan179.com/",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Home page: address, hours, undated 'Dec 31st' NYE event; no copyright year."
+   },
+   {
+    "url": "https://artisan179.com/pewaukee-pewaukee-artisan-179-drink-menu",
+    "retrieved_at": "2026-12-30T08:46:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Drink menu 'NON - ALCOHOLIC' subsection under Beers: Heineken $6.00, Athletic Upside Dawn $6.00; no mocktails; no dates."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "'Heineken' appears under NON - ALCOHOLIC without the '0.0' designation.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Address, hours and a two-item NON - ALCOHOLIC beer list with prices on the business's own pages.",
+  "assumptions_or_gaps": "No mocktails; NA offering is beer only; site has no dated content.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "the-fermentorium-brewery-tasting-room-cedarburg-five-corners",
+  "result": "NOT_CONFIRMED",
+  "operating_status": "open",
+  "address": "7481 WI-60 Trunk",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "hours_text": "Listed under 'Holiday Hours': Monday-Wednesday 12:00 PM-9:00 PM; Thursday 12:00 PM-7:00 PM; Friday Closed; Saturday 12:00 PM-10:00 PM; Sunday 12:00 PM-6:00 PM",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Saturday (holiday hours)",
+  "offering_confirmed": false,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.thefermentorium.com/",
+  "menu_url": "https://www.thefermentorium.com/cedarburg-five-corners-the-fermentorium-brewery-and-tasting-room-drink-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.thefermentorium.com/",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Home page: address, 'Holiday Hours', Trivia 'Wednesday January 6th' (Jan 6, 2027 is a Wednesday), Zane Lamprey show Friday May 14, 2027; no NA mention."
+   },
+   {
+    "url": "https://www.thefermentorium.com/cedarburg-five-corners-the-fermentorium-brewery-and-tasting-room-drink-menu",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [],
+    "note": "Drink menu page renders only the heading 'Our Beers' with no items (dynamic/JS content)."
+   },
+   {
+    "url": "https://www.thefermentorium.com/cedarburg-five-corners-the-fermentorium-brewery-and-tasting-room-food-menu",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [],
+    "note": "Food menu only; no drinks."
+   },
+   {
+    "url": "https://www.thefermentorium.com/drinks",
+    "retrieved_at": "2026-12-30T08:57:00-06:00",
+    "supports": [],
+    "note": "404."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Business is operating at 7481 WI-60 Trunk, Cedarburg with posted (holiday) hours and 2027 event dates.",
+  "assumptions_or_gaps": "No NA drink, soda or root beer could be seen on any readable page; the drink menu is JS-rendered. The 'Holiday Hours' (Friday closed) may not be the regular January schedule.",
+  "confidence": "low",
+  "notes": "Needs a phone call or Untappd check for NA offerings.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "water-street-brewery-delafield",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "3191 Golf Road",
+  "city": "Delafield",
+  "zip": "53018",
+  "hours_text": "Tuesday through Sunday 11AM-10PM (locations page); Monday not listed",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Tue-Sun",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "STRAWBARREL FIZZ - fresh strawberries, lemonade, strawberry puree, soda",
+    "price": "7",
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "BLUE RASPBERRY BUZZ - blueberry red bull, lemonade, raspberry puree, sprite, soda",
+    "price": "7",
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "WSB BUTTER BEER - house made butterscotch, WSB root beer, whipped cream",
+    "price": "7",
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "HEINEKEN 0.0 (N/A)",
+    "price": "5",
+    "menu_label": "THE OTHER BEER",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Water Street Brewery Root Beer - 'Wisconsin's favorite draft-style root beer' (one free refill)",
+    "price": "$3.00",
+    "menu_label": "Beverages",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Root Beer Float - WSB root beer, ice cream",
+    "price": "$5.50",
+    "menu_label": "Desserts",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Heineken 0.0"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Mocktails $7; Heineken 0.0 $5; house root beer $3",
+  "min_price_usd": 3,
+  "max_price_usd": 7,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waterstreetbrewery.com/",
+  "menu_url": "https://static.spotapps.co/website_images/ab_websites/28520_website_v2/drink_menu_5.pdf",
+  "booking_url": "https://waterstreetbrewery.com/reservations",
+  "sources": [
+   {
+    "url": "https://www.waterstreetbrewery.com/",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "operating_status",
+     "hours_text"
+    ],
+    "note": "Home page lists the three suburban addresses and one hours schedule; 'Six Packs now Available' canned at Oak Creek; no dates, no closure news, no NA mention."
+   },
+   {
+    "url": "https://waterstreetbrewery.com/locations",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Locations page: Grafton, Delafield, Oak Creek ('Now Open!!!') and The Brewery (Milwaukee) with addresses, phones and Tue-Sun 11AM-10PM."
+   },
+   {
+    "url": "https://waterstreetbrewery.com/beer",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Site drink menu (page titled 'Water Street Brewery - Grafton - Drink Menu'): Beverages incl. WSB Root Beer $3.00; 'Heineken 0.0 (N/A)' $5.00; 'Alto Infused Seltzer THC 4mg - CBD 5mg (N/A)' $11; Mocktails category link (JS, not readable)."
+   },
+   {
+    "url": "https://static.spotapps.co/website_images/ab_websites/28520_website_v2/drink_menu_5.pdf",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text"
+    ],
+    "note": "'Download Drink Menu' PDF (metadata Sept 2025) rendered to image and read visually: 'MOCKTAILS' section of three $7 drinks; Heineken 0.0 (N/A) 5; no location named. No Delafield-specific menu page exists on the site."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address and Tue-Sun 11-10 hours on the business's locations page; the brewery's drink menu PDF has a three-item 'MOCKTAILS' section ($7), Heineken 0.0 ($5) and house root beer ($3).",
+  "assumptions_or_gaps": "No Delafield-specific menu page exists on the site. The web drink menu is labeled Grafton and the PDF names no location, so availability at this location is assumed from the shared menu. Menu also lists a THC/CBD-infused seltzer labeled (N/A).",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "water-street-brewery-grafton",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1251 Gateway Drive",
+  "city": "Grafton",
+  "zip": "53024",
+  "hours_text": "Tuesday through Sunday 11AM-10PM (locations page); Monday not listed",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Tue-Sun",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "STRAWBARREL FIZZ - fresh strawberries, lemonade, strawberry puree, soda",
+    "price": "7",
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "BLUE RASPBERRY BUZZ - blueberry red bull, lemonade, raspberry puree, sprite, soda",
+    "price": "7",
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "WSB BUTTER BEER - house made butterscotch, WSB root beer, whipped cream",
+    "price": "7",
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "HEINEKEN 0.0 (N/A)",
+    "price": "5",
+    "menu_label": "THE OTHER BEER",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Water Street Brewery Root Beer - 'Wisconsin's favorite draft-style root beer' (one free refill)",
+    "price": "$3.00",
+    "menu_label": "Beverages",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Root Beer Float - WSB root beer, ice cream",
+    "price": "$5.50",
+    "menu_label": "Desserts",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Heineken 0.0"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Mocktails $7; Heineken 0.0 $5; house root beer $3",
+  "min_price_usd": 3,
+  "max_price_usd": 7,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waterstreetbrewery.com/",
+  "menu_url": "https://static.spotapps.co/website_images/ab_websites/28520_website_v2/drink_menu_5.pdf",
+  "booking_url": "https://waterstreetbrewery.com/reservations",
+  "sources": [
+   {
+    "url": "https://www.waterstreetbrewery.com/",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "operating_status",
+     "hours_text"
+    ],
+    "note": "Home page lists the three suburban addresses and one hours schedule; 'Six Packs now Available' canned at Oak Creek; no dates, no closure news, no NA mention."
+   },
+   {
+    "url": "https://waterstreetbrewery.com/locations",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Locations page: Grafton, Delafield, Oak Creek ('Now Open!!!') and The Brewery (Milwaukee) with addresses, phones and Tue-Sun 11AM-10PM."
+   },
+   {
+    "url": "https://waterstreetbrewery.com/beer",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Site drink menu (page titled 'Water Street Brewery - Grafton - Drink Menu'): Beverages incl. WSB Root Beer $3.00; 'Heineken 0.0 (N/A)' $5.00; 'Alto Infused Seltzer THC 4mg - CBD 5mg (N/A)' $11; Mocktails category link (JS, not readable)."
+   },
+   {
+    "url": "https://static.spotapps.co/website_images/ab_websites/28520_website_v2/drink_menu_5.pdf",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text"
+    ],
+    "note": "'Download Drink Menu' PDF (metadata Sept 2025) rendered to image and read visually: 'MOCKTAILS' section of three $7 drinks; Heineken 0.0 (N/A) 5; no location named. The site's drink menu page is titled for Grafton."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address and Tue-Sun 11-10 hours on the business's locations page; the brewery's drink menu PDF has a three-item 'MOCKTAILS' section ($7), Heineken 0.0 ($5) and house root beer ($3).",
+  "assumptions_or_gaps": "The site's drink menu page is titled for Grafton. The web drink menu is labeled Grafton and the PDF names no location, so availability at this location is assumed from the shared menu. Menu also lists a THC/CBD-infused seltzer labeled (N/A).",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "hop-yard-ale-works-the-falls",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": null,
+  "city": "Menomonee Falls",
+  "zip": null,
+  "hours_text": "The Falls: Monday Closed; Tuesday-Thursday 4:00 PM-10:00 PM; Friday-Saturday 11:00 AM-10:00 PM; Sunday 11 AM-4 PM. Kitchen closes an hour before closing Wed-Sat; kitchen closes at 4 on Sunday.",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Tue-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "N/A Wine - Eins-Zwei-zero sparkling rosé, 250mL can ('Free of alcohol and free of gluten!')",
+    "price": "$5",
+    "menu_label": "Non- Alcoholic Options",
+    "abv_statement": "Free of alcohol",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Brewing Co - Lite Lager, 12 oz can",
+    "price": "$5",
+    "menu_label": "Non- Alcoholic Options",
+    "abv_statement": "contains less than .5% alcohol & 50 calories",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Brewing Co - N/A Hazy, 12 oz can",
+    "price": "$5",
+    "menu_label": "Non- Alcoholic Options",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Untitled Art - N/A Sour (mango dragonfruit), 12 oz can",
+    "price": "$5",
+    "menu_label": "Non- Alcoholic Options",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Untitled Art - N/A Orange wit, 12 oz can",
+    "price": "$5",
+    "menu_label": "Non- Alcoholic Options",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Untitled Art - Chocolate Dark (N/A dark), 12 oz can",
+    "price": "$5",
+    "menu_label": "Non- Alcoholic Options",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Liquid Death Canned Water 16 oz / Iced Tea 19 oz",
+    "price": "$2 / $3",
+    "menu_label": "Non- Alcoholic Options",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Craft Root Beer, Orange Cream Soda or Mexican CocaCola (Potosi Brewing Co), 12 oz bottle",
+    "price": "$3.50",
+    "menu_label": "Non- Alcoholic Options",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Can Soda (Diet Coke, Canned Lemonade, Sprite, Capri Suns)",
+    "price": "$1",
+    "menu_label": "Non- Alcoholic Options",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Athletic Brewing Lite Lager",
+   "Athletic Brewing N/A Hazy",
+   "Untitled Art N/A Sour",
+   "Untitled Art N/A Orange Wit",
+   "Untitled Art Chocolate Dark"
+  ],
+  "na_wine": true,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "NA beer/wine $5; sodas $1-$3.50",
+  "min_price_usd": 1,
+  "max_price_usd": 5,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://hopyardaleworks.com/the-falls/",
+  "menu_url": "https://hopyardaleworks.com/the-falls-beer-menu/",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://hopyardaleworks.com/the-falls/",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "operating_status",
+     "city"
+    ],
+    "note": "The Falls page: no street address printed (only in gift-card URL slug 'N88 W16521 Main Street'); kitchen note; stale 2025 closure notices (July 3-5, Aug 31) and a June-Sept music schedule; '© 2026'."
+   },
+   {
+    "url": "https://hopyardaleworks.com/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "hours_text",
+     "operating_status"
+    ],
+    "note": "Home page: per-location hours for Appleton and The Falls; '© 2026'; no address text."
+   },
+   {
+    "url": "https://hopyardaleworks.com/the-falls-beer-menu/",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "na_wine",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Beer menu: 'Non- Alcoholic Options' section with prices and descriptions; Athletic Lite Lager 'less than .5% alcohol'; alcoholic seltzers/ciders/GF beer listed separately."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "The Falls taproom publishes hours and a priced 'Non- Alcoholic Options' section (five NA beers, an NA sparkling rosé, sodas) on its own pages.",
+  "assumptions_or_gaps": "Street address is not printed anywhere on the site (packet's address came from a URL slug); ZIP unknown. Some page content (summer music, July/Aug closures) is stale.",
+  "confidence": "medium",
+  "notes": "Editor should confirm the street address by phone or map before publishing.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "foxtown-brewing",
+  "result": "NOT_CONFIRMED",
+  "operating_status": "open",
+  "address": "6411 West Mequon Road",
+  "city": "Mequon",
+  "zip": "53092",
+  "hours_text": "Monday-Thursday 11 AM-9 PM; Friday-Saturday 11 AM-10 PM; Closed Sundays",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Fri-Sat",
+  "offering_confirmed": false,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.foxtownhospitalitygroup.com/foxtown-brewing/",
+  "menu_url": "https://www.foxtownhospitalitygroup.com/wp-content/uploads/2026/05/Foxtown-Menu_April-2026.pdf",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.foxtownhospitalitygroup.com/foxtown-brewing/",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "operating_status",
+     "hours_text"
+    ],
+    "note": "Brewing page: hours, April 2026 menu PDFs, Untappd draft embed, 2026 Mug Club; no NA mention; no address text."
+   },
+   {
+    "url": "https://www.foxtownhospitalitygroup.com/contact/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Contact page: Foxtown Brewing Company 6411 West Mequon Road, Mequon, WI 53092, hours; Elevens Lounge at 6375 W Mequon Rd."
+   },
+   {
+    "url": "https://www.foxtownhospitalitygroup.com/events/",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [],
+    "note": "Events page lists only Elevens Lounge live music Dec 31, 2026 - Jan 15, 2027 (sister venue); no Dry January events."
+   },
+   {
+    "url": "https://www.foxtownhospitalitygroup.com/wp-content/uploads/2026/05/Foxtown-Menu_April-2026.pdf",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [],
+    "note": "April 2026 menu PDF extracted locally: food only, no drinks."
+   },
+   {
+    "url": "https://www.foxtownhospitalitygroup.com/wp-content/uploads/2026/06/FTB_Happy_Hour_April_26.pdf",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [],
+    "note": "Happy hour PDF extracted locally: food only; valid 3PM-5PM Monday-Friday."
+   },
+   {
+    "url": "https://order.toasttab.com/online/foxtown-brewing",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [],
+    "note": "HTTP 403."
+   },
+   {
+    "url": "https://business.untappd.com/embeds/iframes/26353/101054",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [],
+    "note": "Untappd draft list embed returned no text."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Foxtown Brewing is operating at 6411 West Mequon Road, Mequon 53092 with posted hours; the group's events page lists January 2027 dates.",
+  "assumptions_or_gaps": "No non-alcoholic drink (NA beer, root beer, soda or mocktail) could be seen on any readable page or PDF; Toast and Untappd were unreadable.",
+  "confidence": "low",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "water-street-brewery-oak-creek",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "140 West Town Square Way",
+  "city": "Oak Creek",
+  "zip": "53154",
+  "hours_text": "Tuesday through Sunday 11AM-10PM (locations page); Monday not listed",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Tue-Sun",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "STRAWBARREL FIZZ - fresh strawberries, lemonade, strawberry puree, soda",
+    "price": "7",
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "BLUE RASPBERRY BUZZ - blueberry red bull, lemonade, raspberry puree, sprite, soda",
+    "price": "7",
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "WSB BUTTER BEER - house made butterscotch, WSB root beer, whipped cream",
+    "price": "7",
+    "menu_label": "MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "HEINEKEN 0.0 (N/A)",
+    "price": "5",
+    "menu_label": "THE OTHER BEER",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Water Street Brewery Root Beer - 'Wisconsin's favorite draft-style root beer' (one free refill)",
+    "price": "$3.00",
+    "menu_label": "Beverages",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Root Beer Float - WSB root beer, ice cream",
+    "price": "$5.50",
+    "menu_label": "Desserts",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Heineken 0.0"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Mocktails $7; Heineken 0.0 $5; house root beer $3",
+  "min_price_usd": 3,
+  "max_price_usd": 7,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waterstreetbrewery.com/",
+  "menu_url": "https://static.spotapps.co/website_images/ab_websites/28520_website_v2/drink_menu_5.pdf",
+  "booking_url": "https://waterstreetbrewery.com/reservations",
+  "sources": [
+   {
+    "url": "https://www.waterstreetbrewery.com/",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "operating_status",
+     "hours_text"
+    ],
+    "note": "Home page lists the three suburban addresses and one hours schedule; 'Six Packs now Available' canned at Oak Creek; no dates, no closure news, no NA mention."
+   },
+   {
+    "url": "https://waterstreetbrewery.com/locations",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Locations page: Grafton, Delafield, Oak Creek ('Now Open!!!') and The Brewery (Milwaukee) with addresses, phones and Tue-Sun 11AM-10PM."
+   },
+   {
+    "url": "https://waterstreetbrewery.com/beer",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Site drink menu (page titled 'Water Street Brewery - Grafton - Drink Menu'): Beverages incl. WSB Root Beer $3.00; 'Heineken 0.0 (N/A)' $5.00; 'Alto Infused Seltzer THC 4mg - CBD 5mg (N/A)' $11; Mocktails category link (JS, not readable)."
+   },
+   {
+    "url": "https://static.spotapps.co/website_images/ab_websites/28520_website_v2/drink_menu_5.pdf",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text"
+    ],
+    "note": "'Download Drink Menu' PDF (metadata Sept 2025) rendered to image and read visually: 'MOCKTAILS' section of three $7 drinks; Heineken 0.0 (N/A) 5; no location named. No Oak Creek-specific menu page exists on the site; locations page marks Oak Creek 'Now Open!!!'."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address and Tue-Sun 11-10 hours on the business's locations page; the brewery's drink menu PDF has a three-item 'MOCKTAILS' section ($7), Heineken 0.0 ($5) and house root beer ($3).",
+  "assumptions_or_gaps": "No Oak Creek-specific menu page exists on the site; locations page marks Oak Creek 'Now Open!!!'. The web drink menu is labeled Grafton and the PDF names no location, so availability at this location is assumed from the shared menu. Menu also lists a THC/CBD-infused seltzer labeled (N/A).",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "reefpoint-brew-house",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "2 Christopher Columbus Causeway",
+  "city": "Racine",
+  "zip": "53403",
+  "hours_text": "Kitchen: Monday-Thursday 11:00 am-9:00 pm; Friday & Saturday 11:00 am-10:00 pm; Sunday 11:00 am-8:00 pm; 'Bar Open Later'",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Fri-Sat (kitchen; bar later)",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Athletic Hazy IPA Non-Alcoholic",
+    "price": null,
+    "menu_label": "Beer > Domestic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Heineken 0.0 Non-Alcoholic",
+    "price": null,
+    "menu_label": "Beer > Domestic",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Athletic Hazy IPA",
+   "Heineken 0.0"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.reefpointbrewhouse.com/",
+  "menu_url": "https://www.reefpointbrewhouse.com/racine-reefpoint-brew-house-drink-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.reefpointbrewhouse.com/",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Home page: address, kitchen hours, Toast ordering; no seasonal-closure notice; no dates."
+   },
+   {
+    "url": "https://www.reefpointbrewhouse.com/racine-reefpoint-brew-house-drink-menu",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands"
+    ],
+    "note": "Drink menu: two beers labeled Non-Alcoholic within Domestic; no prices; no mocktail or root-beer section; seltzer list (Carbliss etc.) is alcoholic."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours and two NA beers named on the business's own drink menu.",
+  "assumptions_or_gaps": "No prices; no mocktails; the site has no dated content so currency is unverified.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "the-landing-at-hoyt-park-winter-beer-garden-in-the-grand-hal",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "1800 Swan Blvd (directions link: 1800 N Swan Blvd)",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "hours_text": "The Landing page ('Indoor/Outdoor Beer Garden Season'): Tuesday-Thursday 4:00-9:00pm; Sunday Noon-9:00pm. Calendar page: 'The Landing is open Tuesday - Sunday!' and 'open inside and outside, weather permitting, for the remainder of the year.' Menu page: 'We are now OPEN year-round!'",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Athletic Free Wave Hazy IPA (NA)",
+    "price": null,
+    "menu_label": "Packaged Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Upside Dawn Golden Ale (NA)",
+    "price": null,
+    "menu_label": "Packaged Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Athletic Run Wild IPA (N/A)",
+    "price": null,
+    "menu_label": "Packaged Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "16 oz Fountain Drinks: Coke, Diet Coke, Coke Zero, Fanta Orange, Barq's Root Beer, Mello Yello, Minute Maid Lemonade",
+    "price": null,
+    "menu_label": "BEER GARDEN MENU",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Athletic Free Wave Hazy IPA",
+   "Athletic Upside Dawn Golden Ale",
+   "Athletic Run Wild IPA"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://friendsofhoytpark.org/",
+  "menu_url": "https://friendsofhoytpark.org/menus-2/",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://friendsofhoytpark.org/",
+    "retrieved_at": "2026-12-30T08:48:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip"
+    ],
+    "note": "Home page: footer address; Heat Haven x The Landing 'year-round beer garden' (image 'Coming October 24th', uploads 2026/09); copyright ©2023; no January 2027 events; Grand Hall appears only as a rental."
+   },
+   {
+    "url": "https://friendsofhoytpark.org/the-landing/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "hours_text",
+     "operating_status",
+     "address"
+    ],
+    "note": "The Landing page: beer garden hours Tue-Thu 4-9pm, Sun noon-9pm; 'Grand Hall is available to rent year-round'; cribbage/euchre league 'starts the week of January 5th'."
+   },
+   {
+    "url": "https://friendsofhoytpark.org/menus-2/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "na_beer_brands",
+     "operating_status"
+    ],
+    "note": "Menus page: 'We are now OPEN year-round!'; Packaged Drinks list three Athletic NA beers; fountain drinks incl. Barq's Root Beer; no prices."
+   },
+   {
+    "url": "https://friendsofhoytpark.org/calendar/",
+    "retrieved_at": "2026-12-30T08:57:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "Calendar page: 'open Tuesday - Sunday', 'inside and outside, weather permitting, for the remainder of the year'; no January 2027 listings."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Packet describes a 'winter beer garden in the Grand Hall'; the site says The Landing is open year-round/indoors but never says the winter beer garden is in the Grand Hall (Grand Hall is shown as a rental). Hours also differ between pages (Tue-Thu & Sun vs. Tue-Sun).",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Friends of Hoyt Park & Pool at 1800 Swan Blvd says The Landing is open year-round, indoors and out, with three Athletic NA beers and fountain drinks on its menu page.",
+  "assumptions_or_gaps": "January 2027 hours are not explicitly posted (statements refer to 'the remainder of the year'); no prices; Facebook not readable; site copyright is 2023.",
+  "confidence": "low",
+  "notes": "Verify January hours on the Facebook page or by phone before publishing.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "fiddleheads-coffee-roasters-cedarburg-grafton-menomonee-fall",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "Cedarburg: W62 N605 Washington Avenue, 53012; Grafton: 1505 Wisconsin Ave, 53024; Menomonee Falls: N88 W16621 Appleton Ave, 53051",
+  "city": "Cedarburg / Grafton / Menomonee Falls",
+  "zip": "53012 / 53024 / 53051",
+  "hours_text": "All three: Monday-Friday 6:30 am-7:00 pm; Saturday-Sunday 7:00 am-7:00 pm",
+  "open_after_8pm": false,
+  "latest_close_time": "7:00 PM daily",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Drip Coffee",
+    "price": "3.50 / 3.75 / 4.25 (12/16/20 oz)",
+    "menu_label": "COFFEE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Latte",
+    "price": "5.45 / 5.75 / 6.40",
+    "menu_label": "ESPRESSO",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Chai Latte",
+    "price": "5.10 / 5.55 / 5.95",
+    "menu_label": "TEA",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Matcha Latte",
+    "price": "5.60 / 5.95 / 6.55",
+    "menu_label": "TEA",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Hot Chocolate",
+    "price": "4.15 / 4.45 / 5.05",
+    "menu_label": "NON-COFFEE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Spiced Cider",
+    "price": "4.55 / 4.80 / 5.40",
+    "menu_label": "NON-COFFEE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Italian Soda",
+    "price": "4.50 / 5.10 (16/20 oz)",
+    "menu_label": "NON-COFFEE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Seasonal: Candy Cane Mocha, Blackberry Cobbler Latte, Gingerbread Latte, Butter Brew, Tiramisu Hot Cocoa (prices not printed)",
+    "price": null,
+    "menu_label": "SEASONAL",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Drinks $3.10-$7.75",
+  "min_price_usd": 3.1,
+  "max_price_usd": 7.75,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.fiddleheadscoffee.com/",
+  "menu_url": "https://www.fiddleheadscoffee.com/pages/cafe-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.fiddleheadscoffee.com/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "operating_status"
+    ],
+    "note": "Home page lists eight cafes by name; '© 2026 Fiddleheads Coffee'; Christmas gift-card banner; no closure news."
+   },
+   {
+    "url": "https://fiddleheadscoffee.com/cdn/shop/files/DrinkMenuHoliday2026-01_320e4be0-21cf-4127-a69c-c4c90ba56779.png?v=1794447415&width=3840",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text"
+    ],
+    "note": "Drink menu image (file 'DrinkMenuHoliday2026-01') linked from /pages/cafe-menu, downloaded and read visually: COFFEE, ESPRESSO, FROZEN, SEASONAL, HOUSE HITS, TEA, NON-COFFEE with prices; page says 'Subject to change'."
+   },
+   {
+    "url": "https://www.fiddleheadscoffee.com/pages/cedarburg",
+    "retrieved_at": "2026-12-30T08:57:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Cedarburg cafe page: address and hours."
+   },
+   {
+    "url": "https://www.fiddleheadscoffee.com/pages/grafton",
+    "retrieved_at": "2026-12-30T08:57:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Grafton cafe page: address and hours."
+   },
+   {
+    "url": "https://www.fiddleheadscoffee.com/pages/menomonee-falls",
+    "retrieved_at": "2026-12-30T08:57:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Menomonee Falls cafe page: address and hours; mural dedicated 2022."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "All three cafe pages publish the packet addresses and 6:30am-7pm hours; the current (holiday) drink menu image lists coffee, tea and non-coffee drinks with prices.",
+  "assumptions_or_gaps": "Menu is labeled holiday; January menu may differ. Site does not state whether alcohol is served (none on menu).",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "blue-collar-coffee-co-delafield",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "523 Milwaukee St.",
+  "city": "Delafield",
+  "zip": "53018",
+  "hours_text": "Mon-Fri 6 a.m.-4 p.m.; Sat & Sun 7 a.m.-4 p.m.; closed Thanksgiving and Christmas Day",
+  "open_after_8pm": false,
+  "latest_close_time": "4:00 PM daily",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Holiday drinks: Merry Cherry Mocha, Cookie Butter Cold Brew, Mistletoe Matcha Latte, Gingerbread Chai Latte, Fireside Cocoa",
+    "price": null,
+    "menu_label": "Holiday drinks (home page post)",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.bluecollarcoffee.net/",
+  "menu_url": "https://order.incentivio.com/c/GeronimoHospitalityGroup/locations/bluecollarcoffeecodelafield",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.bluecollarcoffee.net/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "na_drinks"
+    ],
+    "note": "Home page: four locations with addresses/hours; holiday drink names; 12 Days of Christmas Dec 11-23 posts whose weekdays match 2026; Delafield toy-drive deadlines Nov 30 / Dec 15; no closure news; no copyright year."
+   },
+   {
+    "url": "https://order.incentivio.com/c/GeronimoHospitalityGroup/locations/bluecollarcoffeecodelafield",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [],
+    "note": "Ordering site returned no readable text (JS app)."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Delafield address and 6am-4pm hours plus named holiday drinks are on the business's own site; recent dated posts match December 2026.",
+  "assumptions_or_gaps": "No prices or full drink list readable (menu lives in a JS ordering app). Alcohol not mentioned.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "qahwah-house-oak-creek",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "7981 South 6th Street",
+  "city": "Oak Creek",
+  "zip": "53154",
+  "hours_text": "7am - 11pm (locations page; days not specified)",
+  "open_after_8pm": true,
+  "latest_close_time": "11:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Sana'ani Coffee - medium roast with cardamom",
+    "price": null,
+    "menu_label": "Yemeni Style Coffee & Tea",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Jubani Coffee - coffee with husks, cardamom, ginger, cinnamon",
+    "price": null,
+    "menu_label": "Yemeni Style Coffee & Tea",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Mofawar - medium roast with cardamom and cream",
+    "price": null,
+    "menu_label": "Yemeni Style Coffee & Tea",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Qishr - coffee husks (cascara) with ginger and cinnamon",
+    "price": null,
+    "menu_label": "Yemeni Style Coffee & Tea",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Adeni Chai - Yemeni black tea with cardamom, nutmeg, milk",
+    "price": null,
+    "menu_label": "Yemeni Style Coffee & Tea",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Yemeni Tea; Ginger Milk; Espresso; Americano; Latte",
+    "price": null,
+    "menu_label": "Espresso & Coffee / Organic Tea",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://qahwahhouse.com/",
+  "menu_url": "https://qahwahhouse.com/menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://qahwahhouse.com/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "operating_status"
+    ],
+    "note": "Corporate home page: '30+ locations', '@ 2026'; no Wisconsin detail; no alcohol."
+   },
+   {
+    "url": "https://qahwahhouse.com/locations",
+    "retrieved_at": "2026-12-30T08:57:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Locations page: 'Qahwah House Oak Creek', 7981 South 6th Street, Oak Creek, WI 53154, +14142157117, '7am - 11pm'; no coming-soon label."
+   },
+   {
+    "url": "https://qahwahhouse.com/menu",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks"
+    ],
+    "note": "Chain menu: drink names and descriptions, no prices; '* Seasonal Drinks *' category empty."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Oak Creek location with address and 7am-11pm hours is listed on the chain's locations page; chain menu names Yemeni coffees and teas.",
+  "assumptions_or_gaps": "No prices; menu is chain-wide; days of operation not itemized; alcohol not mentioned (coffee house).",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "java-dock-cafe",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "116 West Grand Avenue",
+  "city": "Port Washington",
+  "zip": "53074",
+  "hours_text": "Monday-Thursday 6 AM-5 PM (kitchen 6 AM-2 PM); Friday 6 AM-4 PM; Saturday-Sunday 7 AM-3 PM (kitchen 7 AM-2 PM)",
+  "open_after_8pm": false,
+  "latest_close_time": "5:00 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Brewed Coffee",
+    "price": "$3.00 / $3.25 / $3.65 (S/M/L)",
+    "menu_label": "Coffee",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Latte",
+    "price": "$4.50 / $5.00 / $5.50",
+    "menu_label": "Coffee",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Chai Tea Latte",
+    "price": "$5.25 / $5.75 / $6.25",
+    "menu_label": "Rishi Teas",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Matcha Latte",
+    "price": "$5.75 / $6.00 / $6.50",
+    "menu_label": "Rishi Teas",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "House Specialty Drinks (Almond Brothers, Daffodil, Salty Dog, Liquid Sunshine, Shangri Latte, etc.)",
+    "price": "$4.25-$6.25",
+    "menu_label": "House Specialty Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Hot Chocolate",
+    "price": "$4.25 / $4.75 / $5.50",
+    "menu_label": "Soft Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Italian Soda",
+    "price": "$4.00 / $4.25",
+    "menu_label": "Soft Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Smoothies",
+    "price": "$6.50",
+    "menu_label": "Soft Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Drinks $2.50-$6.50",
+  "min_price_usd": 2.5,
+  "max_price_usd": 6.5,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.javadockcafe.com/",
+  "menu_url": "https://www.javadockcafe.com/port-washington-java-dock-cafe-drink-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.javadockcafe.com/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Home page: address, hours, 'December Drink Specials' (no year); no closure news; no copyright year."
+   },
+   {
+    "url": "https://www.javadockcafe.com/port-washington-java-dock-cafe-drink-menu",
+    "retrieved_at": "2026-12-30T08:57:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text"
+    ],
+    "note": "Drink menu with full prices (Coffee, Rishi Teas, House Specialty Drinks, Soft Drinks); no alcohol."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours and a fully priced coffee/tea menu are on the business's own pages.",
+  "assumptions_or_gaps": "No dated content beyond undated 'December' specials; alcohol not mentioned.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "fiddleheads-coffee-roasters-thiensville-riverside-cafe",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "192 South Main Street",
+  "city": "Thiensville",
+  "zip": "53092",
+  "hours_text": "Monday-Friday 6:30 am-7:00 pm; Saturday-Sunday 7:00 am-7:00 pm",
+  "open_after_8pm": false,
+  "latest_close_time": "7:00 PM daily",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Drip Coffee",
+    "price": "3.50 / 3.75 / 4.25 (12/16/20 oz)",
+    "menu_label": "COFFEE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Latte",
+    "price": "5.45 / 5.75 / 6.40",
+    "menu_label": "ESPRESSO",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Chai Latte",
+    "price": "5.10 / 5.55 / 5.95",
+    "menu_label": "TEA",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Matcha Latte",
+    "price": "5.60 / 5.95 / 6.55",
+    "menu_label": "TEA",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Hot Chocolate",
+    "price": "4.15 / 4.45 / 5.05",
+    "menu_label": "NON-COFFEE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Spiced Cider",
+    "price": "4.55 / 4.80 / 5.40",
+    "menu_label": "NON-COFFEE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Italian Soda",
+    "price": "4.50 / 5.10 (16/20 oz)",
+    "menu_label": "NON-COFFEE",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Seasonal: Candy Cane Mocha, Blackberry Cobbler Latte, Gingerbread Latte, Butter Brew, Tiramisu Hot Cocoa (prices not printed)",
+    "price": null,
+    "menu_label": "SEASONAL",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Drinks $3.10-$7.75",
+  "min_price_usd": 3.1,
+  "max_price_usd": 7.75,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.fiddleheadscoffee.com/pages/thiensville",
+  "menu_url": "https://www.fiddleheadscoffee.com/pages/cafe-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.fiddleheadscoffee.com/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "operating_status"
+    ],
+    "note": "Home page lists eight cafes by name; '© 2026 Fiddleheads Coffee'; Christmas gift-card banner; no closure news."
+   },
+   {
+    "url": "https://fiddleheadscoffee.com/cdn/shop/files/DrinkMenuHoliday2026-01_320e4be0-21cf-4127-a69c-c4c90ba56779.png?v=1794447415&width=3840",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text"
+    ],
+    "note": "Drink menu image (file 'DrinkMenuHoliday2026-01') linked from /pages/cafe-menu, downloaded and read visually: COFFEE, ESPRESSO, FROZEN, SEASONAL, HOUSE HITS, TEA, NON-COFFEE with prices; page says 'Subject to change'."
+   },
+   {
+    "url": "https://www.fiddleheadscoffee.com/pages/thiensville",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "operating_status"
+    ],
+    "note": "Thiensville cafe page: 192 South Main Street, Thiensville, WI 53092; hours; founded 12.17.1996; footer lists separate roasters address 120 N Main St."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Site footer lists 'Fiddleheads Coffee Roasters, 120 N Main St., Thiensville' (roastery) which differs from the cafe's 192 South Main Street; packet address matches the cafe.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Thiensville cafe address and hours on its own page; shared holiday drink menu image with prices.",
+  "assumptions_or_gaps": "Menu is holiday-labeled; alcohol not mentioned.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "cafe-de-arts",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "830 W. St. Paul Ave.",
+  "city": "Waukesha",
+  "zip": null,
+  "hours_text": "Monday-Friday 6:00am-2:30pm; Saturday 7:30am-2:30pm; Sunday 7:30am-2:00pm",
+  "open_after_8pm": false,
+  "latest_close_time": "2:30 PM",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Hot drinks: Brewed Gourmet Coffee, Caffe Latte, Flavored Latte, Matcha, Caffe Mocha, Turkish Coffee, Cappuccino, Americano, Hot Chocolate, Chai Tea Latte, Hot Tea",
+    "price": null,
+    "menu_label": "HOT DRINKS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Cold drinks: Iced Coffee, Cold Brew, Iced Latte, Iced Mocha, Iced Matcha, Iced Chai, Lemonade or Iced Tea",
+    "price": null,
+    "menu_label": "COLD DRINKS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Blended: Smoothies (Tropical Mango, Strawberry Banana, Strawberry, Wild Berry), Mochaccino, Caramel Mochaccino",
+    "price": null,
+    "menu_label": "BLENDED DRINKS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.cafedearts.com/",
+  "menu_url": "https://cafedearts.com/drinks/",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.cafedearts.com/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "hours_text"
+    ],
+    "note": "Home page: address (no ZIP), hours, 'Copyright 2026'; no closure news."
+   },
+   {
+    "url": "https://cafedearts.com/drinks/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks"
+    ],
+    "note": "Drinks page: HOT / COLD / BLENDED drink names and flavor list; no prices ('Irish Cream' is a syrup flavor)."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours and the drink list are on the business's own pages.",
+  "assumptions_or_gaps": "No prices published; ZIP not printed; alcohol not mentioned.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "the-steaming-cup",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "340 W Main St",
+  "city": "Waukesha",
+  "zip": "53186",
+  "hours_text": "Mon-Sat: 6:30 AM - 8:00 PM; Sun: 8:00 AM - 2:00 PM",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Mon-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Latte",
+    "price": "$4.95 / 12 oz",
+    "menu_label": "Hot Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Mocha",
+    "price": "$4.75 / 12 oz",
+    "menu_label": "Hot Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Chai",
+    "price": "$4.75 / 12 oz",
+    "menu_label": "Hot Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Hot Chocolate",
+    "price": "$3.50 / 12 oz",
+    "menu_label": "Hot Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Cold Brew",
+    "price": "$4.75 / 20 oz",
+    "menu_label": "Cold Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Italian Soda",
+    "price": "$3.75",
+    "menu_label": "Cold Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Frappes and Smoothies (14 varieties)",
+    "price": "$6.00 / 16 oz",
+    "menu_label": "Blended Drinks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Drinks $0.95-$8.95",
+  "min_price_usd": 2.0,
+  "max_price_usd": 8.95,
+  "pricing_basis": "per drink",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.thesteamingcup.com/",
+  "menu_url": "https://www.thesteamingcup.com/waukesha-the-steaming-cup-drink-menu",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.thesteamingcup.com/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text"
+    ],
+    "note": "Home page: address, hours, owned by Cristina and Jason Tofte since 2015; no closure news; no copyright year."
+   },
+   {
+    "url": "https://www.thesteamingcup.com/waukesha-the-steaming-cup-drink-menu",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "offering_confirmed",
+     "na_drinks",
+     "price_text"
+    ],
+    "note": "Drink menu with prices (Hot, Cold, Blended); 'Nitro Brew $525.00' is an evident typo."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, hours and a fully priced drink menu are on the business's own pages.",
+  "assumptions_or_gaps": "No dated content on the site; alcohol not mentioned.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "stone-creek-coffee-whitefish-bay-cafe-and-kitchen",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "527 E. Silver Spring Drive",
+  "city": "Whitefish Bay",
+  "zip": "53217",
+  "hours_text": "Cafe: Monday-Sunday 6:00 AM to 9:00 PM; Kitchen: 6:00 AM to 4:00 PM",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM daily",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Coffee/espresso program (page: 'good food, good drinks'); specific drink names and prices not published on the page",
+    "price": null,
+    "menu_label": "Cafe page",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": null,
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": "per drink",
+  "age_restriction": "Beer, canned cocktails and self-serve wine for guests 21+",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.stonecreekcoffee.com/pages/whitefish-bay-cafe",
+  "menu_url": "https://cdn.shopify.com/s/files/1/0663/3298/3452/files/SCC_WFB_DWN_Menu_Winter_2026_1.pdf?v=1795038414",
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.stonecreekcoffee.com/pages/whitefish-bay-cafe",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "alcohol_served",
+     "age_restriction"
+    ],
+    "note": "Cafe page: address, hours, reopened 2023 with full kitchen, four Wisconsin craft beers on tap, canned cocktails, self-serve wine (21+); Winter 2026 menu PDF linked; holiday promo 'through 1/6'."
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0663/3298/3452/files/SCC_WFB_DWN_Menu_Winter_2026_1.pdf?v=1795038414",
+    "retrieved_at": "2026-12-30T08:57:00-06:00",
+    "supports": [],
+    "note": "'WINTER 2026' kitchen menu for Whitefish Bay & Downer extracted locally: food only, no drinks."
+   },
+   {
+    "url": "https://www.kyoo.tech/order/merchants/CFBWC96K81379/locations/1NAM768PDWEHB",
+    "retrieved_at": "2026-12-30T09:00:00-06:00",
+    "supports": [],
+    "note": "Ordering app returned no readable text."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, 6am-9pm daily hours, a Winter 2026 kitchen menu and the fact that beer/wine are served are on the business's own page.",
+  "assumptions_or_gaps": "Coffee drink names/prices were not readable (ordering app is JS-only; the PDF is food only).",
+  "confidence": "medium",
+  "notes": "Alcohol is served here (taps, wine dispensers); flag in guide copy.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ },
+ {
+  "id": "cedarburg-cultural-center",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "W62N546 Washington Avenue",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "hours_text": "Tuesday-Saturday 10 am-5 pm; Sunday 12 pm-4 pm; Closed Mondays; closed New Year's Eve (Thursday, Dec. 31) and New Year's Day (Friday, Jan. 1)",
+  "open_after_8pm": null,
+  "latest_close_time": "5:00 PM Tue-Sat (gallery hours; class/performance times vary)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "January classes/events $0-$155 per person (e.g., 1/16 Color Mixing $75; 1/17 Artist Talk with Vic Valdez $0; 1/21 Sip & Sculpt $45; 1/23 Vision Board workshop $58; 1/27-1/29 Intermediate Oil and Cold Wax $155)",
+  "min_price_usd": 0,
+  "max_price_usd": 155,
+  "pricing_basis": "per person",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.cedarburgculturalcenter.org/",
+  "menu_url": null,
+  "booking_url": "https://www.cedarburgculturalcenter.org/",
+  "sources": [
+   {
+    "url": "https://www.cedarburgculturalcenter.org/",
+    "retrieved_at": "2026-12-30T08:51:00-06:00",
+    "supports": [
+     "operating_status",
+     "address",
+     "city",
+     "zip",
+     "hours_text",
+     "offering_confirmed",
+     "price_text",
+     "booking_url"
+    ],
+    "note": "Home page: address, hours, closure notice for Thursday Dec. 31 and Friday Jan. 1 (weekdays match 2026-27), 'Elftacular 2026' exhibit, January-dated classes with prices and product-page links (some URLs carry older month-day slugs); 'Wine and Tap' and 'Sip & Sculpt' classes imply alcohol at some events; no copyright year."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Address, gallery hours, a Dec 31/Jan 1 closure whose weekdays match 2026-27, and a slate of January classes with prices are on the organization's own site.",
+  "assumptions_or_gaps": "Class listings show month/day only (no year); several product URLs reuse older dates, so individual class dates should be opened before publishing. Alcohol policy not stated.",
+  "confidence": "medium",
+  "notes": "Place listing, not an event; if the guide names specific January dates, check each product page.",
+  "verified_at": "2026-12-30T09:06:00-06:00"
+ }
+]

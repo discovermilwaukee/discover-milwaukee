@@ -1,0 +1,1196 @@
+[
+ {
+  "id": "indulgence-chocolatiers-walker-s-point-kitchen-shop-pairing-",
+  "name": "Indulgence Chocolatiers - Walker's Point Kitchen, Shop & Pairing Bar",
+  "venue": null,
+  "address": "211 S 2nd St",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.indulgencechocolatiers.com/pages/locations"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "haraz-coffee-house-milwaukee",
+  "name": "Haraz Coffee House - Milwaukee",
+  "venue": null,
+  "address": "2900 N Oakland Ave",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://harazcoffeehouse.com/pages/wisconsin-locations"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "valentine-coffee-co-third-ward",
+  "name": "Valentine Coffee Co. - Third Ward",
+  "venue": null,
+  "address": "189 N Milwaukee St",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.valentinecoffeeco.com/pages/third-ward"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "pilcrow-coffee-tasting-room",
+  "name": "Pilcrow Coffee Tasting Room",
+  "venue": null,
+  "address": "416 W Walnut St",
+  "city": "Milwaukee",
+  "section": "coffee-tea",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.pilcrowcoffee.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "up-down-mke",
+  "name": "Up-Down MKE",
+  "venue": null,
+  "address": "615 E Brady St",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://updownarcadebar.com/milwaukee/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "summer-of-85",
+  "name": "Summer of '85",
+  "venue": null,
+  "address": "2213 N Martin Luther King Jr Dr",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.so85mke.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "landmark-lanes",
+  "name": "Landmark Lanes",
+  "venue": null,
+  "address": "2220 N Farwell Ave",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.landmarklanes.com/",
+   "https://www.landmarklanes.com/bowling"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "bowlero-wauwatosa",
+  "name": "Bowlero Wauwatosa",
+  "venue": null,
+  "address": "11737 W Burleigh St",
+  "city": "Wauwatosa",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.bowlero.com/location/bowlero-wauwatosa"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "dave-buster-s-wauwatosa",
+  "name": "Dave & Buster's Wauwatosa",
+  "venue": null,
+  "address": "2201 N Mayfair Rd",
+  "city": "Wauwatosa",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.daveandbusters.com/us/en/about/locations/wauwatosa"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "amped-private-suite-karaoke",
+  "name": "Amped Private Suite Karaoke",
+  "venue": null,
+  "address": "910 W Juneau Ave",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.ampedmke.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "tabletop-bookshelf",
+  "name": "Tabletop Bookshelf",
+  "venue": null,
+  "address": "134 W Pittsburgh Ave",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://tabletopbookshelf.com/pages/visit-tabletop-bookshelf"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "purple-door-ice-cream-walker-s-point",
+  "name": "Purple Door Ice Cream - Walker's Point",
+  "venue": null,
+  "address": "205 S 2nd St",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.purpledooricecream.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "kopp-s-frozen-custard",
+  "name": "Kopp's Frozen Custard",
+  "venue": null,
+  "address": "5373 N Port Washington Rd (Glendale); also 7631 W Layton Ave, Greenfield; 18880 W Bluemound Rd, Brookfield",
+  "city": "Glendale",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.kopps.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "gilles-frozen-custard",
+  "name": "Gilles Frozen Custard",
+  "venue": null,
+  "address": "7515 W Bluemound Rd",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.gillesfrozencustard.com/",
+   "https://www.gillesfrozencustard.com/food-menu"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "real-chili",
+  "name": "Real Chili",
+  "venue": null,
+  "address": "419 E Wells St (East Town); 1625 W Wells St (Marquette)",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.realchilimilwaukee.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "oakland-gyros",
+  "name": "Oakland Gyros",
+  "venue": null,
+  "address": "2867 N Oakland Ave (also 530 W Layton Ave)",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.oaklandgyros.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "ma-fischer-s",
+  "name": "Ma Fischer's",
+  "venue": null,
+  "address": "2214 N Farwell Ave",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.mafischers.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "the-laughing-tap",
+  "name": "The Laughing Tap",
+  "venue": null,
+  "address": "761 N Jefferson St",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.laughingtap.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "cactus-club",
+  "name": "Cactus Club",
+  "venue": null,
+  "address": "2496 S Wentworth Ave",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.cactusclubmilwaukee.com/",
+   "https://www.cactusclubmilwaukee.com/menus/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "milwaukee-turners-gym-turner-hall",
+  "name": "Milwaukee Turners Gym (Turner Hall)",
+  "venue": null,
+  "address": "1034 N Vel R. Phillips Ave",
+  "city": "Milwaukee",
+  "section": "wellness",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://milwaukeeturners.org/gym-hours"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "la-gozadera-social-mke-at-the-cooperage",
+  "name": "La Gozadera Social MKE at The Cooperage",
+  "venue": null,
+  "address": "822 S Water St",
+  "city": "Milwaukee",
+  "section": "nightlife",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.wpr.org/event/la-gozadera-social-mke-new-years-eve-at-the-cooperage/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "pettit-national-ice-center-public-skating",
+  "name": "Pettit National Ice Center - Public Skating",
+  "venue": null,
+  "address": "500 S 84th St",
+  "city": "Milwaukee",
+  "section": "wellness",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://thepettit.com/public-skating/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "braise-basics-hands-on-cooking-classes-january-2027",
+  "name": "Braise Basics hands-on cooking classes (January 2027)",
+  "venue": "Braise Restaurant & Culinary School",
+  "address": "1101 S. 2nd St.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "http://www.braiselocalfood.com/braise-basics",
+   "http://www.braiselocalfood.com/braise-basics"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "kitchen-basics-braise-3-part-saturday-morning-series",
+  "name": "Kitchen Basics @ Braise (3-part Saturday-morning series)",
+  "venue": "Braise Restaurant & Culinary School",
+  "address": "1101 S. 2nd St.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "http://www.braiselocalfood.com/specialty-classes",
+   "http://www.braiselocalfood.com/specialty-classes/kitchenbasicsjan2027"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "pop-in-pour-candle-making-session",
+  "name": "Pop In & Pour candle-making session",
+  "venue": "C.B. Apothecary",
+  "address": "608 N. Broadway",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://cbapothecary.setmore.com/",
+   "https://cbapothecary.setmore.com/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "candle-making-workshop-dried-floral-magnet-acrylic-mini-canv",
+  "name": "Candle Making Workshop / Dried Floral Magnet / Acrylic Mini-Canvas workshops",
+  "venue": "The Local Makery (bookstore, wine bar & workshop studio)",
+  "address": "2289 Ludington Ave.",
+  "city": "Wauwatosa",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.thelocalmakery.com/",
+   "https://www.thelocalmakery.com/collections/workshops"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "cupping-tasting-the-perfect-cup-public-coffee-class",
+  "name": "Cupping: Tasting the Perfect Cup (public coffee class)",
+  "venue": "Stone Creek Coffee – The Factory",
+  "address": "422 N. 5th St.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.stonecreekcoffee.com/public-classes",
+   "https://www.stonecreekcoffee.com/products/cupping-tasting-the-perfect-cup-public-class"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "escape-rooms-the-apartment-the-dig-the-agency-the-rec-room",
+  "name": "Escape rooms: The Apartment, The Dig, The Agency, The Rec Room",
+  "venue": "Escape The Room Milwaukee",
+  "address": "222 E. Erie St.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://escapetheroom.com/milwaukee/",
+   "https://escapetheroom.com/milwaukee/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "private-escape-rooms-the-kidnapping-mystery-mansion-bomb-squ",
+  "name": "Private escape rooms (The Kidnapping, Mystery Mansion, Bomb Squad, Museum Heist, Operation: Casino)",
+  "venue": "Breakout Games – Milwaukee",
+  "address": "4125 N. 124th St., Suite F",
+  "city": "Brookfield",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://breakoutgames.com/milwaukee/rooms",
+   "https://breakoutgames.com/milwaukee/bookings"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "axe-throwing-at-northsouth-club",
+  "name": "Axe throwing at NorthSouth Club",
+  "venue": "AXE MKE (Bars & Recreation)",
+  "address": "230 E. Pittsburgh Ave.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.axemke.com/",
+   "https://reservebarsandrec.com/calendar.html"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "indoor-rock-climbing-day-pass",
+  "name": "Indoor rock climbing day pass",
+  "venue": "Adventure Rock (Walker's Point, Riverwest/Milwaukee, Brookfield)",
+  "address": "613 S. 2nd St. (Walker's Point); 2220 N. Commerce St. (Milwaukee); 21250 W. Capitol Dr. (Brookfield)",
+  "city": "Milwaukee / Brookfield",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://adventurerock.com/",
+   "https://adventurerock.com/make-a-reservation/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "pickleball-open-play-indoor-fieldhouse",
+  "name": "Pickleball open play (indoor fieldhouse)",
+  "venue": "Milwaukee County Sports Complex",
+  "address": "6000 W. Ryan Rd.",
+  "city": "Franklin",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://county.milwaukee.gov/EN/Parks/Explore/Community-Centers/Sports-Complex"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "slice-of-ice-outdoor-skating",
+  "name": "Slice of Ice outdoor skating",
+  "venue": "Milwaukee County Parks – Red Arrow Park",
+  "address": "920 N. Water St.",
+  "city": "Milwaukee",
+  "section": "wellness",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://county.milwaukee.gov/EN/Parks/Explore/Slice-of-Ice"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "comedysportz-match-improv",
+  "name": "ComedySportz Match (improv)",
+  "venue": "ComedySportz Milwaukee",
+  "address": "420 S. 1st St.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.cszmke.com/",
+   "https://www.tempotickets.com/tempotickets/site/pages/listing.php?c=80"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "stand-up-headliners-preacher-lawson-jan-15-17-russell-peters",
+  "name": "Stand-up headliners (Preacher Lawson Jan 15–17, Russell Peters Jan 21–23, Greg Warren Jan 1–2, Charles McBee Jan 8–9)",
+  "venue": "Milwaukee Improv",
+  "address": "20110 Lower Union St.",
+  "city": "Brookfield",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://improv.com/milwaukee/",
+   "https://improv.com/milwaukee/calendar/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "john-proctor-is-the-villain",
+  "name": "John Proctor Is the Villain",
+  "venue": "Milwaukee Repertory Theater – Ellen & Joe Checota Powerhouse Theater",
+  "address": "108 E. Wells St.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.milwaukeerep.com/tickets/2026-27-season",
+   "https://milwaukeerep.com/tickets"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "dear-evan-hansen",
+  "name": "Dear Evan Hansen",
+  "venue": "Skylight Music Theatre – Cabot Theatre, Broadway Theatre Center",
+  "address": "158 N. Broadway",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://skylightmusictheatre.org/shows/dear-evan-hansen/",
+   "https://cart.broadwaytheatrecenter.com/overview/dear-evan-hansen"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "songs-without-words-or-the-mendelssohn-play-locally-grown-ne",
+  "name": "Songs Without Words (Or, The Mendelssohn Play) – locally grown new play",
+  "venue": "Milwaukee Chamber Theatre – Studio Theatre, Broadway Theatre Center",
+  "address": "158 N. Broadway",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.milwaukeechambertheatre.org/2026-2027-season",
+   "https://cart.broadwaytheatrecenter.com/overview/songs-without-words"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "the-great-leap-lauren-yee",
+  "name": "The Great Leap (Lauren Yee)",
+  "venue": "Renaissance Theaterworks",
+  "address": "255 S. Water St.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://rtwmke.org/shows/the-great-leap/",
+   "https://rtwmke.org/shows/the-great-leap/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "winnie-the-pooh-forever-friends-world-premiere-musical",
+  "name": "Winnie-the-Pooh: Forever Friends (world-premiere musical)",
+  "venue": "First Stage – Todd Wehr Theater, Marcus Performing Arts Center",
+  "address": "929 N. Water St. (Marcus Center); First Stage offices 325 W. Walnut St.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.firststage.org/Production-Details/Winnie-the-Pooh",
+   "https://secure.firststage.org/68582/69188"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "buena-vista-social-club-broadway-tour",
+  "name": "Buena Vista Social Club (Broadway tour)",
+  "venue": "Marcus Performing Arts Center – Uihlein Hall",
+  "address": "929 N. Water St.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.marcuscenter.org/event/buena-vista-social-club/",
+   "https://www.ticketmaster.com/buena-vista-social-club-touring-tickets/artist/4248999"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "guitar-celebration-from-rodrigo-to-zappa-mso-classics-cl-7",
+  "name": "Guitar Celebration: From Rodrigo to Zappa (MSO Classics CL-7)",
+  "venue": "Milwaukee Symphony Orchestra – Bradley Symphony Center",
+  "address": "212 W. Wisconsin Ave.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://www.mso.org/",
+   "https://www.mso.org/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "mke-mix-art-moves",
+  "name": "MKE MIX: Art Moves",
+  "venue": "Milwaukee Ballet – Baumgartner Center for Dance, We Energies Performance Studio",
+  "address": "128 N. Jackson St.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://milwaukeeballet.org/MKE-MIX",
+   "https://milwaukeeballet.org/MKE-MIX"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "cake-and-constellations-pride-night-fly-me-to-the-moon-janua",
+  "name": "Cake and Constellations / Pride Night / Fly Me to the Moon (January shows)",
+  "venue": "UWM Manfred Olson Planetarium",
+  "address": "1900 E. Kenwood Blvd. (Physics Building)",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://uwm.edu/planetarium/events/month/2027-01/",
+   "https://uwmplanetarium.vbotickets.com/events"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ },
+ {
+  "id": "discovery-world-daytime-science-aquarium",
+  "name": "Discovery World (daytime science & aquarium)",
+  "venue": "Discovery World",
+  "address": "500 N. Harbor Dr.",
+  "city": "Milwaukee",
+  "section": "date-night",
+  "kind": "place",
+  "intended_date": null,
+  "starting_urls": [
+   "https://discoveryworld.org/visit/buy-tickets/",
+   "https://discoveryworld.org/visit/buy-tickets/"
+  ],
+  "fields_to_verify": [
+   "currently operating in January 2027",
+   "street address + city",
+   "current hours and open-after-8pm",
+   "the non-alcoholic offering on the business's OWN current page: names, prices, menu labels",
+   "alcohol statement per drink exactly as published",
+   "whether alcohol is also served on premises",
+   "January 2027 special with start/end dates",
+   "price and pricing basis",
+   "age restriction",
+   "booking requirement and direct URL",
+   "official URL"
+  ]
+ }
+]

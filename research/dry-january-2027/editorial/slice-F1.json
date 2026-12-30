@@ -1,0 +1,1599 @@
+[
+ {
+  "id": "milwaukee-turners-gym-turner-hall",
+  "section": "wellness",
+  "kind": "place",
+  "name": "Milwaukee Turners Gym (Turner Hall)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Westown / Deer District",
+  "address": "1034 N. Vel R. Phillips Ave.",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Gym: Monday-Friday 5PM-9PM; Saturday and Sunday 9AM-5PM. CLOSED January 1, 2027 (New Years)",
+   "Monday-Friday 5PM-9PM; Saturday 9AM-5PM; Sunday 9AM-5PM; CLOSED January 1, 2027",
+   "Monday-Friday 5PM-9PM; Saturday 9AM-5PM; Sunday 9AM-5PM; CLOSED January 1, 2027 (New Years)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "9:00 PM Mon-Fri",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Day Pass $10 (weight rooms); Adult day pass or Clip & Go w/ Gear $20, Student $17; gear rentals $4 each (harness, shoes, belay device); Top Rope Belay class $30; Lead/Sport Belay $50; memberships $55-$560",
+   "Weight room day pass $10; climbing Day Pass $10 (Turner Society members $8); Adult Day Pass or Clip & Go w/ Gear $20; Student w/ Gear $17; harness/shoes/belay device $4 each",
+   "Weight room day pass $10; climbing Day Pass $10, Turner Society Members Day Pass $8, Adult Day Pass or Clip & Go w/ Gear $20, Student Day Pass or Clip & Go w/ Gear $17; 5 Punch Pass $40; 10 Punch Pass $80; gear rental harness/shoes/belay device $4 each; memberships from $55/month student, $65/month individual"
+  ],
+  "min_price": 8,
+  "max_price": 50.0,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "Must be over age 6 to climb; under 14 accompanied by an adult; under 18 needs parent-signed waiver",
+   "Must be over the age of 6 to climb; under 14 accompanied by an adult; 14+ may be belay certified; under 18 waiver signed by parent/guardian",
+   "You must be over the age of 6 to climb; children under 14 must be accompanied by an adult; climbers 14+ may be belay certified; waiver required (parent/guardian signs for under 18)"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://milwaukeeturners.org/gym-hours",
+  "menu_url": null,
+  "booking_url": "https://milwaukeeturners.org/rock-climbing",
+  "confirmed_facts": [
+   "Milwaukee Turners climbing gym at 1034 N Vel R. Phillips Ave, open weekdays 5-9pm and weekends 9am-5pm, day passes $10-$20, closed Jan 1, 2027.",
+   "Turner Hall gym posts evening weekday hours (5-9pm), a $10 day pass ($20 with gear), rental and age rules, and a Jan 1, 2027 closure.",
+   "Turners gym open weekday evenings to 9pm and weekends 9-5; day passes $10-20; closed Jan 1, 2027."
+  ],
+  "gaps": [
+   "Gym pages do not mention the Turner Hall restaurant/bar, so on-premises alcohol is unverified from these pages; no January 2027 special.",
+   "No statement about the Turner Hall bar/alcohol on the gym pages; waiver required (not completed).",
+   "Whether the Turner Hall bar/ballroom serves alcohol near the gym is not addressed on these pages."
+  ],
+  "agent_notes": [
+   "Wellness listing; activity confirmed on own pages."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "weeknight climbing",
+   "active meetup"
+  ],
+  "food": null,
+  "venue_type": "social-club",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "open-late",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "pettit-national-ice-center-public-skating",
+  "section": "wellness",
+  "kind": "place",
+  "name": "Pettit National Ice Center - Public Skating",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "West Milwaukee / State Fair Park",
+  "address": "500 S. 84th St.",
+  "city": "Milwaukee",
+  "zip": "53214",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Public Skating (Olympic Oval) January 2027: Fri Jan 1 12-10pm; Sat Jan 2 12-9pm; Sun Jan 3 12:30-3:30 & 5:30-8:30pm; Mon Jan 4 7-9pm; Tue Jan 5 7:15-9pm; Wed Jan 6 11:15am-1:15pm & 7-9pm; Thu Jan 7 7:15-9pm; Fri Jan 8 11:15am-1:15pm (later dates not yet listed)",
+   "Public Skating (On Olympic Oval) sessions as scheduled: Dec 30 & 31, 2026 12:00 PM-9:00 PM; Sat Jan 2, 2027 12:00 PM-9:00 PM; Sun Jan 3, 2027 12:30-3:30 PM and 5:30-8:30 PM. Last admission sold 45 min before session end.",
+   "Public skating sessions vary by day; holiday sessions 12:00-21:00 Dec 30-31 and Jan 2, 12:00-22:00 Jan 1, 2027; typical weekday evening sessions 19:00/19:15-21:00 and daytime 11:15-13:15 (Jan 4-8, 2027)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "10:00 PM Fri Jan 1, 2027; 9:00 PM most evening sessions",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Adult (18-61) $10.00; Senior (62 & Older) $9.00; Teen (13-17) $9.00; Youth (4-12) $8.00; Children 3 and Under Free; Skate Rental $5.00; Skate helpers (aids) $5.00. 'PRICING INCLUDES WI SALES TAX (7.9%)'",
+   "Adult (18-61) $10.00; Senior (62+) $9.00; Teen (13-17) $9.00; Youth (4-12) $8.00; Children 3 and Under Free; skate rental $5.00; skate helper $5; pricing includes WI sales tax (7.9%)",
+   "Adults 18-61 $10.00; Seniors 62+ $9.00; Teens 13-17 $9.00; Youth 4-12 $8.00; 3 & under free; skate rental $5.00 (prices include WI sales tax); last admission 45 min before session end"
+  ],
+  "min_price": 0.0,
+  "max_price": 15,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "None (price brackets by age)",
+   "None stated (age-based price tiers only)"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://thepettit.com/public-skating/",
+  "menu_url": null,
+  "booking_url": "https://www.thepettit.com/events/list/?tribe_eventcategory%5B0%5D=9",
+  "confirmed_facts": [
+   "Pettit National Ice Center public skating at 500 S 84th St, $8-$10 admission plus $5 skate rental, with January 2027 sessions posted (including Jan 1 noon-10pm).",
+   "The Pettit posts public-skating prices ($10 adult, $5 rental) and January 2027 session dates on its own calendar (Jan 2 and Jan 3 seen).",
+   "Pettit public skating sessions are posted for Jan 1-8, 2027 with evening sessions ending 9pm; admission $8-10 plus $5 rental."
+  ],
+  "gaps": [
+   "Schedule beyond Jan 8, 2027 not visible; concessions/alcohol not stated.",
+   "Only the first days of January were paged; weekly pattern beyond Jan 4 not viewed; no online ticketing (pay at ticket office); no alcohol statement.",
+   "Schedule beyond Jan 8 not yet posted; cafe/alcohol not addressed."
+  ],
+  "agent_notes": [
+   "Evening sessions mostly end 9pm.",
+   "Site is behind Cloudflare for curl but WebFetch read it."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "indoor skating date",
+   "group activity"
+  ],
+  "food": null,
+  "venue_type": "social-club",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "open-late",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "slice-of-ice-outdoor-skating",
+  "section": "wellness",
+  "kind": "place",
+  "name": "Slice of Ice outdoor skating",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown / East Town",
+  "address": "920 N. Water St.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.0430123,
+  "lng": -87.909807,
+  "hours_variants": [
+   "Holiday hours on county page: Sat Dec 26 through Sun Jan 2 10 a.m. to 11 p.m. (regular January hours not on county page; FOX6 report lists Jan-Feb Sun 11am-6pm, Mon-Thu 2-8pm, Fri 2-10pm, Sat 11am-10pm)",
+   "Holiday hours: Fri Dec 18 4-11 p.m.; Sat Dec 19 11 a.m.-11 p.m.; Sun Dec 20-Wed Dec 23 11 a.m.-9 p.m.; Thu Dec 24 11 a.m.-6 p.m.; Fri Dec 25 4-11 p.m.; Sat Dec 26-Sun Jan 2 10 a.m.-11 p.m. (year not printed; weekdays match 2026-27). Regular January hours not stated.",
+   "Per press (Dec 18, 2026): Dec 26-Jan 2 10 a.m.-11 p.m.; January-February Sun 11 a.m.-6 p.m., Mon-Thu 2-8 p.m., Fri 2-10 p.m., Sat 11 a.m.-10 p.m.; weather-dependent"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "11:00 PM (holiday schedule through Jan 2)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "'Downtown ice skating is free when you bring your own skates!'; Single-visit skate rental (tax included): Adult 18+ $11 per person, Youth 17 & under $9 per person; skater aide $1 (+$5 refundable deposit or photo ID); skate sharpening $7 per pair; ice sleds free",
+   "Free to skate; skate rental $11 adult / $9 youth 17 and under; sharpening $7 (per press)",
+   "Skating free with your own skates; skate rental Adult (18+) $11, Youth (17 & under) $9 (tax included); skate sharpening $7/pair; skater aide $1 + $5 refundable deposit"
+  ],
+  "min_price": 0.0,
+  "max_price": 11.0,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "None",
+   "None stated (rental price tiers by age)"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://county.milwaukee.gov/EN/Parks/Experiences/Slice-of-Ice",
+  "menu_url": null,
+  "booking_url": null,
+  "confirmed_facts": [
+   "Slice of Ice at Red Arrow Park (920 N. Water St) is open for the 2026-27 season with holiday hours through Jan 2 (10am-11pm), free skating with your own skates and $9-$11 rentals.",
+   "Milwaukee County's Slice of Ice page lists free skating with your own skates, $11 adult / $9 youth rentals, $1 skater aides, and holiday hours through Jan 2 at Red Arrow Park, 920 N. Water St.",
+   "Press dated Dec 18, 2026 reports Slice of Ice opened for the 2026-27 season at Red Arrow Park with free skating and $9/$11 rentals."
+  ],
+  "gaps": [
+   "Regular (post-Jan 2) January hours and season end date not stated; year not printed on hours; zip not stated; weather closures and concessions not mentioned.",
+   "County page does not print the 2026-27 season dates or regular January hours (only press does); zip not shown; no warming-house cafe/NA drink statement.",
+   "Milwaukee County Parks' own Slice of Ice page could not be fetched (404), so no primary confirmation of hours or season."
+  ],
+  "agent_notes": [
+   "Packet starting URL is dead; correct page is /EN/Parks/Experiences/Slice-of-Ice. Used 1 WebSearch.",
+   "Pricing basis: free admission; rental per person per visit.",
+   "Editor: open the county page by hand (fetch returned 404 for every county URL tried) to confirm January hours before publishing."
+  ],
+  "discovery_notes": "Official county page returned 404 at two URL variants; details from Urban Milwaukee's Dec 18, 2026 report. Concessions sell alcohol per that report.",
+  "good_for_seed": [
+   "date-night",
+   "family",
+   "budget",
+   "winter"
+  ],
+  "food": null,
+  "venue_type": "activity",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": "Agents 1 and 2 CONFIRMED on the county's relocated page (county.milwaukee.gov/EN/Parks/Experiences/Slice-of-Ice): free with own skates, rentals $11 adult / $9 youth, open through the season. Agent 3's NOT_CONFIRMED was a 404 on the packet's old URL, not a factual conflict.",
+  "tags": [
+   "family",
+   "free-budget",
+   "open-late",
+   "outdoor",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "eble-park-ice-arena-public-glow-skating-2027-01-01",
+  "section": "wellness",
+  "kind": "event",
+  "name": "Eble Park Ice Arena - Public & Glow Skating",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Eble Park",
+  "address": "19400 W. Bluemound Rd.",
+  "city": "Brookfield",
+  "zip": "53045",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Glow Skate Fri Jan 1, 2027: 4:30-6:00 PM and 6:30-8:00 PM; Public Ice Skating Thu Dec 31 1:30-3:30 PM, Mon Jan 4-Thu Jan 7 12:00-1:30 PM; Adult/Senior Skate Tue Jan 5 & Thu Jan 7 10:30 AM-12:00 PM",
+   "Jan 1, 2027: Glow Ice Skating 4:30-6:00 PM and 6:30-8:00 PM; public skate Jan 4-7 12:00-1:30 PM; Adult/Senior skate Jan 5 & 7 10:30 AM-12:00 PM",
+   "Public skate sessions shown Dec 30, 2026-Jan 7, 2027: Glow Dec 30 2:00-3:30 PM; Public Dec 31 1:30-3:30 PM; Glow Jan 1 4:30-6:00 PM and 6:30-8:00 PM; Public Jan 4-7 12:00-1:30 PM; Adult/Senior Jan 5 & 7 10:30 AM-12:00 PM"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM (Glow Jan 1)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Glow Skate $12.00 per skater incl. free rental while supplies last; public skate $7.00 ($6.00 seniors 60+/military); rental $3.00",
+   "Public skate $7.00 adults & children, $6.00 seniors 60+/active military; skate rental $3.00; Glow Skate $12.00 per skater incl. free rental, advance ticket required; 10-Pack Pass $54/$45",
+   "Public skate admission per skater: Adults & Children $7.00; Seniors (60+) & Active Military $6.00; Skate Rental $3.00; Glow Skate (all ages) $12.00 includes free skate rental while supplies last; spectators free"
+  ],
+  "min_price": 6,
+  "max_price": 12,
+  "pricing_basis": "per skater (spectators free)",
+  "free": true,
+  "age_variants": [
+   "All ages (Adult & Senior Skate 18+)",
+   "Public and Glow skate all ages; Adult/Senior Skate 18+",
+   "Public skating all ages; Adult & Senior Skate ages 18+ (as stated on Eble page)"
+  ],
+  "reservations": true,
+  "date": "2027-01-01",
+  "dates": null,
+  "start": "16:30",
+  "end": "20:00",
+  "special": "Glow Skate Jan 1, 2027, 4:30-6:00 PM and 6:30-8:00 PM, $12 incl. rental; 'Advance ticket purchase is required' online; sessions often sell out",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/ice-arenas/eble-park-ice-arena/public-skating/",
+  "menu_url": null,
+  "booking_url": "https://wauk.co/iceactivities",
+  "confirmed_facts": [
+   "Waukesha County's Eble Park Ice Arena page lists Glow Ice Skating on Jan 1, 2027 at 4:30-6:00 PM and 6:30-8:00 PM ($12 per skater incl. rental, advance ticket required) plus weekday public skates Jan 4-7 at $7/$6 with $3 rentals; arena at 19400 W Bluemound Rd, Brookfield 53045.",
+   "Eble Park Ice Arena, 19400 W Bluemound Rd, Brookfield 53045: Glow Skate Friday Jan 1, 2027 at 4:30-6:00 PM and 6:30-8:00 PM, $12 all ages incl. rental, advance online purchase required; public skate $7/$6 + $3 rental weekdays Jan 4-7 at noon.",
+   "Eble Park Ice Arena lists Glow Ice Skating on Jan 1, 2027 at 4:30-6:00 PM and 6:30-8:00 PM ($12 incl. rental) and public skating Jan 4-7; address 19400 W Bluemound Rd, Brookfield."
+  ],
+  "gaps": [
+   "Glow tickets 'often sell out'; ticket page blocked so availability unknown. Only sessions through Jan 7 are shown.",
+   "Glow Skate sold-out status unknown (WebTrac blocked). Calendar only showed through Jan 7.",
+   "Sold-out status for the Jan 1 glow sessions not visible; alcohol assumed not served (county arena)."
+  ],
+  "agent_notes": [
+   "Pricing basis 'free' does not apply; this is a paid activity.",
+   "Reservations_required=true applies to Glow Skate only; regular public skate is pay-on-arrival.",
+   "Packet lists the same URL twice."
+  ],
+  "discovery_notes": "Brookfield (assigned to this batch). Glow Skate Jan 1 is the only evening public session visible; later January sessions not read. Street address not on page - verify.",
+  "good_for_seed": [
+   "New Year's Day glow skate",
+   "date night on ice",
+   "spectators free"
+  ],
+  "food": "Concession stand",
+  "venue_type": "indoor ice arena (Waukesha County)",
+  "duration": "90-minute sessions",
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "special",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "the-corners-of-brookfield-winter-yoga-series",
+  "section": "wellness",
+  "kind": "place",
+  "name": "The Corners of Brookfield – Winter Yoga Series",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "The Corners of Brookfield",
+  "address": "20111 W. Bluemound Rd.",
+  "city": "Brookfield",
+  "zip": "53045",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Every Friday at 9am, December 4, 2026 - March 26, 2027 (no yoga 12/25); upper level corner space next to Sendik's Home & across from [solidcore]",
+   "Every Friday, December 4, 2026 - March 26, 2027, 9am (no yoga 12/25)",
+   "Every Friday, December 4, 2026-March 26, 2027 at 9am (no yoga 12/25)"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "9:00 AM class",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "'This series is free to attend-just bring your yoga mat and water bottle!'",
+   "'This series is free to attend.'",
+   "Free"
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": "09:00",
+  "end": null,
+  "special": "January classes led by Tribal Yoga School (Dec: Toned Body Fitness; Feb: SJD Movement; Mar: Anahata)",
+  "promo_start": "2026-12-04",
+  "promo_end": "2027-03-26",
+  "official_url": "https://thecornersofbrookfield.com/event/46155-winter-yoga-series",
+  "menu_url": null,
+  "booking_url": null,
+  "confirmed_facts": [
+   "The Corners of Brookfield hosts a free Winter Yoga Series every Friday at 9am from Dec 4, 2026 to Mar 26, 2027 in the upper-level space next to Sendik's (20111 W. Bluemound Road, Brookfield 53045); January sessions by Tribal Yoga School.",
+   "The Corners of Brookfield, 20111 W. Bluemound Road, Brookfield 53045, hosts a free Winter Yoga Series every Friday at 9am from Dec 4, 2026 through Mar 26, 2027; January classes by Tribal Yoga School; no registration.",
+   "Free Winter Yoga Series every Friday at 9 am, Dec 4, 2026-Mar 26, 2027, upper level next to Sendik's Home at The Corners of Brookfield, 20111 W. Bluemound Road; January led by Tribal Yoga School."
+  ],
+  "gaps": [
+   "No registration info, age rules or class length stated.",
+   "Individual January dates are not listed (series is 'every Friday'); no age rule.",
+   "Page does not say whether class is held Friday Jan 1, 2027; no age rules."
+  ],
+  "agent_notes": [
+   "Morning-only; not an evening option."
+  ],
+  "discovery_notes": "Day of week, time, instructor and cost not retrievable; verify before publishing.",
+  "good_for_seed": [
+   "winter yoga",
+   "pre-brunch activity (Café Hollander on site)"
+  ],
+  "food": null,
+  "venue_type": "shopping-center community event",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "free",
+   "free-budget",
+   "special",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "lapham-peak-unit-kettle-moraine-state-forest-lighted-xc-ski-",
+  "section": "wellness",
+  "kind": "place",
+  "name": "Lapham Peak Unit - Kettle Moraine State Forest (lighted XC ski trails)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Lapham Peak",
+  "address": "W329 N846 County Hwy. C",
+  "city": "Delafield",
+  "zip": "53018",
+  "lat": 43.0420845,
+  "lng": -88.4030758,
+  "hours_variants": [
+   "'Open 6 a.m. to 9 p.m. year-round' (DNR); lighted-trail lighting hours not published on pages read",
+   "'Open 6 a.m. to 9 p.m. year-round'; cross-country skiing on lighted trails (lighted-trail hours not separately stated)",
+   "Open 6 a.m. to 9 p.m. year-round (DNR)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "9:00 PM",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Vehicle admission required: WI resident daily $13 / 12-month $28; WI senior 65+ daily $3 / 12-month $13; non-resident daily $16 / 12-month $50. State trail pass required for cross-country skiing at Lapham Peak for ages 16+: daily $5 / annual $25.",
+   "Vehicle admission sticker required: WI plates $13 daily / $28 annual (seniors 65+ $3/$13; out-of-state $16/$50). State trail pass required for cross-country skiers 16+ on Lapham Peak trails: $5 daily / $25 annual.",
+   "Vehicle admission sticker required: resident daily $13, non-resident daily $16, resident annual $28, non-resident annual $50 (rates effective Aug. 19, 2025); trail pass requirement/prices not shown"
+  ],
+  "min_price": 3,
+  "max_price": 50,
+  "pricing_basis": "per vehicle (admission) plus per person 16+ (trail pass)",
+  "free": false,
+  "age_variants": [
+   "Trail pass required for ages 16+",
+   "Trail pass required for all individuals aged 16 or older using the ski trails"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://dnr.wisconsin.gov/topic/parks/laphampeak",
+  "menu_url": null,
+  "booking_url": "https://shop.wi.gov/dnrparkspasses",
+  "confirmed_facts": [
+   "DNR's Lapham Peak page confirms the unit is open 6 a.m.-9 p.m. year-round with cross-country skiing on lighted trails, vehicle sticker required ($13 daily/$28 annual WI) and a $5/$25 trail pass for skiers 16+; the Friends group publishes the address W329 N846 County Hwy C, Delafield 53018.",
+   "Lapham Peak Unit (Kettle Moraine State Forest), Delafield, is open 6 a.m.-9 p.m. year-round with lighted cross-country ski trails; vehicle admission ($13 daily resident) plus a $5 daily/$25 annual trail pass for skiers 16+.",
+   "DNR lists Lapham Peak Unit open 6 a.m.-9 p.m. year-round with a lighted cross-country ski trail system and a vehicle sticker requirement."
+  ],
+  "gaps": [
+   "DNR page does not print the street address (supplied by the Friends site) or the hours the trail lights run; snowmaking status and conditions were not readable (JS). Min price = daily sticker; max = sticker + daily trail pass.",
+   "Lighted-trail schedule and snow/grooming status not published on the DNR page; the DNR page itself shows no street address.",
+   "Lights-on hours, state trail pass requirement/price, current snow conditions and street address not on the DNR pages read."
+  ],
+  "agent_notes": [
+   "PARTIAL because lighting hours and current snow/trail status could not be verified on the DNR page.",
+   "Snow-dependent; check the trail line before publishing conditions."
+  ],
+  "discovery_notes": "Lit-trail length/light hours and rental prices could not be verified from official pages (rentals page 404). Park is open to 9pm which supports after-work skiing.",
+  "good_for_seed": [
+   "evening ski after work (lit trails, park open to 9pm)",
+   "snowshoeing",
+   "winter hiking",
+   "free sit-ski"
+  ],
+  "food": null,
+  "venue_type": "state forest / ski trails",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Agent 2 CONFIRMED lighted loops Mon-Sat until 9 PM on the Friends of Lapham Peak page; all three confirmed the DNR unit and vehicle-sticker requirement. Snow conditions change daily and the listing says to check the conditions page. The separate Jan 6 'event' row for the same trails is left YELLOW so the place appears once.",
+  "tags": [
+   "free-budget",
+   "open-late",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "naga-waukee-park-ice-arena-public-skating",
+  "section": "wellness",
+  "kind": "place",
+  "name": "Naga-Waukee Park Ice Arena - Public Skating",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Naga-Waukee Park",
+  "address": "2699 Golf Rd.",
+  "city": "Delafield",
+  "zip": "53018",
+  "lat": 43.0547506,
+  "lng": -88.374863,
+  "hours_variants": [
+   "Public Ice Skating: Thu Dec 31 12:00-1:30 PM; Fri Jan 1, 2027 12:00-1:30 PM; Sun Jan 3 2:00-3:30 PM; Mon Jan 4-Fri Jan 8 12:00-1:30 PM; Adult/Senior Skate (40+) Mon Jan 4 & Fri Jan 8 10:30 AM-12:00 PM (first 10 listings only)",
+   "Public Skating: Jan 1 12:00-1:30 PM; Jan 3 2:00-3:30 PM; Jan 4-8 12:00-1:30 PM; Adult/Senior Skate Jan 4 & 8 10:30 AM-12:00 PM (calendar shows through Jan 8 only)",
+   "Public skate sessions shown Dec 31, 2026-Jan 8, 2027: Jan 1 12:00-1:30 PM; Jan 3 2:00-3:30 PM; Jan 4-8 12:00-1:30 PM; Adult/Senior Skate Jan 4 and Jan 8 10:30 AM-12:00 PM"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "3:30 PM (sessions listed)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$7.00 per skater adults & children; $6.00 seniors 60+/active military; skate rental $3.00; 10-Pack Pass $54/$45; groups of 8+ rentals $1.00 per pair",
+   "$7.00 per skater; $6.00 seniors 60+/active military; skate rental $3.00; 10-pack $54/$45",
+   "Admission per skater: $7.00 adults and children; $6.00 seniors 60+ and active military; $3.00 skate rental per pair (groups of 8+ rentals $1.00 per pair); pay at concession stand/admissions counter on arrival"
+  ],
+  "min_price": 6,
+  "max_price": 10,
+  "pricing_basis": "per skater",
+  "free": false,
+  "age_variants": [
+   "All ages; Adult & Senior Skate ages 40+",
+   "Public skate all ages; Adult & Senior Skate 'ages 40 and up'",
+   "Public skating all ages; Adult & Senior Skate ages 40 and up"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/ice-arenas/naga-waukee-park-ice-arena/public-skating/",
+  "menu_url": null,
+  "booking_url": null,
+  "confirmed_facts": [
+   "Naga-Waukee Park Ice Arena (2699 Golf Rd, Delafield 53018) lists public skating Jan 1-8, 2027 (mostly 12:00-1:30 PM weekdays, Sun Jan 3 2:00-3:30 PM) at $7/$6 per skater with $3 skate rental.",
+   "Naga-Waukee Park Ice Arena, 2699 Golf Rd, Delafield 53018: public skating Jan 1, 2027 and weekdays Jan 4-8 at noon, Sun Jan 3 at 2 PM; $7 adults/children, $6 seniors/military, $3 rental; no reservations.",
+   "Naga-Waukee Park Ice Arena, 2699 Golf Rd, Delafield, lists daily public skating Jan 1-8, 2027 (mostly 12:00-1:30 PM) at $7 plus $3 rental."
+  ],
+  "gaps": [
+   "Only sessions through Jan 8 shown; no evening sessions listed. Adult/Senior age rule reads 40+ here vs 18+ at Eble.",
+   "Only the first 10 schedule entries (through Jan 8) were visible; no weekend evening sessions seen.",
+   "Sessions after Jan 8 not shown; no evening sessions visible."
+  ],
+  "agent_notes": [
+   "Daytime only."
+  ],
+  "discovery_notes": "Sessions are midday; no evening public skate was shown in the Jan 1-8 window. Group rate: 8+ people get rentals for $1/pair (email arena).",
+  "good_for_seed": [
+   "cheap daytime date",
+   "families on winter break",
+   "adults-only morning skate"
+  ],
+  "food": "Concession stand",
+  "venue_type": "indoor ice arena (Waukesha County)",
+  "duration": "90-minute sessions",
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "family",
+   "free-budget",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "guided-forest-bathing-at-wehr-nature-center-2027-01-10",
+  "section": "wellness",
+  "kind": "event",
+  "name": "Guided Forest Bathing at Wehr Nature Center",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Whitnall Park",
+  "address": "9701 W. College Ave.",
+  "city": "Franklin",
+  "zip": "53132",
+  "lat": 42.9250998,
+  "lng": -88.0361037,
+  "hours_variants": [
+   "January 10, 2027, 1:00 pm-2:30 pm",
+   "Sun Jan 10, 2027, 1:00 pm-2:30 pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "2:30 PM (event end)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$35 per person (includes parking); $25 Friends of Wehr members",
+   "$35 per person (includes parking); Friends of Wehr members $25",
+   "'Fee: $35 per person (includes parking); $25 for Friends of Wehr members'"
+  ],
+  "min_price": 25,
+  "max_price": 35,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "'For ages 18+'",
+   "Ages 18+",
+   "For ages 18+"
+  ],
+  "reservations": true,
+  "date": "2027-01-10",
+  "dates": null,
+  "start": "13:00",
+  "end": "14:30",
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.wehrnaturecenter.com/event/guided-forest-bathing-15/",
+  "menu_url": null,
+  "booking_url": "https://wimilwaukeectyweb.myvscloud.com/webtrac/web/search.html?type=NatureProgram&keyword=bathing",
+  "confirmed_facts": [
+   "Wehr Nature Center's Guided Forest Bathing is Sunday, January 10, 2027, 1:00-2:30 pm at 9701 W. College Ave., Franklin 53132; $35 per person ($25 Friends members), ages 18+, online registration required two days ahead.",
+   "Guided Forest Bathing at Wehr Nature Center, 9701 W. College Ave., Franklin 53132, Sunday Jan 10, 2027, 1-2:30 pm, $35 ($25 members), ages 18+, online registration required by Jan 8.",
+   "Guided Forest Bathing on Sunday Jan 10, 2027, 1:00-2:30 pm at Wehr Nature Center, Franklin; $35/$25 members; 18+; online registration required two days ahead."
+  ],
+  "gaps": [
+   "Availability unknown (registration site blocked).",
+   "Availability unknown (registration system blocked).",
+   "Openings/availability not readable (WebTrac blocked)."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Certified guide; sensory activities; 'Unplug, slow down, and de-stress from your daily routine.'",
+  "good_for_seed": [
+   "wellness",
+   "solo",
+   "de-stress",
+   "new-year-reset"
+  ],
+  "food": null,
+  "venue_type": "guided shinrin-yoku walk",
+  "duration": "90 minutes",
+  "family_friendly_stated": false,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "pickleball-kingdom-menomonee-falls",
+  "section": "wellness",
+  "kind": "place",
+  "name": "Pickleball Kingdom – Menomonee Falls",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Menomonee Falls",
+  "address": "N58 W14900 Shawn Circle",
+  "city": "Menomonee Falls",
+  "zip": "53051",
+  "lat": 43.1243185,
+  "lng": -88.096503,
+  "hours_variants": [
+   "Monday-Saturday 7:00 AM-10:00 PM; Sunday 7:00 AM-9:00 PM"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "10:00 PM Mon-Sat",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Non-member court rental $15.00/hour; non-member open play $17.00 per session (7-9 AM, 9 AM-12 PM, 6-9 PM) and $12.00 (1-4 PM); memberships from $59/month (Golden 60+) to $209/month plus initiation fee",
+   "Non-member open play $17 (7-9 AM, 9 AM-12 PM, 6-9 PM) / $12 (1-4 PM); court rental $15/hour; memberships $59-$209/month",
+   "Open play (non-member, per session): 7-9 AM $17.00; 9 AM-12 PM $17.00; 1-4 PM $12.00; 6-9 PM $17.00. Court rental (non-member) $15.00 per hour, open to close daily. Memberships: ACE $99/month ($91/month annual, $1,089/yr) + $100 initiation; TEAM (2 players) $169/month; ROYAL FAMILY $209/month; Golden (60+) $59/month + $50 initiation."
+  ],
+  "min_price": 12,
+  "max_price": 17,
+  "pricing_basis": "per hour (court) / per session (open play)",
+  "free": false,
+  "age_variants": [
+   "No general age policy stated; Golden membership seniors 60+; family plan covers minor children 17 & younger",
+   "None for play stated; Golden membership 60+; Royal Family covers minors 17 & younger"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://pickleballkingdom.com/clubs/menomonee-falls-wi/",
+  "menu_url": null,
+  "booking_url": "https://pickleballkingdom.podplay.app/book/menomonee-falls?pod=menomonee-falls-courts",
+  "confirmed_facts": [
+   "Pickleball Kingdom Menomonee Falls (N58 W14900 Shawn Circle, 53051) is open daily 7 AM-10 PM (Sun to 9 PM); non-members pay $15/hour per court or $12-$17 per open-play session via PodPlay; alcoholic beverages are sold.",
+   "Pickleball Kingdom Menomonee Falls, N58 W14900 Shawn Circle, 53051: open daily 7 AM-10 PM (9 PM Sun); non-member open play $12-$17 per session, court rental $15/hour; booking via PodPlay; alcoholic beverages sold.",
+   "Pickleball Kingdom Menomonee Falls, N58 W14900 Shawn Circle, open 7 AM-10 PM Mon-Sat and 7 AM-9 PM Sun; open play $12-$17; court rental $15/hr; alcoholic beverages sold on site."
+  ],
+  "gaps": [
+   "No NA drink menu published. No January 2027 special.",
+   "No January 2027 specials; PodPlay availability not visible; no NA drink list.",
+   "No January 2027 promo; booking availability not readable."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Free 'Pickleball 101' coach-led hour (paddles provided) is the easiest Dry January intro. The Picklr (N78W14511 Appleton Ave) is a second indoor club in the Falls: $79/mo 'Play' plan, free PB101, day pass at desk (price not posted) – hours only via Google link.",
+  "good_for_seed": [
+   "active-date",
+   "beginner-friendly",
+   "evening",
+   "groups"
+  ],
+  "food": null,
+  "venue_type": "indoor pickleball club",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "open-late",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "retzer-nature-center-winter-programs-snowshoe-rental-2027-01-23",
+  "section": "wellness",
+  "kind": "event",
+  "name": "Retzer Nature Center - winter programs & snowshoe rental",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Town of Genesee / west Waukesha",
+  "address": "S14W28167 Madison St.",
+  "city": "Waukesha",
+  "zip": "53188",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Building Mon-Fri 8 a.m.-4:30 p.m.; Saturday 10 a.m.-3 p.m.; Sunday closed; trails 6:00 a.m.-10:00 p.m.; closed County-observed federal holidays",
+   "Office/building Mon-Fri 8 a.m.-4:30 p.m.; Saturday 10 a.m.-3 p.m.; Sunday closed; trails 6:00 a.m.-10:00 p.m.; snowshoe returns 15 min before closing",
+   "Trails 6:00 a.m.-10:00 p.m.; Learning Center building Mon-Fri 8 a.m.-4:30 p.m., Sat 10 a.m.-3 p.m., Sun closed"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "10:00 PM trails",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Entry free on Jan 23, 2027 (JanBoree Winter Wildlife Scavenger Hunt, self-guided, free snowshoe use if snow cover adequate). Otherwise, beginning Jan 1, 2027 every vehicle needs a Waukesha County annual membership or daily permit (prices not shown). Snowshoe rental $7/pair 4 hours, $11/pair day.",
+   "JanBoree Winter Wildlife Scavenger Hunt Jan 23, 2027: 'Entry to Retzer will be FREE on January 23, 2027', snowshoes free to use if snow allows. Snowshoe rental otherwise $7 per pair (4 hours) or $11 per pair (day), as conditions allow, during building hours. From Jan 1, 2027 a vehicle annual membership or daily permit is required (prices not on pages read).",
+   "Snowshoe rentals: 4-Hour Rental $7 per pair; Day Rental $11 per pair; first-come, first-served 'as conditions allow'; rental hours Mon-Fri 8-4:30, Sat 10-3. JanBoree Winter Wildlife Scavenger Hunt: entry 'will be FREE on January 23, 2027' with free use of snowshoes if snow cover adequate. 'Beginning January 1, 2027, all Retzer users must purchase an annual membership or daily permit for their vehicle' (prices not listed on pages read)."
+  ],
+  "min_price": 0,
+  "max_price": 11,
+  "pricing_basis": "free (Jan 23 event); snowshoe rental per pair",
+  "free": true,
+  "age_variants": [
+   "JanBoree: not stated; Nature Speaks (Jan 14 owls) adults; Outdoor Classroom elementary age with adult"
+  ],
+  "reservations": false,
+  "date": "2027-01-23",
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Free park entry Jan 23, 2027 for the JanBoree Winter Wildlife Scavenger Hunt (self-guided); also Nature Speaks 'Wisconsin's Owls' Thu Jan 14, 2027 6:30-8 pm and Retzer Studio Days 'Peaceful Nature Flags' Sat Jan 30, 2027 9:30 am-12:30 pm",
+  "promo_start": "2027-01-23",
+  "promo_end": "2027-01-23",
+  "official_url": "https://www.waukeshacounty.gov/retzer/",
+  "menu_url": null,
+  "booking_url": "https://wauk.co/program",
+  "confirmed_facts": [
+   "Waukesha County's Retzer pages list the JanBoree Winter Wildlife Scavenger Hunt on January 23, 2027 with free park entry and free snowshoe use if snow allows; snowshoe rentals are otherwise $7/$11 per pair during building hours; from Jan 1, 2027 a vehicle membership or daily permit is required.",
+   "Retzer Nature Center, S14W28167 Madison St, Waukesha 53188: JanBoree Winter Wildlife Scavenger Hunt Saturday Jan 23, 2027 with free entry; snowshoe rentals $7/4-hr or $11/day per pair as conditions allow; trails open to 10 p.m.; vehicle permit required from Jan 1, 2027.",
+   "Retzer Nature Center, S14W28167 Madison St, Waukesha: free entry day Jan 23, 2027 with a self-guided winter wildlife scavenger hunt and free snowshoe use if snow allows; snowshoe rentals $7/$11; paid vehicle entry (membership or daily permit) begins Jan 1, 2027."
+  ],
+  "gaps": [
+   "Jan 23 start time not printed. Membership/daily permit prices not on the pages read (purchase site blocked). Program fees for Jan 14 and Jan 30 not listed.",
+   "JanBoree hours not stated; daily permit price not found on pages read; program registration system blocked (403).",
+   "Scavenger hunt hours not stated (building open Sat 10-3); permit prices not found; registration site blocked."
+  ],
+  "agent_notes": [
+   "New Jan 1, 2027 vehicle fee is a material change for 'free' framing on other days.",
+   "Material recency item: Retzer stops being free to enter on Jan 1, 2027 except on free days."
+  ],
+  "discovery_notes": "New for 2027: vehicle permit now required at Retzer (price not on page). Owls night hike Jan 14 is a strong adult sober-evening pick; fee unknown.",
+  "good_for_seed": [
+   "snowshoeing",
+   "evening owl walk",
+   "free JanBoree day",
+   "trails open to 10pm"
+  ],
+  "food": null,
+  "venue_type": "nature center (Waukesha County)",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "open-late",
+   "special",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "harry-rose-samson-family-jewish-community-center-jcc-open-ho-2027-01-03",
+  "section": "wellness",
+  "kind": "event",
+  "name": "Harry & Rose Samson Family Jewish Community Center (JCC) - Open House",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Whitefish Bay",
+  "address": "6255 N. Santa Monica Blvd.",
+  "city": "Milwaukee",
+  "zip": "53217",
+  "lat": 43.1307261,
+  "lng": -87.9075554,
+  "hours_variants": [
+   "Open House Sun Jan 3, 2027, 8:00 am-12:00 pm; JCC closes 5:30 PM Thu Dec 31; open 8:00 AM-3:00 PM Fri Jan 1",
+   "Open House Sunday, January 3, 2027, 8:00 am-12:00 pm; JCC closes 5:30 PM Dec 31; open 8 AM-3 PM Jan 1",
+   "Regular (Peck entrance): Mon-Thu 5:00am-10:00pm; Fri 5:00am-5:30pm; Sat-Sun 8:00am-7:00pm. New Year's Day Fri Jan 1: 8:00 AM-3:00 PM"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "10:00 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Free ('enjoy a FREE workout!'; free Group Exercise class; free InBody scan; coffee)",
+   "Free (free workout, free group exercise class, free InBody scan, coffee)",
+   "Open House free: 'enjoy a FREE workout!', free Group Ex class, free InBody scan"
+  ],
+  "min_price": 0,
+  "max_price": 0,
+  "pricing_basis": "free",
+  "free": true,
+  "age_variants": [
+   "'Everyone in our community is invited'; Group Exercise classes ages 14+"
+  ],
+  "reservations": false,
+  "date": "2027-01-03",
+  "dates": null,
+  "start": "08:00",
+  "end": "12:00",
+  "special": "'You Belong Here! Open House' Sunday Jan 3, 2027, 8 AM-12 PM; members who bring a friend to Group Ex that morning enter a $50 gift card drawing",
+  "promo_start": "2027-01-03",
+  "promo_end": "2027-01-03",
+  "official_url": "https://www.jccmilwaukee.org/event/you-belong-here-open-house/",
+  "menu_url": null,
+  "booking_url": null,
+  "confirmed_facts": [
+   "The JCC's own event page lists the free 'You Belong Here! Open House' on Sunday, Jan 3, 2027, 8 am-12 pm at 6255 N. Santa Monica Blvd. (53217), with a free workout, group class and InBody scan; regular hours Mon-Thu 5am-10pm.",
+   "JCC 'You Belong Here!' Open House Sunday Jan 3, 2027, 8 AM-noon at 6255 N. Santa Monica Blvd. (53217), free, with free group exercise class and InBody scan.",
+   "'You Belong Here!' Open House Sunday Jan 3, 2027, 8 am-noon at the JCC, 6255 N. Santa Monica Blvd., Milwaukee, WI 53217; free workout, tours and InBody scan; no registration required."
+  ],
+  "gaps": [
+   "Guest/day-pass pricing not published. City is printed as Milwaukee on the JCC site (packet says Whitefish Bay) - same 53217 address, not material.",
+   "No explicit January joining promotion with dates was posted (December specials only).",
+   "None material."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Good 'wellness reset' anchor for a Dry January angle; confirm open-house details and guest-pass pricing by phone (414-964-4444).",
+  "good_for_seed": [
+   "fitness/pool",
+   "new-year reset",
+   "families"
+  ],
+  "food": null,
+  "venue_type": "community/fitness center with pool",
+  "duration": null,
+  "family_friendly_stated": "Family programming; Tu BiShvat Shuk Jan 10 for ages 8 and under",
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "free",
+   "free-budget",
+   "special",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "heat-haven-sauna-park-at-hoyt-park-community-sweat-sessions-2027-01-01",
+  "section": "wellness",
+  "kind": "event",
+  "name": "Heat Haven Sauna Park at Hoyt Park - Community Sweat Sessions",
+  "venue": null,
+  "organizer": "Heat Haven Inc.",
+  "neighborhood": "Hoyt Park (beside The Landing)",
+  "address": "1800 N. Swan Blvd.",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "lat": 43.0543646,
+  "lng": -88.0243093,
+  "hours_variants": [
+   "Sweat The Regret: Friday January 1, 2027 9 AM-9 PM; Saturday January 2, 2027 9 AM-6 PM (75-minute sessions). Recurring Sunday Sauna Social at Hoyt Park 10:30 AM-1:30 PM (Jan 3, 10, 17, 24, 31, 2027).",
+   "Sweat The Regret: Friday, January 1 9 AM-9 PM; Saturday, January 2 9 AM-6 PM (75-minute community sessions)",
+   "Sweat the Regret: Fri Jan 1, 2027 9 AM-9 PM; Sat Jan 2, 2027 9 AM-6 PM (75-minute Community Sweat Sessions, 20 guests per slot). Regular days/hours not published on readable pages."
+  ],
+  "open_after_8pm": true,
+  "latest_close": "9:00 PM Fri Jan 1",
+  "drinks": [
+   {
+    "name": "Rishi tea (free)",
+    "abv": "unknown",
+    "price": "free",
+    "statement": null,
+    "label": "free Rishi tea and s'mores for everyone"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Community sessions around $35/person (home page); private sauna for up to 6 people $150. Event page does not state a price.",
+   "Community sweat 'around $35 per person' (homepage); private sauna for up to 6 for $150; Sweat the Regret event page lists no price. Sunday Social Jan 3: $40/person.",
+   "Each community session lasts 75 minutes, the cost is $35 per person (general site statement; event page lists no price)"
+  ],
+  "min_price": 35,
+  "max_price": 150,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "Not stated"
+  ],
+  "reservations": true,
+  "date": "2027-01-01",
+  "dates": null,
+  "start": "09:00",
+  "end": "21:00",
+  "special": "Sweat The Regret (Jan 1-2, 2027): wood-fired saunas, free Rishi tea and s'mores, $500+ in gift cards, grand prize free month of unlimited sauna; each slot capped at 20 guests",
+  "promo_start": "2027-01-01",
+  "promo_end": "2027-01-02",
+  "official_url": "https://heathaven.co",
+  "menu_url": null,
+  "booking_url": "https://heathaven.as.me/HoytPark",
+  "confirmed_facts": [
+   "Heat Haven's own event page dates Sweat The Regret Friday Jan 1 - Saturday Jan 2, 2027 at Hoyt Park, 1800 N Swan Blvd, with 75-minute reserved community sessions; site states community sessions are $35 per person.",
+   "Heat Haven's own event page confirms sauna sessions at Hoyt Park, 1800 N Swan Blvd, on Friday Jan 1, 2027 9am-9pm (Sweat the Regret), 75-minute community sessions capped at 20 per slot, booked via Acuity.",
+   "Heat Haven's own event page dates the New Year's Day sauna sessions to Friday, January 1, 2027, 9 AM-9 PM at 1800 N Swan Blvd, Wauwatosa 53226, with free Rishi tea and s'mores and 20-guest slots."
+  ],
+  "gaps": [
+   "Event page itself does not print a price; age minimum not stated; whether beer is sold at the Hoyt Park venue not stated on these pages (a Nov 2026 event offered '$2 off beers').",
+   "Exact session price for Jan 1 not on the event page (homepage says 'around $35'); Acuity scheduler unreadable so live availability/time slots unknown. Age rules not published. Beer garden at Hoyt Park is referenced for drinks, so alcohol may be available on premises.",
+   "Per-session price for Jan 1 not on event page (general ~$35 from home page). Age restriction not stated. Live availability not readable (booking page JS). Whether beer is sold at the park on Jan 1 not stated; a Nov 1, 2026 event advertised discounted beers."
+  ],
+  "agent_notes": [
+   "Acuity (heathaven.as.me) blocks text extraction.",
+   "Packet name 'Community Sweat Sessions' corresponds to the 'Sweat The Regret' community sessions on the organizer's page."
+  ],
+  "discovery_notes": "Hoyt Park site has NO cold plunge pool (cold-water drench stall only). Alcohol: Heat Haven itself does not state a policy; its Nov 1, 2026 kickoff event advertised '$2 OFF beers', and the venue sits beside The Landing beer garden, so the park is not an alcohol-free environment. Only water is implied for sessions; marshmallows/s'mores available. Sell-out status not stated; third-party guide says saunas are fired only when bookings are confirmed. Season end date not posted (2025-26 Hart Park season ran through April).",
+  "good_for_seed": [
+   "solo reset",
+   "winter date night",
+   "small groups",
+   "post-NYE reset"
+  ],
+  "food": null,
+  "venue_type": "Outdoor wood-fired sauna park (3 saunas, 6-8 people each) with cold-water drench stall; 75-minute communal sessions",
+  "duration": "75 minutes",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "open-late",
+   "outdoor",
+   "special",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "dry-toasty-fest-dry-january-nonalcoholic-tasting-sauna-2027-01-16",
+  "section": "wellness",
+  "kind": "event",
+  "name": "Dry & Toasty Fest (Dry January nonalcoholic tasting + sauna)",
+  "venue": null,
+  "organizer": "Heat Haven Inc.",
+  "neighborhood": "Hoyt Park",
+  "address": "1800 N. Swan Blvd.",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "lat": 43.0543646,
+  "lng": -88.0243093,
+  "hours_variants": [
+   "Saturday, January 16, 2027 | Noon-6 p.m.",
+   "Saturday, January 16, 2027, Noon-6 p.m."
+  ],
+  "open_after_8pm": false,
+  "latest_close": "6:00 PM",
+  "drinks": [
+   {
+    "name": "NA drink sampling (brands not named)",
+    "abv": "unknown",
+    "price": "$25 NA Sampling / $50 NA Sampling + Sauna",
+    "statement": null,
+    "label": "Discover your new favorite nonalcoholic drink in the Grand Hall"
+   },
+   {
+    "name": "NA drink sampling (brands not named on page)",
+    "abv": "unknown",
+    "price": "$25 sampling / $50 sampling + sauna",
+    "statement": null,
+    "label": "NA Sampling"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "NA Sampling $25 (indoor drink sampling noon-6 p.m., one giveaway entry); NA Sampling + Sauna $50 (sampling, wood-fired sauna session, two giveaway entries)",
+   "NA Sampling $25 (sampling noon-6 + 1 giveaway entry); NA Sampling + Sauna $50 (sampling + wood-fired sauna session + 2 entries)",
+   "Tickets are $25 for tastings or $50 for tastings plus a sauna session"
+  ],
+  "min_price": 25,
+  "max_price": 50,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "No minimum age listed; 'Bring the kids along to roast marshmallows'",
+   "Not stated (children welcome to roast marshmallows outside)"
+  ],
+  "reservations": true,
+  "date": "2027-01-16",
+  "dates": null,
+  "start": "12:00",
+  "end": "18:00",
+  "special": "Dry & Toasty Fest: 'Dry January looks good by the fire' - indoor NA drink sampling noon-6, giveaway entries; $50 tier adds wood-fired sauna session (choose time when booking)",
+  "promo_start": "2027-01-16",
+  "promo_end": "2027-01-16",
+  "official_url": "https://heathaven.co/events/dry-and-toasty-fest",
+  "menu_url": null,
+  "booking_url": "https://heathaven.as.me/Dryandtoasty2027",
+  "confirmed_facts": [
+   "Heat Haven's event page confirms Dry and Toasty Fest Saturday Jan 16, 2027 noon-6pm at Hoyt Park with $25 tasting and $50 tasting+sauna tickets and an Acuity booking link.",
+   "Organizer's own event page confirms Dry & Toasty Fest on Saturday, January 16, 2027, noon-6pm at Hoyt Park (1800 N Swan Blvd, Wauwatosa 53226), $25 sampling or $50 sampling + sauna, booked via Acuity link.",
+   "Organizer's page dates Dry and Toasty Fest to Saturday, January 16, 2027, noon-6 pm at Heat Haven Sauna Park, Hoyt Park, with $25/$50 tickets for nonalcoholic sampling (+ sauna)."
+  ],
+  "gaps": [
+   "No ABV statements (brands not listed); whether alcohol is also sold at the venue not stated; age rules not stated.",
+   "NA brands and ABV statements not published; whether the Hoyt Park beer garden sells alcohol during the event is not stated. Capacity/sold-out state not visible (Acuity unreadable).",
+   "No brands or ABV statements listed, so na_drinks cannot be filled; no 0.0% claim made by organizer. Age restriction and sold-out status not shown (booking page JS)."
+  ],
+  "agent_notes": [
+   "Do not infer 0.0%: page says 'nonalcoholic' only.",
+   "'Nonalcoholic' is the organizer's wording; ABV of sampled products unverified."
+  ],
+  "discovery_notes": "The festival itself is themed nonalcoholic, but the page does not state that the Hoyt Park grounds/The Landing will be alcohol-free that day; entirely_alcohol_free left null. Ticketing path not separately linked on the events page; Hoyt Park Acuity booking is the general booking entry.",
+  "good_for_seed": [
+   "Dry January outing",
+   "NA drink discovery",
+   "date night",
+   "families (s'mores)"
+  ],
+  "food": null,
+  "venue_type": "One-day Dry January festival: nonalcoholic drink tastings in Hoyt Park's Grand Hall plus wood-fired sauna sessions and s'mores",
+  "duration": "6-hour festival; sauna sessions 75 min",
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "family",
+   "na-beer",
+   "special",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "heat-haven-at-blum-coffee-garden-saturday-sauna-socials-2027-01-02",
+  "section": "wellness",
+  "kind": "event",
+  "name": "Heat Haven at Blum Coffee Garden - Saturday Sauna Socials",
+  "venue": null,
+  "organizer": "Heat Haven Inc. (hosted at Blum Coffee Garden)",
+  "neighborhood": null,
+  "address": "4930 W. Loomis Rd.",
+  "city": "Greenfield",
+  "zip": "53220",
+  "lat": 42.9536441,
+  "lng": -87.9773309,
+  "hours_variants": [
+   "Saturday Sauna Social at Blum: 9:00 AM-12:00 PM; 2027 dates Jan 2, 9, 16, 23, 30, Feb 6, 13, 27, Mar 6",
+   "Saturday Sauna Social at Blüm: Saturdays 9:00 AM-12:00 PM (Jan 2, 9, 16, 23, 30, 2027 listed)",
+   "Saturdays 9:00 AM-12:00 PM (Jan 2, 9, 16, 23, 30, 2027; continues Feb 6, 13, 27, Mar 6)"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "12:00 PM Sat",
+  "drinks": [
+   {
+    "name": "Mocktails or coffee from Blüm",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "mocktails or coffee from Blüm available between rounds"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$40 per person",
+   "$40/person (45-55 min movement session + two hours of sauna time)",
+   "Community sessions around $35/person (home page); not listed on the socials listing"
+  ],
+  "min_price": 35,
+  "max_price": 40,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "Not stated"
+  ],
+  "reservations": true,
+  "date": "2027-01-02",
+  "dates": null,
+  "start": "09:00",
+  "end": "12:00",
+  "special": "Saturday Sauna Social at Blüm: 45-55 min movement session (rotating yoga/tai chi/dance) then two hours of sauna; bring 'curiosity, a towel, and a willingness to move'",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://heathaven.co/events/saturday-social-blum",
+  "menu_url": null,
+  "booking_url": "https://heathaven.as.me/BlumCalendar",
+  "confirmed_facts": [
+   "Heat Haven's event page shows Saturday Sauna Social at Blüm on Saturday, January 2, 2027, 9am-noon, $40 per person at 4930 W Loomis Rd, Greenfield.",
+   "Heat Haven's own event page confirms the Saturday Sauna Social at Blüm Coffee Garden (4930 W Loomis Rd, Greenfield 53220) on Saturday, January 2, 2027, 9am-noon, $40/person.",
+   "Heat Haven's events page lists Saturday Sauna Social at Blum Coffee Garden, 4930 W. Loomis Rd., Greenfield 53220, 9 AM-12 PM on Saturday Jan 2, 2027 and every Saturday in January."
+  ],
+  "gaps": [
+   "Age minimum not stated; mocktail ingredients/ABV not listed; whether Blüm serves alcohol not stated.",
+   "Age rules and capacity not listed; Acuity calendar unreadable so live availability unknown. Blüm Coffee Garden drinks offered (coffee); alcohol status at venue not stated.",
+   "Price not on the social listing itself; availability and age restriction not readable. Blum Coffee Garden's own drink offerings/alcohol not checked."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Blum Coffee Garden is a coffee shop/garden host venue; whether beer or wine is sold there is not stated on Heat Haven pages. Opened Oct 3, 2026 per press.",
+  "good_for_seed": [
+   "Saturday-morning reset",
+   "solo",
+   "friends"
+  ],
+  "food": null,
+  "venue_type": "Wood-fired sauna sessions at a Greenfield coffee garden; Saturday 'Movement + Sauna' social (gentle movement flow then open sauna rotations)",
+  "duration": "75 minutes (socials run as 3-hour windows)",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "outdoor",
+   "special",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "awell-aesthetically-well-contrast-therapy-infrared-sauna",
+  "section": "wellness",
+  "kind": "place",
+  "name": "AWELL (Aesthetically Well) - Contrast Therapy & Infrared Sauna",
+  "venue": null,
+  "organizer": "AWELL",
+  "neighborhood": "Historic Third Ward",
+  "address": "222 E. Erie St. #150",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "General hours not posted; 'Fitness members can use their key fob to access the gym facilities between the hours of 5:15AM and 10PM, 7 days a week'",
+   "General hours not posted; 'Fitness members can use their key fob to access the gym facilities between the hours of 5:15AM and 10PM, 7 days a week.'",
+   "General hours not posted; fitness members have key-fob access 'between the hours of 5:15AM and 10PM, 7 days a week'. Contrast therapy booking hours not published."
+  ],
+  "open_after_8pm": null,
+  "latest_close": null,
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Contrast Single Session: Guest $50, Member $40, Partner $75; Monthly Unlimited Guest $425 / Member $325. Infrared Sauna Single Session: Guest $30, Member $25, Partner $45; Monthly Unlimited Guest $270 / Member $200",
+   "Contrast Therapy (cold plunge + infrared sauna): Guest single session $50, Guest monthly unlimited $425; Member single $40, monthly unlimited $325; Partner single $75",
+   "Contrast Therapy: Guest single session $50, Member $40, Partner $75; monthly unlimited Guest $425 / Member $325. Infrared Sauna: Guest $30, Member $25, Partner $45; monthly unlimited Guest $270 / Member $200."
+  ],
+  "min_price": 30,
+  "max_price": 425,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "Not stated"
+  ],
+  "reservations": true,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.aestheticallywell.com",
+  "menu_url": null,
+  "booking_url": "https://apps.apple.com/us/app/mindbody-fitness-salon-spa/id689501356",
+  "confirmed_facts": [
+   "AWELL's site shows the Third Ward address and prices for contrast therapy ($50 guest single session) and infrared sauna ($30 guest single session), booked via Mindbody.",
+   "AWELL's own site confirms address 222 E Erie St #150, Milwaukee 53202 and contrast therapy pricing (guest single session $50; member $40) booked via Mindbody.",
+   "AWELL publishes contrast therapy (cold plunge + infrared sauna) and infrared sauna sessions with guest/member pricing at 222 East Erie Street #150, Milwaukee 53202, booked via Mindbody."
+  ],
+  "gaps": [
+   "Session lengths, public business hours, age rules and any January 2027 special not posted; 'Special Offers' link content not read.",
+   "Session duration, hours for recovery services, and age rules not published; no January 2027 special seen.",
+   "Session durations, recovery-area hours and age restriction not stated. No dated December 2026 content seen (no closure notice either)."
+  ],
+  "agent_notes": [
+   "Mindbody app link is the only booking path shown."
+  ],
+  "discovery_notes": "Infrared (not wood-fired) sauna; private rather than social format. Session duration, hours, and alcohol/age policy not stated. Previously requested as 'AWELL Milwaukee'.",
+  "good_for_seed": [
+   "solo recovery",
+   "private contrast session",
+   "Third Ward lunch-break reset"
+  ],
+  "food": null,
+  "venue_type": "Private contrast-therapy session (pre-heated infrared sauna + pre-cooled cold plunge in a private space with shower and towels) inside a Third Ward fitness/skincare/recovery studio; also infrared-sauna-only sessions",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "indoor",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "the-salt-spot-brookfield-cold-plunge-infrared-sauna",
+  "section": "wellness",
+  "kind": "place",
+  "name": "The Salt Spot - Brookfield (Cold Plunge + Infrared Sauna)",
+  "venue": null,
+  "organizer": "The Salt Spot",
+  "neighborhood": null,
+  "address": "17000 W. Capitol Dr., Ste. 1",
+  "city": "Brookfield",
+  "zip": "53005",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Brookfield: Mon-Thu 10am-6pm; Fri 10am-4pm; Sat 10am-12pm; Sun 10am-2pm",
+   "Brookfield: Monday-Thursday 10am-6pm; Friday 10am-4pm; Saturday 10am-12pm; Sunday 10am-2pm ('the store closes at the time listed under store hours if there are no late appointments scheduled')"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "6:00 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Cold Plunge $35 per session (first-time $25), additional guests $10 ea, Brookfield location only; Infrared Sauna $35 per session (first-time $25), additional guests $10 ea; Salt Cave regular session $35 (first-time $25)",
+   "Cold Plunge (Brookfield location only): first-time $25 per session, regular $35 per session, additional guests $10 ea; booked in 20 minute increments. Infrared Sauna: first-time $25, regular $35, additional guests $10 ea.",
+   "Cold Plunge (Brookfield only): first-time $25 per session, regular $35 (additional guests $10); Infrared Sauna: first-time $25, regular $35; Mix & Match 5 sessions $150; unlimited Cold Plunge membership $165/mo"
+  ],
+  "min_price": 25,
+  "max_price": 35,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "Regular Salt Cave (ages 18+) in Mix & Match package; no age stated for plunge/sauna",
+   "Regular Salt Cave sessions ages 18+ (Mix & Match note); no age rule stated for cold plunge/sauna"
+  ],
+  "reservations": true,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.thesaltspotllc.com",
+  "menu_url": null,
+  "booking_url": "https://www.thesaltspotllc.com/book",
+  "confirmed_facts": [
+   "Salt Spot site lists the Brookfield suite address and current prices: cold plunge and infrared sauna $35/session ($25 first-time); December 2026 specials show the business is active.",
+   "Salt Spot's own site confirms Brookfield address, hours, and cold plunge/infrared sauna pricing ($25 first-time, $35 regular, per session).",
+   "The Salt Spot Brookfield (17000 W. Capitol Dr., Ste. 1, 53005) publishes hours, a cold plunge ($25 first-time/$35) available at Brookfield only, and infrared sauna sessions at the same rates."
+  ],
+  "gaps": [
+   "Hours and ZIP not posted on pages read; session durations not listed; no January 2027 special.",
+   "Session durations not published; no January 2027 special posted as of Dec 30.",
+   "Age restriction not stated; sauna session length not stated; no dated December 2026 content."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Hours not posted. Second location in Oconomowoc has no cold plunge.",
+  "good_for_seed": [
+   "budget cold plunge",
+   "solo",
+   "families (salt room)"
+  ],
+  "food": null,
+  "venue_type": "Wellness studio with salt cave, infrared sauna, red light therapy and (Brookfield only) cold plunge; a la carte sessions",
+  "duration": null,
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "family",
+   "indoor",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "float-oasis-infrared-sauna-cold-plunge-room-brookfield",
+  "section": "wellness",
+  "kind": "place",
+  "name": "Float Oasis - Infrared Sauna & Cold Plunge Room (Brookfield)",
+  "venue": null,
+  "organizer": "Float Oasis Spa",
+  "neighborhood": null,
+  "address": "12745 W. Capitol Dr., Lower Level",
+  "city": "Brookfield",
+  "zip": "53005",
+  "lat": 43.088524,
+  "lng": -88.0704376,
+  "hours_variants": [
+   "7 Days 8:30AM-10PM",
+   "Hours: 7 Days 8:30AM-10PM"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "10:00 PM daily",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Infrared Sauna & Cold Plunge Room, 45-minute sessions: 1 person $60; 2 people $100; 3 people $135. December e-gift special: 1-person session $45.",
+   "Infrared Sauna & Cold Plunge Room, 45-minute sessions: 1 person $60; 2 people $100; 3 people $135. Floats from $45 (30 min).",
+   "Infrared sauna & cold plunge room: all sessions 45 minutes; 1 person $60, 2 people $100, 3 people $135"
+  ],
+  "min_price": 45,
+  "max_price": 135,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "13 years and older for sauna/cold plunge room; ages 13-18 need parent/guardian present at check-in for waivers",
+   "Only people 13 years and older can use the sauna/cold plunge room; ages 13-17 need parent/guardian present at check-in to sign waivers",
+   "only people 13 years and older can use the sauna/cold plunge room; ages 13-18 need a parent or guardian present at check-in to sign waivers"
+  ],
+  "reservations": true,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.floatoasisspa.com",
+  "menu_url": null,
+  "booking_url": "https://floatoasis.floathelm.com/booking",
+  "confirmed_facts": [
+   "Float Oasis site confirms the Brookfield lower-level address, daily 8:30AM-10PM hours, and 45-minute infrared sauna + cold plunge room sessions at $60 for one person (ages 13+).",
+   "Float Oasis's own site confirms address, 8:30am-10pm daily hours, 45-minute sauna/cold plunge room at $60/$100/$135 for 1/2/3 people, and a 13+ age rule.",
+   "Float Oasis (12745 W. Capitol Dr., Lower Level, Brookfield) lists daily 8:30AM-10PM hours and a 45-minute infrared sauna & cold plunge room at $60 for one person, with a 13+ age rule."
+  ],
+  "gaps": [
+   "Pricing page carries a 2021 copyright; no January 2027 special listed.",
+   "Floathelm booking page content not readable; January specials not yet posted.",
+   "Footer copyright 2021; no dated 2026 content seen, though booking link is live. Packet's starting booking URL (floathelm) was not fetched; site also lists mangomint."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Latest-closing contrast option found (10 PM). Alcohol and age policy not stated.",
+  "good_for_seed": [
+   "late-evening session (to 10pm)",
+   "couples contrast session",
+   "solo float + plunge"
+  ],
+  "food": null,
+  "venue_type": "Private 45-minute infrared sauna + cold plunge room (1-3 people) at a flotation-therapy spa; float tanks also available",
+  "duration": "45 minutes (sauna/plunge room)",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "indoor",
+   "open-late",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "wisconsin-athletic-club-downtown-daily-membership-day-pass",
+  "section": "wellness",
+  "kind": "place",
+  "name": "Wisconsin Athletic Club Downtown - daily membership (day pass)",
+  "venue": null,
+  "organizer": "Wisconsin Athletic Club",
+  "neighborhood": "Downtown / East Town",
+  "address": "411 E. Wisconsin Ave., Suite 600",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.038364,
+  "lng": -87.9060213,
+  "hours_variants": [
+   "Club: Mon-Thu 5AM-9PM; Fri 5AM-8PM; Sat-Sun 7AM-6PM. Member Services: Mon-Thu 7AM-7PM; Fri 7AM-5PM; Sat-Sun 8AM-2PM. Jan 1 (Fri): 6:30am-4:00pm.",
+   "Club: Mon-Thu 5AM-9PM; Fri 5AM-8PM; Sat-Sun 7AM-6PM. New Year's Day Fri Jan 1: 6:30am-4:00pm (no Kids' Clubhouse/Group Fitness)",
+   "Club: Monday-Thursday 5AM-9PM; Friday 5AM-8PM; Saturday & Sunday 7AM-6PM. Member Services (guest check-in window): Mon-Thu 7AM-7PM, Fri 7AM-5PM, Sat-Sun 8AM-2PM. New Year's Day Friday, January 1: 6:30am-4:00pm (no Kids' Clubhouse/Group Fitness)."
+  ],
+  "open_after_8pm": true,
+  "latest_close": "9:00 PM Mon-Thu",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Adult Daily Membership Fee $40/day; accompanied by a Member $20/day; Minor (Under 18) $15/day; guests may visit during Member Services Hours only; photo ID + guest registration form",
+   "Adult Daily Membership Fee: $40/day; Adult Daily Membership Fee, accompanied by a Member: $20/day; Minor (Under 18) Daily Membership Fee: $15/day",
+   "Adult Daily Membership Fee: $40/day; accompanied by a Member: $20/day; Minor (Under 18) Daily Membership Fee: $15/day"
+  ],
+  "min_price": 15,
+  "max_price": 40,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "Adult guests 18+; photo ID and completed guest registration form required; 'Guests must be 16 or older to use the fitness center or participate in any Group Fitness classes'; minors supervised",
+   "Guests must be 16 or older to use the fitness center or Group Fitness; under 18 supervised by adult",
+   "Guests must be 16 or older to use the fitness center or participate in any Group Fitness classes; under 18 supervised by an adult"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.thewac.com/location/downtown/",
+  "menu_url": null,
+  "booking_url": "https://www.thewac.com/try-us-out/",
+  "confirmed_facts": [
+   "WAC's policies page prices the adult daily membership at $40/day and the Downtown page confirms the address, hours and January 2027 events.",
+   "WAC's own policies page lists the $40 adult daily membership fee ($20 with a member; $15 minors) and 16+ rule; the Downtown page confirms 411 E. Wisconsin Ave Suite 600 and hours (to 9pm Mon-Thu).",
+   "WAC Downtown is at 411 E. Wisconsin Ave, Suite 600 with posted hours and January 2027 workshops; the WAC policies page sets a $40/day adult daily membership fee ($20 with a member, $15 minors) with ID and registration form."
+  ],
+  "gaps": [
+   "Daily fee is club-wide policy, not Downtown-specific; no January 2027 promotion seen.",
+   "Daily guests limited to Member Services hours (Downtown: Mon-Thu 7-7, Fri 7-5, Sat-Sun 8-2), so evening access after 7pm is not available to day-pass users.",
+   "Whether Downtown-specific restrictions apply to daily memberships not stated; January 2027 promotion none seen."
+  ],
+  "agent_notes": [
+   "Guests limited to Member Services hours (ends 7PM Mon-Thu), so 'open after 8pm' does not apply to day-pass visitors."
+  ],
+  "discovery_notes": "Eight WAC locations (Brookfield, Downtown, Greenfield, Lake Country, Menomonee Falls, North Shore, Wauwatosa, West Allis). Free trial guest pass exists but terms not published.",
+  "good_for_seed": [
+   "solo workout while visiting",
+   "trying a full club before joining"
+  ],
+  "food": null,
+  "venue_type": "full-service gym day pass (fitness center, indoor track, group fitness, sauna/steam)",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "indoor",
+   "open-late",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "yogasix-milwaukee-intro-offer-3-classes-for-36",
+  "section": "wellness",
+  "kind": "place",
+  "name": "YogaSix Milwaukee - Intro Offer: 3 classes for $36",
+  "venue": null,
+  "organizer": "YogaSix Milwaukee",
+  "neighborhood": "East Side",
+  "address": "2227 N. Prospect Ave.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.059355,
+  "lng": -87.8847202,
+  "hours_variants": [
+   "Not listed (schedule-based)"
+  ],
+  "open_after_8pm": null,
+  "latest_close": null,
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Intro Offer - 3 Classes for $36 ('Must be redeemed within 14 days at studio of purchase'; 'Valid for first time users that are local residents with proof of I.D.'); Single Class $30.00 (7 Day Expiration)",
+   "Intro Offer - 3 Classes for $36 ('Must be redeemed within 14 days at studio of purchase'; first-time local residents with ID); Single Class $30 (7 Day Expiration)",
+   "Intro: 'Get your first 3 classes for $36' (redeem within 14 days; first-time local residents with ID); Single Class $30 (7-day expiration); 4/mo $89; 8/mo $119; unlimited first month $111.20 then $139; All Studio Access $189; 10-pack $249"
+  ],
+  "min_price": 30,
+  "max_price": 36,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "Not stated"
+  ],
+  "reservations": true,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://yogasix.com/milwaukee",
+  "menu_url": null,
+  "booking_url": "https://yogasix.com/milwaukee",
+  "confirmed_facts": [
+   "YogaSix Milwaukee page shows the address and 'Intro Offer - 3 Classes for $36' plus $30 single class.",
+   "YogaSix Milwaukee's own page confirms the address and the $36 for 3 classes intro offer (14-day redemption, first-time local residents), plus $30 drop-in.",
+   "YogaSix Milwaukee's own page lists the 3 Classes for $36 intro offer (14-day redemption, first-time local residents) and a $30 single class at 2227 N Prospect Ave."
+  ],
+  "gaps": [
+   "Studio hours/schedule not rendered; age policy and January promo not stated.",
+   "Studio hours and age rules not listed; footer shows 2025 copyright, so page freshness is uncertain.",
+   "Studio hours and age restriction not on page; no January 2027 promotion seen."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Offer is undated/evergreen on page; no January 2027-specific promo text.",
+  "good_for_seed": [
+   "solo reset",
+   "heated and non-heated yoga sampler"
+  ],
+  "food": null,
+  "venue_type": "yoga studio new-student intro offer",
+  "duration": "3 classes within 14 days",
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "indoor",
+   "under50",
+   "wellness"
+  ]
+ }
+]

@@ -1,0 +1,2620 @@
+[
+  {
+    "name": "Zero Proof, Maximum Flavor: The Art of Non-Alcoholic Cocktails (Demo)",
+    "business": "Milwaukee Public Market – Madame Kuony's Kitchen",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "wellness"
+    ],
+    "address": "400 N. Water St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "official_url": "https://milwaukeepublicmarket.org/class/cooking-classes",
+    "booking_url": "https://milwaukeepublicmarket.org/storefront#!/Zero-Proof-Maximum-Flavor-The-Art-of-Modern-Mocktails-Wednesday-January-20th-2027-$59-5-30PM-Demo/p/879591683/category=0",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Class 5:30 pm",
+    "open_after_8pm": null,
+    "price_text": "$59 (class page); the class-list page shows $45 in one listing and $59 in another",
+    "min_price_usd": 45,
+    "max_price_usd": 59,
+    "pricing_basis": "per person",
+    "duration": null,
+    "january_dates_or_schedule": "Wednesday, January 20, 2027, 5:30 pm; limited to 35 people",
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "dry-january",
+      "mocktails"
+    ],
+    "january_2027_special": "Dry-January-aligned mocktail demo hosted by Pour Inc.; welcome mocktail + four zero-proof samples",
+    "sources": [
+      {
+        "url": "https://milwaukeepublicmarket.org/classes/zero-proof-maximum-flavor-the-art-of-non-alcoholic-cocktails-demo",
+        "retrieved_at": "2026-12-30",
+        "supports": "date, time, price $59, format, inclusions, 'Outside alcohol is not permitted', beer/wine/cocktails available for purchase",
+        "note": null
+      },
+      {
+        "url": "https://milwaukeepublicmarket.org/class/cooking-classes",
+        "retrieved_at": "2026-12-30",
+        "supports": "class appears in Jan lineup; price listed inconsistently ($45/$59); address",
+        "note": null
+      }
+    ],
+    "currency_evidence": "class page retrieved 2026-12-30 with 2027 date",
+    "confidence": "high",
+    "notes": "Market bar sells beer/wine/cocktails during class, so venue is not alcohol-free, but the class content is zero-proof. Price conflict ($45 vs $59) on the lineup page; class page says $59."
+  },
+  {
+    "name": "January 2027 cooking-class lineup (Sourdough Workshop, Knife Skills 101, Lower Your Inflammation, Comfort Cooking, Good Fortune Cooking)",
+    "business": "Milwaukee Public Market – Madame Kuony's Kitchen",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "400 N. Water St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "official_url": "https://milwaukeepublicmarket.org/class/cooking-classes",
+    "booking_url": "https://milwaukeepublicmarket.org/class/cooking-classes",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open – January classes listed as sold out on 2026-12-30",
+    "hours_text": "Classes 5:30 pm",
+    "open_after_8pm": null,
+    "price_text": "$45 demos; $69 hands-on (Sourdough Workshop, Knife Skills 101); Lower Your Inflammation listed at $59/$45",
+    "min_price_usd": 45,
+    "max_price_usd": 69,
+    "pricing_basis": "per person",
+    "duration": null,
+    "january_dates_or_schedule": "Jan 11 & 12 Sourdough Workshop (hands-on, $69); Jan 13 Knife Skills 101 (hands-on, $69); Jan 19 Lower Your Inflammation (demo); Jan 27 Comfort Cooking (demo, $45); Jan 28 Good Fortune Cooking (demo, $45). All showed 'Sold Out!' on 2026-12-30.",
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "foodies"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://milwaukeepublicmarket.org/class/cooking-classes",
+        "retrieved_at": "2026-12-30",
+        "supports": "full Dec 30 2026–Jun 16 2027 class list with dates, prices, formats; 'beer and wine available for purchase'; samples and water included; address",
+        "note": null
+      }
+    ],
+    "currency_evidence": "list page shows 2027 dates",
+    "confidence": "high",
+    "notes": "Feb 2 Valentine's Day Chocolate Truffles (hands-on, $69) is the nearest chocolate/truffle class, just outside January. Every listed class showed Sold Out at retrieval; waitlist/new dates may appear."
+  },
+  {
+    "name": "Bob Ross Inspired Paint & Sip – 'Winter River'",
+    "business": "Milwaukee Public Market – Madame Kuony's Kitchen",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "400 N. Water St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "official_url": "https://milwaukeepublicmarket.org/class/cooking-classes",
+    "booking_url": "https://milwaukeepublicmarket.org/class/cooking-classes",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Sunday 3:00 pm",
+    "open_after_8pm": false,
+    "price_text": "$45 (also shown as $69 in repeated listing)",
+    "min_price_usd": 45,
+    "max_price_usd": 69,
+    "pricing_basis": "per person",
+    "duration": null,
+    "january_dates_or_schedule": "Sunday, January 17, 2027, 3:00 pm (listed Sold Out)",
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "paint-night"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://milwaukeepublicmarket.org/class/cooking-classes",
+        "retrieved_at": "2026-12-30",
+        "supports": "date/time/price/format; venue alcohol statement",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2027 date on page",
+    "confidence": "medium",
+    "notes": "'Sip' = Market bar beverages available for purchase (beer/wine); non-alcoholic drinks and water available. Price shown inconsistently."
+  },
+  {
+    "name": "Braise Basics hands-on cooking classes (January 2027)",
+    "business": "Braise Restaurant & Culinary School",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "1101 S. 2nd St.",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": "http://www.braiselocalfood.com/braise-basics",
+    "booking_url": "http://www.braiselocalfood.com/braise-basics",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "price_text": "$90 per person; optional chef-selected wine pairing add-on (price not shown)",
+    "min_price_usd": 90,
+    "max_price_usd": 90,
+    "pricing_basis": "per person (two people sharing a station need two tickets)",
+    "duration": null,
+    "january_dates_or_schedule": "Jan 8 Peruvian Chicken (sold out); Jan 12 Dim Sum (sold out); Jan 13 Tagliatelle Carbonara (available); Jan 16 Chicken Tikka Masala (sold out); Jan 20 Cassoulet (sold out); Jan 26 Gumbo & Beignets (sold out); Jan 27 Classic Duck Cookery (sold out). Feb 10, 17, 18, 24 available.",
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "byob_allowed": null,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "foodies"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "http://www.braiselocalfood.com/braise-basics",
+        "retrieved_at": "2026-12-30",
+        "supports": "class dates, $90 price, sold-out status, wine pairing add-on, waitlist",
+        "note": null
+      },
+      {
+        "url": "http://www.braiselocalfood.com/classes",
+        "retrieved_at": "2026-12-30",
+        "supports": "per-person fee rule; wine pairing; private classes via school@braiselocalfood.com",
+        "note": null
+      },
+      {
+        "url": "https://www.braiselocalfood.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address 1101 S 2nd St",
+        "note": null
+      }
+    ],
+    "currency_evidence": "weekday/date pairs match 2027 calendar; Feb 2027 classes also listed",
+    "confidence": "high",
+    "notes": "Start time and duration not stated on page. Wine pairing is optional, so class can be done alcohol-free, but wine is sold on premises."
+  },
+  {
+    "name": "Kitchen Basics @ Braise (3-part Saturday-morning series)",
+    "business": "Braise Restaurant & Culinary School",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "solo",
+      "groups"
+    ],
+    "address": "1101 S. 2nd St.",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": "http://www.braiselocalfood.com/specialty-classes",
+    "booking_url": "http://www.braiselocalfood.com/specialty-classes/kitchenbasicsjan2027",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Saturday mornings",
+    "open_after_8pm": false,
+    "price_text": "$375 for 3-part series",
+    "min_price_usd": 375,
+    "max_price_usd": 375,
+    "pricing_basis": "per person",
+    "duration": "3 sessions",
+    "january_dates_or_schedule": "'Saturday AM, January 2027' series (exact dates not listed); second series Feb/Mar 2027",
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "byob_allowed": null,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "couples-learning-together",
+      "solo",
+      "skill-building"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "http://www.braiselocalfood.com/specialty-classes",
+        "retrieved_at": "2026-12-30",
+        "supports": "Kitchen Basics $375, Jan 2027 Saturday AM; Dinner Party Workshops from $135 (Feb 6, Feb 27 sold out)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "page labels Jan 2027",
+    "confidence": "medium",
+    "notes": "Dinner Party Workshops (cook a meal for four to take home) are $135+ but February dates only."
+  },
+  {
+    "name": "Couples Night Out (Wheel or Handbuilding)",
+    "business": "Cream City Clay",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "7105 W. Greenfield Ave.",
+    "city": "West Allis",
+    "zip": "53214",
+    "neighborhood": null,
+    "official_url": "https://www.creamcityclay.com/",
+    "booking_url": "https://www.creamcityclay.com/classes",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open – January Couples Night Out sold out",
+    "hours_text": "Studio: Tue–Thu 10am–9pm; Fri & Sat 10am–3pm. Closed 12/31–1/1/27.",
+    "open_after_8pm": true,
+    "price_text": "not listed on class page",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": "Fridays Jan 8, 15, 22, 29 at 6:00 pm, each offered as Wheel and Handbuilding — all listed Sold Out on 2026-12-30",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "couples",
+      "pottery"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.creamcityclay.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, holiday closures, Couples Night Out dates and sold-out status",
+        "note": null
+      },
+      {
+        "url": "https://www.creamcityclay.com/classes",
+        "retrieved_at": "2026-12-30",
+        "supports": "Jan 2027 dates; other one-night workshops",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2027 dates listed",
+    "confidence": "medium",
+    "notes": "Price, duration, BYOB policy not on page; call 414-249-5902. Next one-night event after January: Hearts and Groundhogs Feb 13, 10 am."
+  },
+  {
+    "name": "One-night clay workshops: The Art of Roman Mosaic (Jan 4) and Faces, Figures and Fauna (Jan 6)",
+    "business": "Cream City Clay",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "solo"
+    ],
+    "address": "7105 W. Greenfield Ave.",
+    "city": "West Allis",
+    "zip": "53214",
+    "neighborhood": null,
+    "official_url": "https://www.creamcityclay.com/classes",
+    "booking_url": "https://www.creamcityclay.com/classes",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "6:00 pm start",
+    "open_after_8pm": true,
+    "price_text": "not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": "Mon Jan 4, 6:00 pm – The Art of Roman Mosaic (Register); Wed Jan 6, 6:00 pm – Faces, Figures and Fauna (Register); Sat Jan 16, 10 am – The Goat! (Sold Out). Multi-week Wheel I/1.5/II and Hand Building I start Jan 4–5.",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "solo",
+      "pottery"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.creamcityclay.com/classes",
+        "retrieved_at": "2026-12-30",
+        "supports": "workshop names, dates, registration status",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Winter 2027 labels",
+    "confidence": "medium",
+    "notes": "Prices not shown on listing page."
+  },
+  {
+    "name": "Pop In & Pour candle-making session",
+    "business": "C.B. Apothecary",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "family"
+    ],
+    "address": "608 N. Broadway",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown / East Town",
+    "official_url": "https://cbapothecary.setmore.com/",
+    "booking_url": "https://cbapothecary.setmore.com/",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Sun 9:30am–4pm; Mon–Thu closed; Fri 11am–7pm; Sat 9:30am–6pm",
+    "open_after_8pm": false,
+    "price_text": "$48 per seat ($96 for 2, up to $288 for 6); $16.80/person deposit",
+    "min_price_usd": 48,
+    "max_price_usd": 48,
+    "pricing_basis": "per person",
+    "duration": "60–90 minutes (booked as 1 hr 30 min); candles set ~90 min, held 14 days or shipped for $12",
+    "january_dates_or_schedule": "Book any open Fri/Sat/Sun slot; walk-ins welcome based on availability",
+    "age_restriction": "12+",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": true,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": true,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "teens"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://cbapothecary.setmore.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "pricing, duration, hours, address, deposit, BYOB and 'drinks also available for purchase', age 12+, cancellation policy",
+        "note": null
+      }
+    ],
+    "currency_evidence": "live booking page",
+    "confidence": "high",
+    "notes": "BYOB allowed and drinks sold; groups of 7+ should call/email first. No outside food."
+  },
+  {
+    "name": "Candle Making Workshop / Dried Floral Magnet / Acrylic Mini-Canvas workshops",
+    "business": "The Local Makery (bookstore, wine bar & workshop studio)",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "solo"
+    ],
+    "address": "2289 Ludington Ave.",
+    "city": "Wauwatosa",
+    "zip": "53226",
+    "neighborhood": "Wauwatosa Village",
+    "official_url": "https://www.thelocalmakery.com/",
+    "booking_url": "https://www.thelocalmakery.com/collections/workshops",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Bookstore & Wine Bar: Wed–Fri 5–9 pm, Sat 10am–9pm, Sun 10am–4pm; closed Mon–Tue (private events). Closed Dec 31 & Jan 1. Workshops by appointment.",
+    "open_after_8pm": true,
+    "price_text": "Candle Making $45; Dried Floral Magnet $35; Leather Coaster $35; Acrylic Mini Canvas $45; Beginner Cross-Stitch $45; Charcoal Drawing $45; Watercolor $55; Leather Journal $75; Free Movie & Craft Night $0",
+    "min_price_usd": 0,
+    "max_price_usd": 75,
+    "pricing_basis": "per person",
+    "duration": null,
+    "january_dates_or_schedule": "No January dates listed on homepage; workshop calendar page returned 429 on 2026-12-30",
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "byob_allowed": null,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "solo",
+      "floral",
+      "candle"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.thelocalmakery.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "workshop list with prices, address, hours, wine bar mention",
+        "note": null
+      }
+    ],
+    "currency_evidence": "holiday hours for Dec 24–Jan 1 shown",
+    "confidence": "medium",
+    "notes": "Has an on-site wine bar; one listed workshop is a Wine Tasting Workshop ($55). Dried Floral Magnet is the closest floral workshop found with an official price."
+  },
+  {
+    "name": "Chocolate pairing classes (New Year's Old Fashioneds & Chocolates; Winter Red Wine, Cheese & Chocolates)",
+    "business": "Indulgence Chocolatiers",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "nightlife"
+    ],
+    "address": "211 S. 2nd St. (Walker's Point) / 320 High St., The Corners of Brookfield",
+    "city": "Milwaukee / Brookfield",
+    "zip": "53204 / 53045",
+    "neighborhood": "Walker's Point; The Corners of Brookfield",
+    "official_url": "https://indulgencechocolatiers.com/pages/classes-full-listing",
+    "booking_url": "https://indulgencechocolatiers.com/pages/classes-full-listing",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Classes 6:00 pm; Walker's Point shop Fri–Sat to 10 pm; Brookfield Mon–Sat to 8 pm",
+    "open_after_8pm": true,
+    "price_text": "$46 per person ($23 reservation + chocolate fee, $21 alcohol portion paid on arrival with ID); virtual kits $75 (2-person) / $98 (4-person)",
+    "min_price_usd": 46,
+    "max_price_usd": 46,
+    "pricing_basis": "per person",
+    "duration": "about 1.5–2 hours",
+    "january_dates_or_schedule": "Old Fashioneds & Chocolates: Jan 6 Walker's Point (sold out), Jan 8 & 13 Brookfield, Jan 15 Walker's Point & Brookfield; Winter Red Wine, Cheese & Chocolates: Jan 20 & 29 Walker's Point, Jan 22 & 27 Brookfield; virtual kits Jan 15 & 29",
+    "age_restriction": "valid ID required for alcohol portion",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": null,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "chocolate"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://indulgencechocolatiers.com/pages/classes-full-listing",
+        "retrieved_at": "2026-12-30",
+        "supports": "January dates, $46 pricing split, duration, pre-registration, cancellation",
+        "note": null
+      },
+      {
+        "url": "https://indulgencechocolatiers.com/pages/locations",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses and hours for all three shops",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Jan 2027 dates listed",
+    "confidence": "high",
+    "notes": "NOT a Dry January pick as listed: every January class pairs chocolate with alcohol and the $21 alcohol portion is built in. Shorewood boutique (4525 N. Oakland Ave.) is a chocolate/ice-cream dessert stop, not a class site."
+  },
+  {
+    "name": "Cupping: Tasting the Perfect Cup (public coffee class)",
+    "business": "Stone Creek Coffee – The Factory",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "solo",
+      "wellness"
+    ],
+    "address": "422 N. 5th St.",
+    "city": "Milwaukee",
+    "zip": "53203",
+    "neighborhood": "Westown / Downtown",
+    "official_url": "https://www.stonecreekcoffee.com/public-classes",
+    "booking_url": "https://www.stonecreekcoffee.com/products/cupping-tasting-the-perfect-cup-public-class",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "price_text": "$60; other classes (How to Brew, Espresso 101, Latte Art Basics) $60; Factory Tour $15",
+    "min_price_usd": 15,
+    "max_price_usd": 60,
+    "pricing_basis": "per person",
+    "duration": "about 2 hours (tour ~90 min)",
+    "january_dates_or_schedule": "Dates on individual booking pages (page returned 429 on retrieval); Factory tours every Sunday 11:00 am and 1:00 pm",
+    "age_restriction": "16+ (younger with parent/guardian)",
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "solo",
+      "coffee",
+      "daytime"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.stonecreekcoffee.com/public-classes",
+        "retrieved_at": "2026-12-30",
+        "supports": "class list, prices, durations, 16+ rule, Sunday tour times, address, contact",
+        "note": null
+      }
+    ],
+    "currency_evidence": "live class catalog",
+    "confidence": "medium",
+    "notes": "Entirely caffeine-forward, no alcohol mentioned for Factory classes; the Whitefish Bay 'Natural Wine & Local Chocolate' ($40) class does involve wine."
+  },
+  {
+    "name": "Escape rooms: The Apartment, The Dig, The Agency, The Rec Room",
+    "business": "Escape The Room Milwaukee",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "family"
+    ],
+    "address": "222 E. Erie St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "official_url": "https://escapetheroom.com/milwaukee/",
+    "booking_url": "https://escapetheroom.com/milwaukee/",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon–Tue 2:40–8:40 pm; Wed–Thu 11:40am–10pm; Fri 11:40am–10:20pm; Sat 10:20am–10:20pm; Sun 10:20am–10pm",
+    "open_after_8pm": true,
+    "price_text": "From $35 per person, varies by room and time slot; group discounts",
+    "min_price_usd": 35,
+    "max_price_usd": null,
+    "pricing_basis": "per person",
+    "duration": "60-minute game; plan 75–90 min total",
+    "january_dates_or_schedule": "Book any time slot online",
+    "age_restriction": "8+ with an adult",
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": true,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "family",
+      "rainy-day"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://escapetheroom.com/milwaukee/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, price, hours, rooms, age rule",
+        "note": null
+      },
+      {
+        "url": "https://escapetheroom.com/milwaukee/faqs",
+        "retrieved_at": "2026-12-30",
+        "supports": "arrive 15 min early, parking, private-room upgrade; no alcohol policy stated",
+        "note": null
+      }
+    ],
+    "currency_evidence": "live booking site",
+    "confidence": "high",
+    "notes": "No alcohol policy stated on site."
+  },
+  {
+    "name": "Private escape rooms (The Kidnapping, Mystery Mansion, Bomb Squad, Museum Heist, Operation: Casino)",
+    "business": "Breakout Games – Milwaukee",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "family"
+    ],
+    "address": "4125 N. 124th St., Suite F",
+    "city": "Brookfield",
+    "zip": "53005",
+    "neighborhood": null,
+    "official_url": "https://breakoutgames.com/milwaukee/rooms",
+    "booking_url": "https://breakoutgames.com/milwaukee/bookings",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "price_text": "not listed on pages fetched",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": "60 minutes (Operation: Casino 'an hour or less')",
+    "january_dates_or_schedule": "Book online; call 262-806-0360 for walk-in availability",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": true,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "groups",
+      "date-night",
+      "family"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://breakoutgames.com/milwaukee/bookings",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, all rooms private when booked, phone",
+        "note": null
+      },
+      {
+        "url": "https://breakoutgames.com/milwaukee/rooms",
+        "retrieved_at": "2026-12-30",
+        "supports": "room names, durations, 'all-ages' Museum Heist",
+        "note": null
+      }
+    ],
+    "currency_evidence": "live site",
+    "confidence": "medium",
+    "notes": "Pricing shown only in booking flow."
+  },
+  {
+    "name": "Build-Your-Own Mini Golf",
+    "business": "Nine Below (Bars & Recreation)",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "nightlife"
+    ],
+    "address": "1905 E. North Ave.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Side",
+    "official_url": "https://www.ninebelowmke.com/",
+    "booking_url": "https://reservebarsandrec.com/calendar.html",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "No regular hours posted; 'currently open for custom events, with limited public reservation dates'",
+    "open_after_8pm": true,
+    "price_text": "not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": "two-hour experience",
+    "january_dates_or_schedule": "Public session Saturday, January 2, 2027 at 8 pm; otherwise limited public dates, released up to 30 days ahead",
+    "age_restriction": "16+ at all times; 12+ before 6 pm during family sessions; under 18 with adult + waiver",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "groups",
+      "date-night",
+      "creative"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.ninebelowmke.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, format (18 greens, 2–6 players each, 9-hole play), age policy, 'fully stocked bar', cashless, Jan 2 public session",
+        "note": null
+      },
+      {
+        "url": "https://reservebarsandrec.com/calendar.html",
+        "retrieved_at": "2026-12-30",
+        "supports": "public reservation links open 30 days in advance",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Jan 2 2027 session advertised",
+    "confidence": "medium",
+    "notes": "It is a bar; mini golf is the draw. Largely private-event mode right now."
+  },
+  {
+    "name": "Axe throwing at NorthSouth Club",
+    "business": "AXE MKE (Bars & Recreation)",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "nightlife"
+    ],
+    "address": "230 E. Pittsburgh Ave.",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": "https://www.axemke.com/",
+    "booking_url": "https://reservebarsandrec.com/calendar.html",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "See reservation calendar",
+    "open_after_8pm": null,
+    "price_text": "not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": null,
+    "age_restriction": "16+",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "groups",
+      "date-night"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.axemke.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address inside NorthSouth Club, 16+, full bar, cashless, reservations live",
+        "note": null
+      }
+    ],
+    "currency_evidence": "page reflects 2026 relocation to NorthSouth Club",
+    "confidence": "medium",
+    "notes": "Full bar on site; alcohol-during-throwing rules not stated."
+  },
+  {
+    "name": "Paint sessions at NorthSouth Club",
+    "business": "Splash Studio (Bars & Recreation)",
+    "experience_type": "class",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "nightlife"
+    ],
+    "address": "230 E. Pittsburgh Ave.",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": "https://www.splashmilwaukee.com/",
+    "booking_url": "https://reservebarsandrec.com/calendar.html",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "price_text": "not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": null,
+    "age_restriction": "16+",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "groups",
+      "date-night",
+      "paint-night"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.splashmilwaukee.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, 16+, 'food & beverages', cashless, reservation calendar, phone 414-939-8592",
+        "note": null
+      }
+    ],
+    "currency_evidence": "live site",
+    "confidence": "low",
+    "notes": "Sister venue to AXE MKE inside NorthSouth Club bar. Page does not explicitly say alcohol, but it is within a bar venue."
+  },
+  {
+    "name": "Open bowling + retro arcade",
+    "business": "Landmark Lanes",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "nightlife",
+      "free-budget"
+    ],
+    "address": "2220 N. Farwell Ave.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Side",
+    "official_url": "https://www.landmarklanes.com/",
+    "booking_url": null,
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Bowling Mon–Fri 5pm–12am, Sat–Sun 12pm–12am (bowling page) — homepage says bowling to 11 pm; bar & arcade to 2 am",
+    "open_after_8pm": true,
+    "price_text": "$6/game Sun–Thu, $7/game Fri–Sat; $4 games Mon–Thu 5–7 pm; shoes $3",
+    "min_price_usd": 4,
+    "max_price_usd": 7,
+    "pricing_basis": "per person per game",
+    "duration": null,
+    "january_dates_or_schedule": "First come, first served; Tue leagues from Jan 27 and Thu leagues from Jan 15 limit lanes",
+    "age_restriction": "All ages until 9 pm; 21+ after 9 pm",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "groups",
+      "date-night",
+      "budget"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.landmarklanes.com/bowling",
+        "retrieved_at": "2026-12-30",
+        "supports": "per-game prices, shoes, hours, 21+ after 9pm, no reservations, league nights",
+        "note": null
+      },
+      {
+        "url": "https://www.landmarklanes.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, three bars, arcade, hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "league dates Jan 15/27 match 2027",
+    "confidence": "high",
+    "notes": "Three bars on site; evening is 21+."
+  },
+  {
+    "name": "Bowling, arcade and January specials",
+    "business": "Bowlero Wauwatosa",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "family"
+    ],
+    "address": "11737 W. Burleigh St.",
+    "city": "Wauwatosa",
+    "zip": "53222",
+    "neighborhood": null,
+    "official_url": "https://www.bowlero.com/location/bowlero-wauwatosa",
+    "booking_url": "https://www.bowlero.com/location/bowlero-wauwatosa",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Wed 11am–12am; Thu–Sat 11am–1am; Sun 11am–11pm; Mon–Tue 4pm–12am",
+    "open_after_8pm": true,
+    "price_text": "Night Strike unlimited bowling $17.99 (Sun from 6pm, Mon from 7pm, shoes incl.); Late-Night Unlimited Sat Jan 2 from 8pm $23.99; Buy 2 games get 3rd 50% off daily; standard lane rates on separate page",
+    "min_price_usd": 17.99,
+    "max_price_usd": 25.99,
+    "pricing_basis": "per person",
+    "duration": null,
+    "january_dates_or_schedule": "Late-Night Unlimited Bowling Sat Jan 2 from 8 pm; Night Strike weekly Sun/Mon; Half-Price Arcade Wednesdays",
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "groups",
+      "family",
+      "date-night"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.bowlero.com/location/bowlero-wauwatosa",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, promotions, arcade, lounge/drink menu",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Dec 26–Jan 2 2027 promos shown",
+    "confidence": "high",
+    "notes": "Has bar/lounge and drink specials; age policy not stated."
+  },
+  {
+    "name": "Arcade + Play & Eat combo",
+    "business": "Dave & Buster's Wauwatosa",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "family"
+    ],
+    "address": "2201 N. Mayfair Rd.",
+    "city": "Wauwatosa",
+    "zip": "53226",
+    "neighborhood": null,
+    "official_url": "https://www.daveandbusters.com/us/en/about/locations/wauwatosa",
+    "booking_url": null,
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "price_text": "Power Card loads from $25; Play & Eat combo adds eligible entrée for $4.99 with $25+ card",
+    "min_price_usd": 25,
+    "max_price_usd": null,
+    "pricing_basis": "per Power Card",
+    "duration": null,
+    "january_dates_or_schedule": null,
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "groups",
+      "family",
+      "rainy-day"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.daveandbusters.com/us/en/about/locations/wauwatosa",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, combo offer, happy hour drinks, 21+ to drink",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Black Friday 11/27/26 promo referenced",
+    "confidence": "medium",
+    "notes": "Full bar with happy hour; hours not on page."
+  },
+  {
+    "name": "Up-Down Milwaukee (21+ arcade bar)",
+    "business": "Up-Down MKE",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "nightlife",
+      "groups",
+      "free-budget"
+    ],
+    "address": "615 E. Brady St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Brady Street",
+    "official_url": "https://www.updownarcadebar.com/milwaukee",
+    "booking_url": null,
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon–Thu 3pm–2am; Fri 3pm–2:30am; Sat 11am–2:30am; Sun 11am–2am; monthly family hours select Sundays 10am–2pm",
+    "open_after_8pm": true,
+    "price_text": "Games 25¢ each; '10 Cent Tokens All Night' special",
+    "min_price_usd": 0.25,
+    "max_price_usd": null,
+    "pricing_basis": "per game",
+    "duration": null,
+    "january_dates_or_schedule": null,
+    "age_restriction": "21+ to enter (except family hours)",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "nightlife",
+      "groups",
+      "cheap-date"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.updownarcadebar.com/milwaukee",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, hours, 21+, game pricing, non-alcoholic drinks also listed",
+        "note": null
+      }
+    ],
+    "currency_evidence": "live site",
+    "confidence": "high",
+    "notes": "A bar first; menu lists non-alcoholic drinks. Included for the 'barcade' category with the alcohol caveat."
+  },
+  {
+    "name": "Indoor rock climbing day pass",
+    "business": "Adventure Rock (Walker's Point, Riverwest/Milwaukee, Brookfield)",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "family",
+      "solo",
+      "wellness"
+    ],
+    "address": "613 S. 2nd St. (Walker's Point); 2220 N. Commerce St. (Milwaukee); 21250 W. Capitol Dr. (Brookfield)",
+    "city": "Milwaukee / Brookfield",
+    "zip": "53204 / 53212 / 53072",
+    "neighborhood": null,
+    "official_url": "https://adventurerock.com/",
+    "booking_url": "https://adventurerock.com/make-a-reservation/",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "New Year's Eve 9am–8pm (one section says 10pm); regular hours not captured",
+    "open_after_8pm": true,
+    "price_text": "not shown on homepage; 10-visit shareable day pass advertised; Fundamentals of Climbing intro class offered",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": "per person",
+    "duration": null,
+    "january_dates_or_schedule": "Open daily; reservations recommended, not required, during holidays",
+    "age_restriction": null,
+    "alcohol_served_on_premises": false,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "active",
+      "family"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://adventurerock.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "three addresses, holiday hours, pass/intro-class links, reservations not required",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Dec 2026 holiday hours and Dec 17–19 closure listed",
+    "confidence": "medium",
+    "notes": "Day-pass pricing pages 404'd; secondary sources cite ~$25 w/ gear (unverified). No alcohol mentioned anywhere on site."
+  },
+  {
+    "name": "Pickleball open play (indoor fieldhouse)",
+    "business": "Milwaukee County Sports Complex",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "free-budget",
+      "wellness"
+    ],
+    "address": "6000 W. Ryan Rd.",
+    "city": "Franklin",
+    "zip": "53132",
+    "neighborhood": null,
+    "official_url": "https://county.milwaukee.gov/EN/Parks/Explore/Community-Centers/Sports-Complex",
+    "booking_url": null,
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Open play Tue–Fri 8 am–noon (Oct 13, 2026–Apr 16, 2027); fieldhouse rentable 8am–10pm",
+    "open_after_8pm": false,
+    "price_text": "$4 per person per day or $30 rolling 30-day pass; court rental price not listed",
+    "min_price_usd": 4,
+    "max_price_usd": 30,
+    "pricing_basis": "per person per day",
+    "duration": null,
+    "january_dates_or_schedule": "Open play weekday mornings; closed Jan 1",
+    "age_restriction": null,
+    "alcohol_served_on_premises": false,
+    "byob_allowed": null,
+    "entirely_alcohol_free": true,
+    "family_friendly_stated": null,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "budget",
+      "active",
+      "groups",
+      "daytime"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://county.milwaukee.gov/EN/Parks/Explore/Community-Centers/Sports-Complex",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, open play season/hours/prices, first-come, rental hours and application",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2026–27 season dates",
+    "confidence": "high",
+    "notes": "Daytime only; evening court rentals via Parks rental application."
+  },
+  {
+    "name": "Public skating on the Olympic Oval",
+    "business": "Pettit National Ice Center",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "family",
+      "groups",
+      "free-budget"
+    ],
+    "address": "500 S. 84th St.",
+    "city": "Milwaukee",
+    "zip": "53214",
+    "neighborhood": "West Allis border / State Fair Park",
+    "official_url": "https://www.thepettit.com/public-skating/",
+    "booking_url": null,
+    "ticket_url": "https://www.thepettit.com/events/list/?tribe_eventcategory%5B0%5D=9",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Jan 1 12–10pm; Jan 2 12–9pm; Jan 3 12:30–3:30 & 5:30–8:30pm; Jan 4 7–9pm; Jan 5 7:15–9pm; Jan 6 11:15am–1:15pm & 7–9pm; Jan 7 7:15–9pm; Jan 8 11:15am–1:15pm (further dates on calendar)",
+    "open_after_8pm": true,
+    "price_text": "Adult $10; Senior/Teen $9; Youth $8; 3 & under free; skate rental $5; skate aid $5 (tax incl.)",
+    "min_price_usd": 8,
+    "max_price_usd": 10,
+    "pricing_basis": "per person per session",
+    "duration": null,
+    "january_dates_or_schedule": "Most weeknights 7–9 pm in early January; see list",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": true,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "family",
+      "budget",
+      "active"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.thepettit.com/public-skating/",
+        "retrieved_at": "2026-12-30",
+        "supports": "prices, rentals, address, Dec 30–31 sessions",
+        "note": null
+      },
+      {
+        "url": "https://www.thepettit.com/events/list/?tribe_eventcategory%5B0%5D=9",
+        "retrieved_at": "2026-12-30",
+        "supports": "January 1–8 2027 sessions and prices",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Jan 2027 sessions on calendar",
+    "confidence": "high",
+    "notes": "Last admission 45 min before session end."
+  },
+  {
+    "name": "Slice of Ice outdoor skating",
+    "business": "Milwaukee County Parks – Red Arrow Park",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "family",
+      "free-budget",
+      "groups"
+    ],
+    "address": "920 N. Water St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown / East Town",
+    "official_url": "https://county.milwaukee.gov/EN/Parks/Explore/Slice-of-Ice",
+    "booking_url": null,
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Sun–Thu 11am–9pm; Fri (and Sat per prior season) 11am–11pm; Dec 26–Jan 6 10am–11pm; weather permitting",
+    "open_after_8pm": true,
+    "price_text": "Skating free; skate rental $11 adult / $9 youth; skate helpers free",
+    "min_price_usd": 0,
+    "max_price_usd": 11,
+    "pricing_basis": "per person (rental)",
+    "duration": null,
+    "january_dates_or_schedule": "Season opened Dec 18, 2026; extended hours through Jan 6",
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": true,
+    "reservations_required": false,
+    "indoor_outdoor": "outdoor",
+    "good_for": [
+      "date-night",
+      "family",
+      "budget",
+      "winter"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/2026/12/18/downtown-ice-skating-rink-opens-friday/",
+        "retrieved_at": "2026-12-30",
+        "supports": "opening date, free skating, rental prices, hours, concessions incl. alcohol, address (SECONDARY – county page 404'd)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "article dated 2026-12-18",
+    "confidence": "medium",
+    "notes": "Official county page returned 404 at two URL variants; details from Urban Milwaukee's Dec 18, 2026 report. Concessions sell alcohol per that report."
+  },
+  {
+    "name": "ComedySportz Match (improv)",
+    "business": "ComedySportz Milwaukee",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "family",
+      "groups",
+      "free-budget"
+    ],
+    "address": "420 S. 1st St.",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": "https://www.cszmke.com/",
+    "booking_url": null,
+    "ticket_url": "https://www.tempotickets.com/tempotickets/site/pages/listing.php?c=80",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Fri & Sat matches 7:30–9:00 pm (seating 7:00) and 10:00–11:30 pm (seating 9:30); bar & restaurant open 6:00 pm",
+    "open_after_8pm": true,
+    "price_text": "$12 (7:30 pm match); $10 (10:00 pm match)",
+    "min_price_usd": 10,
+    "max_price_usd": 12,
+    "pricing_basis": "per person",
+    "duration": "90 minutes",
+    "january_dates_or_schedule": "Matches Jan 2, 8, 9, 15, 16, 22, 23, 29, 30 (7:30 & 10:00 pm). Add-on shows: Year In Review Jan 23 8pm ($10); The Midnite Show Sat 11:59pm ($10 cash, 18+); 'Drunken Back to the Future' Jan 30 (18+/21+ to drink)",
+    "age_restriction": "Matches: no age restriction; some late shows 18+",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": true,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "family",
+      "groups",
+      "budget"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.cszmke.com/milwaukee-comedysportz-milwaukee-events",
+        "retrieved_at": "2026-12-30",
+        "supports": "January 2027 schedule, prices, age policies, seating times",
+        "note": null
+      },
+      {
+        "url": "https://www.cszmke.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, 'Full bar is available', venue hours, ticket link",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Jan 2027 event list",
+    "confidence": "high",
+    "notes": "Clean, all-ages improv format; full bar on premises."
+  },
+  {
+    "name": "Stand-up headliners (Preacher Lawson Jan 15–17, Russell Peters Jan 21–23, Greg Warren Jan 1–2, Charles McBee Jan 8–9)",
+    "business": "Milwaukee Improv",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "nightlife"
+    ],
+    "address": "20110 Lower Union St.",
+    "city": "Brookfield",
+    "zip": "53045",
+    "neighborhood": "The Corners of Brookfield",
+    "official_url": "https://improv.com/milwaukee/",
+    "booking_url": null,
+    "ticket_url": "https://improv.com/milwaukee/calendar/",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Box office show nights Wed–Thu 3–8:30pm, Fri 3–10pm, Sat 3–9:30pm, Sun 3–7:30pm",
+    "open_after_8pm": true,
+    "price_text": "not listed on calendar (TicketWeb)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": "Jan 1–2 Greg Warren; Jan 8–9 Charles McBee (Main Room) & Erin Cholakian (The Lab); Jan 12 & 26 Two Cents Tuesday; Jan 15 Jeff Dean; Jan 15–17 Preacher Lawson; Jan 17 Scooby Doo Drag Brunch; Jan 20 The Answer is Murder trivia/mystery; Jan 21–23 Russell Peters; Jan 24 Denny Love",
+    "age_restriction": "21+ unless otherwise specified (valid photo ID)",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "nightlife"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://improv.com/milwaukee/",
+        "retrieved_at": "2026-12-30",
+        "supports": "January lineup by date and room",
+        "note": null
+      },
+      {
+        "url": "https://improv.com/milwaukee/info/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, 21+ policy, two-item minimum (non-alcoholic items count), box office hours",
+        "note": null
+      }
+    ],
+    "currency_evidence": "weekdays match 2027",
+    "confidence": "high",
+    "notes": "Two-item food/beverage minimum — non-alcoholic drinks and food count, so Dry January-compatible."
+  },
+  {
+    "name": "John Proctor Is the Villain",
+    "business": "Milwaukee Repertory Theater – Ellen & Joe Checota Powerhouse Theater",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "108 E. Wells St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown / Theater District",
+    "official_url": "https://www.milwaukeerep.com/tickets/2026-27-season",
+    "booking_url": null,
+    "ticket_url": "https://milwaukeerep.com/tickets",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Ticket office Tue–Sun noon to showtime; closed Mon",
+    "open_after_8pm": true,
+    "price_text": "not listed on season page",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": "January 12 – February 7, 2027",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "theater"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeerep.com/tickets/2026-27-season",
+        "retrieved_at": "2026-12-30",
+        "supports": "run dates, venue, address",
+        "note": null
+      },
+      {
+        "url": "https://www.milwaukeerep.com/tickets/",
+        "retrieved_at": "2026-12-30",
+        "supports": "box office hours, address",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2026/27 season page",
+    "confidence": "high",
+    "notes": "Theater lobbies typically have bars, but page does not state."
+  },
+  {
+    "name": "MKE MVP (world premiere, Matt Zembrowski)",
+    "business": "Milwaukee Repertory Theater – Stackner Cabaret",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "nightlife"
+    ],
+    "address": "108 E. Wells St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown / Theater District",
+    "official_url": "https://www.milwaukeerep.com/tickets/2026-27-season",
+    "booking_url": null,
+    "ticket_url": "https://milwaukeerep.com/tickets",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": true,
+    "price_text": "not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": "January 16 – February 28, 2027 (season page; press coverage said Mar 14). JP Coletta's Rock 'N' Roll Piano Man closes Jan 3, 2027 in the same room.",
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "byob_allowed": null,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "bucks-fans"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeerep.com/tickets/2026-27-season",
+        "retrieved_at": "2026-12-30",
+        "supports": "run dates and venue",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2026/27 season page",
+    "confidence": "medium",
+    "notes": "Stackner is a cabaret (food/drink service) format; end date conflicts between official page (Feb 28) and press (Mar 14)."
+  },
+  {
+    "name": "Dear Evan Hansen",
+    "business": "Skylight Music Theatre – Cabot Theatre, Broadway Theatre Center",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "158 N. Broadway",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "official_url": "https://skylightmusictheatre.org/shows/dear-evan-hansen/",
+    "booking_url": null,
+    "ticket_url": "https://cart.broadwaytheatrecenter.com/overview/dear-evan-hansen",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": true,
+    "price_text": "not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": "Jan 22 7:30pm; Jan 23 7:30pm (Pride Night); Jan 24 2pm; Jan 27 2pm & 7:30pm; Jan 29 7:30pm (Veterans' Night); Jan 30 2pm & 7:30pm; Jan 31 2pm; runs through Feb 7",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "musical-theater"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "http://skylightmusictheatre.org/",
+        "retrieved_at": "2026-12-30",
+        "supports": "run dates Jan 22–Feb 7, address, box office 414-291-7800, other season shows",
+        "note": null
+      },
+      {
+        "url": "https://cart.broadwaytheatrecenter.com/overview/dear-evan-hansen",
+        "retrieved_at": "2026-12-30",
+        "supports": "performance dates and times",
+        "note": null
+      }
+    ],
+    "currency_evidence": "26-27 season; weekdays match 2027",
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "name": "Songs Without Words (Or, The Mendelssohn Play) – locally grown new play",
+    "business": "Milwaukee Chamber Theatre – Studio Theatre, Broadway Theatre Center",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "158 N. Broadway",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "official_url": "https://www.milwaukeechambertheatre.org/2026-2027-season",
+    "booking_url": null,
+    "ticket_url": "https://cart.broadwaytheatrecenter.com/overview/songs-without-words",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": true,
+    "price_text": "not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": "Jan 22 7:30pm preview; Jan 23 8pm opening; Jan 24 2pm; Jan 27 1pm; Jan 28 7:30pm (talkback); Jan 29 7:30pm; Jan 30 4pm & 8pm; Jan 31 2pm; through Feb 7",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "theater",
+      "new-work"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeechambertheatre.org/2026-2027-season",
+        "retrieved_at": "2026-12-30",
+        "supports": "title, dates, venue, ticket link",
+        "note": null
+      },
+      {
+        "url": "https://cart.broadwaytheatrecenter.com/overview/songs-without-words",
+        "retrieved_at": "2026-12-30",
+        "supports": "showtimes, address",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2026-2027 season page",
+    "confidence": "high",
+    "notes": "Written by Jennifer Vosters, directed by Brent Hazelton."
+  },
+  {
+    "name": "The Great Leap (Lauren Yee)",
+    "business": "Renaissance Theaterworks",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "255 S. Water St.",
+    "city": "Milwaukee",
+    "zip": "53204",
+    "neighborhood": "Walker's Point",
+    "official_url": "https://rtwmke.org/shows/the-great-leap/",
+    "booking_url": null,
+    "ticket_url": "https://rtwmke.org/shows/the-great-leap/",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": true,
+    "price_text": "not listed; Jan 8 preview is Pay-What-You-Choose; groups 10+ save 20%",
+    "min_price_usd": 0,
+    "max_price_usd": null,
+    "pricing_basis": "per person",
+    "duration": "about 2 hours incl. 15-min intermission",
+    "january_dates_or_schedule": "Previews Jan 8 7:30pm (PWYC) & Jan 9 4pm; opens Jan 10 5pm; Wed 1:30/7:30 ('Wine Wednesday'), Thu–Fri 7:30pm, Sat 4pm, Sun 2pm through Jan 31; Jan 15 Pride Night + talkback; Jan 21 ASL; Jan 27 1:30 sensory-friendly",
+    "age_restriction": "Suggested 13+ (language)",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": null,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "theater",
+      "budget-preview"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://rtwmke.org/shows/the-great-leap/",
+        "retrieved_at": "2026-12-30",
+        "supports": "dates, showtimes, run time, age guidance, PWYC preview, group discount, address",
+        "note": null
+      },
+      {
+        "url": "https://rtwmke.org/",
+        "retrieved_at": "2026-12-30",
+        "supports": "season titles, shared venue with Next Act, box office",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Jan 2027 performance grid",
+    "confidence": "high",
+    "notes": "'Wine Wednesday' performances indicate wine service on those nights."
+  },
+  {
+    "name": "Winnie-the-Pooh: Forever Friends (world-premiere musical)",
+    "business": "First Stage – Todd Wehr Theater, Marcus Performing Arts Center",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "family"
+    ],
+    "address": "929 N. Water St. (Marcus Center); First Stage offices 325 W. Walnut St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown",
+    "official_url": "https://www.firststage.org/Production-Details/Winnie-the-Pooh",
+    "booking_url": null,
+    "ticket_url": "https://secure.firststage.org/68582/69188",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "price_text": "not listed; 15% promo for gift-certificate buyers; family packages",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": "approx. 80 minutes incl. intermission",
+    "january_dates_or_schedule": "January 29 – February 28, 2027 (first performance Jan 29, 7:00 pm)",
+    "age_restriction": "Recommended 3+",
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": true,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "family",
+      "grandparents",
+      "date-night-with-kids"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.firststage.org/Production-Details/Winnie-the-Pooh",
+        "retrieved_at": "2026-12-30",
+        "supports": "dates, venue, run time, age rec, ticket link",
+        "note": null
+      },
+      {
+        "url": "https://www.firststage.org/",
+        "retrieved_at": "2026-12-30",
+        "supports": "season list with dates",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2027 dates",
+    "confidence": "high",
+    "notes": "Marcus Center street address from Marcus Center pages."
+  },
+  {
+    "name": "Buena Vista Social Club (Broadway tour)",
+    "business": "Marcus Performing Arts Center – Uihlein Hall",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "929 N. Water St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Downtown",
+    "official_url": "https://www.marcuscenter.org/event/buena-vista-social-club/",
+    "booking_url": null,
+    "ticket_url": "https://www.ticketmaster.com/buena-vista-social-club-touring-tickets/artist/4248999",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": true,
+    "price_text": "not listed; Broadway Bites pre-show buffet available Tue–Sat",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": "2 hours 10 minutes incl. one intermission",
+    "january_dates_or_schedule": "Tue Jan 5–Fri Jan 8 7:30pm; Sat Jan 9 2pm & 7:30pm; Sun Jan 10 1pm & 6:30pm",
+    "age_restriction": "Ages 8+",
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "groups",
+      "music"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.marcuscenter.org/event/buena-vista-social-club/",
+        "retrieved_at": "2026-12-30",
+        "supports": "showtimes, run time, age rec, ticket link, address",
+        "note": null
+      },
+      {
+        "url": "https://www.marcuscenter.org/events/category/broadway-series/26-27-broadway-series/",
+        "retrieved_at": "2026-12-30",
+        "supports": "full 26/27 Broadway series dates; SIX Feb 2–7",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2027 dates",
+    "confidence": "high",
+    "notes": "Only January Broadway-series engagement; SIX follows Feb 2–7."
+  },
+  {
+    "name": "Guitar Celebration: From Rodrigo to Zappa (MSO Classics CL-7)",
+    "business": "Milwaukee Symphony Orchestra – Bradley Symphony Center",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "212 W. Wisconsin Ave.",
+    "city": "Milwaukee",
+    "zip": "53203",
+    "neighborhood": "Westown / Downtown",
+    "official_url": "https://www.mso.org/",
+    "booking_url": null,
+    "ticket_url": "https://www.mso.org/",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": true,
+    "price_text": "not listed in release",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": "Fri Jan 22 & Sat Jan 23, 2027, 7:30 pm; David Robertson conducts; Rodrigo Concierto de Aranjuez, Zappa G-Spot Tornado, Mackey, Gottardo, Gore/Robertson. Related: Coffee Break at Colectivo Prospect Café Jan 19–20 6:30pm; Jam Session at Vivarium Jan 21 7pm",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "music",
+      "groups"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/pressrelease/the-milwaukee-symphony-orchestras-guitar-festival-brings-guitarists-together-for-a-genre-spanning-weekend/",
+        "retrieved_at": "2026-12-30",
+        "supports": "MSO press release dated 10/28/26: dates, times, program, box office 414-291-7605 (mso.org returned 403)",
+        "note": null
+      },
+      {
+        "url": "https://urbanmilwaukee.com/pressrelease/milwaukee-symphony-orchestra-announces-2026-27-classics-season/",
+        "retrieved_at": "2026-12-30",
+        "supports": "CL-7 program and performers",
+        "note": null
+      }
+    ],
+    "currency_evidence": "press release dated Oct 28, 2026",
+    "confidence": "medium",
+    "notes": "mso.org blocked fetches (403); info is from MSO-issued press releases republished by Urban Milwaukee. Bradley Symphony Center address not stated in releases; 212 W. Wisconsin Ave. is the hall's known address and should be verified."
+  },
+  {
+    "name": "Beethoven's Seventh Symphony (MSO Classics CL-8)",
+    "business": "Milwaukee Symphony Orchestra – Bradley Symphony Center",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "212 W. Wisconsin Ave.",
+    "city": "Milwaukee",
+    "zip": "53203",
+    "neighborhood": "Westown / Downtown",
+    "official_url": "https://www.mso.org/",
+    "booking_url": null,
+    "ticket_url": "https://www.mso.org/",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": true,
+    "price_text": "not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": "Sat Jan 30, 2027 7:30 pm; Sun Jan 31, 2027 2:30 pm. Paolo Bortolameolli conducts; David Fray, piano; Milhaud La création du monde, Ravel Piano Concerto, Beethoven Symphony No. 7",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "music"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://urbanmilwaukee.com/pressrelease/milwaukee-symphony-orchestra-announces-2026-27-classics-season/",
+        "retrieved_at": "2026-12-30",
+        "supports": "dates, times, performers, program (MSO press release)",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2026-27 Classics season release",
+    "confidence": "medium",
+    "notes": "Same caveat: mso.org blocked; verify prices on mso.org."
+  },
+  {
+    "name": "MKE MIX: Art Moves",
+    "business": "Milwaukee Ballet – Baumgartner Center for Dance, We Energies Performance Studio",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups"
+    ],
+    "address": "128 N. Jackson St.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Historic Third Ward",
+    "official_url": "https://milwaukeeballet.org/MKE-MIX",
+    "booking_url": null,
+    "ticket_url": "https://milwaukeeballet.org/MKE-MIX",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": true,
+    "price_text": "not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": "Jan 22 7:30pm (sold out); Jan 23 2pm & 7:30pm; Jan 24 2pm; Jan 28 7:30pm; Jan 29 7:30pm; Jan 30 2pm & 7:30pm; Jan 31 2pm",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "dance",
+      "art-lovers"
+    ],
+    "january_2027_special": "Three new works inspired by Milwaukee Art Museum collection pieces, marking the Quadracci Pavilion's 25th anniversary; related Artist Talk at MAM Jan 14, 6:15–7:15 pm",
+    "sources": [
+      {
+        "url": "https://milwaukeeballet.org/MKE-MIX",
+        "retrieved_at": "2026-12-30",
+        "supports": "all performance dates/times, sold-out status, per-show ticket links",
+        "note": null
+      },
+      {
+        "url": "https://milwaukeeballet.org/know-before-you-go",
+        "retrieved_at": "2026-12-30",
+        "supports": "Baumgartner Center address 128 N. Jackson St., parking",
+        "note": null
+      },
+      {
+        "url": "https://mam.org/events/event/mke-mix-art-moves/2027-01-31/",
+        "retrieved_at": "2026-12-30",
+        "supports": "MAM description; 'Payment Required'",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Jan 2027 performance list",
+    "confidence": "high",
+    "notes": "Intimate studio venue; free 2-hour street parking per Ballet."
+  },
+  {
+    "name": "MAM After Dark (next: All About Love, Feb 12)",
+    "business": "Milwaukee Art Museum",
+    "experience_type": "attraction",
+    "category": "date-night",
+    "secondary_categories": [
+      "nightlife",
+      "groups"
+    ],
+    "address": "700 N. Art Museum Dr.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Lakefront / East Town",
+    "official_url": "https://mam.org/events/after-dark/",
+    "booking_url": null,
+    "ticket_url": "https://mam.org/events/calendar/category/mam-after-dark/",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Event nights 7–11 pm (gallery entry 7–10:30 pm; café closes 10, cash bar 10:30)",
+    "open_after_8pm": true,
+    "price_text": "$35 general (online advance); $15 members; kids 12 & under free",
+    "min_price_usd": 15,
+    "max_price_usd": 35,
+    "pricing_basis": "per person",
+    "duration": null,
+    "january_dates_or_schedule": "NO After Dark in January 2027. Next: Fri Feb 12, 2027 'All About Love' and Fri May 21, 2027 'Turn of the Millenium'. January MAM events: guest gallery talk 'Beneath the Surface' Jan 16; Artist Talk: Milwaukee Ballet Jan 14 6:15 pm",
+    "age_restriction": "Designed for 18+, all ages welcome",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "nightlife",
+      "art"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://mam.org/events/after-dark/",
+        "retrieved_at": "2026-12-30",
+        "supports": "prices, hours, cash bar incl. mocktail, age policy, address",
+        "note": null
+      },
+      {
+        "url": "https://mam.org/events/calendar/category/mam-after-dark/",
+        "retrieved_at": "2026-12-30",
+        "supports": "upcoming dates Feb 12 and May 21, 2027",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2027 dates on calendar",
+    "confidence": "high",
+    "notes": "Cash bar lists a mocktail; members' lounge also has a mocktail. Not a January option but evergreen."
+  },
+  {
+    "name": "Cake and Constellations / Pride Night / Fly Me to the Moon (January shows)",
+    "business": "UWM Manfred Olson Planetarium",
+    "experience_type": "show",
+    "category": "date-night",
+    "secondary_categories": [
+      "free-budget",
+      "family",
+      "groups"
+    ],
+    "address": "1900 E. Kenwood Blvd. (Physics Building)",
+    "city": "Milwaukee",
+    "zip": "53211",
+    "neighborhood": "UWM / Upper East Side",
+    "official_url": "https://uwm.edu/planetarium/events/month/2027-01/",
+    "booking_url": null,
+    "ticket_url": "https://uwmplanetarium.vbotickets.com/events",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Evening shows 7:00–8:00 pm",
+    "open_after_8pm": false,
+    "price_text": "Cake and Constellations: free; Pride Night: free; Fly Me to the Moon: price not listed (box office)",
+    "min_price_usd": 0,
+    "max_price_usd": null,
+    "pricing_basis": "per person",
+    "duration": "20-minute shows (Cake & Constellations); 30-min (Pride Night); 60-min (Fly Me to the Moon)",
+    "january_dates_or_schedule": "Sat Jan 23 1–3 pm Cake and Constellations (every half hour, free); Wed Jan 27 7:00 & 7:30 pm Pride Night (free, arrive 15 min early); Fri Jan 29 7–8 pm Fly Me to the Moon (Artemis program)",
+    "age_restriction": null,
+    "alcohol_served_on_premises": false,
+    "byob_allowed": null,
+    "entirely_alcohol_free": true,
+    "family_friendly_stated": true,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "cheap-date",
+      "family",
+      "groups",
+      "stargazing"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://uwm.edu/planetarium/events/month/2027-01/",
+        "retrieved_at": "2026-12-30",
+        "supports": "January events, times, free pricing, address",
+        "note": null
+      },
+      {
+        "url": "https://uwm.edu/planetarium/events/list/",
+        "retrieved_at": "2026-12-30",
+        "supports": "same events confirmed",
+        "note": null
+      }
+    ],
+    "currency_evidence": "January 2027 calendar",
+    "confidence": "high",
+    "notes": "Campus venue; no alcohol. Ticketed shows historically $7 GA per older calendar data (unverified for 2027)."
+  },
+  {
+    "name": "Museum admission incl. one planetarium show (building closes Jan 3, 2027)",
+    "business": "Milwaukee Public Museum – Daniel M. Soref Planetarium / Dome Theater",
+    "experience_type": "attraction",
+    "category": "date-night",
+    "secondary_categories": [
+      "family",
+      "groups"
+    ],
+    "address": "800 W. Wells St.",
+    "city": "Milwaukee",
+    "zip": "53233",
+    "neighborhood": "Westown / Downtown",
+    "official_url": "https://www.mpm.edu/plan-visit/ticket-prices",
+    "booking_url": null,
+    "ticket_url": "https://mpm.ticketapp.org",
+    "instagram_url": null,
+    "operating_status": "site notice: 'last day to visit is Sunday, January 3' (2027) — verify; Dec 30–Jan 2 preorders sold out, walk-up available",
+    "hours_text": "not on pages fetched",
+    "open_after_8pm": false,
+    "price_text": "Adult $25; Teen $24; Senior $21; Youth $19; Military/College $21; County residents −$2; Museums for All $3; Dome Theater films sold separately (price not listed)",
+    "min_price_usd": 19,
+    "max_price_usd": 25,
+    "pricing_basis": "per person",
+    "duration": null,
+    "january_dates_or_schedule": "Open through Sun Jan 3, 2027 per site notice; one planetarium program included with admission (first-come)",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": true,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "family",
+      "last-chance",
+      "rainy-day"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.mpm.edu/plan-visit/ticket-prices",
+        "retrieved_at": "2026-12-30",
+        "supports": "admission prices, planetarium included, Dome separate, Jan 3 last day notice, address",
+        "note": null
+      },
+      {
+        "url": "https://www.mpm.edu/plan-visit/planetarium",
+        "retrieved_at": "2026-12-30",
+        "supports": "planetarium description, sold-out preorders Dec 30–Jan 2",
+        "note": null
+      }
+    ],
+    "currency_evidence": "winter-break notice references Dec 30–Jan 3",
+    "confidence": "medium",
+    "notes": "Treat as a first-weekend-of-January-only option; after Jan 3 the building appears closed per the notice. Confirm before publishing."
+  },
+  {
+    "name": "Discovery World (daytime science & aquarium)",
+    "business": "Discovery World",
+    "experience_type": "attraction",
+    "category": "date-night",
+    "secondary_categories": [
+      "family",
+      "groups"
+    ],
+    "address": "500 N. Harbor Dr.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Lakefront",
+    "official_url": "https://discoveryworld.org/visit/buy-tickets/",
+    "booking_url": null,
+    "ticket_url": "https://discoveryworld.org/visit/buy-tickets/",
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Fall/Winter: Wed–Sun 9am–4pm; closed Mon–Tue; special opening Mon Jan 18, 2027 9am–4pm",
+    "open_after_8pm": false,
+    "price_text": "General admission in ticket portal (dynamic pricing); Access Admission $7/person for qualifying WI residents (in person)",
+    "min_price_usd": 7,
+    "max_price_usd": null,
+    "pricing_basis": "per person",
+    "duration": null,
+    "january_dates_or_schedule": "Jan 1–2 Animal Encounters 10am–12:15pm; Kohl's Design It! Lab weekends through Feb 1; Jan 18 open; no evening/adult events listed",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": true,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "family",
+      "daytime-date",
+      "rainy-day"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://discoveryworld.org/visit/buy-tickets/",
+        "retrieved_at": "2026-12-30",
+        "supports": "hours, access rate, dynamic pricing, address",
+        "note": null
+      },
+      {
+        "url": "https://discoveryworld.org/calendar-of-events/",
+        "retrieved_at": "2026-12-30",
+        "supports": "January events",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Jan 18, 2027 special hours",
+    "confidence": "medium",
+    "notes": "Admission prices are in an image/portal, not text."
+  },
+  {
+    "name": "Mitchell Park Domes – Domes After Dark (Jan 2) & 2027 Train Show",
+    "business": "Mitchell Park Horticultural Conservatory (The Domes)",
+    "experience_type": "attraction",
+    "category": "date-night",
+    "secondary_categories": [
+      "family",
+      "free-budget",
+      "groups"
+    ],
+    "address": "524 S. Layton Blvd.",
+    "city": "Milwaukee",
+    "zip": "53215",
+    "neighborhood": "Mitchell Park / Clarke Square",
+    "official_url": "https://www.milwaukeedomes.org/plan-your-visit",
+    "booking_url": null,
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Mon–Fri 9am–5pm (last entry 4); Sat–Sun 9am–4pm (last entry 3); Domes After Dark Sat Jan 2 9am–8pm (last entry 7)",
+    "open_after_8pm": false,
+    "price_text": "Adults $10 ($9 county residents); Seniors $10 ($6.50 res.); Juniors 3–12, students, military, disabled $6.50; under 2 free; tickets at door only; free parking",
+    "min_price_usd": 6.5,
+    "max_price_usd": 10,
+    "pricing_basis": "per person",
+    "duration": null,
+    "january_dates_or_schedule": "Sat Jan 2: Domes After Dark late hours + Latin Sound System 6:30–7:45 pm (included with admission); Fri Jan 15 Train Show member preview 6–8 pm; 2027 Train Show opens Jan 16 (one section says Jan 17), runs to May 31",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": true,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "family",
+      "budget",
+      "winter-warmth"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.milwaukeedomes.org/plan-your-visit",
+        "retrieved_at": "2026-12-30",
+        "supports": "admission, hours, Domes After Dark dates, address",
+        "note": null
+      },
+      {
+        "url": "https://www.milwaukeedomes.org/",
+        "retrieved_at": "2026-12-30",
+        "supports": "January events: Latin Sound System Jan 2, Train Show dates",
+        "note": null
+      }
+    ],
+    "currency_evidence": "2027 Train Show and Jan 2 2027 late night listed",
+    "confidence": "high",
+    "notes": "No alcohol statement on pages fetched."
+  },
+  {
+    "name": "Harley-Davidson Museum + Marquette Thursdays radio show",
+    "business": "Harley-Davidson Museum",
+    "experience_type": "attraction",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "family"
+    ],
+    "address": "400 W. Canal St.",
+    "city": "Milwaukee",
+    "zip": "53203",
+    "neighborhood": "Menomonee Valley",
+    "official_url": "https://www.harley-davidson.com/us/en/museum.html",
+    "booking_url": null,
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Daily 10am–5pm; Marquette Thursdays 6:00 pm",
+    "open_after_8pm": false,
+    "price_text": "Admission price not in text; Discover and Dine Bundle $72 (2 admissions + 2 audio tours + $40 MOTOR voucher)",
+    "min_price_usd": 72,
+    "max_price_usd": 72,
+    "pricing_basis": "per couple (bundle)",
+    "duration": null,
+    "january_dates_or_schedule": "Marquette Thursdays Radio Show Jan 14, 21, 28 at 6 pm (free, family-friendly, food & beverage); campus cashless from Jan 4, 2027",
+    "age_restriction": null,
+    "alcohol_served_on_premises": true,
+    "byob_allowed": null,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": true,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "out-of-towners",
+      "groups"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.harley-davidson.com/us/en/museum.html",
+        "retrieved_at": "2026-12-30",
+        "supports": "hours, address, bundle price, January Thursdays, cashless notice",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Jan 2027 event dates and cashless date",
+    "confidence": "medium",
+    "notes": "MOTOR Bar & Restaurant serves alcohol; museum galleries themselves are not a drinking venue."
+  },
+  {
+    "name": "Community Sweat Session (barrel saunas + cold plunge)",
+    "business": "Heat Haven Sauna Park",
+    "experience_type": "spa",
+    "category": "date-night",
+    "secondary_categories": [
+      "wellness",
+      "groups"
+    ],
+    "address": "Hoyt Park (Wauwatosa) and Blüm Coffee Garden (Greenfield) — street addresses not on site",
+    "city": "Wauwatosa / Greenfield",
+    "zip": null,
+    "neighborhood": null,
+    "official_url": "https://heathaven.co/",
+    "booking_url": "https://heathaven.co/locations",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "not on pages fetched (booking via Acuity)",
+    "open_after_8pm": null,
+    "price_text": "Community session ~$35 per person; private sauna up to 6 people $150",
+    "min_price_usd": 35,
+    "max_price_usd": 150,
+    "pricing_basis": "per person (community) / per group of 6 (private)",
+    "duration": "75 minutes, 3–4 sauna rounds with outdoor cool-down or 'chillotine' plunge",
+    "january_dates_or_schedule": "Winter season; book by location",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "outdoor (sauna + outdoor cooling)",
+    "good_for": [
+      "date-night",
+      "wellness",
+      "groups",
+      "winter"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://heathaven.co/",
+        "retrieved_at": "2026-12-30",
+        "supports": "two locations, 75-min sessions, ~$35 and $150 private",
+        "note": null
+      },
+      {
+        "url": "https://heathaven.co/what-to-expect",
+        "retrieved_at": "2026-12-30",
+        "supports": "session structure, what to bring",
+        "note": null
+      }
+    ],
+    "currency_evidence": "'Your Winter Just Got a Whole Lot Warmer' seasonal site",
+    "confidence": "medium",
+    "notes": "Street addresses, hours, and alcohol policy not stated; Hoyt Park is in Wauwatosa (1800 N Swan Blvd area — verify)."
+  },
+  {
+    "name": "Social and private sauna sessions at McKinley Marina",
+    "business": "Hot Spell Sauna",
+    "experience_type": "spa",
+    "category": "date-night",
+    "secondary_categories": [
+      "wellness",
+      "groups"
+    ],
+    "address": "1750 N. Lincoln Memorial Dr. (McKinley Marina)",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "Lakefront",
+    "official_url": "https://www.hotspellsauna.com/",
+    "booking_url": "https://www.hotspellsauna.com/",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "price_text": "not listed on homepage (secondary: ~$40 for 75 min, unverified)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": "per person",
+    "duration": null,
+    "january_dates_or_schedule": "Winter at McKinley Marina; book via Acuity",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "outdoor",
+    "good_for": [
+      "date-night",
+      "wellness",
+      "lakefront"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.hotspellsauna.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "address, social and private sessions, booking link, contact",
+        "note": null
+      }
+    ],
+    "currency_evidence": "site live 2026-12-30",
+    "confidence": "low",
+    "notes": "Price/duration not on page; a Milwaukee guide cites $39.92 for 75 minutes (unverified)."
+  },
+  {
+    "name": "Doubles (couples) massage – Relax Me or Deep Tissue + Yoga Balm",
+    "business": "WELL Spa + Salon at The Pfister Hotel",
+    "experience_type": "spa",
+    "category": "date-night",
+    "secondary_categories": [
+      "wellness"
+    ],
+    "address": "424 E. Wisconsin Ave.",
+    "city": "Milwaukee",
+    "zip": "53202",
+    "neighborhood": "East Town / Downtown",
+    "official_url": "https://www.thepfisterhotel.com/wellness/well-spa-and-salon/spa-treatments",
+    "booking_url": "https://www.thepfisterhotel.com/wellness/well-spa-and-salon/spa-treatments",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": null,
+    "open_after_8pm": null,
+    "price_text": "Prices shown only in booking portal; weekend rates Fri–Sun & holidays; Doubles must be booked by phone (414-277-9207)",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": "per couple",
+    "duration": "50 or 80 minutes (Doubles); singles 30–120 min",
+    "january_dates_or_schedule": "By appointment; 24-hour cancellation or 100% charge",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "date-night",
+      "anniversary",
+      "wellness"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.thepfisterhotel.com/wellness/well-spa-and-salon/spa-treatments",
+        "retrieved_at": "2026-12-30",
+        "supports": "treatment menu, Doubles durations, call-to-book, address, cancellation",
+        "note": null
+      }
+    ],
+    "currency_evidence": "live menu",
+    "confidence": "medium",
+    "notes": "Hotel has bars, but spa page has no alcohol statement."
+  },
+  {
+    "name": "Constellations & Mythologies: Quadrantids Meteor Shower night (adults) + winter wellness series",
+    "business": "Schlitz Audubon Nature Center",
+    "experience_type": "activity",
+    "category": "date-night",
+    "secondary_categories": [
+      "wellness",
+      "groups",
+      "family"
+    ],
+    "address": "1111 E. Brown Deer Rd.",
+    "city": "Bayside (Milwaukee)",
+    "zip": "53217",
+    "neighborhood": "North Shore",
+    "official_url": "https://www.schlitzaudubon.org/calendar/",
+    "booking_url": "https://www.schlitzaudubon.org/calendar/",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Evening programs 5–7 pm",
+    "open_after_8pm": false,
+    "price_text": "Quadrantids night $24–$34; Illuminated (lantern) Hike $12–$18 (sold out); Mindfulness Meditation w/ Crystal Bowls 4-part $70–$85; Tai Chi 6-part $72–$90; Yoga 6-week $72–$90; Pilates 4-week $80–$100",
+    "min_price_usd": 12,
+    "max_price_usd": 100,
+    "pricing_basis": "per person (member–nonmember range)",
+    "duration": null,
+    "january_dates_or_schedule": "Sat Jan 2 5–7pm Illuminated Hike (sold out); Sun Jan 3 5–7pm Quadrantids (3 tickets left); Tue Jan 5–26 6–7:30pm meditation series; Wed Jan 6–Feb 10 Tai Chi; Mon Jan 11–Feb 15 yoga; Jan 3 & 10 Winter Sound Waves live music 3–4pm",
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": true,
+    "reservations_required": true,
+    "indoor_outdoor": "both",
+    "good_for": [
+      "date-night",
+      "wellness",
+      "winter-walk",
+      "stargazing"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.schlitzaudubon.org/calendar/",
+        "retrieved_at": "2026-12-30",
+        "supports": "January 2–12 events, prices, availability, address",
+        "note": null
+      }
+    ],
+    "currency_evidence": "Jan 2027 calendar",
+    "confidence": "high",
+    "notes": "Calendar page only showed Jan 2–12; later January lantern hikes may exist."
+  },
+  {
+    "name": "Brewery tour with non-alcoholic option (root beer / soda)",
+    "business": "Lakefront Brewery",
+    "experience_type": "attraction",
+    "category": "date-night",
+    "secondary_categories": [
+      "groups",
+      "family"
+    ],
+    "address": "1872 N. Commerce St.",
+    "city": "Milwaukee",
+    "zip": "53212",
+    "neighborhood": "Brewers Hill / Riverwest",
+    "official_url": "https://lakefrontbrewery.com/brewery-tours/",
+    "booking_url": "https://lakefrontbrewery.com/brewery-tours/",
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Tours Mon–Thu 5 & 6:30pm; Fri 12–7pm (various); Sat 12–6pm every 30 min; Sun 12 & 2pm",
+    "open_after_8pm": false,
+    "price_text": "$15 Mon–Thu; $18 Fri–Sun; under 13 free",
+    "min_price_usd": 15,
+    "max_price_usd": 18,
+    "pricing_basis": "per person",
+    "duration": "50 minutes",
+    "january_dates_or_schedule": "Daily; times change seasonally",
+    "age_restriction": "21+ with ID, or supervised by parent/legal guardian; PG-13",
+    "alcohol_served_on_premises": true,
+    "byob_allowed": false,
+    "entirely_alcohol_free": false,
+    "family_friendly_stated": null,
+    "reservations_required": true,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "groups",
+      "out-of-towners"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://lakefrontbrewery.com/brewery-tours/",
+        "retrieved_at": "2026-12-30",
+        "supports": "price, duration, schedule, inclusions (four 8-oz pours), NA option Golden Maple Root Beer/Coke, age policy",
+        "note": null
+      }
+    ],
+    "currency_evidence": "live tour page",
+    "confidence": "high",
+    "notes": "Alcohol-centric by design; included because the FAQ explicitly offers root beer/soda for non-drinkers. Not a Dry January headline pick."
+  },
+  {
+    "name": "Scoop-shop dessert stop (open to 9 pm weekends)",
+    "business": "Purple Door Ice Cream",
+    "experience_type": "attraction",
+    "category": "date-night",
+    "secondary_categories": [
+      "family",
+      "free-budget"
+    ],
+    "address": "205 S. 2nd St. (Walker's Point); 6300 W. Mequon Rd. (Mequon Public Market)",
+    "city": "Milwaukee / Mequon",
+    "zip": "53204 / 53092",
+    "neighborhood": "Walker's Point; Mequon",
+    "official_url": "https://www.purpledooricecream.com/",
+    "booking_url": null,
+    "ticket_url": null,
+    "instagram_url": null,
+    "operating_status": "open",
+    "hours_text": "Walker's Point winter: Sun & Fri–Sat 12–9pm, Mon–Thu 12–8pm; Mequon daily 12–8pm",
+    "open_after_8pm": true,
+    "price_text": "not listed",
+    "min_price_usd": null,
+    "max_price_usd": null,
+    "pricing_basis": null,
+    "duration": null,
+    "january_dates_or_schedule": null,
+    "age_restriction": null,
+    "alcohol_served_on_premises": null,
+    "byob_allowed": null,
+    "entirely_alcohol_free": null,
+    "family_friendly_stated": null,
+    "reservations_required": false,
+    "indoor_outdoor": "indoor",
+    "good_for": [
+      "dessert",
+      "after-show",
+      "family"
+    ],
+    "january_2027_special": null,
+    "sources": [
+      {
+        "url": "https://www.purpledooricecream.com/",
+        "retrieved_at": "2026-12-30",
+        "supports": "addresses, winter hours, flavor list incl. Brandy Old Fashioned, Whiskey, Beer and Pretzels",
+        "note": null
+      }
+    ],
+    "currency_evidence": "winter hours posted",
+    "confidence": "medium",
+    "notes": "Several flavors are named for spirits/beer; page does not state alcohol content."
+  }
+]

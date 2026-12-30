@@ -1,0 +1,3369 @@
+[
+ {
+  "id": "circle-b-recreation",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "6261 Hwy. 60",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "hours_text": "Business hours (bowling page): Mon 5:00pm-Close; Tue-Thu 3:00pm-Close; Fri 12:00pm-2:30am; Sat 11:00pm-2:30am (as published; likely a typo for 11:00am); Sun 1:00pm-12:00am. 'These are not Open Bowling Hours - Please Call for Lane Availability.'",
+  "open_after_8pm": true,
+  "latest_close_time": "2:30 AM Fri-Sat (as published)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Rent a Lane $21.95/hour Mon-Thu, $24.95/hour Fri-Sun; By the Game $3.50/game till 5pm Mon-Fri, $3.75/game after 5pm Mon-Thu, $4.25/game Fri-Sun; Shoe Rental $2.00; Thunder Alley $11.00 per person incl. shoes (min. 4 people per lane)",
+  "min_price_usd": 3.5,
+  "max_price_usd": 24.95,
+  "pricing_basis": "per lane per hour (lane rental) or per game per person; shoes $2.00 extra",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.circlebrecreation.com/",
+  "menu_url": "https://www.circlebrecreation.com/bar/bar-grill-menu",
+  "booking_url": "https://www.circlebrecreation.com/bowling",
+  "sources": [
+   {
+    "url": "https://www.circlebrecreation.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "address",
+     "alcohol_served",
+     "operating_status"
+    ],
+    "note": "Home page: address 6261 Highway 60, Cedarburg 53012; 'full bar & grill'; 'Open late'; recurring Fri live music, Sat Glow Bowling 9pm-close; footer 2026."
+   },
+   {
+    "url": "https://www.circlebrecreation.com/bowling",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "price_text",
+     "hours_text",
+     "reservations_required",
+     "address"
+    ],
+    "note": "Bowling page: lane/game/shoe prices, business hours by day, 'Please Call for Lane Availability', 'Book a Lane' button, address 6261 Hwy. 60 Cedarburg WI 53012."
+   },
+   {
+    "url": "https://www.circlebrecreation.com/bar",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "alcohol_served"
+    ],
+    "note": "Bar page: 'longest continuous bar'; no drink menu or NA drink list published; links to Bar & Grill Menu and Bar Specials pages."
+   },
+   {
+    "url": "https://www.circlebrecreation.com/events",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "january_2027_special"
+    ],
+    "note": "Events page shows only a recurring weekly schedule (Thu Thursday-Mania, Fri live music 8pm-close, Sat Glow Bowling 9pm-close, Sun NFL); no January 2027 dates or prices."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Saturday hours published as '11:00pm - 2:30am' (almost certainly 11:00am); Mon-Thu hours vary between home page ('Open late') and bowling page",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Bowling alley with full bar & grill at 6261 Hwy 60, Cedarburg 53012; lane rental $21.95-$24.95/hr, games $3.50-$4.25, shoes $2; Sat Glow Bowling 9pm-close; business hours posted on bowling page.",
+  "assumptions_or_gaps": "No drink menu online, so no non-alcoholic drink names/prices/ABV seen. No age rule stated. No January 2027 dated specials. Open-bowling availability is by phone.",
+  "confidence": "medium",
+  "notes": "No online lane booking system found; 'Book a Lane' just links to the bowling page and the page says to call for lane availability. Pricing basis recorded exactly as published.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "crystal-ridge-snow-tubing-skiing-glow-tubing",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "7011 S Ballpark Dr",
+  "city": "Franklin",
+  "zip": "53132",
+  "hours_text": "'OPEN DAILY 10AM-9PM' / 'Holiday Hours 10AM-9PM everyday!' (home page, Dec 30). Shop calendar for Jan 2027: Mon-Thu tubing 4PM-8PM, lift 4p-9p; Fri 1PM-9PM; Sat 10AM-9PM; Sun 10AM-8PM. Glow tubing select Saturdays in January 9:15-11:00pm.",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM (Fri-Sat; lifts); Glow Tubing until 11:00 PM select Saturdays in January",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Tubing: Weeknight (Mon-Thu, 4-8PM) $30 window / from $20 online; Weekend 2-hour ticket $49 window / from $29 online; Glow Tubing $55 window (if inventory) / $45 online. Shop calendar Jan 1-10, 2027 tubing 'from' prices: $34 (Jan 1), $29 (weekends), $20-$24 (weeknights). Lift tickets: 4-Hour Flex Adult (13+) $65 window/$39 online, 12&under/65+ $55/$29; Weeknight Adult $40/$29, 12&under/65+ $30/$25; All Day Adult $75/$49, 12&under/65+ $65/$39; shop calendar Jan 2027 lift 'from' $29-$54; children 6 and under FREE with paid ticket; 4-Hour Flex rental add-on $35.",
+  "min_price_usd": 20,
+  "max_price_usd": 75,
+  "pricing_basis": "per person per ticket/session (tubing by 2-hour slot or weeknight block; lift ticket by time window); online prices lower than window",
+  "age_restriction": "Tubing: riders must be at least 36\" tall; everyone rides in own tube. Lift tickets: Adult 13+, 12 & under/65+ tier, children 6 and under free with paid ticket.",
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "Glow Tubing on select Saturdays starting in January, 9:15-11:00pm, $45 online ($55 window if inventory); tickets drop the Tuesday before each Glow night; online only.",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://crystalridge.com/",
+  "menu_url": null,
+  "booking_url": "https://shop.crystalridge.com/tubingtickets",
+  "sources": [
+   {
+    "url": "https://crystalridge.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "operating_status"
+    ],
+    "note": "Home page: 7011 S Ballpark Dr, Franklin, WI 53132; 'OPEN DAILY 10AM-9PM'; 'Now available for the 26/27 season' (group yurts)."
+   },
+   {
+    "url": "https://shop.crystalridge.com/tubingtickets",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "price_text",
+     "date",
+     "availability_status",
+     "age_restriction",
+     "reservations_required"
+    ],
+    "note": "Shop calendar showing Dec 28, 2026-Jan 10, 2027 with per-date 'from' prices and hours; Dec 30 10AM-4PM slots 'Sold Out!'; Jan 1-10 open; 36\" minimum height; waivers required."
+   },
+   {
+    "url": "https://shop.crystalridge.com/lifttickets",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "price_text",
+     "hours_text"
+    ],
+    "note": "Lift ticket calendar Jan 1-10, 2027: $54 (Jan 1-3, 10a-9p/8p), $29 weeknights 4p-9p, $39 Jan 8-10; tot pass 6 and under with adult ticket."
+   },
+   {
+    "url": "https://crystalridge.com/tubing/overview",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "price_text",
+     "january_2027_special",
+     "age_restriction",
+     "reservations_required"
+    ],
+    "note": "Tubing overview: window vs online prices, Glow Tubing Saturdays in January 9:15-11PM online only, 36\" minimum, no walk-up tickets if sold out online."
+   },
+   {
+    "url": "https://crystalridge.com/ski-board/tickets",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "price_text",
+     "age_restriction"
+    ],
+    "note": "Ski & board ticket tiers (window/online), children 6 and under free, rental add-on $35."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Crystal Ridge, 7011 S Ballpark Dr, Franklin 53132, is selling dated tubing and lift tickets for January 2027 online (Jan 1-10 visible), open daily 10AM-9PM over the holidays, weeknights 4-8/9PM in January; Glow Tubing select January Saturdays 9:15-11PM.",
+  "assumptions_or_gaps": "No food/drink or bar information on any page fetched, so alcohol/NA status unknown. Specific Glow Tubing dates for 2027 not published yet. Jan 11-31 calendar not viewed.",
+  "confidence": "high",
+  "notes": "Ticketing is Crystal Ridge's own shop (shop.crystalridge.com) with per-date pricing and live slot counts; sold-out slots visible for Dec 30.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "luxe-golf-bays",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "7065 S. Ballpark Drive",
+  "city": "Franklin",
+  "zip": "53132",
+  "hours_text": "Hours table on /Rates is an image and was not readable; weekly specials reference 'after 5 PM', 'Sun 6-10 PM' and 'Mon-Fri 11 AM-1 PM'.",
+  "open_after_8pm": true,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Rizzy Razzer",
+    "price": "$7",
+    "menu_label": "NA MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Strawberry Fields",
+    "price": "$7",
+    "menu_label": "NA MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Mango No-Rita",
+    "price": "$7",
+    "menu_label": "NA MOCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Heineken 0%",
+    "price": "$5",
+    "menu_label": "CAN BEERS - PREMIUM",
+    "abv_statement": "0% (in product name only)",
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Coke products (Coke, Diet Coke, Coke Zero, Sprite, Mello Yellow, Mr Pibb, Barq Root Beer, Minute Maid Lemonade)",
+    "price": "$3 pint / $12 48 oz. pitcher",
+    "menu_label": "COKE PRODUCTS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Dirty Sodas",
+    "price": "$5",
+    "menu_label": "COKE PRODUCTS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Luxe Energy Lab (Lime Light, Island Dream, Customize Your Own Creation)",
+    "price": "$8",
+    "menu_label": "LUXE ENERGY LAB",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [
+   "Heineken 0%"
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Bays: Mon-Thu $42/hour until 5 PM, $52/hour after 5 PM; Fri-Sun $45/hour until 5 PM, $55/hour after 5 PM; 'All prices are listed per bay, per hour (up to 6 people per bay)'; 1-hour minimum then 15/30/60-min add-ons; $5 membership fee for new players; rental clubs included. Specials: Wed & Thu after 5 PM and Sun 6-10 PM $30/hour per bay; Mon-Fri 11 AM-1 PM $15 per person unlimited gameplay (walk-in only).",
+  "min_price_usd": 15,
+  "max_price_usd": 55,
+  "pricing_basis": "per bay per hour (up to 6 players); $15 per person for weekday lunch unlimited special; NA drinks per drink $3-$8",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.luxegolfbays.com/",
+  "menu_url": "https://www.luxegolfbays.com/Content/files/Menus/Luxe-Menu-Nov2026.pdf",
+  "booking_url": "https://www.opentable.com/r/luxe-golf-bays-reservations-franklin?restref=1256548&lang=en-US&ot_source=Restaurant%20website",
+  "sources": [
+   {
+    "url": "https://www.luxegolfbays.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "address",
+     "reservations_required",
+     "booking_url"
+    ],
+    "note": "Home page: 7065 S. Ballpark Drive, Franklin, WI 53132; 'Reserve Now!'; OpenTable link for 13-18 players; DoorDash link; copyright 2026."
+   },
+   {
+    "url": "https://www.luxegolfbays.com/Rates",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "price_text",
+     "pricing_basis",
+     "reservations_required"
+    ],
+    "note": "Rates page: per-bay-per-hour prices by day/time, $5 membership fee, weekly specials; hours table is an image (unreadable)."
+   },
+   {
+    "url": "https://www.luxegolfbays.com/Content/files/Menus/Luxe-Menu-Nov2026.pdf",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "na_drinks",
+     "na_beer_brands",
+     "alcohol_served",
+     "thc_or_cbd"
+    ],
+    "note": "PDF (image-only, rendered to PNG and read visually; file metadata 'RVSD OCT2026', URL says Nov2026): 'NA MOCKTAILS' section with 3 drinks at $7; 'HEINEKEN 0%' $5 under Can Beers; Coke products, Dirty Sodas, Monster, Luxe Energy Lab; also 'THC BEVERAGES: Eagle Park Pink Lemonade Kooler THC (5mg) $8'; full bar (cocktails, draft/can beer, seltzers, wines, mimosas)."
+   },
+   {
+    "url": "https://www.luxegolfbays.com/FoodAndDrink",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "alcohol_served",
+     "menu_url"
+    ],
+    "note": "Food & Drink page: draft beer, bottles & cans, seltzers, wines, mimosas, signature cocktails; links the Nov2026 menu PDF."
+   },
+   {
+    "url": "https://www.luxegolfbays.com/Promotions",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "january_2027_special"
+    ],
+    "note": "Promotions page: recurring weekly specials only; no January 2027 dated promotions."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Luxe Golf Bays, 7065 S. Ballpark Drive, Franklin 53132; bays $42-$55 per bay per hour (up to 6), $30/hr Wed-Thu after 5 and Sun 6-10 PM; current menu PDF has an 'NA MOCKTAILS' section (Rizzy Razzer, Strawberry Fields, Mango No-Rita, $7 each) and Heineken 0% ($5); alcohol and a THC beverage are also sold.",
+  "assumptions_or_gaps": "Daily hours not readable (image). No age restriction stated. Mocktail ABV not stated (only Heineken '0%' in name). The 1-12 player 'Reserve Now' booking endpoint was not captured; only the OpenTable link for 13-18 players.",
+  "confidence": "high",
+  "notes": "Menu PDF had no text layer; rendered with PyMuPDF and read visually. Menu also lists a THC beverage (Eagle Park Pink Lemonade Kooler THC 5mg, $8) in a separate 'THC BEVERAGES' section; the NA mocktails themselves are not THC.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "hawaii-fluid-art-glendale-bayshore",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "5681 N Bayshore Dr",
+  "city": "Glendale",
+  "zip": "53217",
+  "hours_text": "Monday closed; Tuesday-Thursday 11 AM-7 PM; Friday-Saturday 10 AM-7 PM; Sunday 11 AM-6 PM",
+  "open_after_8pm": false,
+  "latest_close_time": "7:00 PM Tue-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Fluid Art: Extra Small $35, Adult $52; Resin Tumblers: Small $50, Adult $65; Resin Beach Scene: Small $85, Large $150; Glass Painting $65; Charcuterie Board & Wine Glasses $70+; Fluid Art Bear Experience + Keychain $45+; Hat Patch Party $25+",
+  "min_price_usd": 25,
+  "max_price_usd": 150,
+  "pricing_basis": "per experience/piece as listed (page does not say per person)",
+  "age_restriction": "Children should be at least 3 to take part with a parent or guardian; children under 13 must be supervised by a parent or guardian",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.hawaiifluidart.com/glendale",
+  "menu_url": null,
+  "booking_url": "https://hfa-glendale.tripworks.com/widgets/tripBuilder?showDetail=1&defaultView=gallery",
+  "sources": [
+   {
+    "url": "https://www.hawaiifluidart.com/glendale",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "age_restriction",
+     "reservations_required"
+    ],
+    "note": "Studio page: address 5681 N Bayshore Dr, Glendale, WI 53217; hours; price list; 'Book Online or Walk-Ins Welcome!'; age guidance; copyright notice reads 2024."
+   },
+   {
+    "url": "https://hfa-glendale.tripworks.com/widgets/tripBuilder?showDetail=1&defaultView=gallery",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [],
+    "note": "TripWorks booking widget returned only a page title (JavaScript shell); no classes, prices or January 2027 availability readable."
+   },
+   {
+    "url": "https://hfa-glendale.tripworks.com/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "TripWorks root is a login screen; not used (did not log in)."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Hawaii Fluid Art Glendale (Bayshore), 5681 N Bayshore Dr, Glendale 53217, posts hours (closes 7 PM Tue-Sat, 6 PM Sun) and experience prices $25-$150; walk-ins welcome, online booking via TripWorks.",
+  "assumptions_or_gaps": "Booking widget unreadable, so January 2027 class availability and sold-out status unknown. No alcohol/BYOB statement either way. Page copyright says 2024, so recency rests on the posted hours only.",
+  "confidence": "medium",
+  "notes": "'Charcuterie Board & Wine Glasses' is a painting project name, not a drink offering.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "schauer-arts-center-january-2027-shows-incl-guys-on-ice-2027-01-23",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "147 N. Rural Street",
+  "city": "Hartford",
+  "zip": "53027",
+  "hours_text": "Box office hours not shown on pages fetched; phone 262-670-0560",
+  "open_after_8pm": true,
+  "latest_close_time": "7:00 PM curtain for evening shows",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Guys on Ice: $57, $47, $37, $27 (price tiers)",
+  "min_price_usd": 27,
+  "max_price_usd": 57,
+  "pricing_basis": "per ticket",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": "2027-01-23",
+  "start_time": "14:00",
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "Other January 2027 shows at Ruth A. Knoll Theater: Cantus Thu Jan 7 7PM; Rok Brigade Sat Jan 9 7PM; 52nd Street (Billy Joel) Sun Jan 10 3PM; Disney's Newsies JR. Jan 15 7PM, Jan 16 2PM, Jan 17 2PM; Guys on Ice Sat Jan 23 2PM & 7PM",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.schauercenter.org/",
+  "menu_url": null,
+  "booking_url": "https://purchase.schauercenter.org/EventAvailability?EventId=48202",
+  "sources": [
+   {
+    "url": "https://www.schauercenter.org/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "address",
+     "january_2027_special",
+     "date"
+    ],
+    "note": "Home page: 147 N. Rural Street, Hartford, WI 53027; January 2027 event list incl. Guys on Ice Sat Jan 23 2:00 PM and 7:00 PM."
+   },
+   {
+    "url": "https://schauercenter.org/events_and_tickets/event_internal.php?seid=48202AKCKPVLTLKDJGNSTVJSJLLMBNRSR",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "booking_url"
+    ],
+    "note": "Event page: 'Guys on Ice: An Ice Fishing Musical', Saturday, January 23, 2027, 2:00 PM and 7:00 PM, $57/$47/$37/$27, Buy Tickets link to purchase.schauercenter.org."
+   },
+   {
+    "url": "https://purchase.schauercenter.org/EventAvailability?EventId=48202",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "Ticketing page returned empty (JavaScript-rendered); seat availability not readable."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Guys on Ice at the Schauer Center's Ruth A. Knoll Theater, 147 N. Rural Street, Hartford 53027, Saturday January 23, 2027 at 2:00 PM and 7:00 PM, tickets $27-$57; seven other January 2027 shows listed.",
+  "assumptions_or_gaps": "Sold-out/limited status not visible (ticket system is JS). No concessions/bar statement found. Runtime and age guidance not stated.",
+  "confidence": "high",
+  "notes": "Both performances carry the 2027 year on the organizer's own event page. Second performance 19:00.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "just-kiln-time-paint-your-own-pottery",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "N88W16683 Appleton Ave",
+  "city": "Menomonee Falls",
+  "zip": "53051",
+  "hours_text": "Mon-Sat 10AM-9PM; Sun 10AM-6PM",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Mon-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'$8 Studio fee per painter. Covers glazes, tools and firing.' 'Pottery runs $21-$200 plus the studio fee.' Glass Fusing $8 studio fee + base (most $25-$100); Canvas Painting 12x12 $25, 16x20 $40; Wheel Lessons $60 per person + $10 studio fee; Clay Sculpting $8 studio fee + $60 per 2 lbs; Custom Painting $25 per hour plus pottery",
+  "min_price_usd": 8,
+  "max_price_usd": 200,
+  "pricing_basis": "per painter studio fee plus per piece",
+  "age_restriction": "'Is there an age limit? No. Anyone and everyone is welcome.' Glass Fusing and Wheel Lessons ages 12+; Clay Sculpting ages 8+; Wooden Boards adults only",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.justkilntimepottery.com/",
+  "menu_url": null,
+  "booking_url": "https://www.justkilntimepottery.com/calendar",
+  "sources": [
+   {
+    "url": "https://www.justkilntimepottery.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "age_restriction",
+     "reservations_required"
+    ],
+    "note": "Home page: N88W16683 Appleton Ave, Menomonee Falls, WI 53051; hours; studio fee and pottery price range; FAQ 'Walk-ins are always welcome. Reservations are only needed for parties and groups of 8 or more'; Classes & Events: 'Bring a bottle of wine and a few snacks.'"
+   },
+   {
+    "url": "https://www.justkilntimepottery.com/walk-in",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "hours_text",
+     "price_text",
+     "reservations_required"
+    ],
+    "note": "Walk-in page: 'No reservation. Ever.'; Mon-Sat 10AM to 9PM, Sunday 10AM to 6PM; $8 studio fee plus piece; copyright 2026."
+   },
+   {
+    "url": "https://www.justkilntimepottery.com/calendar",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [],
+    "note": "Calendar page is a dynamic widget; no January 2027 classes readable."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Just Kiln' Time, N88W16683 Appleton Ave, Menomonee Falls 53051: walk-in paint-your-own pottery, Mon-Sat 10AM-9PM, Sun 10AM-6PM; $8 studio fee per painter plus pottery $21-$200; no reservations needed except parties/groups of 8+.",
+  "assumptions_or_gaps": "January 2027 class dates not readable (dynamic calendar). Studio does not sell drinks; BYO wine is invited for classes/events, so not strictly alcohol-free.",
+  "confidence": "high",
+  "notes": "Pricing basis recorded verbatim: $8 studio fee per painter + piece price.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "wanaki-golf-course-indoor-golf-simulators",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "N50 W20830 Lisbon Road",
+  "city": "Menomonee Falls",
+  "zip": "53051",
+  "hours_text": "Simulator hours not published; The Turn Bar & Grill 'Open Daily Starting at 11am' (no close time). Simulator pricing windows: weekday before 3pm, weekday after 3pm, weekend all day.",
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "$60 per 75-minute booking ('Our simulator pricing is not per person, but per 75 minutes booked'); weekday before-3pm rate includes a $5 coupon for The Turn Bar & Grill; 'Simulator packages and bookings must be paid in advance before golfing'",
+  "min_price_usd": 60,
+  "max_price_usd": 60,
+  "pricing_basis": "per 75-minute simulator booking (not per person)",
+  "age_restriction": "'Adults must be present for individuals 13 years and under.'",
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://golfwanaki.com/simulators/",
+  "menu_url": null,
+  "booking_url": "https://foreupsoftware.com/index.php/booking/20739/5594#/teetimes",
+  "sources": [
+   {
+    "url": "https://golfwanaki.com/simulators/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "price_text",
+     "pricing_basis",
+     "age_restriction",
+     "reservations_required",
+     "booking_url"
+    ],
+    "note": "Simulator page: $60 per 75 minutes, pricing windows, prepayment required, adult presence for 13 and under, foreUP booking link, bar beverages mentioned; 'Sim Leagues 2026' graphic."
+   },
+   {
+    "url": "https://golfwanaki.com/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "address",
+     "operating_status",
+     "alcohol_served"
+    ],
+    "note": "Home page: N50 W20830 Lisbon Road, Menomonee Falls, WI 53051; The Turn Bar & Grill open daily from 11am; Packers bus rides listed for Monday Jan 4 and Sunday Jan 10 (weekdays match 2027); Fall/Winter sim league sign-up."
+   },
+   {
+    "url": "https://foreupsoftware.com/index.php/booking/20739/5594#/teetimes",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [],
+    "note": "foreUP booking page returned HTTP 403; app.foreupsoftware.com variant also 403. No slot availability read."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Wanaki Golf Course, N50 W20830 Lisbon Road, Menomonee Falls 53051, sells indoor simulator time at $60 per 75-minute booking, prepaid via foreUP; bar on site.",
+  "assumptions_or_gaps": "Simulator hours and per-window price differences not readable; foreUP booking blocked (403). No non-alcoholic drink list.",
+  "confidence": "medium",
+  "notes": "Pricing basis is explicitly per 75 minutes booked, not per person; verify tiered rates by phone before publishing.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "oconomowoc-arts-center-january-2027-main-stage-shows-2027-01-09",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "641 E. Forest Street",
+  "city": "Oconomowoc",
+  "zip": "53066",
+  "hours_text": "Box Office: Mon 9-2PM | TWF 12-5PM | Thurs 4-7PM; OAC closed for winter break Jan 1-3",
+  "open_after_8pm": true,
+  "latest_close_time": "7 PM curtain (DURAN DECADE Jan 9)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "DURAN DECADE (Sat Jan 9, 2027, 7 PM): $39 Regular; $34 Senior (60+); $34 Military; $33 Group (10+); $18 Youth (19 and under). Dinosaur Dimensions: Expedition! (Fri Jan 8, 2027, 6 PM, 'NEW TIME'): $21 Regular; $18 Senior/Military; $15 Group (10+); $15 Youth (19 and under). Studio One Winter Showcase (Sun Jan 10, 12 PM): $20. OHS Players 'The Butler Did It' (Jan 28-30): $21 Regular; $18 Group/Youth. Reserved seating; everyone needs a ticket including infants.",
+  "min_price_usd": 15,
+  "max_price_usd": 39,
+  "pricing_basis": "per ticket",
+  "age_restriction": "Everyone needs a ticket, including infants and toddlers",
+  "reservations_required": true,
+  "date": "2027-01-09",
+  "start_time": "19:00",
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "Main Stage: Dinosaur Dimensions Fri Jan 8, 2027 6 PM; DURAN DECADE Sat Jan 9, 2027 7 PM; Community Partners: Studio One Winter Showcase Sun Jan 10 12 PM; OHS Players Jan 28-30",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.oasd.k12.wi.us/artscenter/",
+  "menu_url": null,
+  "booking_url": "https://purchase.theoac.net/Events",
+  "sources": [
+   {
+    "url": "https://www.oasd.k12.wi.us/artscenter/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "date",
+     "january_2027_special"
+    ],
+    "note": "Arts Center home: 641 E. Forest Street, Oconomowoc, WI 53066; box office hours; January calendar incl. Jan 8 Dinosaur Dimensions 6 PM and Jan 9 DURAN DECADE 7 PM; closed Jan 1-3."
+   },
+   {
+    "url": "https://www.oasd.k12.wi.us/artscenter/events/",
+    "retrieved_at": "2026-12-30T08:52:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text"
+    ],
+    "note": "Events page: 'Friday, Jan 8, 2027' and 'Saturday, Jan 9, 2027' with full price tiers; reserved seating."
+   },
+   {
+    "url": "https://purchase.theoac.net/Events",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [],
+    "note": "Ticket purchase site returned empty content (JavaScript); availability not readable."
+   },
+   {
+    "url": "https://www.theoac.net/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "Redirects (302) to oasd.k12.wi.us/artscenter/."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Oconomowoc Arts Center, 641 E. Forest Street, Oconomowoc 53066: DURAN DECADE Saturday Jan 9, 2027 at 7 PM ($18-$39) and Dinosaur Dimensions Friday Jan 8, 2027 at 6 PM ($15-$21), both with the 2027 year on the venue's own events page.",
+  "assumptions_or_gaps": "Ticket availability not visible (purchase site is JS-only). No concessions/bar statement.",
+  "confidence": "high",
+  "notes": "Studio One listing has an on-sale date typo ('Dec 10, 2027').",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "art-perspective-gallery-january-2027-workshops",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "226 East Main Street",
+  "city": "Port Washington",
+  "zip": null,
+  "hours_text": "Tuesday-Saturday 10 a.m.-5 p.m.; Sunday 11 a.m.-4 p.m.; Monday by appointment only",
+  "open_after_8pm": false,
+  "latest_close_time": "5:00 PM Tue-Sat (gallery hours; workshop times not published)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "270110 Mood Board Design Workshop $65.00; 270111 Watercolor $125.00; 270117 Birch Vase $60.00; 270124 Miniature Speed Painting Class $40.00; 270130 Paint The Change (Art Therapy) $55.00",
+  "min_price_usd": 40,
+  "max_price_usd": 125,
+  "pricing_basis": "per registration (product price; basis not stated)",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Five workshops whose title codes read as January 2027 dates (270110, 270111, 270117, 270124, 270130); no date/time text on the pages",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://artperspectivegallery.com/",
+  "menu_url": null,
+  "booking_url": "https://artperspectivegallery.com/events/",
+  "sources": [
+   {
+    "url": "https://artperspectivegallery.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "address",
+     "hours_text"
+    ],
+    "note": "Home page: 226 East Main Street, Port Washington, WI (no ZIP); gallery hours; Holiday Store 'Open Now'."
+   },
+   {
+    "url": "https://artperspectivegallery.com/events/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "price_text",
+     "booking_url"
+    ],
+    "note": "Classes & Events list: YYMMDD-coded titles with prices and 'Register' buttons; no printed dates, times, ages or sold-out flags."
+   },
+   {
+    "url": "https://artperspectivegallery.com/shop/classes-events/mood-board-design-workshop-010927/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "$65.00; instructor Sarah K Raab Lerche; no date/time; URL slug '010927' conflicts with code 270110."
+   },
+   {
+    "url": "https://artperspectivegallery.com/shop/classes-events/watercolor-011127/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "$125.00; Bryan Browning; beginner & intermediate; supply list; no date/time."
+   },
+   {
+    "url": "https://artperspectivegallery.com/shop/classes-events/birch-vase-011727/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "$60.00; Tonya Angel; no date/time."
+   },
+   {
+    "url": "https://artperspectivegallery.com/shop/classes-events/270124-miniature-speed-painting-class/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "$40.00; Matt Gwizdala; SKU CLASS012427; no date/time."
+   },
+   {
+    "url": "https://artperspectivegallery.com/shop/classes-events/270130-paint-the-change-art-therapy/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "$55.00; no date/time; phone 262-235-4010."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Mood Board workshop title code 270110 (Jan 10) vs URL slug 010927 (Jan 9); dates are never printed in words",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Art Perspective Gallery, 226 East Main Street, Port Washington, lists five paid workshops ($40-$125) whose title codes correspond to Jan 10, 11, 17, 24 and 30, 2027, with online registration.",
+  "assumptions_or_gaps": "No workshop page states a date, weekday, time, age minimum, BYOB policy or seats remaining; dates are inferred from codes only, so they are not confirmed to the brief's standard. ZIP not shown.",
+  "confidence": "low",
+  "notes": "Editor should confirm dates/times by phone (262-235-4010) before listing any specific workshop.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "racine-theatre-guild-god-of-carnage",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "2519 Northwestern Ave.",
+  "city": "Racine",
+  "zip": "53404",
+  "hours_text": "Box Office Mon-Fri 12 p.m.-6 p.m. and 90 minutes prior to each performance",
+  "open_after_8pm": true,
+  "latest_close_time": "7 p.m. curtain on Value Nights (other showtimes not listed)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Adults $20; Seniors (62+) $18; Students (21 & under) $15; Value Nights (Thu Jan 21 & Thu Jan 28 @ 7 p.m.) $18 adults, $16 seniors, $13 students; subscriber/group (12+) discounts; Flex Passes until Dec 31, 2026; 'All sales are final'",
+  "min_price_usd": 13,
+  "max_price_usd": 20,
+  "pricing_basis": "per ticket",
+  "age_restriction": "'Some adult material and language may not be suitable for younger patrons'; includes a moment of simulated vomiting",
+  "reservations_required": true,
+  "date": "2027-01-15",
+  "start_time": null,
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "God of Carnage runs Jan 15-Jan 31, 2027; Value Nights Thu Jan 21 and Thu Jan 28 at 7 p.m.; also Golden Girls 10th Anniversary Special Jan 2 and Walking Bird Trio & StanDard Jazz Project Jan 9, 2027",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://racinetheatre.org/event/god-of-carnage/",
+  "menu_url": null,
+  "booking_url": "https://racinetheatre.easy-ware-ticketing.com/",
+  "sources": [
+   {
+    "url": "https://racinetheatre.org/event/god-of-carnage/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "date",
+     "price_text",
+     "age_restriction",
+     "address"
+    ],
+    "note": "Event page: 'Runs Jan 15 - Jan 31, 2027'; price tiers; value nights; content advisory; address 2519 Northwestern Ave., Racine, WI 53404."
+   },
+   {
+    "url": "https://racinetheatre.org/season/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "date",
+     "hours_text"
+    ],
+    "note": "Season page lists God of Carnage Jan 15-Jan 31, 2027 and other January 2027 dates; box office hours."
+   },
+   {
+    "url": "https://racinetheatre.org/box-office/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "booking_url",
+     "hours_text",
+     "age_restriction"
+    ],
+    "note": "Box office page: online ticketing at racinetheatre.easy-ware-ticketing.com; hours; student 21 and under, senior 62+."
+   },
+   {
+    "url": "https://racinetheatre.easy-ware-ticketing.com/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [],
+    "note": "Ticketing platform page rendered only a 'Reload' button (JavaScript); availability not readable."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Racine Theatre Guild, 2519 Northwestern Ave., Racine 53404, stages God of Carnage Jan 15-31, 2027; tickets $13-$20; Value Nights Thu Jan 21 & 28 at 7 p.m.",
+  "assumptions_or_gaps": "Individual performance times other than Value Nights not listed on the pages read; seat availability not visible; no bar/concessions statement.",
+  "confidence": "high",
+  "notes": "Packet kind is 'place' but this is a dated production; date field holds opening night.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "blind-dating-at-happy-hour-waukesha-civic-theatre-mainstage-2027-01-29",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "264 W Main St.",
+  "city": "Waukesha",
+  "zip": "53186",
+  "hours_text": "Box office Wed-Fri noon-5:00 PM; show Fridays noon to intermission; show weekends two hours before curtain through intermission",
+  "open_after_8pm": true,
+  "latest_close_time": "7:30 pm curtain Fri/Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Water, soda",
+    "price": null,
+    "menu_label": "bar: 'Water, soda, beer, wine, snacks, both sweet and savory are available'",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Adult (18+) $36; Senior (60+)/Military $33; Subscriber/Group (10+) $30; Under 18 $27; Educational Group (10+) $21; Pay What You Choose second-weekend Saturday 2 p.m.",
+  "min_price_usd": 21,
+  "max_price_usd": 36,
+  "pricing_basis": "per ticket",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": "2027-01-29",
+  "start_time": "19:30",
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "Performances Fri Jan 29 7:30 pm, Sat Jan 30 7:30 pm, Sun Jan 31 2:00 pm (2027), continuing through Feb 14",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshacivictheatre.org/production/blinddatingathappyhour/",
+  "menu_url": null,
+  "booking_url": "https://app.arts-people.com/index.php?performance=879242",
+  "sources": [
+   {
+    "url": "https://www.waukeshacivictheatre.org/production/blinddatingathappyhour/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "date",
+     "price_text",
+     "address",
+     "alcohol_served",
+     "na_drinks"
+    ],
+    "note": "Production page: 2027 performance list, Mainstage prices, venue 264 W Main St., Waukesha, WI 53186, bar offerings (water, soda, beer, wine)."
+   },
+   {
+    "url": "https://app.arts-people.com/index.php?performance=879242",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "availability_status"
+    ],
+    "note": "Arts People ticketing: 'Mainstage Series 4 - Blind Dating at Happy Hour', Friday 1/29/27 7:30pm, price tiers; seat map requires JS so seat counts not visible; no sold-out notice."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Blind Dating at Happy Hour opens Friday Jan 29, 2027 at 7:30 pm at Waukesha Civic Theatre, 264 W Main St., Waukesha 53186; tickets $21-$36 on Arts People; theatre bar sells water, soda, beer and wine.",
+  "assumptions_or_gaps": "Seat-level availability not visible. No NA drink prices.",
+  "confidence": "high",
+  "notes": "Ticketing platform (Arts People) shows the 2027 date and prices on its public page.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "fun-home-outskirts-theatre-co-at-waukesha-civic-theatre-2027-01-08",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "264 W Main St.",
+  "city": "Waukesha",
+  "zip": "53186",
+  "hours_text": "Box office Wed-Fri noon-5:00 PM; show Fridays noon to intermission; show weekends two hours before curtain through intermission",
+  "open_after_8pm": true,
+  "latest_close_time": "7:30 pm curtain Fri/Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Water, soda",
+    "price": null,
+    "menu_label": "bar: water, soda, beer, wine, snacks",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Adult $36; Senior (60+)/Military $33; Subscriber/Group (10+) $30; Under 18 $27; Four Ticket Flex Pass $132; Festive Flex Pass $120 (Nov 1-Dec 31, 2026)",
+  "min_price_usd": 27,
+  "max_price_usd": 36,
+  "pricing_basis": "per ticket",
+  "age_restriction": "'Contains adult themes and language'",
+  "reservations_required": true,
+  "date": "2027-01-08",
+  "start_time": "19:30",
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "Fun Home (Outskirts Theatre Co.): Fri Jan 8 7:30 PM, Sat Jan 9 7:30 PM, Sun Jan 10 2:00 PM, Fri Jan 15 7:30 PM, Sat Jan 16 7:30 PM, Sun Jan 17 2:00 PM (2027)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshacivictheatre.org/production/outskirts-theatre-co-presents-funhome/",
+  "menu_url": null,
+  "booking_url": "https://app.arts-people.com/index.php?performance=879302",
+  "sources": [
+   {
+    "url": "https://www.waukeshacivictheatre.org/production/outskirts-theatre-co-presents-funhome/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "date",
+     "price_text",
+     "age_restriction",
+     "address",
+     "alcohol_served"
+    ],
+    "note": "Production page (first fetch timed out; second succeeded): 2027 dates, prices, content advisory, venue address, bar offerings."
+   },
+   {
+    "url": "https://app.arts-people.com/index.php?performance=879302",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "availability_status",
+     "hours_text"
+    ],
+    "note": "Arts People: 'Resident Company - Outskirts - Fun Home', Fri 1/8/27 7:30pm, price tiers, box office hours; seat states need JS."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Fun Home by Outskirts Theatre Co. opens Friday Jan 8, 2027, 7:30 PM at Waukesha Civic Theatre, 264 W Main St., Waukesha 53186, running through Jan 17; tickets $27-$36.",
+  "assumptions_or_gaps": "Seat availability not visible; NA drink prices not published.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "slingshot-bar-bars-recreation",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "6325 W. National Ave.",
+  "city": "West Allis",
+  "zip": "53214",
+  "hours_text": "Monday & Tuesday closed to the public; Wednesday & Thursday 3:30pm-9:00pm; Friday 3:30pm-11:00pm; Saturday 11:30am-11:00pm; Sunday 11:30am-7:00pm ('All open hours are subject to change due to private events, holidays, etc.')",
+  "open_after_8pm": true,
+  "latest_close_time": "11:00 PM Fri-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Golden Pineapple Margarita",
+    "price": "$9",
+    "menu_label": "N/A COCKTAILS & SODAS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": [
+     "Ritual Agave Spirit Alternative (spirit alternative)"
+    ]
+   },
+   {
+    "name": "Strawberry Breeze",
+    "price": "$9",
+    "menu_label": "N/A COCKTAILS & SODAS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": [
+     "Ritual Gin Spirit Alternative (spirit alternative)"
+    ]
+   },
+   {
+    "name": "Berry Wild",
+    "price": "$9",
+    "menu_label": "N/A COCKTAILS & SODAS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": [
+     "Ritual Rum Spirit Alternative (spirit alternative)"
+    ]
+   },
+   {
+    "name": "Sprecher Sodas (Root Beer, Orange Dream & Cherry Cola)",
+    "price": "$5",
+    "menu_label": "N/A COCKTAILS & SODAS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Strawberry Safari",
+    "price": "$7.5",
+    "menu_label": "FROZEN N/A COCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Tiki Tango",
+    "price": "$7.5",
+    "menu_label": "FROZEN N/A COCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   },
+   {
+    "name": "Luau Swirl",
+    "price": "$7.5",
+    "menu_label": "FROZEN N/A COCKTAILS",
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Public reservation (75 minutes on a bay): 1-3 guests $25 per person; 4-5 guests $22 per person; 6+ guests $20 per person. Walk-in: $25/person for 60 minutes on the Range when available. Custom events from $450 (2 bays, 12 people) to $5,500. Kids' parties $499/$699. NYE Dec 31, 2026: $25 per person, 3-10 PM.",
+  "min_price_usd": 20,
+  "max_price_usd": 25,
+  "pricing_basis": "per person per 75-minute reservation (per person per 60 minutes walk-in); NA drinks per drink $5-$9",
+  "age_restriction": "'All ages are welcome but participants must be at least 48\" tall'; anyone under 18 needs a guardian-signed Under 18 Liability Waiver; no 21+ rule listed",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://slingshotbarmke.com/",
+  "menu_url": "https://cdn.prod.website-files.com/68769b7b6cc32d0ce1f68ad3/694ad3c2784db25ede0c64a4_2025.11.13-Menus-SSB-web.pdf",
+  "booking_url": "https://www.reservebarsandrec.com/calendar.html?BAR2_Activity_Table_Facility=SSB",
+  "sources": [
+   {
+    "url": "https://slingshotbarmke.com/",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "address",
+     "price_text",
+     "age_restriction",
+     "reservations_required",
+     "booking_url"
+    ],
+    "note": "Home page: 6325 W. National Ave., West Allis, WI 53214; per-person pricing by group size; 48\" height rule; 'Reservations are strongly recommended', credit card to hold; 'We also have a number of N/A options available.'"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/68769b7b6cc32d0ce1f68ad3/694ad3c2784db25ede0c64a4_2025.11.13-Menus-SSB-web.pdf",
+    "retrieved_at": "2026-12-30T08:42:00-06:00",
+    "supports": [
+     "na_drinks",
+     "alcohol_served",
+     "menu_url"
+    ],
+    "note": "PDF (text extracted with pypdf; menu marked '11 2025', file modified 2025-12-23): sections 'N/A COCKTAILS & SODAS' and 'FROZEN N/A COCKTAILS'; no ABV statements; full cocktail/shot/wine sections present."
+   },
+   {
+    "url": "https://barsandrecmke.com/bar-hours.html",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "Bars & Rec hours page (redirect from barsandrec.com): Slingshot Bar hours by day; no age-by-time rule for Slingshot."
+   },
+   {
+    "url": "https://www.barsandrecreation.com/nye2027.html",
+    "retrieved_at": "2026-12-30T08:52:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "NYE page: Slingshot Dec 31 (link dated 12/31/2026) 3:00pm-10:00PM, $25 per person up to 6 per bay."
+   },
+   {
+    "url": "https://www.reservebarsandrec.com/calendar.html?BAR2_Activity_Table_Facility=SSB",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "Reservation calendar is dynamic; only note read: 'Public reservation links are available up to 30 days in advance.'"
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Slingshot Bar, 6325 W. National Ave., West Allis 53214; 75-minute bay reservations $20-$25 per person by group size; current menu PDF lists three Ritual-based N/A cocktails ($9), Sprecher sodas ($5) and three frozen N/A cocktails ($7.50); hours Wed-Sun, until 11 PM Fri-Sat.",
+  "assumptions_or_gaps": "No ABV statement on any N/A drink (Ritual products are labeled 'Spirit Alternative' only). Reservation availability for January 2027 opens 30 days out and was not viewable.",
+  "confidence": "high",
+  "notes": "pypdf extraction interleaves the N/A section with the adjacent 'SHOTS & BOMBS' column; Slingshot Bomb, Cherry Bomb, Hot Tropic etc. belong to the shots section, not the N/A section.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "cedarburg-performing-arts-center-the-boulevards-rock-roll-is-2027-01-09",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "W68 N611 Evergreen Blvd.",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "hours_text": null,
+  "open_after_8pm": true,
+  "latest_close_time": "7:30 PM curtain",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "$60 (single price; 'includes processing & delivery fees' per ThunderTix listing); cedarburgpac.com lists $60",
+  "min_price_usd": 60,
+  "max_price_usd": 60,
+  "pricing_basis": "per ticket",
+  "age_restriction": null,
+  "reservations_required": true,
+  "date": "2027-01-09",
+  "start_time": "19:30",
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "The Boulevards 'Rock & Roll Is Here to Stay', Saturday, January 9, 2027, 7:30 pm, $60, underwritten by Landmark Feed Seed & Supply",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.cedarburgpac.com/events/the-boulevards",
+  "menu_url": null,
+  "booking_url": "https://cedarburgperformingartscenterinc.thundertix.com/",
+  "sources": [
+   {
+    "url": "https://www.cedarburgpac.com/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "address",
+     "date",
+     "price_text"
+    ],
+    "note": "CPAC Inc. home: physical address W68 N611 Evergreen Blvd., Cedarburg, WI 53012 (P.O. Box 914); The Boulevards Saturday, January 9, 2027, $60; ThunderTix link."
+   },
+   {
+    "url": "https://www.cedarburgpac.com/events/the-boulevards",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text"
+    ],
+    "note": "Event page: 'Saturday, January 9, 2027', '7:30 pm', $60, Purchase Tickets Now -> ThunderTix."
+   },
+   {
+    "url": "https://cedarburgperformingartscenterinc.thundertix.com/",
+    "retrieved_at": "2026-12-30T08:52:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "availability_status"
+    ],
+    "note": "ThunderTix root (the /events path returned 403): THE BOULEVARDS Saturday, January 9, 2027, 7:30 PM CST, $60 incl. fees, BUY TICKETS shown, no sold-out notice."
+   },
+   {
+    "url": "https://cpactickets.com/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "cpactickets.com lists the venue as Cedarburg Performing Arts Center, W68 N611 Evergreen Blvd., Cedarburg, WI 53012 (does not list The Boulevards)."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "The Boulevards 'Rock & Roll Is Here to Stay' at Cedarburg Performing Arts Center, W68 N611 Evergreen Blvd., Cedarburg 53012, Saturday January 9, 2027, 7:30 PM, $60, on sale via ThunderTix.",
+  "assumptions_or_gaps": "ThunderTix listing names no venue; venue address comes from cedarburgpac.com footer and cpactickets.com. Seat-level availability not visible. No concessions statement.",
+  "confidence": "high",
+  "notes": "Packet address note (CPAC admin/mailing address at Cedarburg High School) matches the physical address CPAC publishes; the performance venue is the PAC at that address per cpactickets.com.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "cedarburg-winter-festival-2027-a-cedarburg-tradition-with-a-",
+  "result": "CONTRADICTED",
+  "operating_status": "open",
+  "address": "Cedarburg Community Gym, W63N641 Washington Ave (main hub); Bed Races at Mill Pond @ Boyscout Park, W62 N715 Riveredge Dr",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "hours_text": "Sat Feb 20, 2027: Vendor Marketplace 10 AM-4 PM; Piccadilly Pub Warming Tent 11 AM-4 PM; Bed Races 1:30-2:00 PM; Cedarburg Arms Pub 6-8 PM. Sun Feb 21, 2027: Pancake Breakfast 8:30-10:30 AM; Soup Contest 12-2 PM; Dog Sled Pull 12-4 PM; BINGO 3-4 PM",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Sat (Cedarburg Arms Pub)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Most activities no fee listed; Cedarburg Arms Pub $5 cover; Restaurant Soup Contest $20 to sample all entries (with ballot) or $5 single cup; petting zoo rides/feeding sold separately; raffle ticket with $10+ merchant purchase",
+  "min_price_usd": 0,
+  "max_price_usd": 20,
+  "pricing_basis": "free entry; per person for pub cover and soup sampling",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-02-20",
+  "start_time": "10:00",
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.cedarburgfestivals.org/winter",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.cedarburgfestivals.org/winter",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "date",
+     "hours_text",
+     "address",
+     "price_text",
+     "alcohol_served"
+    ],
+    "note": "Organizer page: Winterfest 'A Cedarburg Tradition with a British Twist', Saturday February 20 and Sunday February 21, 2027; 'ALL EVENTS ARE CURRENTLY TENTATIVE AND SUBJECT TO CHANGE'; schedule, locations, fees; Piccadilly Pub tent, Festivals Beer & Wine Booth, Cedarburg Arms Pub bar."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Packet places this festival in a Dry January 2027 guide; the organizer dates Winterfest 2027 Saturday-Sunday February 20-21, 2027 (not January) and marks all events tentative",
+    "material": true
+   }
+  ],
+  "confirmed_facts": "Cedarburg Winterfest 2027 ('A Cedarburg Tradition with a British Twist') is scheduled Feb 20-21, 2027 at the Community Gym W63N641 Washington Ave and nearby sites, with bed races, ice sculptures, soup contest, dog sled pull; several bar/beer-wine areas.",
+  "assumptions_or_gaps": "No January 2027 component exists on the organizer page. Schedule flagged tentative by the organizer.",
+  "confidence": "high",
+  "notes": "Dates fall outside January 2027; do not list in the January guide. Also alcohol-forward (pub tents, beer & wine booth).",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "lapham-peak-candlelight-hike-ski-2027",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "W329 N846 County Highway C (Homestead Hollow area, Kettle Moraine State Forest - Lapham Peak Unit)",
+  "city": "Delafield",
+  "zip": "53018",
+  "hours_text": "Event 5:00-8:30 pm; arrive any time in that window",
+  "open_after_8pm": true,
+  "latest_close_time": "8:30 PM (event end)",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Hot beverages and other refreshments at Trecker Lodge (donations requested)",
+    "price": "donation",
+    "menu_label": null,
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Event is free; valid WI State Park daily or annual vehicle admission sticker required (DNR: WI resident daily $13 / 12-month $28; senior 65+ $3 / $13; non-resident $16 / $50); donations requested for treats at Trecker Lodge",
+  "min_price_usd": 0,
+  "max_price_usd": 16,
+  "pricing_basis": "free event; vehicle admission per vehicle",
+  "age_restriction": "No minimum age; kid-friendly; dogs on leash no longer than 8 feet",
+  "reservations_required": false,
+  "date": "2027-01-30",
+  "start_time": "17:00",
+  "end_time": "20:30",
+  "availability_status": "open",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.laphampeakfriends.org/events/2027-candle-light-hike/",
+  "menu_url": null,
+  "booking_url": "https://shop.wi.gov/dnrparkspasses",
+  "sources": [
+   {
+    "url": "https://www.laphampeakfriends.org/events/2027-candle-light-hike/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address",
+     "price_text",
+     "reservations_required"
+    ],
+    "note": "Organizer (Friends of Lapham Peak) page: '2027 Candle Light Hike/Ski Jan 30st, 5pm-8:30pm', 'Saturday, January 30st'; free; sticker required; 'No registration or voucher needed'; hot beverages at Trecker Lodge; lit trail even without snow."
+   },
+   {
+    "url": "https://dnr.wisconsin.gov/topic/parks/admission",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "DNR admission page: vehicle pass prices effective Aug 19, 2025."
+   },
+   {
+    "url": "https://shop.wi.gov/dnrparkspasses",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text",
+     "booking_url"
+    ],
+    "note": "DNR pass shop: WI Resident Daily $13.00, 12-Month $28.00; Senior Daily $3.00, 12-Month $13.00; Non-Resident Daily $16.00, 12-Month $50.00; Daily Trail Pass $5.00, Annual $25.00."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Friends of Lapham Peak's 2027 Candlelight Hike/Ski is Saturday January 30, 2027, 5-8:30 pm at Homestead Hollow, W329 N846 County Hwy C, Delafield 53018; free with park vehicle sticker; no registration; hot beverages by donation.",
+  "assumptions_or_gaps": "Whether the state trail pass is also required for skiing that night is not stated on the event page. No alcohol mentioned either way.",
+  "confidence": "high",
+  "notes": "Jan 30, 2027 is a Saturday, matching the organizer's weekday.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "sunset-playhouse-lobby-hero-studio-theatre",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "700 Wall Street",
+  "city": "Elm Grove",
+  "zip": "53122",
+  "hours_text": "Performances: Jan 8 & 9 at 7:30PM; Jan 10 at 2PM; Jan 15 & 16 at 7:30PM (2027)",
+  "open_after_8pm": true,
+  "latest_close_time": "7:30 PM curtain",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Adults $16 General Admission Seating; $1.50 per ticket fee for phone orders and $3.50 per ticket fee for online orders; final sale, no refunds",
+  "min_price_usd": 16,
+  "max_price_usd": 19.5,
+  "pricing_basis": "per ticket (plus per-ticket order fee)",
+  "age_restriction": "'Suggested for mature audiences only due to language and themes'",
+  "reservations_required": false,
+  "date": "2027-01-08",
+  "start_time": "19:30",
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "Lobby Hero, After Sunset Studio Series, Marla Eichmann Studio Theater, January 8-16, 2027",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://sunsetplayhouse.com/shows/lobby-hero/",
+  "menu_url": null,
+  "booking_url": "https://sunsetplayhouse.my.salesforce-sites.com/ticket/#/events/a0SRk00000A5VS1MAN",
+  "sources": [
+   {
+    "url": "https://sunsetplayhouse.com/shows/lobby-hero/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "price_text",
+     "age_restriction",
+     "address",
+     "booking_url"
+    ],
+    "note": "Show page: 'January 8, 2027 - January 16, 2027', performance times, $16 GA plus fees, content advisory, 700 Wall Street, Elm Grove, WI 53122; 'Tickets may be purchased at Box Office window until showtime'."
+   },
+   {
+    "url": "https://sunsetplayhouse.my.salesforce-sites.com/ticket/#/events/a0SRk00000A5VS1MAN",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "Salesforce ticket site rendered only footer/copyright (JavaScript); availability not readable."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Sunset Playhouse's Lobby Hero runs Jan 8-16, 2027 in the Marla Eichmann Studio Theater, 700 Wall Street, Elm Grove 53122; $16 GA plus $3.50 online fee; mature audiences.",
+  "assumptions_or_gaps": "Seat availability not visible. No bar/concessions statement on the show page.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "brews-and-snowshoes-at-wehr-nature-center",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "9701 W. College Ave.",
+  "city": "Franklin",
+  "zip": "53132",
+  "hours_text": "Fri Jan 22, 2027, 5:30 pm-7:30 pm",
+  "open_after_8pm": false,
+  "latest_close_time": "7:30 PM (event end)",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "'Free samples of local alcoholic and non-alcoholic brews from the Beer Barons of Milwaukee'",
+    "price": "included in fee",
+    "menu_label": null,
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'Fees: $15 per person; $13 for Milwaukee County residents; $10 for Friends of Wehr members.' Snowshoe rental $5 per person at the event (provided 4\" snow)",
+  "min_price_usd": 10,
+  "max_price_usd": 15,
+  "pricing_basis": "per person (plus optional $5 snowshoe rental)",
+  "age_restriction": "Aimed at adults; teens welcome; must be 21+ to drink alcohol",
+  "reservations_required": true,
+  "date": "2027-01-22",
+  "start_time": "17:30",
+  "end_time": "19:30",
+  "availability_status": "open",
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.wehrnaturecenter.com/event/brews-and-snowshoes/",
+  "menu_url": null,
+  "booking_url": "https://wimilwaukeectyweb.myvscloud.com/webtrac/web/search.html?type=NatureProgram",
+  "sources": [
+   {
+    "url": "https://www.wehrnaturecenter.com/event/brews-and-snowshoes/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "age_restriction",
+     "reservations_required",
+     "na_drinks",
+     "alcohol_served",
+     "address"
+    ],
+    "note": "Wehr event page: January 22, 2027, 5:30-7:30 pm; fees; alcoholic and non-alcoholic brew samples; 21+ to drink; registration required for guaranteed spot, walk-ins as space allows; 9701 W. College Ave., Franklin, WI 53132."
+   },
+   {
+    "url": "https://wimilwaukeectyweb.myvscloud.com/webtrac/web/search.html?type=NatureProgram",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "Milwaukee County WebTrac registration returned HTTP 403; spots remaining not checked."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Brews and Snowshoes at Wehr Nature Center, 9701 W. College Ave., Franklin 53132, Friday Jan 22, 2027, 5:30-7:30 pm, $10-$15 per person; samples include non-alcoholic brews alongside beer; registration via WebTrac.",
+  "assumptions_or_gaps": "Availability/spots not readable (WebTrac 403). No ABV or brand for the NA brews.",
+  "confidence": "high",
+  "notes": "Event is a beer-tasting walk with NA samples available; flag for editorial fit in a Dry January guide.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "adventure-rock-brookfield",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "21250 W Capitol Drive",
+  "city": "Brookfield",
+  "zip": "53072",
+  "hours_text": "Winter Break Hours posted Dec 24-Jan 1: most days 9 AM-10 PM (Dec 25 closed; Dec 24 9 AM-4 PM; NYE listed both 9 AM-10 PM and 9 AM-8 PM); BKF member hours 6-9 AM on listed days; regular January hours not shown",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM (winter break schedule)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Fundamentals of Climbing: Free for members; $75 for non-members (Brookfield: Sundays 12-3pm and Wednesdays 6-9pm). Day pass, rental and 10-visit pass prices not displayed on readable pages.",
+  "min_price_usd": 75,
+  "max_price_usd": 75,
+  "pricing_basis": "per course (Fundamentals of Climbing); day-pass basis not seen",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://adventurerock.com/",
+  "menu_url": null,
+  "booking_url": "https://portal.adventurerock.com/brookfield/programs/fundamentals-of-climbing",
+  "sources": [
+   {
+    "url": "https://adventurerock.com/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "reservations_required"
+    ],
+    "note": "Home page: Brookfield 21250 W Capitol Drive, Brookfield, WI 53072; winter break hours; 'Reservations are not required, but recommended during the holiday season'; no prices shown."
+   },
+   {
+    "url": "https://adventurerock.com/make-a-reservation/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "Starting URL returned HTTP 404."
+   },
+   {
+    "url": "https://portal.adventurerock.com/brookfield/programs/fundamentals-of-climbing",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Portal program page: Free members / $75 non-members; weekly Sun 12-3 and Wed 6-9 at BKF; calendar widget dynamic, no January 2027 dates listed."
+   },
+   {
+    "url": "https://portal.adventurerock.com/brookfield/passes/10VDPO",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [],
+    "note": "10 Visit Day Pass purchase shell; no price rendered."
+   },
+   {
+    "url": "https://adventurerock.com/brookfield/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [],
+    "note": "HTTP 404."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "New Year's Eve hours shown as both 9 AM-10 PM (Winter Break table) and 9 AM-8 PM (Holiday Hours)",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Adventure Rock Brookfield, 21250 W Capitol Drive, Brookfield 53072, is open (winter break hours to 10 PM through Jan 1); Fundamentals of Climbing course $75 non-members / free members, Sundays and Wednesday evenings.",
+  "assumptions_or_gaps": "Day pass and rental prices, age/waiver rules and regular January hours not readable; reservation page 404; booking portal is JS.",
+  "confidence": "medium",
+  "notes": "Packet had no ZIP; site publishes 53072.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "eble-park-ice-arena-public-glow-skating-2027-01-01",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "19400 W Bluemound Rd",
+  "city": "Brookfield",
+  "zip": "53045",
+  "hours_text": "Glow Skate Fri Jan 1, 2027: 4:30-6:00 PM and 6:30-8:00 PM; Public Ice Skating Thu Dec 31 1:30-3:30 PM, Mon Jan 4-Thu Jan 7 12:00-1:30 PM; Adult/Senior Skate Tue Jan 5 & Thu Jan 7 10:30 AM-12:00 PM",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM (Jan 1 Glow Skate)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Public skate admission per skater: Adults & Children $7.00; Seniors (60+) & Active Military $6.00; Skate Rental $3.00; Glow Skate (all ages) $12.00 includes free skate rental while supplies last; spectators free",
+  "min_price_usd": 6,
+  "max_price_usd": 12,
+  "pricing_basis": "per skater per session; skate rental $3.00 per pair",
+  "age_restriction": "Public skating all ages; Adult & Senior Skate ages 18+ (as stated on Eble page)",
+  "reservations_required": true,
+  "date": "2027-01-01",
+  "start_time": "16:30",
+  "end_time": "20:00",
+  "availability_status": null,
+  "january_2027_special": "Glow Skate Jan 1, 2027, 4:30-6:00 PM and 6:30-8:00 PM, $12 incl. rental; 'Advance ticket purchase is required' online; sessions often sell out",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/ice-arenas/eble-park-ice-arena/public-skating/",
+  "menu_url": null,
+  "booking_url": "https://wauk.co/iceactivities",
+  "sources": [
+   {
+    "url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/ice-arenas/eble-park-ice-arena/public-skating/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "age_restriction",
+     "reservations_required",
+     "january_2027_special"
+    ],
+    "note": "County public skating page: schedule Dec 30-Jan 7 incl. Glow Skate Jan 1 sessions; prices; Glow Skate advance online purchase required; public skate pay at concession stand."
+   },
+   {
+    "url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/ice-arenas/eble-park-ice-arena/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Arena page: 19400 W Bluemound Rd, Brookfield, WI 53045; (262) 784-7512; Register for Activities -> wauk.co/iceactivities."
+   },
+   {
+    "url": "https://wauk.co/iceactivities",
+    "retrieved_at": "2026-12-30T08:52:00-06:00",
+    "supports": [],
+    "note": "Redirects to wiwaukeshacountyweb.myvscloud.com WebTrac (SecondaryIceArena) which returned HTTP 403; Glow Skate ticket availability not checked."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Eble Park Ice Arena, 19400 W Bluemound Rd, Brookfield 53045: Glow Skate Friday Jan 1, 2027 at 4:30-6:00 PM and 6:30-8:00 PM, $12 all ages incl. rental, advance online purchase required; public skate $7/$6 + $3 rental weekdays Jan 4-7 at noon.",
+  "assumptions_or_gaps": "Glow Skate sold-out status unknown (WebTrac blocked). Calendar only showed through Jan 7.",
+  "confidence": "high",
+  "notes": "Reservations_required=true applies to Glow Skate only; regular public skate is pay-on-arrival.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "the-corners-of-brookfield-winter-yoga-series",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "20111 W. Bluemound Road",
+  "city": "Brookfield",
+  "zip": "53045",
+  "hours_text": "Every Friday at 9am, December 4, 2026 - March 26, 2027 (no yoga 12/25); upper level corner space next to Sendik's Home & across from [solidcore]",
+  "open_after_8pm": false,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'This series is free to attend.'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": "09:00",
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "January sessions led by Tribal Yoga School (Fridays 9am); bring a yoga mat and water bottle",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://thecornersofbrookfield.com/event/46155-winter-yoga-series",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://thecornersofbrookfield.com/events/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "address",
+     "date"
+    ],
+    "note": "Events list: Winter Yoga Series 'December 04, 2026 - March 26, 2027'; property address 20111 W. Bluemound Road, Brookfield, WI 53045."
+   },
+   {
+    "url": "https://thecornersofbrookfield.com/event/46155-winter-yoga-series",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "hours_text",
+     "price_text",
+     "january_2027_special",
+     "reservations_required"
+    ],
+    "note": "Event page: every Friday 9am Dec 4-Mar 26, free, monthly studio partners (Tribal Yoga School in January), no registration link, bring mat and water."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "The Corners of Brookfield, 20111 W. Bluemound Road, Brookfield 53045, hosts a free Winter Yoga Series every Friday at 9am from Dec 4, 2026 through Mar 26, 2027; January classes by Tribal Yoga School; no registration.",
+  "assumptions_or_gaps": "Individual January dates are not listed (series is 'every Friday'); no age rule.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "lapham-peak-unit-kettle-moraine-state-forest-lighted-xc-ski-",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "W329 N846 County Hwy C (DNR page gives no street address; Friends of Lapham Peak page gives W329 N846 County Highway C)",
+  "city": "Delafield",
+  "zip": "53018",
+  "hours_text": "'Open 6 a.m. to 9 p.m. year-round'; cross-country skiing on lighted trails (lighted-trail hours not separately stated)",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM daily",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Vehicle admission required: WI resident daily $13 / 12-month $28; WI senior 65+ daily $3 / 12-month $13; non-resident daily $16 / 12-month $50. State trail pass required for cross-country skiing at Lapham Peak for ages 16+: daily $5 / annual $25.",
+  "min_price_usd": 3,
+  "max_price_usd": 50,
+  "pricing_basis": "per vehicle (admission) plus per person 16+ (trail pass) for skiing",
+  "age_restriction": "Trail pass required for all individuals aged 16 or older using the ski trails",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://dnr.wisconsin.gov/topic/parks/laphampeak",
+  "menu_url": null,
+  "booking_url": "https://shop.wi.gov/dnrparkspasses",
+  "sources": [
+   {
+    "url": "https://dnr.wisconsin.gov/topic/parks/laphampeak",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "hours_text",
+     "offering_confirmed"
+    ],
+    "note": "DNR property page: open 6 a.m. to 9 p.m. year-round; 'cross-country skiing on lighted trails'; vehicle admission sticker required; trail info line 262-646-4421."
+   },
+   {
+    "url": "https://yourpassnow.com/ParkPass/wi",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "Starting URL now a notice: passes moved to shop.wi.gov/dnrparkspasses."
+   },
+   {
+    "url": "https://shop.wi.gov/dnrparkspasses",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text",
+     "booking_url"
+    ],
+    "note": "DNR shop: admission pass and trail pass products with prices."
+   },
+   {
+    "url": "https://dnr.wisconsin.gov/topic/parks/admission/trailpass",
+    "retrieved_at": "2026-12-30T08:52:00-06:00",
+    "supports": [
+     "price_text",
+     "age_restriction"
+    ],
+    "note": "Trail pass page: $25 annual / $5 daily; required ages 16+; Lapham Peak Unit listed 'Yes' for cross-country skiing."
+   },
+   {
+    "url": "https://www.laphampeakfriends.org/events/2027-candle-light-hike/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Friends page gives the street address W329 N846 County Highway C, Delafield, WI 53018."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Lapham Peak Unit (Kettle Moraine State Forest), Delafield, is open 6 a.m.-9 p.m. year-round with lighted cross-country ski trails; vehicle admission ($13 daily resident) plus a $5 daily/$25 annual trail pass for skiers 16+.",
+  "assumptions_or_gaps": "Lighted-trail schedule and snow/grooming status not published on the DNR page; the DNR page itself shows no street address.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "naga-waukee-park-ice-arena-public-skating",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "2699 Golf Rd",
+  "city": "Delafield",
+  "zip": "53018",
+  "hours_text": "Public Ice Skating: Thu Dec 31 12:00-1:30 PM; Fri Jan 1, 2027 12:00-1:30 PM; Sun Jan 3 2:00-3:30 PM; Mon Jan 4-Fri Jan 8 12:00-1:30 PM; Adult/Senior Skate (40+) Mon Jan 4 & Fri Jan 8 10:30 AM-12:00 PM (first 10 listings only)",
+  "open_after_8pm": false,
+  "latest_close_time": "3:30 PM (Sun Jan 3 session)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Admission per skater: $7.00 adults and children; $6.00 seniors 60+ and active military; $3.00 skate rental per pair (groups of 8+ rentals $1.00 per pair); pay at concession stand/admissions counter on arrival",
+  "min_price_usd": 6,
+  "max_price_usd": 7,
+  "pricing_basis": "per skater per session; skate rental $3.00 per pair",
+  "age_restriction": "Public skating all ages; Adult & Senior Skate ages 40 and up",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/ice-arenas/naga-waukee-park-ice-arena/public-skating/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.waukeshacounty.gov/nagawaukeeicearena/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Arena page: 2699 Golf Rd, Delafield, WI 53018; (262) 646-7072."
+   },
+   {
+    "url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/ice-arenas/naga-waukee-park-ice-arena/public-skating/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "hours_text",
+     "price_text",
+     "age_restriction",
+     "reservations_required"
+    ],
+    "note": "Public skating page: dated sessions Dec 31, 2026-Jan 8, 2027; prices; no reservation; 'View All' calendar for later dates."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Senior admission price is for 60+, while the Adult & Senior Skate session is defined as ages 40 and up",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Naga-Waukee Park Ice Arena, 2699 Golf Rd, Delafield 53018: public skating Jan 1, 2027 and weekdays Jan 4-8 at noon, Sun Jan 3 at 2 PM; $7 adults/children, $6 seniors/military, $3 rental; no reservations.",
+  "assumptions_or_gaps": "Only the first 10 schedule entries (through Jan 8) were visible; no weekend evening sessions seen.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "guided-forest-bathing-at-wehr-nature-center-2027-01-10",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "9701 W. College Ave.",
+  "city": "Franklin",
+  "zip": "53132",
+  "hours_text": "Sun Jan 10, 2027, 1:00 pm-2:30 pm",
+  "open_after_8pm": false,
+  "latest_close_time": "2:30 PM (event end)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "$35 per person (includes parking); Friends of Wehr members $25",
+  "min_price_usd": 25,
+  "max_price_usd": 35,
+  "pricing_basis": "per person",
+  "age_restriction": "For ages 18+",
+  "reservations_required": true,
+  "date": "2027-01-10",
+  "start_time": "13:00",
+  "end_time": "14:30",
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.wehrnaturecenter.com/event/guided-forest-bathing-15/",
+  "menu_url": null,
+  "booking_url": "https://wimilwaukeectyweb.myvscloud.com/webtrac/web/search.html?type=NatureProgram&keyword=bathing",
+  "sources": [
+   {
+    "url": "https://www.wehrnaturecenter.com/event/guided-forest-bathing-15/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "age_restriction",
+     "reservations_required",
+     "address"
+    ],
+    "note": "Wehr event page: January 10, 2027, 1:00-2:30 pm; $35 / $25 members; ages 18+; 'Online registration is required two days before the program' (WebTrac link)."
+   },
+   {
+    "url": "https://wimilwaukeectyweb.myvscloud.com/webtrac/web/search.html?type=NatureProgram&keyword=bathing",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "WebTrac returned HTTP 403; spots remaining not checked."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Guided Forest Bathing at Wehr Nature Center, 9701 W. College Ave., Franklin 53132, Sunday Jan 10, 2027, 1-2:30 pm, $35 ($25 members), ages 18+, online registration required by Jan 8.",
+  "assumptions_or_gaps": "Availability unknown (registration system blocked).",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "mullett-ice-center-public-skate",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "700 North Ave.",
+  "city": "Hartland",
+  "zip": "53029",
+  "hours_text": "Public skate times are published only in the FinnlyConnect schedule (JavaScript), not readable; site mentions Skate with Santa 12/19 1-3pm",
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'$8 Adults, $7 Youth and Seniors, $5 Skate Rentals.'",
+  "min_price_usd": 7,
+  "max_price_usd": 8,
+  "pricing_basis": "per skater per session; skate rental $5",
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.mulletticecenter.com/",
+  "menu_url": null,
+  "booking_url": "https://mulletticecenter.finnlyconnect.com/schedule/702",
+  "sources": [
+   {
+    "url": "https://www.mulletticecenter.com/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Home page: 700 North Ave., Hartland, WI 53029; 262-369-3600; links to public skate schedule pages."
+   },
+   {
+    "url": "https://mulletticecenter.com/article-26-winter_spring-public-skate-hours.html",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Public skate page: '$8 Adults, $7 Youth and Seniors, $5 Skate Rentals'; schedule via FinnlyConnect month view."
+   },
+   {
+    "url": "https://mulletticecenter.com/article-26-public-skate-hours.html",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Same prices and schedule link."
+   },
+   {
+    "url": "https://mulletticecenter.finnlyconnect.com/schedule/702",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "FinnlyConnect schedule is JavaScript-rendered; no January 2027 sessions readable."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Mullett Ice Center, 700 North Ave., Hartland 53029, posts public skate prices ($8 adults, $7 youth/seniors, $5 rental).",
+  "assumptions_or_gaps": "No January 2027 public skate dates/times readable; no age cutoffs; no reservation policy.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "peace-yoga-studio-wellness-center",
+  "result": "PARTIAL",
+  "operating_status": "unknown",
+  "address": "N89 W16800 Appleton Ave",
+  "city": "Menomonee Falls",
+  "zip": "53051",
+  "hours_text": "Class schedule is an embedded Google Calendar (not readable); 'Please arrive 10-min prior to class'",
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Single Drop-In Class $28; Yoga Class 5 Pack $90; 10 Pack $160; School Student Special 5 Class Pack $60; Monthly Limited Membership $98 (8 classes/month); Monthly Unlimited $125; Private 60-min session $95/hr; mat storage $15/month",
+  "min_price_usd": 28,
+  "max_price_usd": 125,
+  "pricing_basis": "per class drop-in; per pack; per month membership",
+  "age_restriction": "Kids Yoga ages 4-11; no general age rule stated",
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://peaceyogastudio.com/",
+  "menu_url": null,
+  "booking_url": "https://peaceyogastudio.com/purchase-2-2/",
+  "sources": [
+   {
+    "url": "https://peaceyogastudio.com/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "address",
+     "age_restriction"
+    ],
+    "note": "Home page: N89 W16800 Appleton Ave, Menomonee Falls, WI 53051; class descriptions; release form via SignRequest; no dated content."
+   },
+   {
+    "url": "https://peaceyogastudio.com/purchase",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "price_text",
+     "booking_url"
+    ],
+    "note": "Purchase page: full price list, PayPal buttons; no intro offer or January 2027 promotion."
+   },
+   {
+    "url": "https://peaceyogastudio.com/schedule/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "Schedule page: Google Calendar embed only; 'Single Drop in Rate $28 Please bring your own mat'."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Peace Yoga Studio, N89 W16800 Appleton Ave, Menomonee Falls 53051, publishes drop-in ($28), pack and membership prices with online payment.",
+  "assumptions_or_gaps": "No class times, no recent dated content and no January 2027 schedule were readable, so current operation is not confirmed from the site alone.",
+  "confidence": "low",
+  "notes": "No booking platform (Mindbody etc.); payment is PayPal plus a SignRequest release form.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "pickleball-kingdom-menomonee-falls",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "N58 W14900 Shawn Circle",
+  "city": "Menomonee Falls",
+  "zip": "53051",
+  "hours_text": "Monday-Saturday 7:00 AM-10:00 PM; Sunday 7:00 AM-9:00 PM",
+  "open_after_8pm": true,
+  "latest_close_time": "10:00 PM Mon-Sat",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Open play (non-member, per session): 7-9 AM $17.00; 9 AM-12 PM $17.00; 1-4 PM $12.00; 6-9 PM $17.00. Court rental (non-member) $15.00 per hour, open to close daily. Memberships: ACE $99/month ($91/month annual, $1,089/yr) + $100 initiation; TEAM (2 players) $169/month; ROYAL FAMILY $209/month; Golden (60+) $59/month + $50 initiation.",
+  "min_price_usd": 12,
+  "max_price_usd": 17,
+  "pricing_basis": "per person per open-play session; court rental per hour; memberships per month",
+  "age_restriction": "No general age policy stated; Golden membership seniors 60+; family plan covers minor children 17 & younger",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://pickleballkingdom.com/clubs/menomonee-falls-wi/",
+  "menu_url": null,
+  "booking_url": "https://pickleballkingdom.podplay.app/book/menomonee-falls?pod=menomonee-falls-courts",
+  "sources": [
+   {
+    "url": "https://pickleballkingdom.com/clubs/menomonee-falls-wi/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text",
+     "alcohol_served",
+     "booking_url"
+    ],
+    "note": "Club page: address N58 W14900 Shawn Circle, Menomonee Falls, Wisconsin 53051; hours; open play and court rental prices; memberships; amenity 'Snacks, Refreshments & Alcoholic Beverages'; PodPlay links."
+   },
+   {
+    "url": "https://pickleballkingdom.podplay.app/book/menomonee-falls?pod=menomonee-falls-courts",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "PodPlay booking page rendered navigation only (JavaScript); slot availability not readable."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Pickleball Kingdom Menomonee Falls, N58 W14900 Shawn Circle, 53051: open daily 7 AM-10 PM (9 PM Sun); non-member open play $12-$17 per session, court rental $15/hour; booking via PodPlay; alcoholic beverages sold.",
+  "assumptions_or_gaps": "No January 2027 specials; PodPlay availability not visible; no NA drink list.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "ozaukee-ice-center-public-skate",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "Pioneer Road (street number not shown on the center's own pages)",
+  "city": "Mequon",
+  "zip": null,
+  "hours_text": "Public Skate 'Sundays 12:00-1:30PM'; 'Sunday, December 27: 1:35-3:05pm'; 'Times subject to change'; holiday ice sessions schedule posted only as an image",
+  "open_after_8pm": false,
+  "latest_close_time": "1:30 PM Sundays (public skate)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'$6 Admission'; '$4 Skate Rental; sizes toddler 6 to Adult 13'",
+  "min_price_usd": 6,
+  "max_price_usd": 6,
+  "pricing_basis": "per skater per session (basis not stated); skate rental $4",
+  "age_restriction": null,
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.ozaukeeicecenter.org/publicskate",
+  "menu_url": null,
+  "booking_url": "https://ozaukeeicecenter.schedulewerks.com/public/calendar.html",
+  "sources": [
+   {
+    "url": "https://www.ozaukeeicecenter.org/publicskate",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Public Skate page: Sundays 12:00-1:30PM, Dec 27 special time, $6 admission, $4 rental; no address; holiday schedule image unreadable."
+   },
+   {
+    "url": "https://www.ozaukeeicecenter.org/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [],
+    "note": "Home page: links to public skate and SchedulWerks calendar; no address text."
+   },
+   {
+    "url": "https://www.ozaukeeicecenter.org/aboutus",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "alcohol_served"
+    ],
+    "note": "About page: two NHL-size sheets, 'full service concessions and mezzanine bar area'; no address."
+   },
+   {
+    "url": "https://www.ozaukeeicecenter.org/game/show/43710732?subseason=935860",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Game page venue line: 'Ozaukee Ice Center, Pioneer Road, Mequon, WI, USA' (no number/ZIP)."
+   },
+   {
+    "url": "https://ozaukeeicecenter.schedulewerks.com/public/calendar.html",
+    "retrieved_at": "2026-12-30T08:52:00-06:00",
+    "supports": [],
+    "note": "SchedulWerks calendar is JavaScript-rendered; no January 2027 sessions readable."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Ozaukee Ice Center (Pioneer Road, Mequon) posts public skate Sundays 12:00-1:30 PM at $6 admission plus $4 rental; the building has a mezzanine bar.",
+  "assumptions_or_gaps": "Street number and ZIP not on the center's own pages (one WebSearch snippet gave 5505 W. Pioneer Road, 53097, not verified on-site). No January 2027 dates confirmed; holiday schedule image unreadable.",
+  "confidence": "medium",
+  "notes": "Packet had no address; recommend confirming 5505 W Pioneer Rd by phone.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "retzer-nature-center-winter-programs-snowshoe-rental-2027-01-23",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "S14W28167 Madison St",
+  "city": "Waukesha",
+  "zip": "53188",
+  "hours_text": "Building Mon-Fri 8 a.m.-4:30 p.m.; Saturday 10 a.m.-3 p.m.; Sunday closed; trails 6:00 a.m.-10:00 p.m.; closed County-observed federal holidays",
+  "open_after_8pm": true,
+  "latest_close_time": "Trails 10:00 PM; building 4:30 PM Mon-Fri / 3:00 PM Sat",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Snowshoe rentals: 4-Hour Rental $7 per pair; Day Rental $11 per pair; first-come, first-served 'as conditions allow'; rental hours Mon-Fri 8-4:30, Sat 10-3. JanBoree Winter Wildlife Scavenger Hunt: entry 'will be FREE on January 23, 2027' with free use of snowshoes if snow cover adequate. 'Beginning January 1, 2027, all Retzer users must purchase an annual membership or daily permit for their vehicle' (prices not listed on pages read).",
+  "min_price_usd": 0,
+  "max_price_usd": 11,
+  "pricing_basis": "free event Jan 23; snowshoe rental per pair; vehicle permit per vehicle from Jan 1, 2027",
+  "age_restriction": "JanBoree: not stated; Nature Speaks (Jan 14 owls) adults; Outdoor Classroom elementary age with adult",
+  "reservations_required": false,
+  "date": "2027-01-23",
+  "start_time": null,
+  "end_time": null,
+  "availability_status": "open",
+  "january_2027_special": "Sat Jan 23, 2027 JanBoree: Winter Wildlife Scavenger Hunt (self-guided, free entry, free snowshoes if snow); Thu Jan 14 6:30-8 pm Wisconsin's Owls night hike (adults); Sat Jan 30 9:30 am-12:30 pm Peaceful Nature Flags studio day; Wed Jan 6 6-7 pm Winter Evening Hike (families)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.waukeshacounty.gov/retzer/",
+  "menu_url": null,
+  "booking_url": "https://wauk.co/program",
+  "sources": [
+   {
+    "url": "https://www.waukeshacounty.gov/retzer/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "address",
+     "hours_text"
+    ],
+    "note": "Retzer page: S14W28167 Madison St, Waukesha, WI 53188; building and trail hours; permit requirement from Jan 1, 2027."
+   },
+   {
+    "url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/retzer-nature-center/programs-and-special-events/",
+    "retrieved_at": "2026-12-30T08:52:00-06:00",
+    "supports": [
+     "date",
+     "january_2027_special",
+     "price_text"
+    ],
+    "note": "Programs page: JanBoree Sat Jan 23 with 'FREE on January 23, 2027'; other January 2027 programs with times."
+   },
+   {
+    "url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/parks-and-trails/winter-activities/",
+    "retrieved_at": "2026-12-30T08:52:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Winter activities page: snowshoe rental $7 (4-hour) / $11 (day) per pair; rental hours; conditions-dependent."
+   },
+   {
+    "url": "https://www.waukeshacounty.gov/parks-and-land-use/parks-and-recreation/parks-and-trails/annual-memberships-daily-permits/",
+    "retrieved_at": "2026-12-30T08:52:00-06:00",
+    "supports": [
+     "price_text"
+    ],
+    "note": "Permits page: 'This includes Retzer Nature Center beginning January 1, 2027'; purchase at wauk.co/daily or wauk.co/membership; no prices shown."
+   },
+   {
+    "url": "https://wauk.co/program",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [],
+    "note": "Redirects to Waukesha County WebTrac (wiwaukeshacountyweb.myvscloud.com) which returned HTTP 403."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Retzer Nature Center, S14W28167 Madison St, Waukesha 53188: JanBoree Winter Wildlife Scavenger Hunt Saturday Jan 23, 2027 with free entry; snowshoe rentals $7/4-hr or $11/day per pair as conditions allow; trails open to 10 p.m.; vehicle permit required from Jan 1, 2027.",
+  "assumptions_or_gaps": "JanBoree hours not stated; daily permit price not found on pages read; program registration system blocked (403).",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "harry-rose-samson-family-jewish-community-center-jcc-open-ho-2027-01-03",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "6255 N. Santa Monica Blvd.",
+  "city": "Milwaukee",
+  "zip": "53217",
+  "hours_text": "Open House Sun Jan 3, 2027, 8:00 am-12:00 pm; JCC closes 5:30 PM Thu Dec 31; open 8:00 AM-3:00 PM Fri Jan 1",
+  "open_after_8pm": false,
+  "latest_close_time": "12:00 PM (event end)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Free ('enjoy a FREE workout!'; free Group Exercise class; free InBody scan; coffee)",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "'Everyone in our community is invited'; Group Exercise classes ages 14+",
+  "reservations_required": false,
+  "date": "2027-01-03",
+  "start_time": "08:00",
+  "end_time": "12:00",
+  "availability_status": "open",
+  "january_2027_special": "'You Belong Here! Open House' Sunday January 3, 2027, 8 AM-12 PM: tours of upgraded fitness spaces, free group exercise class, trainers/nutritionists, free InBody scan; members bringing a friend entered in $50 gift card drawing",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.jccmilwaukee.org/event/you-belong-here-open-house/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.jccmilwaukee.org/",
+    "retrieved_at": "2026-12-30T08:45:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "date"
+    ],
+    "note": "Home page: 6255 N. Santa Monica Blvd., Milwaukee, WI 53217; Open House flyer Sunday, January 3, 8 AM-12 PM; holiday hours Dec 31/Jan 1; December joining specials."
+   },
+   {
+    "url": "https://www.jccmilwaukee.org/event/you-belong-here-open-house/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "price_text",
+     "reservations_required"
+    ],
+    "note": "Event page: Sunday, January 3, 2027, 8:00 am-12:00 pm; free; tour-request form optional; no registration stated."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Packet city 'Whitefish Bay'; JCC publishes 'Milwaukee, WI 53217' for 6255 N. Santa Monica Blvd.",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "JCC 'You Belong Here!' Open House Sunday Jan 3, 2027, 8 AM-noon at 6255 N. Santa Monica Blvd. (53217), free, with free group exercise class and InBody scan.",
+  "assumptions_or_gaps": "No explicit January joining promotion with dates was posted (December specials only).",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "brookfield-farmers-market-winter-market",
+  "result": "CONFIRMED",
+  "operating_status": "seasonal",
+  "address": "Brookfield Square Food Court, 95 N. Moorland Road",
+  "city": "Brookfield",
+  "zip": null,
+  "hours_text": "'Winter Farmers'Market OPEN SATURDAYs 10am-2pm thru April 24th'; no market 11/14, 12/12, 1/16",
+  "open_after_8pm": false,
+  "latest_close_time": "2:00 PM Saturdays",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Admission not stated",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": "10:00",
+  "end_time": "14:00",
+  "availability_status": null,
+  "january_2027_special": "January Saturdays 10am-2pm except no market 1/16",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://brookfieldfarmersmarket.com/winter-farmers-market",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://brookfieldfarmersmarket.com/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "hours_text",
+     "address"
+    ],
+    "note": "Home banner: 'Winter Farmers'Market OPEN SATURDAYs 10am-2pm thru April 24th Brookfield Square Food Court, 95 N. Moorland Road No Market1/16'; no year printed (copyright 2018)."
+   },
+   {
+    "url": "https://brookfieldfarmersmarket.com/winter-farmers-market",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "hours_text",
+     "address",
+     "january_2027_special"
+    ],
+    "note": "Winter market page: Saturdays 10:00am-2:00pm through end of April at Brookfield Square food court; no market 11/14, 12/12, 1/16; ~100 vendors listed; no admission statement."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Brookfield Winter Farmers' Market runs Saturdays 10am-2pm in the Brookfield Square food court, 95 N. Moorland Road, through April 24, skipping Jan 16.",
+  "assumptions_or_gaps": "Site prints no year; the skipped/end dates (11/14, 12/12, 1/16, 4/24) all fall on Saturdays in the 2026-27 season, which is the only basis for treating this as current. City/ZIP not printed. Admission not stated.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "brookfield-public-library-january-2027-adult-programs",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "1900 N. Calhoun Road",
+  "city": "Brookfield",
+  "zip": "53005",
+  "hours_text": "Calendar footer: Sun 1:00-4:00pm; Mon-Thu 9:00am-9:00pm; Fri closed; Sat 9:00am-5:00pm (the 'Fri closed' entry likely reflects the Jan 1 closure; building closed Fri Jan 1, 2027)",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "No cost shown for adult programs; Magazine Sale Jan 16 $2/bundle",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "Adult-tagged programs listed; 'Cocoa and Mini Canvases: Sip & Paint' Jan 15 is ages 10-17 (hot cocoa, no alcohol)",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Adults: At Knit's End Tue Jan 5 & Jan 19 12-3pm; Digital Downloads Mon Jan 11 2-3pm; It's All Elementary Book Group Mon Jan 11 7-8pm; Talking About Books Tue Jan 12 7-8pm; Fiber Arts Fanatics Tue Jan 12 7-8:30pm & Mon Jan 18 7-8:30pm; Short and Sweet Book Group Thu Jan 14 1-2pm; Memory Cafe: LEGO City Mon Jan 18 3-4:30pm; Armchair Travel Book Group Tue Jan 19 10am; Back in Time Book Group Thu Jan 21 1:30pm; Brain Club Thu Jan 21 6-8:30pm; Seed Swap Sat Jan 23 10am-1pm; Great Lives Book Group Mon Jan 25 1-2pm",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.ci.brookfield.wi.us/38/Library",
+  "menu_url": null,
+  "booking_url": "https://brookfieldpl.librarycalendar.com/events/upcoming",
+  "sources": [
+   {
+    "url": "https://www.ci.brookfield.wi.us/38/Library",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "City library page: 1900 N. Calhoun Road, Brookfield, WI 53005; calendar link."
+   },
+   {
+    "url": "https://brookfieldpl.librarycalendar.com/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [],
+    "note": "Month view loads events by JavaScript; empty."
+   },
+   {
+    "url": "https://brookfieldpl.librarycalendar.com/events/upcoming",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "january_2027_special",
+     "hours_text"
+    ],
+    "note": "Upcoming list: dated January 2027 programs with audience tags through Jan 14; footer hours."
+   },
+   {
+    "url": "https://brookfieldpl.librarycalendar.com/events/upcoming?page=1",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "january_2027_special",
+     "age_restriction"
+    ],
+    "note": "Page 2: Jan 15-28 programs; Sip & Paint is hot cocoa for ages 10-17; Seed Swap Jan 23."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Brookfield Public Library, 1900 N. Calhoun Road, Brookfield 53005, lists a dozen adult programs in January 2027 (book groups, fiber arts, Brain Club Jan 21, Seed Swap Jan 23) on its LibraryCalendar; open to 9 PM Mon-Thu.",
+  "assumptions_or_gaps": "Costs not printed per event (library did not state 'free'); regular Friday hours uncertain from the footer; Jan 29-31 not viewed.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "brown-deer-park-sledding-cross-country-ski-snowshoe-trails",
+  "result": "CONFIRMED",
+  "operating_status": "seasonal",
+  "address": "7835 N. Green Bay Road",
+  "city": null,
+  "zip": null,
+  "hours_text": "Daytime-only designated sledding hill (no lights); trails open when conditions allow",
+  "open_after_8pm": false,
+  "latest_close_time": "dusk (daytime-only hill)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "No fee stated for sledding or trails; rentals (snowshoes/XC skis) only at Whitnall Park Clubhouse Sat-Sun 10-5 when trails open, price not listed",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://county.milwaukee.gov/EN/Parks/Experiences/In-the-Snow",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://county.milwaukee.gov/EN/Parks/Experiences/In-the-Snow",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "offering_confirmed",
+     "hours_text",
+     "price_text"
+    ],
+    "note": "County 'In the Snow' page: Brown Deer Park, 7835 N. Green Bay Road listed under daytime-only sledding hills and under cross-country skiing/snowshoeing ('Milwaukee County - North' on Travel Wisconsin snow report); 'when conditions allow'; no fees stated."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Milwaukee County Parks lists Brown Deer Park, 7835 N. Green Bay Road, as a daytime-only sledding hill and a cross-country ski/snowshoe trail location, conditions permitting.",
+  "assumptions_or_gaps": "Page does not print city/ZIP, say 'free', or give a 2026-27 season status; no grooming/condition report read.",
+  "confidence": "medium",
+  "notes": "Snow-dependent; editor should note 'when conditions allow'.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "brown-deer-public-library-january-2027-adult-programs-2027-01-12",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "4301 W Brown Deer Rd",
+  "city": "Brown Deer",
+  "zip": "53223",
+  "hours_text": "Building: Mon-Thu 10am-7pm; Fri 10am-5pm; Sat 10am-2pm; Sunday not listed",
+  "open_after_8pm": false,
+  "latest_close_time": "7:00 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Cost not stated",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "Not stated ('The Book Club for Introverts')",
+  "reservations_required": false,
+  "date": "2027-01-12",
+  "start_time": "17:30",
+  "end_time": "18:30",
+  "availability_status": "open",
+  "january_2027_special": "Silent Book Club, Tue Jan 12, 2027, 5:30-6:30 PM, Mary Dunn seating area, 2nd floor (second Tuesday monthly); Art Cart Tue Jan 12 10 AM-7 PM",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.browndeerpubliclibrary.org/event-details/silent-book-club-2027-01-12-17-30",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.browndeerpubliclibrary.org/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "date"
+    ],
+    "note": "Home page: 4301 W Brown Deer Rd, Brown Deer, WI 53223; hours; Silent Book Club Tuesday, January 12, 2027 5:30-6:30 PM."
+   },
+   {
+    "url": "https://www.browndeerpubliclibrary.org/calendar-of-events",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [],
+    "note": "Calendar page body is dynamic; no events readable."
+   },
+   {
+    "url": "https://www.browndeerpubliclibrary.org/event-details/silent-book-club-2027-01-12-17-30",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "date",
+     "start_time",
+     "end_time",
+     "address"
+    ],
+    "note": "Event page: Tue, Jan 12, 2027, 5:30-6:30 PM, Brown Deer Public Library, 4301 W Brown Deer Rd, Brown Deer, WI 53223; no cost/registration stated."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Brown Deer Public Library, 4301 W Brown Deer Rd, Brown Deer 53223, hosts Silent Book Club Tuesday Jan 12, 2027, 5:30-6:30 PM.",
+  "assumptions_or_gaps": "Cost and registration not stated (not labeled free); audience not labeled adult; other January adult programs not readable.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "cedarburg-art-museum",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "W63 N675 Washington Ave",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "hours_text": "Wednesday-Saturday 10 AM-4 PM; Sunday 12 PM-4 PM; closed Monday and Tuesday; closed New Year's Eve and Day; closed January 6-17 for exhibition transitions and building maintenance (year not printed; sequence implies 2027)",
+  "open_after_8pm": false,
+  "latest_close_time": "4:00 PM",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'Admission is free during regular exhibitions'; '$10 donation per person is greatly appreciated'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free (suggested $10 donation per person)",
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "'Twas the Night Before Christmas exhibition through January 3; museum closed Jan 6-17; 2027 juried exhibition 'Alternate Angles' submissions Mar 1-26, 2027",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.cedarburgartmuseum.org/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.cedarburgartmuseum.org/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "january_2027_special"
+    ],
+    "note": "Home page: W63N675 Washington Ave, Cedarburg, WI 53012; hours; 'Twas the Night Before Christmas Nov 20-Jan 3; 2027 juried exhibition dates."
+   },
+   {
+    "url": "https://www.cedarburgartmuseum.org/plan-your-visit",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "price_text",
+     "hours_text",
+     "address"
+    ],
+    "note": "Plan Your Visit: free admission with $10 suggested donation per person; hours; closure list incl. 'January 6-17' (no year) and NYE/NYD; rear wheelchair entrance."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Cedarburg Art Museum, W63 N675 Washington Ave, Cedarburg 53012: free admission ($10 suggested donation), open Wed-Sat 10-4 and Sun 12-4; closed Jan 1 and Jan 6-17 for exhibition changeover.",
+  "assumptions_or_gaps": "The Jan 6-17 closure has no year printed; it sits after Nov 2026 entries so it almost certainly means 2027. Few open January days (Jan 2-3 and Jan 20-31).",
+  "confidence": "high",
+  "notes": "Editor: only ~14 open days in January 2027.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "cedarburg-public-library-winter-reading-program-2027",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "W63 N589 Hanover Ave.",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "hours_text": "Footer (holiday week): Sunday 12pm-4pm; Monday-Wednesday 9:30am-8pm; Thursday 'Closed New Years Eve'; Friday 'Closed New Year's Day'; Saturday 9:30am-4pm",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Mon-Wed (regular Thu/Fri hours not shown this week)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Cost not stated; adult track requires no registration",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "All ages: tracks for 0-5, 6-11, teens 12-18, adults",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Winter Reading Program 2027 - All Ages, January 2-February 28; adults submit paper 'Patron Pick Review Sheets' at the 2nd-floor Adult Services Desk for weekly $5 Fiddleheads gift card drawings (Mondays) and a gift-basket grand prize drawing March 1",
+  "promo_start": "2027-01-02",
+  "promo_end": "2027-02-28",
+  "official_url": "https://cedarburglibrary.org/events/winter-reading-program.php",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://cedarburglibrary.org/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text"
+    ],
+    "note": "Home page: W63 N589 Hanover Ave., Cedarburg, Wisconsin 53012; hours footer; Winter Reading Program 2027 banner; closed Dec 31/Jan 1."
+   },
+   {
+    "url": "https://cedarburglibrary.org/events/winter-reading-program.php",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "promo_start",
+     "promo_end",
+     "age_restriction",
+     "january_2027_special"
+    ],
+    "note": "Program page: 'Winter Reading Program 2027 - All Ages!', January 2-February 28, paper review sheets, prizes, grand prize drawing March 1."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Cedarburg Public Library, W63 N589 Hanover Ave., Cedarburg 53012, runs an all-ages Winter Reading Program Jan 2-Feb 28, 2027 with no registration for adults and weekly coffee gift-card drawings.",
+  "assumptions_or_gaps": "Regular Thursday/Friday hours not visible (holiday closures shown); program not explicitly labeled free.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "elm-grove-public-library-january-2027-programs",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "13600 Juneau Boulevard",
+  "city": "Elm Grove",
+  "zip": "53122",
+  "hours_text": "Calendar footer: Mon-Thu 10:00am-8:30pm; Fri-Sat closed; Sun closed (appears to reflect the Jan 1-2 holiday closure; regular Fri/Sat hours not confirmed)",
+  "open_after_8pm": true,
+  "latest_close_time": "8:30 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "First Friday Films: 'Free admission', 'no RSVP needed', 'Popcorn and water provided'; other programs show no cost",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "Adult-tagged: First Friday Films, Bruegel talk; Winter Reading Program all ages",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "First Friday Films: Pressure, Fri Jan 8, 2027, 1:00-3:00pm, O'Neill Room (adults, free); Bruegel's Seasonal Portrayals of Life, Tue Jan 12, 6:30-7:30pm (adults); Winter Reading Program begins Mon Jan 11 and runs to Mar 5, 2027 (all ages, paper trackers at circulation desk); library closed Jan 1-2",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://elmgrovewi.org/468/Library",
+  "menu_url": null,
+  "booking_url": "https://elmgrove.librarycalendar.com/events/upcoming",
+  "sources": [
+   {
+    "url": "https://elmgrovewi.org/468/Library",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Village library page: 13600 Juneau Boulevard, Elm Grove, WI 53122; Winter Reading Program 2027 and First Friday Films posters."
+   },
+   {
+    "url": "https://elmgrove.librarycalendar.com/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [],
+    "note": "Month view empty (JS)."
+   },
+   {
+    "url": "https://elmgrove.librarycalendar.com/events/upcoming",
+    "retrieved_at": "2026-12-30T08:52:00-06:00",
+    "supports": [
+     "january_2027_special",
+     "age_restriction"
+    ],
+    "note": "Upcoming list: full January 2027 program list with audiences; Winter Reading Program Jan 11-Mar 5."
+   },
+   {
+    "url": "https://elmgrove.librarycalendar.com/event/first-friday-films-pressure-1234",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "price_text",
+     "january_2027_special"
+    ],
+    "note": "Event page: Friday, January 8, 2027, 1:00-3:00pm, Adults, Free admission, no RSVP, popcorn and water."
+   },
+   {
+    "url": "https://elmgrove.librarycalendar.com/event/winter-reading-program-begins-1314",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "january_2027_special"
+    ],
+    "note": "Program page: 2027 Winter Reading Program, January 11-March 5, all ages, paper tracking, grand prize entries."
+   },
+   {
+    "url": "https://elmgrove.librarycalendar.com/",
+    "retrieved_at": "2026-12-30T08:56:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "Calendar footer hours."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Elm Grove Public Library, 13600 Juneau Blvd, Elm Grove 53122: free adult film Fri Jan 8, 2027 1-3pm, Bruegel art talk Tue Jan 12 6:30pm, and an all-ages Winter Reading Program Jan 11-Mar 5, 2027.",
+  "assumptions_or_gaps": "Regular weekend hours not confirmed (footer shows holiday-week closures).",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "fox-point-village-ice-rink",
+  "result": "PARTIAL",
+  "operating_status": "seasonal",
+  "address": "Rink address not published; Village Hall 7200 N Santa Monica Boulevard",
+  "city": "Fox Point",
+  "zip": "53217",
+  "hours_text": "When open: Monday-Friday 3:30pm-9:00pm; Saturday 10:00am-9:00pm; Sunday 12:00pm-9:00pm; season '~ late December-February (weather permitting)'",
+  "open_after_8pm": true,
+  "latest_close_time": "9:00 PM daily (when open)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Cost not stated",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "Hockey only on the west side in the designated hockey area; no age rule stated",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.villageoffoxpoint.com/377/Ice-Rink",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.villageoffoxpoint.com/377/Ice-Rink",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "hours_text",
+     "operating_status"
+    ],
+    "note": "Village rink page: '2026 - 2027 winter conditions are not yet cold enough to create safe ice'; hours when open; season late Dec-Feb weather permitting; rink notifications sign-up; no address, no fee statement."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Fox Point Village Ice Rink page is current for 2026-27 and says the rink is not yet open (ice not safe as of the page); when open it runs until 9 PM daily.",
+  "assumptions_or_gaps": "Rink street address, cost (presumably free but not stated), skate rentals and warming house not published. Opening date depends on weather.",
+  "confidence": "medium",
+  "notes": "Check rink status immediately before publication.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "franklin-public-library-january-2027-programs",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "9151 West Loomis Road",
+  "city": "Franklin",
+  "zip": "53132",
+  "hours_text": "Monday-Thursday 9am-8pm; Friday 9am-5pm; Saturday 9am-4pm; Sunday 1pm-4pm; closed Fri Jan 1, 2027",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "'Franklin Public Library events are free and open to the public, though registration is sometimes requested.'",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "Mixed; Teen Nerf Wars grades 6-12",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Color Club Tue Jan 5 6:00-7:30pm (CreateSpace); Classic Movie Matinee 'Gaslight' Thu Jan 7 1:00-3:00pm (Fadrow Room); Sewing with Barb Thu Jan 7 1:30-4:00pm; Meditation program Fri Jan 8 2pm CANCELLED; English Conversation Club Sat Jan 9 10:00-11:30am (calendar read through Jan 9 only)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.franklinpubliclibrary.org/",
+  "menu_url": null,
+  "booking_url": "https://www.franklinpubliclibrary.org/en-us/events/default.aspx",
+  "sources": [
+   {
+    "url": "https://www.franklinpubliclibrary.org/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text"
+    ],
+    "note": "Home page: 9151 West Loomis Road, Franklin, Wisconsin 53132; hours by day; closed 1/1/2027."
+   },
+   {
+    "url": "https://www.franklinpubliclibrary.org/en-us/events/default.aspx",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "january_2027_special",
+     "price_text"
+    ],
+    "note": "Events calendar: dated January 2027 programs through Jan 9 with rooms/times; 'events are free and open to the public'; Jan 8 Meditation marked CANCELLED."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Franklin Public Library, 9151 W Loomis Rd, Franklin 53132, lists free January 2027 programs (Color Club Jan 5, Gaslight matinee Jan 7, conversation club Jan 9); open to 8 PM Mon-Thu.",
+  "assumptions_or_gaps": "Calendar only visible through Jan 9; audience labels mostly absent; Jan 8 meditation program is cancelled.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "germantown-community-library-winter-reading-program-adult-pr",
+  "result": "PARTIAL",
+  "operating_status": "open",
+  "address": "N112W16957 Mequon Rd",
+  "city": "Germantown",
+  "zip": "53022",
+  "hours_text": "Monday-Thursday 9am-8pm; Friday 9am-5pm; Saturday 9am-4pm; Sunday not listed; closed 12/31/2026 and 01/01/2027",
+  "open_after_8pm": false,
+  "latest_close_time": "8:00 PM Mon-Thu",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Cost not stated for adult programs",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": "Adult Services listings",
+  "reservations_required": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "Adult Services page lists: 2 Go Kits: Clothespin Snowmen 01/02/2027; Fiber Arts Meet Up 01/06/2027; Evening Book Group 01/06/2027; What Are You Reading Book Group 01/07/2027; History Book Group 01/08/2027 (no times/costs shown). No Winter Reading Program found on the library's pages.",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.germantownlibrarywi.org/",
+  "menu_url": null,
+  "booking_url": "https://germantownlibrarywi.events.mylibrary.digital/",
+  "sources": [
+   {
+    "url": "https://www.germantownlibrarywi.org/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text"
+    ],
+    "note": "Home page: N112W16957 Mequon Rd, Germantown, WI 53022; hours; closures 12/31 and 1/1; January items listed without times."
+   },
+   {
+    "url": "https://germantownlibrarywi.events.mylibrary.digital/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [],
+    "note": "Events calendar returned HTTP 403."
+   },
+   {
+    "url": "https://germantownlibrarywi.org/about-the-library/hours-and-closed-dates/",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "hours_text"
+    ],
+    "note": "Hours page: Mon-Thu 9-8, Fri 9-5, Sat 9-4; closed Dec 31 and Jan 1."
+   },
+   {
+    "url": "https://germantownlibrarywi.org/adult-services/",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "january_2027_special"
+    ],
+    "note": "Adult Services: five January 2027 adult program dates with event links (no times/costs); no Winter Reading Program text."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Packet names a 'Winter Reading Program'; none appears on the library's home, hours or adult-services pages (events calendar blocked, so absence is unproven)",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Germantown Community Library, N112W16957 Mequon Rd, Germantown 53022, lists adult book groups and a fiber arts meet-up Jan 6-8, 2027; open to 8 PM Mon-Thu.",
+  "assumptions_or_gaps": "Program times, costs and registration not readable (calendar 403); Winter Reading Program not confirmed.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "germantown-village-parks-kinderberg-park-sledding-hill-spass",
+  "result": "PARTIAL",
+  "operating_status": "unknown",
+  "address": "Kinderberg (Children's Hill) Park: N104 W14942 Donges Bay Road; Spassland (Play Land) Park: W160 N10000 Colonial Drive (dead-end of Colonial Drive near County Line School)",
+  "city": "Germantown",
+  "zip": "53022",
+  "hours_text": "Park hours not published (only Park & Rec office hours Mon-Fri 8:00-4:30)",
+  "open_after_8pm": null,
+  "latest_close_time": null,
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "No fee stated",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.germantownwi.gov/Facilities/Facility/Details/Kinderberg-Park-6",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.germantownwi.gov/220/Recreation-Guide",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [],
+    "note": "Recreation Guide page: links to PDFs and registration site; no park detail."
+   },
+   {
+    "url": "https://www.germantownwi.gov/Facilities/Facility/Details/Kinderberg-Park-6",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "address",
+     "offering_confirmed"
+    ],
+    "note": "Facility page: Kinderberg (Children's Hill) Park, N104 W14942 Donges Bay Road, Germantown, WI 53022; 23 acres; amenities include 'sledding hill'; no hours/fees/season status."
+   },
+   {
+    "url": "https://www.germantownwi.gov/Facilities/Facility/Details/Spassland-Park-11",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "address"
+    ],
+    "note": "Facility page: Spassland Park, W160 N10000 Colonial Drive, Germantown, WI 53022; 20 acres; amenities list does NOT include ice skating, warming house or lights."
+   },
+   {
+    "url": "https://www.germantownwi.gov/DocumentCenter/View/11835/2026-Germantown-Park-and-Rec-Winter-Spring-color",
+    "retrieved_at": "2026-12-30T08:54:00-06:00",
+    "supports": [
+     "offering_confirmed"
+    ],
+    "note": "'2027 RECREATION GUIDE' PDF (text extracted): Kinderberg Park 'Located on Donges Bay Road east of Pilgrim Road ... sledding hill'; Spassland Park 'Dead-end of Colonial Drive near County Line School ... ice skating'; no rink hours, lights, status or fees."
+   }
+  ],
+  "contradictions": [
+   {
+    "what": "Spassland Park facility page omits ice skating; the 2027 Recreation Guide PDF lists 'ice skating' among its features",
+    "material": false
+   }
+  ],
+  "confirmed_facts": "Village of Germantown publishes a sledding hill at Kinderberg Park (N104 W14942 Donges Bay Rd) and, in its 2027 Recreation Guide, ice skating at Spassland Park (W160 N10000 Colonial Dr).",
+  "assumptions_or_gaps": "No rink status, hours, lighting, warming house, 2026-27 season dates or fee statements found anywhere on village pages.",
+  "confidence": "low",
+  "notes": "Call Park & Rec (262-250-4710) for rink status before listing.",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "kletzsch-park-sledding-hill",
+  "result": "CONFIRMED",
+  "operating_status": "seasonal",
+  "address": "6560 N Milw. River Pkwy.",
+  "city": null,
+  "zip": null,
+  "hours_text": "Daytime-only designated sledding hill (not lit); 'when conditions allow'",
+  "open_after_8pm": false,
+  "latest_close_time": "dusk (daytime-only hill)",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "No fee stated",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://county.milwaukee.gov/EN/Parks/Experiences/In-the-Snow",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://county.milwaukee.gov/EN/Parks/Experiences/In-the-Snow",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "offering_confirmed",
+     "hours_text"
+    ],
+    "note": "County 'In the Snow' page lists Kletzsch Park, 6560 N Milw. River Pkwy., among daytime-only designated sledding hills; lit hills are only Currie and Humboldt; no fees stated."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Milwaukee County Parks lists Kletzsch Park, 6560 N Milwaukee River Pkwy, as a daytime-only designated sledding hill, conditions permitting.",
+  "assumptions_or_gaps": "City (Glendale) and ZIP not printed on the county page; no 'free' statement; snow-dependent.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "boerner-botanical-gardens-off-season-whitnall-park",
+  "result": "CONFIRMED",
+  "operating_status": "seasonal",
+  "address": "9400 Boerner Dr",
+  "city": "Hales Corners",
+  "zip": "53130",
+  "hours_text": "Garden Off-Season (Nov 1-April 30): Monday-Friday 9 a.m.-3 p.m.; Saturday and Sunday closed; Garden House locked one hour before closing. Whitnall Park: sledding hill near the clubhouse (6751 S. 92nd St.), daytime only; XC ski/snowshoe rentals at Whitnall Park Clubhouse Sat-Sun 10 a.m.-5 p.m. when trails open (fire and hot chocolate)",
+  "open_after_8pm": false,
+  "latest_close_time": "3:00 PM Mon-Fri (gardens); 5:00 PM Sat-Sun (Whitnall clubhouse rentals)",
+  "offering_confirmed": true,
+  "na_drinks": [
+   {
+    "name": "Hot chocolate at Whitnall Park Clubhouse (weekends when trails open)",
+    "price": null,
+    "menu_label": null,
+    "abv_statement": null,
+    "possible_alcohol_ingredients": []
+   }
+  ],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Admission prices are listed only for May 1-Oct 31 (adult $9 resident/$10 non-resident etc.); no off-season admission stated; Whitnall sledding/trails no fee stated; rental prices not listed",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://county.milwaukee.gov/EN/Parks/Explore/Boerner-Botanical-Gardens",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://county.milwaukee.gov/EN/Parks/Explore/Boerner-Botanical-Gardens",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Boerner page: 9400 Boerner Dr, Hales Corners, WI 53130; off-season hours Mon-Fri 9-3, weekends closed; admission table marked May 1-Oct 31 only; alcohol permit only for rentals."
+   },
+   {
+    "url": "https://county.milwaukee.gov/EN/Parks/Experiences/In-the-Snow",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "hours_text",
+     "na_drinks"
+    ],
+    "note": "In the Snow page: Whitnall Park sledding hill near the clubhouse, 6751 S. 92nd St. (daytime only); XC ski/snowshoe at Whitnall Park Golf Course; rentals Sat-Sun 10-5 at the clubhouse with fire and hot chocolate."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Boerner Botanical Gardens (9400 Boerner Dr, Hales Corners 53130) is in off-season through April 30: open Mon-Fri 9-3, closed weekends; adjacent Whitnall Park offers a daytime sledding hill and weekend ski/snowshoe rentals with hot chocolate at the clubhouse when trails are open.",
+  "assumptions_or_gaps": "Off-season admission (free or not) is not stated; rental prices not listed; conditions-dependent.",
+  "confidence": "medium",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "kenosha-harbormarket-indoor-winter-market",
+  "result": "CONFIRMED",
+  "operating_status": "seasonal",
+  "address": "Reuther High School Gymnasium, 913-57th St",
+  "city": "Kenosha",
+  "zip": null,
+  "hours_text": "Indoor season 2026-27: 'Jan 9 - April 17', Saturdays 9am-1pm",
+  "open_after_8pm": false,
+  "latest_close_time": "1:00 PM Saturdays",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Admission not stated",
+  "min_price_usd": null,
+  "max_price_usd": null,
+  "pricing_basis": null,
+  "age_restriction": null,
+  "reservations_required": false,
+  "date": "2027-01-09",
+  "start_time": "09:00",
+  "end_time": "13:00",
+  "availability_status": "open",
+  "january_2027_special": "Indoor market Saturdays Jan 9, 16, 23, 30 (season Jan 9-Apr 17); check Facebook on inclement-weather days",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.kenoshaharbormarket.com/",
+  "menu_url": null,
+  "booking_url": null,
+  "sources": [
+   {
+    "url": "https://www.kenoshaharbormarket.com/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "hours_text",
+     "address",
+     "date"
+    ],
+    "note": "Home page: 2026-27 indoor season 'Jan 9 - April 17', Saturdays 9am-1pm, Reuther High School Gymnasium, 913-57th St Kenosha; phone 262-914-1252."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Kenosha HarborMarket's 2026-27 indoor season runs Saturdays 9am-1pm from Jan 9 to April 17 at Reuther High School gym, 913 57th St, Kenosha.",
+  "assumptions_or_gaps": "Year not printed beside the dates, but the '2026-27 season' label and Saturday weekdays (Jan 9 and Apr 17, 2027) match. Admission and ZIP not stated.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ },
+ {
+  "id": "mequon-nature-preserve",
+  "result": "CONFIRMED",
+  "operating_status": "open",
+  "address": "8200 W. County Line Road",
+  "city": "Mequon",
+  "zip": "53097",
+  "hours_text": "Trails 'Sunup to sundown, 365 days a year'; Education Center Mon-Fri 10am-2pm November-March",
+  "open_after_8pm": false,
+  "latest_close_time": "sundown",
+  "offering_confirmed": true,
+  "na_drinks": [],
+  "na_beer_brands": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "offering_contains_alcohol": false,
+  "thc_or_cbd": false,
+  "price_text": "Free admission",
+  "min_price_usd": 0,
+  "max_price_usd": 0,
+  "pricing_basis": "free",
+  "age_restriction": "Dogs welcome on leash",
+  "reservations_required": false,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "availability_status": null,
+  "january_2027_special": "No January 2027 programs listed; Craft and Storytime 'one Friday a month at 10:00am' (no dates); free all-terrain wheelchairs incl. winter ski attachments",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://mequonnaturepreserve.org/",
+  "menu_url": null,
+  "booking_url": "https://mequonnaturepreserve.org/nature-programs/nature-events-mequon/",
+  "sources": [
+   {
+    "url": "https://mequonnaturepreserve.org/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "address",
+     "hours_text",
+     "price_text"
+    ],
+    "note": "Home page: 8200 W. County Line Road, Mequon, WI 53097; trails sunup to sundown daily; Education Center winter hours; free; dogs leashed; no snowshoe rentals mentioned."
+   },
+   {
+    "url": "https://mequonnaturepreserve.org/nature-programs/nature-events-mequon/",
+    "retrieved_at": "2026-12-30T08:49:00-06:00",
+    "supports": [
+     "january_2027_special"
+    ],
+    "note": "Events page: next dated program is Sugar Maple Tapping Sat Feb 27; no January 2027 events."
+   }
+  ],
+  "contradictions": [],
+  "confirmed_facts": "Mequon Nature Preserve, 8200 W. County Line Rd, Mequon 53097: free trails open sunup to sundown year-round; Education Center weekdays 10-2 in winter.",
+  "assumptions_or_gaps": "No snowshoe rental offering and no January 2027 dated programs on the site.",
+  "confidence": "high",
+  "notes": "",
+  "verified_at": "2026-12-30T08:58:00-06:00"
+ }
+]

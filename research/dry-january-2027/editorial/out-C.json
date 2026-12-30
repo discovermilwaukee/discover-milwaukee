@@ -1,0 +1,1212 @@
+[
+ {
+  "id": "lakefront-brewery",
+  "name": "Lakefront Brewery",
+  "venue": null,
+  "categoryLabel": "Brewery",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Thu. 3 to 9 p.m.; Fri. and Sat. 11 a.m. to 9 p.m.; Sun. 11 a.m. to 5 p.m.",
+  "description": "Lakefront brews three non-alcoholic beers of its own and keeps them on the year-round list: Extended Play pale ale, Eastside Dark and Riverwest Stein amber, each stated under 0.5% ABV. The Beer Hall on Commerce Street runs counter service with a Friday fish fry from 4 to 9 p.m., and minors are welcome with a parent or guardian. Full bar; whether the NA beers pour on draft in the hall is not posted, so ask.",
+  "featured": "Extended Play NA pale ale, Eastside Dark NA or Riverwest Stein NA amber, each stated under 0.5% ABV.",
+  "price": "NA beer prices not posted; brewery tour $15 Mon. to Thu., $18 Fri. to Sun., kids under 13 free",
+  "duration": null,
+  "age": "21+ with valid ID, or under the supervision of a parent or legal guardian",
+  "included": null,
+  "reservations": "Walk-in for the Beer Hall; tour tickets on Etix",
+  "alcoholNote": "Full bar; NA beers on the house beer list. THC drinks are also sold; they are not listed here.",
+  "naOptions": [
+   {
+    "name": "Extended Play NA",
+    "price": null,
+    "note": "Pale ale near beer; <0.5%",
+    "abv": "trace"
+   },
+   {
+    "name": "Eastside Dark NA",
+    "price": null,
+    "note": "Dark near beer; <0.5%",
+    "abv": "trace"
+   },
+   {
+    "name": "Riverwest Stein NA",
+    "price": null,
+    "note": "Amber near beer; <0.5%",
+    "abv": "trace"
+   },
+   {
+    "name": "Box of Cans NA (variety pack)",
+    "price": null,
+    "note": "Variety pack; ABV not stated",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": [
+   "Lakefront Extended Play NA",
+   "Lakefront Eastside Dark NA",
+   "Lakefront Riverwest Stein NA"
+  ],
+  "goodFor": [
+   "House NA beer",
+   "Families",
+   "Brewery tour",
+   "Friday fish fry"
+  ],
+  "tip": "Closed Fri., Jan. 1; New Year's Eve runs a limited menu 11 a.m. to 2 p.m. Whether NA beer pours on draft in the Beer Hall is not posted.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Tickets"
+  }
+ },
+ {
+  "id": "mobcraft-beer",
+  "name": "MobCraft Beer",
+  "venue": null,
+  "categoryLabel": "Brewery",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Thu. 11 a.m. to 10 p.m.; Fri. and Sat. 11 a.m. to 11 p.m.; Sun. 11 a.m. to 7 p.m.",
+  "description": "MobCraft's Walker's Point taproom is running an expanded dry January menu and hosts NA Fest on Sat., Jan. 9. Doors open at 11 a.m.; a free non-alcoholic sampling runs noon to 3 p.m. with Central Waters Mudpuppy Porter NA, Go Brewing, Eagle Park sours, Guinness 0 and SANS Junipre, followed by NA floats with Purple Door vanilla ice cream, a Bootlegger's Lounge mocktail pop-up, live music and a free swing dance lesson at 5:30 p.m. Full bar, with craft pizzas and snacks.",
+  "featured": "An NA float with Purple Door vanilla, or a Junipre & Tonic or Lavender Collins from the Bootlegger's Lounge pop-up.",
+  "price": "NA Fest sampling free, noon to 3 p.m.; taproom NA menu prices not published",
+  "duration": null,
+  "age": "Not stated; the website has a legal-drinking-age gate",
+  "included": null,
+  "reservations": "Walk-in; NA Fest details on the event page",
+  "alcoholNote": "Full bar; NA drinks are on the taproom menu, with an expanded dry January list",
+  "naOptions": [
+   {
+    "name": "Central Waters Mudpuppy Porter NA",
+    "price": "free sampling 12-3pm",
+    "note": "NA Fest Jan. 9 sampling; also served as a float",
+    "abv": "unknown"
+   },
+   {
+    "name": "Go Brewing Sunshine State Tropical IPA NA",
+    "price": "free sampling 12-3pm",
+    "note": "NA Fest Jan. 9 sampling; also served as a float",
+    "abv": "unknown"
+   },
+   {
+    "name": "Eagle Park New School Sour: Berry NA",
+    "price": "free sampling 12-3pm",
+    "note": "NA Fest Jan. 9 sampling; also served as a float",
+    "abv": "unknown"
+   },
+   {
+    "name": "Guinness 0%",
+    "price": "free sampling 12-3pm",
+    "note": "NA Fest Jan. 9 sampling; also served as a float",
+    "abv": "unknown"
+   },
+   {
+    "name": "Great Lakes Distillery SANS Junipre",
+    "price": "free sampling 12-3pm",
+    "note": "NA spirit; base of the Bootlegger's Lounge NA cocktails",
+    "abv": "unknown"
+   },
+   {
+    "name": "Junipre & Tonic",
+    "price": null,
+    "note": "NA cocktail at the Bootlegger's Lounge pop-up, Jan. 9",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": [
+   "Central Waters Mudpuppy Porter NA",
+   "Go Brewing",
+   "Eagle Park New School Sour",
+   "Eagle Park Solid State",
+   "Guinness 0%"
+  ],
+  "goodFor": [
+   "Dry January event",
+   "NA samples",
+   "NA floats",
+   "Live music"
+  ],
+  "tip": "NA Fest is one day, Sat., Jan. 9, and the free sampling ends at 3 p.m. The kitchen closes an hour before the taproom.",
+  "statusLabel": "NA Fest Sat., Jan. 9",
+  "special": {
+   "text": "MobCraft NA Fest, Sat., Jan. 9: doors 11 a.m., free NA sampling noon to 3 p.m., Bootlegger's Lounge mocktail pop-up, live music 1 to 9:30 p.m., swing lesson 5:30 p.m."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "broken-bat-brewing-co",
+  "name": "Broken Bat Brewing Co.",
+  "venue": null,
+  "categoryLabel": "Brewery",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Thu. 3 to 10 p.m.; Fri. and Sat. noon to 10 p.m.; Sun. noon to 7 p.m.",
+  "description": "Broken Bat, the baseball-themed brewery in Walker's Point, keeps two of its own non-alcoholic beers on tap: On An Island, a Bohemian lager, and Beach Ball, a pineapple milkshake IPA, both stated under 0.5% ABV. Its Sunday Hop lemon-lime Citra hop water is 0.0% ABV and sold in 12-ounce cans, single or in a to-go pack. Full bar; no drink prices are posted online.",
+  "featured": "On An Island NA Bohemian lager or Beach Ball NA pineapple milkshake IPA on draft; Sunday Hop hop water in cans at 0.0%.",
+  "price": null,
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in; wiffle ball field reservations online",
+  "alcoholNote": "Full bar; the two NA beers pour alongside the regular tap list",
+  "naOptions": [
+   {
+    "name": "On An Island Non-Alcoholic",
+    "price": null,
+    "note": "Bohemian lager; on tap; < 0.5% ABV",
+    "abv": "trace"
+   },
+   {
+    "name": "Beach Ball Non-Alcoholic",
+    "price": null,
+    "note": "Pineapple milkshake IPA; on tap; < 0.5% ABV",
+    "abv": "trace"
+   },
+   {
+    "name": "Sunday Hop Lemon/Lime Citra",
+    "price": null,
+    "note": "Sparkling hop water; 0.0% ABV; 12 oz can or to-go pack",
+    "abv": "zero"
+   }
+  ],
+  "naBeer": [
+   "Broken Bat On An Island NA",
+   "Broken Bat Beach Ball NA",
+   "Broken Bat Sunday Hop hop water"
+  ],
+  "goodFor": [
+   "House NA on draft",
+   "Hop water",
+   "Baseball theme",
+   "Open till 10 p.m."
+  ],
+  "tip": "No drink prices are posted online and the live tap list does not load; ask what NA is pouring when you arrive.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Reserve"
+  }
+ },
+ {
+  "id": "black-husky-brewing",
+  "name": "Black Husky Brewing",
+  "venue": null,
+  "categoryLabel": "Brewery",
+  "dateLabel": null,
+  "time": null,
+  "hours": null,
+  "description": "Black Husky's Riverwest taproom carries eight guest non-alcoholic beers, the largest NA beer list at a Milwaukee brewery: Bitburger 0.0 pils, Einbecker, Guinness 0, Stella, La Trappe Nillis, Delirium Delirio and Na Chouffe at $6.50 each, plus Go Brewing in assorted varieties at $5.50. Soda and flavored sparkling water are $2.25 and a kiddie cocktail of Sprite and grenadine is $5. Full bar; taproom hours are not posted online.",
+  "featured": "La Trappe Nillis or Na Chouffe for a Belgian-style NA at $6.50; Go Brewing is $5.50.",
+  "price": "NA beers $5.50 to $6.50; soda and sparkling water $2.25; kiddie cocktail $5",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in",
+  "alcoholNote": "Full bar; NA beers listed under Other Drinks. THC seltzers are also sold; they are not listed here.",
+  "naOptions": [
+   {
+    "name": "Bitburger 0.0 Pils",
+    "price": "$6.50",
+    "note": null,
+    "abv": "unknown"
+   },
+   {
+    "name": "Delirium Delirio",
+    "price": "$6.50",
+    "note": null,
+    "abv": "unknown"
+   },
+   {
+    "name": "La Trappe Nillis",
+    "price": "$6.50",
+    "note": null,
+    "abv": "unknown"
+   },
+   {
+    "name": "Na Chouffe Belgian",
+    "price": "$6.50",
+    "note": null,
+    "abv": "unknown"
+   },
+   {
+    "name": "Guinness 0",
+    "price": "$6.50",
+    "note": null,
+    "abv": "unknown"
+   },
+   {
+    "name": "GO Brewing NA",
+    "price": "$5.50",
+    "note": "Assorted varieties",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": [
+   "Bitburger 0.0",
+   "Delirium Delirio",
+   "Einbecker NA",
+   "Guinness 0",
+   "La Trappe Nillis",
+   "Na Chouffe"
+  ],
+  "goodFor": [
+   "Eight NA beers",
+   "Belgian/German NA",
+   "Riverwest"
+  ],
+  "tip": "Taproom hours are not posted on the website; call or check before you go.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "amorphic-beer",
+  "name": "Amorphic Beer",
+  "venue": null,
+  "categoryLabel": "Brewery",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Thu. 4 to 10 p.m.; Fri. 3 to 10 p.m.; Sat. noon to 10 p.m.; Sun. noon to 8 p.m.",
+  "description": "Amorphic's Riverwest taproom prints a Sans Alcool section on its menu: Untitled Art NA Italian pils or juicy IPA at $5, Island City kombucha at $5, Sprecher sodas and sparkling water at $3, and $1 juice boxes. The space calls itself family friendly, with kids and pets welcome, and opens early at 11 a.m. on Riverwest Winter Farmers Market days. Full bar; the taproom is closed Jan. 1.",
+  "featured": "Untitled Art NA Italian pils or juicy IPA, $5 a can; Island City kombucha is also $5.",
+  "price": "$1 to $5 per drink",
+  "duration": null,
+  "age": "No age limit stated; family friendly, kids and pets welcome",
+  "included": null,
+  "reservations": "Walk-in",
+  "alcoholNote": "Full bar; the Sans Alcool section sits on the main menu",
+  "naOptions": [
+   {
+    "name": "Untitled Art NA Italian Pils or Juicy IPA",
+    "price": "$5",
+    "note": "Wisconsin-made canned NA beer; ABV not printed on the menu",
+    "abv": "unknown"
+   },
+   {
+    "name": "Island City Kombucha",
+    "price": "$5",
+    "note": "ABV not stated",
+    "abv": "unknown"
+   },
+   {
+    "name": "Sprecher Sodas",
+    "price": "$3",
+    "note": null,
+    "abv": "unknown"
+   },
+   {
+    "name": "Sparkling water",
+    "price": "$3",
+    "note": null,
+    "abv": "unknown"
+   },
+   {
+    "name": "100% Juice Boxes",
+    "price": "$1",
+    "note": "Kid-friendly",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": [
+   "Untitled Art FLVR! NA Italian Pils",
+   "Untitled Art FLVR! NA Juicy IPA"
+  ],
+  "goodFor": [
+   "Families",
+   "Wisconsin NA beer",
+   "Kombucha",
+   "Farmers market days"
+  ],
+  "tip": "Closed Fri., Jan. 1. On Riverwest Winter Farmers Market days the taproom opens at 11 a.m.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Shop"
+  }
+ },
+ {
+  "id": "dead-bird-brewing-company",
+  "name": "Dead Bird Brewing Company",
+  "venue": null,
+  "categoryLabel": "Brewery",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Wed. to Fri. 3 to 9 p.m.; Sat. noon to 9 p.m.; Sun. noon to 6 p.m.",
+  "description": "Dead Bird, a vegan brewery on Dr. William Finlayson Street, builds its non-alc list like a cocktail menu: a house butterbeer soda with homemade butterscotch and sweet foam, a Blueberry Smash of blueberry rooibos tea and blackberry compote, a Berry Mule with Rishi berry compote and spicy ginger beer, and a Ginger Snap with clove, cinnamon, vanilla and cold foam, each $6. A Shirley Temple is $5. Full bar; there is no NA beer on the list.",
+  "featured": "Butterbeer soda or the Berry Mule with Rishi berry compote and spicy ginger beer, $6 each.",
+  "price": "$5 to $6 per drink",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in",
+  "alcoholNote": "Full bar; the non-alc options sit on the cocktail menu, with no NA beer listed",
+  "naOptions": [
+   {
+    "name": "Butterbeer soda",
+    "price": "$6",
+    "note": "Homemade butterscotch soda with sweet foam topping",
+    "abv": "unknown"
+   },
+   {
+    "name": "Blueberry Smash",
+    "price": "$6",
+    "note": "Blueberry rooibos tea with blackberry compote",
+    "abv": "unknown"
+   },
+   {
+    "name": "Berry Mule",
+    "price": "$6",
+    "note": "Rishi berry compote, spicy ginger beer; a mocktail vodka mule",
+    "abv": "unknown"
+   },
+   {
+    "name": "Ginger Snap",
+    "price": "$6",
+    "note": "Ginger, clove, cinnamon, vanilla, cold foam, cherry",
+    "abv": "unknown"
+   },
+   {
+    "name": "Shirley Temple",
+    "price": "$5",
+    "note": "Seltzer with citrus syrup and grenadine",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": null,
+  "goodFor": [
+   "House craft soda",
+   "Mocktails",
+   "Vegan brewery"
+  ],
+  "tip": "Open Wednesday through Sunday only; no NA beer or hop water is on the menu, so come for the sodas and mocktails.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "pilot-project-brewing-milwaukee",
+  "name": "Pilot Project Brewing",
+  "venue": null,
+  "categoryLabel": "Brewery",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Sun. brunch 10 a.m. to 4 p.m.; Mon. to Thu. 4 to 10 p.m.; Fri. and Sat. 11 a.m. to 10:30 p.m.",
+  "description": "Pilot Project's Westown taproom, in the former Milwaukee Brewing Co. building, publishes a full zero-proof menu. Its Years NA line of pale ale, pilsner and Belgian wit is stated under 0.5% ABV at $7 a can, or $10 for a six-pack to go; Spritzi espresso sodas are $6 and An Occasional Spritz, built on Occasion N/A rosé with cranberry and lemon, is $9. Full kitchen with Sunday brunch; kids of all ages are welcome.",
+  "featured": "A Years NA pale ale or pilsner at $7, or An Occasional Spritz with Occasion N/A rosé, cranberry and lemon for $9.",
+  "price": "$4 to $9 per drink; Years NA six-pack to go $10",
+  "duration": null,
+  "age": "Kids of all ages welcome; only adults 21+ with valid ID are served alcohol",
+  "included": null,
+  "reservations": "Reserve on SevenRooms",
+  "alcoholNote": "Full bar; a dedicated zero-proof menu covers NA beer, an NA wine spritz and sodas",
+  "naOptions": [
+   {
+    "name": "Years NA Pale Ale",
+    "price": "$7 12oz can for here; $10 6-pack to-go",
+    "note": "House NA line; <0.5%",
+    "abv": "trace"
+   },
+   {
+    "name": "Years NA Pilsner",
+    "price": "$7 12oz can for here; $10 6-pack to-go",
+    "note": "House NA line; <0.5%",
+    "abv": "trace"
+   },
+   {
+    "name": "Years NA Belgian Wit",
+    "price": "$7 12oz can for here; $10 6-pack to-go",
+    "note": "House NA line; <0.5%",
+    "abv": "trace"
+   },
+   {
+    "name": "An Occasional Spritz",
+    "price": "$9",
+    "note": "Occasion N/A rosé, cranberry, lemon, simple syrup, splash of OJ",
+    "abv": "unknown"
+   },
+   {
+    "name": "Spritzi Original Espresso",
+    "price": "$6",
+    "note": "Espresso and tonic water",
+    "abv": "unknown"
+   },
+   {
+    "name": "Sprecher Root Beer",
+    "price": "$6",
+    "note": "16 oz bottle",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": [
+   "Years NA Pale Ale",
+   "Years NA Pilsner",
+   "Years NA Belgian Wit"
+  ],
+  "goodFor": [
+   "Zero-proof menu",
+   "NA six-packs to go",
+   "Sunday brunch",
+   "Families"
+  ],
+  "tip": "The kitchen closes an hour before the taproom; Sunday is brunch only, 10 a.m. to 4 p.m.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Reserve"
+  }
+ },
+ {
+  "id": "sprecher-brewing-co-taproom-gift-shop",
+  "name": "Sprecher Brewing Co. Taproom",
+  "venue": null,
+  "categoryLabel": "Brewery taproom",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. and Sun. 11 a.m. to 7 p.m.; Wed. and Thu. to 8 p.m.; Fri. and Sat. to 9 p.m.; closed Tue.",
+  "description": "Sprecher brews no non-alcoholic beer; the dry pick at its Glendale taproom is the soft root beer and the rotating craft sodas on tap. The family brewery tour includes unlimited soda samples for all ages and four beer samples for adults 21 and over, at $16 for adults and $10 for minors, $18 and $12 on Saturdays, with children under 5 free. Sprecher Hard Root Beer, also poured here, is 5% ABV and is not a dry option.",
+  "featured": "A soft root beer on tap or a flight of craft sodas; the Hard Root Beer at 5% ABV is a different drink.",
+  "price": "Taproom soda prices not posted; tour $16 adults, $10 minors ($18 and $12 Sat.), under 5 free; tasting $12 adults, $8 minors",
+  "duration": null,
+  "age": "No unaccompanied minors; tour pricing splits at 21",
+  "included": null,
+  "reservations": "Walk-in taproom; tour details on the brewery tour page",
+  "alcoholNote": "Full bar; sodas are the non-alcoholic option. Sprecher Hard Root Beer is 5% ABV and is not an NA drink.",
+  "naOptions": [
+   {
+    "name": "Sprecher craft sodas on tap",
+    "price": null,
+    "note": "Rotating; root beer and specialty flavors; unlimited samples on tour",
+    "abv": "unknown"
+   },
+   {
+    "name": "Sprecher Root Beer (soft)",
+    "price": null,
+    "note": "16 oz bottles; the non-alcoholic root beer, not the 5% hard version",
+    "abv": "unknown"
+   },
+   {
+    "name": "Specialty sodas",
+    "price": null,
+    "note": "Cream Soda, Cherry Cola, Orange Dream, Cranberry Ginger Ale and more",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": null,
+  "goodFor": [
+   "Families",
+   "Craft soda flights",
+   "Brewery tour",
+   "Gift shop"
+  ],
+  "tip": "The taproom is closed Tuesdays, though the gift shop is open; the kitchen closes an hour before the taproom.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Book"
+  }
+ },
+ {
+  "id": "the-explorium-brewpub-third-ward-greendale-wauwatosa",
+  "name": "The Explorium Brewpub",
+  "venue": null,
+  "categoryLabel": "Brewpub",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Sun. 11 a.m. to 9 p.m.; Mon. to Thu. 11 a.m. to 10 p.m.; Fri. and Sat. 11 a.m. to 11 p.m.",
+  "description": "Explorium runs three brewpubs, in the Third Ward, Greendale and Wauwatosa, and its Dry January line is that the zero-proof menu is a full menu, not a corner of one. Six $8 non-alcoholic cocktails include the Re-Fashion, a Wisconsin old fashioned with cranberry standing in for brandy, a No-Jito and a Cranberry Ginger Fizz, and house-made root beer anchors a $7 float. Full brewpub kitchen with kids meals; open Jan. 1 from 11 a.m. to 10 p.m.",
+  "featured": "The Re-Fashion, a Wisconsin old fashioned with cranberry in place of brandy, or the No-Jito, $8 each; house root beer float $7.",
+  "price": "NA cocktails $8; root beer float $6.50 to $7",
+  "duration": null,
+  "age": "No age limit stated; kids' menu offered",
+  "included": null,
+  "reservations": "Reserve online",
+  "alcoholNote": "Full bar; NA cocktails are on the cocktail menu and NA beer is on the tap list",
+  "naOptions": [
+   {
+    "name": "Re-Fashion",
+    "price": "$8",
+    "note": "Wisconsin old fashioned with the brandy replaced by cranberry",
+    "abv": "unknown"
+   },
+   {
+    "name": "No-Jito",
+    "price": "$8",
+    "note": "Muddled lime and mint, topped with club soda",
+    "abv": "unknown"
+   },
+   {
+    "name": "Cranberry Ginger Fizz",
+    "price": "$8",
+    "note": "Cranberry, ginger ale, lime",
+    "abv": "unknown"
+   },
+   {
+    "name": "The Llama",
+    "price": "$8",
+    "note": "Lime, club soda, ginger beer",
+    "abv": "unknown"
+   },
+   {
+    "name": "Pina Colada",
+    "price": "$8",
+    "note": "Pineapple and coconut flavors",
+    "abv": "unknown"
+   },
+   {
+    "name": "Root Beer Float",
+    "price": "$6.5 (Kids Meal) / $7 (BYO Float)",
+    "note": "House-made root beer; BYO float $7, kids meal $6.50",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": null,
+  "goodFor": [
+   "Families",
+   "Zero-proof cocktails",
+   "House root beer",
+   "Three locations"
+  ],
+  "tip": "Open New Year's Day, Fri., Jan. 1, 11 a.m. to 10 p.m. The $8 NA list was read from the Third Ward menu; ask at Greendale or Wauwatosa.",
+  "statusLabel": null,
+  "special": {
+   "text": "Dry January zero-proof menu at all three bars. Ticketed dinners: Winter Wonderland Thu., Jan. 21, Third Ward, $49; 10th Anniversary Tue., Jan. 26, Greendale, $85."
+  },
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Reserve"
+  }
+ },
+ {
+  "id": "water-street-brewery",
+  "name": "Water Street Brewery",
+  "venue": null,
+  "categoryLabel": "Brewpub",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Grafton, Delafield, Oak Creek: Tue. to Sun. 11 a.m. to 10 p.m.",
+  "description": "Water Street Brewery is a brewpub group with dining rooms in Grafton, Delafield and Oak Creek plus the downtown Brewery on Water Street, and its dry options lean on the house draft-style root beer: $3 with a free refill, $5.50 as a float, or $7 as a WSB Butter Beer with house-made butterscotch and whipped cream. Heineken 0.0 is the one NA beer at $5. Full bar and full brewpub menu; the drink menu read online is Grafton's.",
+  "featured": "House root beer, $3 with a free refill, or the WSB Butter Beer with house butterscotch and whipped cream, $7; Heineken 0.0 is $5.",
+  "price": "$2.95 to $7 per drink",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Reserve online",
+  "alcoholNote": "Full bar; one NA beer. A THC/CBD seltzer marked N/A is also on the menu; it is not listed here.",
+  "naOptions": [
+   {
+    "name": "Water Street Brewery Root Beer",
+    "price": "$3.00",
+    "note": "Draft-style house root beer; one free refill",
+    "abv": "unknown"
+   },
+   {
+    "name": "Heineken 0.0",
+    "price": "$5.00",
+    "note": "The only NA beer on the menu",
+    "abv": "unknown"
+   },
+   {
+    "name": "WSB Butter Beer",
+    "price": "$7.00",
+    "note": "House-made butterscotch, WSB root beer, whipped cream",
+    "abv": "unknown"
+   },
+   {
+    "name": "Root Beer Float",
+    "price": "$5.50",
+    "note": "WSB root beer and ice cream",
+    "abv": "unknown"
+   },
+   {
+    "name": "Soda",
+    "price": "$2.95",
+    "note": "Coke, Diet Coke, Sprite, ginger ale, Vitamin Water; free refills",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": [
+   "Heineken 0.0"
+  ],
+  "goodFor": [
+   "House root beer",
+   "Suburban brewpub",
+   "Full menu"
+  ],
+  "tip": "Menus vary by location and the drink list read was Grafton's; Monday hours are not posted, and the downtown Brewery keeps later bar hours.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Reserve"
+  }
+ },
+ {
+  "id": "untitled-art-flvr-non-alcoholic",
+  "name": "Untitled Art",
+  "venue": null,
+  "categoryLabel": "NA beer brand",
+  "dateLabel": null,
+  "time": null,
+  "hours": null,
+  "description": "Untitled Art, based in Madison, sells its FLVR! non-alcoholic line as ten products each stated under 0.5% ABV: Juicy IPA, Italian-Style Pils, Mango Dragonfruit Sour, West Coast IPA, Chocolate Dark Brew, Grapefruit Radler, Oktoberfest and Chela Con Limon, plus a 12-can variety pack and a 24-can sampler. Most six-packs are on sale online at $12.99, and in Milwaukee, Amorphic Beer pours the Italian pils and juicy IPA at $5 a can.",
+  "featured": "The Italian-Style Pils at 40 calories or the Mango Dragonfruit Sour; the 12-can variety pack is $19.99 on sale.",
+  "price": "Six-packs $12.99 on sale (list $16.99 to $17.99); 12-can variety pack $19.99; 24-can sampler $39.99",
+  "duration": null,
+  "age": "Online store has a 21+ age gate",
+  "included": null,
+  "reservations": "Find a stockist with the online product locator",
+  "alcoholNote": "Stated under 0.5% ABV, not alcohol-free. The brand also sells THC sodas; they are not listed here.",
+  "naOptions": [
+   {
+    "name": "FLVR! NA Juicy IPA (6pk)",
+    "price": "$12.99 sale (was $17.99)",
+    "note": "<0.5% ABV",
+    "abv": "trace"
+   },
+   {
+    "name": "FLVR! NA Italian-Style Pils (6pk)",
+    "price": "$12.99 sale (was $16.99)",
+    "note": "40 calories; <0.5% ABV",
+    "abv": "trace"
+   },
+   {
+    "name": "FLVR! NA Mango Dragonfruit Sour (6pk)",
+    "price": "$12.99 sale (was $17.99)",
+    "note": "GABF gold medal; <0.5% ABV",
+    "abv": "trace"
+   },
+   {
+    "name": "FLVR! NA West Coast IPA (6pk)",
+    "price": "$12.99 sale (was $17.99)",
+    "note": "<0.5% ABV",
+    "abv": "trace"
+   },
+   {
+    "name": "FLVR! NA Variety Pack (12pk)",
+    "price": "$19.99 sale (was $29.99)",
+    "note": "<0.5% ABV",
+    "abv": "trace"
+   },
+   {
+    "name": "FLVR! NA Sampler (24pk)",
+    "price": "$39.99 sale (was $64.99)",
+    "note": "<0.5% ABV",
+    "abv": "trace"
+   }
+  ],
+  "naBeer": [
+   "Untitled Art FLVR!"
+  ],
+  "goodFor": [
+   "Stock the fridge",
+   "Variety packs",
+   "Wisconsin brand"
+  ],
+  "tip": "No Milwaukee stockists are listed on the site; use the product locator, or try the Italian pils and juicy IPA at Amorphic Beer for $5 a can.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Shop"
+  }
+ },
+ {
+  "id": "stevens-point-brewery-point-na-beers-gourmet-sodas",
+  "name": "Stevens Point Brewery",
+  "venue": null,
+  "categoryLabel": "NA beer brand",
+  "dateLabel": null,
+  "time": null,
+  "hours": null,
+  "description": "Stevens Point Brewery, in Stevens Point, cans four Point non-alcoholic beers, each stated at less than 0.5% ABV on its product page: Amber NA year-round, and the seasonals Snow Pilot NA nut brown ale from November to February, Great Outdoors NA wheat from April to July and Oktoberfest NA from July to October. Snow Pilot is the one in season for January. Point also makes seven gourmet sodas, including a caffeine-free root beer, Root Beer Zero, Kitty Cocktail and Orange Cream.",
+  "featured": "Snow Pilot NA, the nut brown ale brewed for November through February, or the year-round Amber NA; Point Root Beer for the soda side.",
+  "price": null,
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": null,
+  "alcoholNote": "Point NA beers are stated at less than 0.5% ABV; the brewery also makes regular beer",
+  "naOptions": [
+   {
+    "name": "Point Amber NA",
+    "price": null,
+    "note": "Year-round; 6 cans; less than 0.5% ABV",
+    "abv": "trace"
+   },
+   {
+    "name": "Point Snow Pilot NA",
+    "price": null,
+    "note": "Nut brown ale; November to February; 6 cans",
+    "abv": "unknown"
+   },
+   {
+    "name": "Point Great Outdoors NA",
+    "price": null,
+    "note": "Wheat; April to July",
+    "abv": "unknown"
+   },
+   {
+    "name": "Point Oktoberfest NA",
+    "price": null,
+    "note": "Märzen-style; July to October",
+    "abv": "unknown"
+   },
+   {
+    "name": "Point Premium Root Beer",
+    "price": null,
+    "note": "Caffeine free, real sugar; 4 or 24 bottles, 8 cans",
+    "abv": "unknown"
+   },
+   {
+    "name": "Point gourmet sodas",
+    "price": null,
+    "note": "Root Beer Zero, Kitty Cocktail, Orange Cream, Black Cherry Cream, more",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": [
+   "Point Amber NA",
+   "Point Snow Pilot NA",
+   "Point Great Outdoors NA",
+   "Point Oktoberfest NA"
+  ],
+  "goodFor": [
+   "Seasonal NA beer",
+   "Gourmet sodas",
+   "Stock the fridge"
+  ],
+  "tip": "No Milwaukee stockists are listed; use the site's Find Brews locator by zip code. Prices are not posted online.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "potosi-brewing-company-na",
+  "name": "Potosi Brewing Company",
+  "venue": null,
+  "categoryLabel": "NA beer brand",
+  "dateLabel": null,
+  "time": null,
+  "hours": null,
+  "description": "Potosi Brewing Company, in Potosi in southwest Wisconsin, packages two non-alcoholic beers year-round in six-packs of 12-ounce cans: NA Golden Brew and NA Hazy IPA, both package only. They are labeled Non-Alcoholic, but the alcohol figure printed on the brewery's pages is ambiguous, so treat them as under 0.5% ABV rather than alcohol-free. Potosi also makes Door County Cherry, Root Beer and Orange Cream sodas, and is a named producer at MobCraft's NA Fest on Sat., Jan. 9.",
+  "featured": "NA Hazy IPA for a hoppier can, NA Golden Brew for a lighter one; both are package-only six-packs.",
+  "price": null,
+  "duration": null,
+  "age": "Site has a 21+ age gate",
+  "included": null,
+  "reservations": null,
+  "alcoholNote": "Labeled Non-Alcoholic; printed ABV is ambiguous, so treat as under 0.5%, not zero. Brewery also makes beer.",
+  "naOptions": [
+   {
+    "name": "Potosi NA Golden Brew",
+    "price": null,
+    "note": "Year-round; 6-pack 12 oz cans; package only",
+    "abv": "trace"
+   },
+   {
+    "name": "Potosi NA Hazy IPA",
+    "price": null,
+    "note": "Year-round; 6-pack 12 oz cans; package only",
+    "abv": "trace"
+   },
+   {
+    "name": "Potosi sodas",
+    "price": null,
+    "note": "Door County Cherry, Root Beer, Orange Cream",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": [
+   "Potosi NA Golden Brew",
+   "Potosi NA Hazy IPA"
+  ],
+  "goodFor": [
+   "Stock the fridge",
+   "Wisconsin-made",
+   "Hazy IPA fans"
+  ],
+  "tip": "No prices or Milwaukee stockists are posted; use the brewery's beer finder. The brewpub itself is in Potosi, in Grant County.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "sans-junipre-boundless-beverages",
+  "name": "SANS Junipre",
+  "venue": null,
+  "categoryLabel": "NA spirit brand",
+  "dateLabel": null,
+  "time": null,
+  "hours": null,
+  "description": "SANS Junipre is Milwaukee's homegrown non-alcoholic botanical spirit, made by Guy Rehorst's Boundless Beverages and listed on Great Lakes Distillery's site. The maker states it at less than 0.5% ABV with zero calories and zero sugar; a bottle is $35 online, with two-packs at $70, three-packs at $96 and free shipping. To taste it first, order A Dry Splash, the $10 NA cocktail built on it at the Great Lakes Distillery tasting room, 616 W. Virginia St.",
+  "featured": "A bottle for tonic drinks at home, or A Dry Splash, the $10 NA cocktail built on it at Great Lakes Distillery.",
+  "price": "$35 per bottle online; 2-pack $70; 3-pack $96; free shipping. $10 in A Dry Splash at the GLD tasting room",
+  "duration": null,
+  "age": "Maker's site has a 21+ age gate",
+  "included": null,
+  "reservations": null,
+  "alcoholNote": "Non-alcoholic, stated at less than 0.5% ABV; not alcohol-free.",
+  "naOptions": [
+   {
+    "name": "SANS Junipre N/A Botanical Spirit",
+    "price": "$35.00 online; 2-pack $70; 3-pack $96",
+    "note": "Less than 0.5% ABV; 0 calories, 0 sugar; bottle size not stated",
+    "abv": "trace"
+   }
+  ],
+  "naBeer": null,
+  "goodFor": [
+   "Home bar",
+   "Milwaukee-made",
+   "Zero sugar"
+  ],
+  "tip": "Bottle size is not stated online. To try it first, order A Dry Splash ($10) at the Great Lakes Distillery tasting room, 616 W. Virginia St.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "top-note-tonic",
+  "name": "Top Note Tonic",
+  "venue": null,
+  "categoryLabel": "Craft mixer brand",
+  "dateLabel": null,
+  "time": null,
+  "hours": null,
+  "description": "Top Note is a Milwaukee-based maker of craft mixers rather than an NA spirit: Classic Tonic Water, Sparkling Grapefruit Soda and a ginger beer the company describes as non-alcoholic and formulated with date sugar. Each sells online at $31.99 a pack, with the pack size not shown. They are built for cocktails, which makes them a ready base for a January tonic or ginger highball at home; alcohol content is not stated on the product pages.",
+  "featured": "The Ginger Beer, made with date sugar, or the Sparkling Grapefruit Soda; $31.99 a pack.",
+  "price": "$31.99 per pack online; pack size not stated",
+  "duration": null,
+  "age": "Store age gate asks that you be old enough to consume alcohol",
+  "included": null,
+  "reservations": null,
+  "alcoholNote": "Mixers; alcohol content not stated on the product pages",
+  "naOptions": [
+   {
+    "name": "Classic Tonic Water",
+    "price": "$31.99",
+    "note": "Pack size not stated",
+    "abv": "unknown"
+   },
+   {
+    "name": "Ginger Beer",
+    "price": "$31.99",
+    "note": "Described as non-alcoholic; formulated with date sugar",
+    "abv": "unknown"
+   },
+   {
+    "name": "Sparkling Grapefruit Soda",
+    "price": "$31.99",
+    "note": "Pack size not stated",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": null,
+  "goodFor": [
+   "Home bar",
+   "Milwaukee-made",
+   "Mixers"
+  ],
+  "tip": "No storefront or stockist list; order online. Top Note is also a named producer at MobCraft's NA Fest on Sat., Jan. 9.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "mock-co-canned-na-wisconsin-old-fashioned",
+  "name": "Mock & Co.",
+  "venue": null,
+  "categoryLabel": "Canned mocktail brand",
+  "dateLabel": null,
+  "time": null,
+  "hours": null,
+  "description": "Mock & Co. cans the Wisconsin Old Fashioned as a non-alcoholic drink in Sweet, Sour, No Added Sugar and Spiced Cranberry versions, alongside a Wiscy Tea Sour and a Wisco Mule. Four-packs are $16.99 online with free shipping, and the company says it is in more than 80 Wisconsin retailers, naming Metcalfe's in Wauwatosa, Sendik's Brookfield, Avenue Wine & Liquor, HoneyBee Sage and Morel around Milwaukee. No ABV figure is published, only the Non-Alcoholic label.",
+  "featured": "The four-can Wisconsin Old Fashioned sampler, $16.99 with free shipping, or a Spiced Cranberry four-pack.",
+  "price": "$16.99 per 4-pack online; free shipping; mix four-packs to save up to $20",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Stockist list on the where-to-buy page",
+  "alcoholNote": "Labeled Non-Alcoholic; no ABV figure is published",
+  "naOptions": [
+   {
+    "name": "Wisconsin Old Fashioned Sampler (4 cans)",
+    "price": "$16.99, free shipping",
+    "note": "Variety pack",
+    "abv": "unknown"
+   },
+   {
+    "name": "Wisconsin Old Fashioned Sweet",
+    "price": "$16.99",
+    "note": "4 cans; labeled Non-Alcoholic",
+    "abv": "unknown"
+   },
+   {
+    "name": "Wisconsin Old Fashioned Sour",
+    "price": "$16.99",
+    "note": "4 cans; on pre-order",
+    "abv": "na"
+   },
+   {
+    "name": "Wisconsin Old Fashioned No Added Sugar",
+    "price": "$16.99",
+    "note": "On pre-order",
+    "abv": "unknown"
+   },
+   {
+    "name": "Spiced Cranberry Wisconsin Old Fashioned",
+    "price": "$16.99",
+    "note": "Labeled non-alcoholic",
+    "abv": "unknown"
+   },
+   {
+    "name": "Wisco Mule",
+    "price": "$16.99",
+    "note": "Non-alcoholic mocktail can",
+    "abv": "na"
+   }
+  ],
+  "naBeer": null,
+  "goodFor": [
+   "Canned old fashioned",
+   "Stock the fridge",
+   "Local stockists"
+  ],
+  "tip": "Find it locally at Metcalfe's in Wauwatosa, Sendik's Brookfield, Avenue Wine & Liquor, HoneyBee Sage or Morel; the Sour and No Added Sugar are on pre-order.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Shop"
+  }
+ },
+ {
+  "id": "ray-s-wine-spirits",
+  "name": "Ray's Wine & Spirits",
+  "venue": null,
+  "categoryLabel": "Bottle shop",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Sat. 9 a.m. to 9 p.m.; Sun. 9 a.m. to 6 p.m.",
+  "description": "Ray's in Wauwatosa keeps a dedicated Non-Alcoholic department, more than 100 products across NA beer, wine, spirits and mixers. Six-packs run $8.99 to $10.99 (Lakefront Riverwest Stein NA, Athletic Upside Dawn, Sam Adams Just the Haze, Peroni 0.0), NA wines $11.99 to $21.99 (Fre, Leitz Zero Point Five pinot noir), and NA spirits and ready-to-drink cans $15.99 to $29.99 (Ritual gin alternative, Lyre's). Full liquor store; Ray's Bar at the Wauwatosa store runs Tue. to Sat. 4 to 10 p.m.",
+  "featured": "Leitz Zero Point Five pinot noir ($21.99), a Lakefront Riverwest Stein NA six-pack ($9.99) or Ritual gin alternative ($29.99).",
+  "price": "NA beer six-packs $8.99 to $10.99; NA wine $11.99 to $21.99; NA spirits and RTDs $15.99 to $29.99",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in; shop online",
+  "alcoholNote": "Liquor store; the NA department is its own collection. THC/Delta-9 drinks are also sold; they are not listed here.",
+  "naOptions": [
+   {
+    "name": "Lakefront Riverwest Stein NA",
+    "price": "$9.99",
+    "note": "Milwaukee-brewed NA beer",
+    "abv": "unknown"
+   },
+   {
+    "name": "Athletic Brewing Upside Dawn Golden Ale",
+    "price": "$10.99",
+    "note": "NA beer",
+    "abv": "unknown"
+   },
+   {
+    "name": "Leitz Zero Point Five Pinot Noir",
+    "price": "$21.99",
+    "note": "NA wine",
+    "abv": "unknown"
+   },
+   {
+    "name": "Fre Sparkling Brut",
+    "price": "$12.99",
+    "note": "NA sparkling wine; Fre still wines are $11.99",
+    "abv": "unknown"
+   },
+   {
+    "name": "Ritual Gin Alternative",
+    "price": "$29.99",
+    "note": "NA spirit",
+    "abv": "unknown"
+   },
+   {
+    "name": "Lyre's Amalfi Spritz, Margarita or G&T",
+    "price": "$15.99 each",
+    "note": "Ready-to-drink NA cocktails",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": [
+   "Lakefront Riverwest Stein NA",
+   "Athletic Brewing",
+   "Sam Adams Just the Haze",
+   "Stella Artois Liberte",
+   "Sierra Nevada Hop Splash",
+   "Peroni 0.0"
+  ],
+  "goodFor": [
+   "Stock the fridge",
+   "NA wine",
+   "NA spirits",
+   "Open till 9 p.m."
+  ],
+  "tip": "A holiday banner suggests the store closes Jan. 1 and shortens New Year's Eve hours; call ahead. Ray's Bar in Wauwatosa runs Tue. to Sat. 4 to 10 p.m.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "thief-wine-shop-bar-milwaukee-public-market",
+  "name": "Thief Wine Shop & Bar",
+  "venue": null,
+  "categoryLabel": "Wine bar",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Mon. to Sat. 10 a.m. to 8 p.m.; Sun. 10 a.m. to 6 p.m.",
+  "description": "Thief's bar inside the Milwaukee Public Market pours three dealcoholized wines: Zonin Cuvée Zero, an Italian sparkler in a 200 mL bottle at $10.50 that cannot be called Prosecco because the alcohol is removed, and two 250 mL Leitz cans at $12.50, the Eins Zwei Zero sparkling rosé and the Zero Point Five pinot noir. NA beers sit in the Wisconsin single-beer cooler at $4.50 to $6.50. Full wine bar; it closes at 8 p.m., 6 p.m. on Sunday.",
+  "featured": "Leitz Zero Point Five pinot noir or Eins Zwei Zero sparkling rosé, $12.50 a can; Zonin Cuvée Zero sparkling, $10.50.",
+  "price": "NA wines $10.50 to $12.50; NA beer $4.50 (12 oz) to $6.50 (16 oz); soda $2, sparkling water $3.95",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Walk-in",
+  "alcoholNote": "Full wine bar; NA wines are listed in the Beer, N/A, Water & Soda section",
+  "naOptions": [
+   {
+    "name": "Zonin Cuvée Zero Sparkling Wine",
+    "price": "$10.50",
+    "note": "Italy; 200 mL; alcohol removed",
+    "abv": "unknown"
+   },
+   {
+    "name": "Leitz Eins Zwei Zero Sparkling Rosé",
+    "price": "$12.50",
+    "note": "250 mL can",
+    "abv": "unknown"
+   },
+   {
+    "name": "Leitz Zero Point Five Pinot Noir",
+    "price": "$12.50",
+    "note": "250 mL can",
+    "abv": "unknown"
+   },
+   {
+    "name": "N/A beers (Wisconsin single-beer cooler)",
+    "price": "$4.50 12 oz / $6.50 16 oz",
+    "note": "Brands not named; N/A options also available",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": null,
+  "goodFor": [
+   "Public Market stop",
+   "NA wine",
+   "Third Ward"
+  ],
+  "tip": "Closes at 8 p.m. Mon. to Sat. and 6 p.m. Sun., so it is not a late-night option; NA beer brands change, so ask what is in the cooler.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": null
+  }
+ },
+ {
+  "id": "water-street-brewery-grafton",
+  "name": "Water Street Brewery Grafton",
+  "venue": null,
+  "categoryLabel": "Brewpub",
+  "dateLabel": null,
+  "time": null,
+  "hours": "Tue. to Sun. 11 a.m. to 10 p.m. (site also lists Sun. 10 a.m.); Mon. not posted",
+  "description": "Water Street Brewery's Grafton brewpub, off I-43 at Highway 60, is a family dinner stop with a non-alcoholic bench: house draft-style root beer at $3 with a free refill, a $5.50 root beer float, and a three-drink mocktail list at $7 with a Strawbarrel Fizz of fresh strawberries, lemonade and strawberry puree, a Blue Raspberry Buzz and the WSB Butter Beer with house-made butterscotch and whipped cream. Heineken 0.0 is the NA beer at $5. Full bar and full menu, including brunch.",
+  "featured": "WSB Butter Beer with house butterscotch, root beer and whipped cream, $7, or the plain house root beer at $3 with a free refill.",
+  "price": "Mocktails $7; Heineken 0.0 $5; house root beer $3; hot chocolate $1.95",
+  "duration": null,
+  "age": null,
+  "included": null,
+  "reservations": "Reserve online",
+  "alcoholNote": "Full bar; one NA beer. Alto Infused Seltzer on the menu is THC 4mg/CBD 5mg, not a dry pick, and is not listed here.",
+  "naOptions": [
+   {
+    "name": "Water Street Brewery Root Beer",
+    "price": "$3.00",
+    "note": "Draft-style house root beer; one free refill",
+    "abv": "unknown"
+   },
+   {
+    "name": "WSB Butter Beer",
+    "price": "$7",
+    "note": "House-made butterscotch, WSB root beer, whipped cream",
+    "abv": "unknown"
+   },
+   {
+    "name": "Strawbarrel Fizz",
+    "price": "$7",
+    "note": "Fresh strawberries, lemonade, strawberry puree, soda",
+    "abv": "unknown"
+   },
+   {
+    "name": "Blue Raspberry Buzz",
+    "price": "$7",
+    "note": "Blueberry Red Bull, lemonade, raspberry puree, Sprite, soda",
+    "abv": "unknown"
+   },
+   {
+    "name": "Heineken 0.0",
+    "price": "$5.00",
+    "note": "The only NA beer on the menu",
+    "abv": "unknown"
+   },
+   {
+    "name": "Root Beer Float",
+    "price": "$5.50",
+    "note": "WSB root beer and ice cream",
+    "abv": "unknown"
+   }
+  ],
+  "naBeer": [
+   "Heineken 0.0"
+  ],
+  "goodFor": [
+   "Family dinner",
+   "House root beer",
+   "Mocktails",
+   "Brunch"
+  ],
+  "tip": "Monday hours are not posted. The drink menu is shared across locations, so confirm the mocktail list is pouring in Grafton.",
+  "statusLabel": null,
+  "special": null,
+  "ctaLabels": {
+   "official": "Website",
+   "booking": "Reserve"
+  }
+ }
+]

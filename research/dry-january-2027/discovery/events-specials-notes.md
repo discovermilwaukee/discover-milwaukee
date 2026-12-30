@@ -1,0 +1,44 @@
+# Dry January 2027 — events & specials discovery notes
+
+Research date: Wednesday, December 30, 2026. Tools: WebSearch (budget exhausted after ~30 queries; the shared 200-call session cap was hit mid-task) and WebFetch of organizer pages. No registrations made, no personal data entered.
+
+## Outputs
+- `events-specials.json` — 9 entries. CONFIRMED-2027 by organizer page: N/A Day 2027 (Jan 3), MKE Wine Academy NA Wines (Jan 11), Milwaukee Public Market Zero Proof demo (Jan 20), Onesto Mocktail Dinner (Jan 20), Lupi & Iris Spirit-Free Dinner (Jan 23), Happy.Sober.Free online challenge (Jan 1, Madison-based, online only). MEDIUM confidence: Meta House Dry January partner roster (page undated), Zero Proof Pass Milwaukee 2027 (year-long passport, Jan 1 start), Boone & Crockett month-long NA specials (Milwaukee Magazine Dec 28, 2026; not on venue site).
+- `watchlist.json` — 24 entries, each with 2026-or-earlier evidence, why to watch, and recheck dates.
+
+## Searches run (WebSearch)
+"Dry January" Milwaukee 2027 (extended); Dry January Milwaukee mocktail events January 2027; Dry January Milwaukee 2026 mocktail menu bars restaurants; Milwaukee alcohol-free bar sober bar zero proof bottle shop; eventbrite Milwaukee mocktail class January 2027; Milwaukee sober curious meetup sober social group; Sprecher mocktail workshop tasting January 2027; Meta House "Dry January" 2027; Honeybee Sage open closed 2026; "The Counter" day bar Milwaukee; The Phoenix / Recovery Dharma / Daybreaker Milwaukee; Milwaukee "January 2027" sober OR alcohol-free OR zero proof OR mocktail (extended); Bars & Recreation Dry January 2027 press release; Daybreaker Milwaukee / sober rave / sober dance party 2027; Recovery Dharma Milwaukee / Sans Bar Milwaukee / Club Soda UWM; Milwaukee run club coffee sober January 2027; Milwaukee Public Library / Milwaukee Recreation mocktail 2027; Shepherd Express/OnMilwaukee/Journal Sentinel "Dry January" December 2026. Budget ran out before: "Mocktails with a Mission" 2027; Lupi & Iris/Cafe Corazon/Flour Girl/Cloud Red 2027; Mason Street Grill 2027; Healium Dry January; brewery NA tastings 2027; sober trivia/singles/book club 2027; UWM Club Soda spring 2027.
+
+## Pages fetched (organizer-first)
+cooperagemke.com (event + upcoming-events list), Eventbrite N/A Day, Eventbrite Milwaukee category pages (dry-january, mocktail, sober, non-alcoholic, zero-proof, alcohol-free), bensonsrestaurantgroup.com, onestomke.com, OpenTable experience (timed out), mkewineacademy.com (class page; Acuity booking page unreadable), patch.com Milwaukee calendar, lupiandiris.com (event + special-events index), Tock (403), metahouse.org (home, /dryjanuary; /dry-january-1 404), milwaukeepublicmarket.org (home, /class/cooking-classes, both zero-proof class URLs), healiumhotyoga.com (home, /happenings/naday2027), zeroproofpass.com (home, /milwaukee-2027, /faq; /map and Square shop unreadable), Meetup searches (sober, mocktail, dry january, alcohol-free groups) + Happy.Sober.Free group/event + Divine Breath "Soulful Sips" + Pewaukee Sober Hangouts, thephoenix.org (events, explore-events, Milwaukee run/walk — none filterable by city), marquette.edu Recovery Nights, uwm.edu Dean of Students events, sprecherbrewery.com (blog index, 2 blog posts, /pages/events, /pages/taproom-events; /pages/tours 404), mobcraftbeer.com (home refused; /events empty), boonemilwaukee.com, cloudredmke.com, flourgirlandflame.com, stonecreekcoffee.com, greatlakesdistillery.com, lakefrontbrewery.com, oddduckrestaurant.com, saintkatearts.com, draftandvessel.com, hillvalleydairy.com, honeybeesage.com + travelwisconsin listing + Urban Milwaukee closure release + Milwaukee Mag Jan 2026 piece, visitmilwaukee.org (events search, mocktail-trail blog; two event URLs 404), urbanmilwaukee.com (events calendar, Bars & Rec business page, 2026 Meta House article, 2026 N/A Day article, Phoenix basketball release, Bars & Rec Jan 2026 release), radiomilwaukee.org community calendar, shepherdexpress.com search, milwaukeemag.com (Dec 28, 2026 mocktail guide; Dec 28, 2026 "Test Yourself by Going Dry"), tmj4.com (2 articles), cbs58.com, upnorthnewswi.com, wuwm.com (NA bars closures), mpl.libnet.info (3 URL patterns, all JS-rendered/empty), villaterrace.org/events (404), extrachill + oazis aggregators (N/A Day only).
+
+## Dead ends
+- milwaukeerecord.com and onmilwaukee.com return HTTP 403 to fetches (their 2027 N/A Day vendor lineup and "Events that celebrate Dry January" article exist but could not be read — read manually).
+- agencymke.com, dubbeldutchhotel.com, cafecorazonmke.com, milwaukeealanoclub.org: DNS not found. cafecorazon.com is an unrelated Costa Rica café.
+- inmoxicated.com now 301-redirects to a nail salon site (the Racine NA bar closed July 2024 per WUWM).
+- Facebook Events and Instagram: not fetchable without login; organizer IG handles recorded where known.
+- Milwaukee Public Library, Milwaukee Recreation, Milwaukee County Parks, WPR calendar, Visit Milwaukee calendar: JS-rendered or keyword search unsupported; nothing found but not cleared.
+- Milwaukee Public Market: listing page shows the Jan 20, 2027 class at $45 "Sold Out!" while the class page shows $59 and no sold-out flag — call 414-336-1111 before publishing a price.
+- N/A Day: age policy and alcohol-on-premises policy not stated on Cooperage or Eventbrite; Eventbrite checkout reportedly shows $25.50 (fees) vs $20 advertised.
+
+## Groups checked
+- Meetup (18-mile radius): no Milwaukee-based sober/sober-curious group with January 2027 events. Pewaukee Sober Hangouts: 976 members, 0 upcoming. Happy.Sober.Free is Madison-based; its Jan 1 challenge is online. "Soulful Sips" (Jan 6, Greenfield) says "sometimes coffee, sometimes cocktails" — not NA, excluded.
+- The Phoenix: active Milwaukee chapter (Rise & Recover Run/Walk from Milwaukee Alano Club, ~dozen weekly programs, Jan 24, 2026 basketball event) but the site cannot be filtered by city; no January 2027 Milwaukee listing retrieved.
+- Recovery Dharma: weekly Milwaukee meetings exist (Sun 1 PM Milwaukee Alano Club 1521 N. Prospect Ave.; Thu evening "Pink House" 601 E. Wright St.; times differ between listings) — recovery meetings, not social events; not in JSON.
+- Daybreaker: Milwaukee appears only in the newsletter city dropdown; no Milwaukee events. Sans Bar: no Milwaukee activity found (search budget ended before a dedicated query). Club Soda (UK): N/A; UWM's "Club Soda" shows 0 events. Sober Social (national): no Milwaukee listing found; Visit Milwaukee once listed a "Sober Social: Candles & Mocktails Edition" (page now 404, date unknown).
+- Marquette MKE Recovery Nights: Dec 1 (Admirals) and Mar 31 (Bucks) — nothing in January.
+
+## The dry-bar answer
+Yes, with caveats. HoneyBee Sage Wellness & Apothecary Café, 1819 N. Dr. Martin Luther King Jr. Dr. (Bronzeville/Halyard Park), bills itself as "Milwaukee's first alcohol-free cocktail bar" and remains open; it is a daytime tea café/apothecary with NA cocktails (the Third Ward outpost at 207 E. Buffalo St. kept 9–4 Tue–Sat hours and closed in Sept 2026). It is a Zero Proof Pass 2027 venue. There is NO dedicated nightlife-hours dry bar: The Counter Day Bar (Crossroads Collective) closed Aug 2023 after six months; Inmoxicated in Racine closed July 2024. Agency (Dubbel Dutch hotel, 817 N. Marshall St.) is a hybrid bar — every drink with or without alcohol — not a dry bar. Recovery-friendly social spaces: Milwaukee Alano Club (1521 N. Prospect Ave., ~40 meetings/week, hosts Phoenix run club), The Phoenix programming, Rebound (sober basketball), Sober in the Brew City (women/nonbinary social group). HoneyBee Sage's Dec 2026 status was confirmed only through press; verify hours by phone (414-455-8247).
+
+## 2026-only traps (do not publish as 2027)
+- Milwaukee Public Market "Zero Proof, Maximum Flavor" Jan 14, 2026 ($45) and "Growing NA" Jan 13, 2025 — old URLs still live; the 2027 class has a different slug (…-demo).
+- Mason Street Grill "Crafted Without Proof" Jan 24, 2026 ($78).
+- Cafe Corazon virgin margarita masterclass Jan 18, 2026 (Jan 18, 2027 is a Monday; no 2027 listing).
+- Cloud Red Dry January Social Jan 15, 2026; Flour Girl & Flame Pizza & Mocktails Jan 22, 2026; Lupi & Iris dinner Jan 24, 2026 ($100) — 2027 Lupi & Iris is Jan 23 at $110.
+- Bars & Recreation Jan 5, 2026 and Dec 30, 2024 press releases; CBS58/TMJ4 Jan 2026 segments.
+- MobCraft 11-product menu and Jan 17, 2026 NA fest; Draft & Vessel NA menu (TMJ4, Jan 2026).
+- Sprecher "Dry January Tasting Experience" (Jan 2024 post) and Jan 13, 2023 mocktail workshop.
+- Visit Milwaukee Mocktail Trail blog (Jan 7, 2026); Urban Milwaukee "Now Serving" Meta House roundup (Jan 11, 2026); N/A Day 2026 (Jan 3, 2026) coverage.
+- Phoenix recovery basketball with Vin Baker Jan 24, 2026.
+- Eventbrite "Dry-ish January Mixology" (Royal Oak, MI), Clean Pour Club (Chicago), Zero Proof No FOMO (Ohio) — wrong cities surfaced by search.

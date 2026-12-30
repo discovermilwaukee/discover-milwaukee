@@ -1,0 +1,4324 @@
+[
+ {
+  "id": "canary-coffee-bar",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Canary Coffee Bar",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Westown / Downtown",
+  "address": "720 N. Old World 3rd St.",
+  "city": "Milwaukee",
+  "zip": "53203",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Monday-Friday 7:00am-9:00pm; Saturday & Sunday 8:00am-9:00pm"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "9:00 PM daily",
+  "drinks": [
+   {
+    "name": "House Coffee (to stay)",
+    "abv": "unknown",
+    "price": "$4.00",
+    "statement": null,
+    "label": "HOUSE COFFEE"
+   },
+   {
+    "name": "Espresso / Americano",
+    "abv": "unknown",
+    "price": "$4.50",
+    "statement": null,
+    "label": "COFFEE DRINKS"
+   },
+   {
+    "name": "Cappuccino / Cortado",
+    "abv": "unknown",
+    "price": "$5.50",
+    "statement": null,
+    "label": "COFFEE DRINKS"
+   },
+   {
+    "name": "Pour Over",
+    "abv": "unknown",
+    "price": "$6.00",
+    "statement": null,
+    "label": "COFFEE DRINKS"
+   },
+   {
+    "name": "Coffee Flight",
+    "abv": "unknown",
+    "price": "$16.00",
+    "statement": null,
+    "label": "COFFEE DRINKS"
+   },
+   {
+    "name": "Latte",
+    "abv": "unknown",
+    "price": "$5.50 | $6.00 | $6.50",
+    "statement": null,
+    "label": "LATTE"
+   },
+   {
+    "name": "Chai / Hot Chocolate / Steamer",
+    "abv": "unknown",
+    "price": "$4.50 | $5.00 | $5.50",
+    "statement": null,
+    "label": "NOT COFFEE"
+   },
+   {
+    "name": "Chai",
+    "abv": "unknown",
+    "price": "$4.50 | $5.00 | $5.50",
+    "statement": null,
+    "label": "NOT COFFEE"
+   },
+   {
+    "name": "Hot Chocolate",
+    "abv": "unknown",
+    "price": "$4.50 | $5.00 | $5.50",
+    "statement": null,
+    "label": "NOT COFFEE"
+   },
+   {
+    "name": "Steamer",
+    "abv": "unknown",
+    "price": "$4.50 | $5.00 | $5.50",
+    "statement": null,
+    "label": "NOT COFFEE"
+   },
+   {
+    "name": "Coffee Flight (see Barista for list)",
+    "abv": "unknown",
+    "price": "$16.00",
+    "statement": null,
+    "label": "COFFEE DRINKS"
+   },
+   {
+    "name": "Latte (almond/oat +0.50; flavoring +0.50)",
+    "abv": "unknown",
+    "price": "$5.50 | $6.00 | $6.50",
+    "statement": null,
+    "label": "LATTE"
+   },
+   {
+    "name": "House Coffee",
+    "abv": "unknown",
+    "price": "$4.00 / $4.50 / $5.00",
+    "statement": null,
+    "label": "HOUSE COFFEE"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$4-$16",
+   "$4.00-$16.00",
+   "$4.00-$6.50 per drink; $16 flight"
+  ],
+  "min_price": 4,
+  "max_price": 16,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.canarycoffeebar.com/",
+  "menu_url": "https://www.canarycoffeebar.com/coffee-menu",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Canary's own site gives 720 North Old World 3rd Street, Milwaukee 53203, hours until 9pm every day, and a priced coffee menu.",
+   "Canary's own menu has a 'NOT COFFEE' section (chai, hot chocolate, steamer) with prices; address and 9 PM closing posted.",
+   "Address, hours (open until 9pm every day) and a priced coffee menu on the cafe's own site."
+  ],
+  "gaps": [
+   "No dated content to prove the page is current; alcohol service not mentioned either way.",
+   "Menu does not state whether alcohol is served (none listed). Price tiers are not labeled by size.",
+   "No dated content on site; alcohol not mentioned either way; menu undated."
+  ],
+  "agent_notes": [
+   "Open after 8pm is the useful angle (closes 9pm).",
+   "Open until 9 PM every day - useful evening non-bar option.",
+   "One of the few coffee options open after 8pm."
+  ],
+  "discovery_notes": "One of the few downtown specialty cafes open to 9pm daily. Site describes itself as 'A multi-roaster coffee experience in Westown Milwaukee.' Menu page does not mention alcohol either way.",
+  "good_for_seed": [
+   "late-ish downtown coffee meetup",
+   "coffee flight for groups",
+   "pre/post-show downtown"
+  ],
+  "food": null,
+  "venue_type": "cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "open-late",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "haven-cafe",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Haven Cafe",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Yankee Hill / Lower East Side",
+  "address": "1201 N. Van Buren St.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Mon 8am-2pm; Tue 8am-8pm; Wed 8am-8pm; Thurs 8am-10pm; Fri 8am-11pm; Sat 8am-11pm; Sun 8am-6pm",
+   "Mon 8am-2pm; Tue-Wed 8am-8pm; Thu 8am-10pm; Fri-Sat 8am-11pm; Sun 8am-6pm",
+   "Mondays 8am-2pm; Tues 8am-8pm; Wed 8am-8pm; Thurs 8am-10pm; Fri 8am-11pm; Sat 8am-11pm; Sun 8am-6pm"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "11:00 PM Fri-Sat",
+  "drinks": [
+   {
+    "name": "N/A Athletic Hazy",
+    "abv": "unknown",
+    "price": "$6.00",
+    "statement": null,
+    "label": "Cans & Bottles"
+   },
+   {
+    "name": "Cafe drinks (drip $4, cold brew $4, latte $5.50, mocha $6, tea $4, London Fog $5.50)",
+    "abv": "unknown",
+    "price": "$4-$6",
+    "statement": null,
+    "label": "Cafe Drinks"
+   },
+   {
+    "name": "Lagunitas Hoppy Refresher",
+    "abv": "unknown",
+    "price": "$5.00",
+    "statement": null,
+    "label": "Cans & Bottles"
+   },
+   {
+    "name": "London Fog (hot tea with honey and steamed milk; 'Add a 5 mg shot of thc' option)",
+    "abv": "unknown",
+    "price": "$5.50",
+    "statement": null,
+    "label": "Cafe Drinks"
+   },
+   {
+    "name": "Tea",
+    "abv": "unknown",
+    "price": "$4.00",
+    "statement": null,
+    "label": "Cafe Drinks"
+   },
+   {
+    "name": "Iced Tea",
+    "abv": "unknown",
+    "price": "$4.00",
+    "statement": null,
+    "label": "Cafe Drinks"
+   },
+   {
+    "name": "Mineral Water",
+    "abv": "unknown",
+    "price": "$4.00",
+    "statement": null,
+    "label": "Cafe Drinks"
+   },
+   {
+    "name": "Latte (Flavor +$0.75)",
+    "abv": "unknown",
+    "price": "$5.50",
+    "statement": null,
+    "label": "Cafe Drinks"
+   },
+   {
+    "name": "Lagunitas Hoppy Refresher (hop water; not labeled)",
+    "abv": "unknown",
+    "price": "$5.00",
+    "statement": null,
+    "label": "Cans & Bottles"
+   },
+   {
+    "name": "Cafe drinks: Drip $4, Cold Brew $4, Espresso $4, Americano $4.25, Cappuccino $5.50, Latte $5.50, Mocha $6, Tea $4, London Fog $5.50 (optional 5 mg THC shot)",
+    "abv": "unknown",
+    "price": "$4.00-$6.00",
+    "statement": null,
+    "label": "Cafe Drinks"
+   }
+  ],
+  "na_beer_variants": [
+   [
+    "Athletic Brewing"
+   ],
+   [
+    "Athletic Brewing"
+   ],
+   [
+    "Athletic Brewing"
+   ]
+  ],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "$4-$6",
+   "$4.00-$6.00 (NA items); menu marked 'These are samples, Stop in for Current Menu'"
+  ],
+  "min_price": 4,
+  "max_price": 6,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.havencafemke.com/",
+  "menu_url": "https://www.havencafemke.com/drink-menu",
+  "booking_url": "https://order.toasttab.com/online/haven-1201-n-van-buren-street",
+  "confirmed_facts": [
+   "Haven's own pages give 1201 N Van Buren St 53202, hours to 11pm Fri-Sat, and a drink menu with an N/A Athletic Hazy ($6) alongside cocktails and a cannabis-infused section.",
+   "Haven's own sample menu lists an N/A Athletic Hazy ($6), teas and a THC-optional London Fog; address and late hours (to 11 PM Fri-Sat) posted; alcohol and THC drinks also served.",
+   "Address, hours to 11pm Fri-Sat, and an 'N/A' Athletic Hazy plus spirit-free cafe drinks on Haven's own menu; homepage advertises spirit-free drinks."
+  ],
+  "gaps": [
+   "Menu is labeled as samples; no named spirit-free cocktails or prices beyond the NA beer; no ABV statement for Athletic. No dated content.",
+   "Menu is labeled a sample; no named spirit-free cocktail is listed despite the 'Spirit free' header; Lagunitas Hoppy Refresher carries no NA label on the menu (it is a zero-alcohol hop water by brand, unverified here).",
+   "Menu is labeled a sample list; no named spirit-free mocktails; no ABV statement beyond 'N/A'; THC drinks sold alongside (not the NA offering)."
+  ],
+  "agent_notes": [
+   "THC drinks are sold here; the NA item itself is not THC.",
+   "THC drinks share the menu; the London Fog has an optional 5 mg THC shot. Keep NA listing to the Athletic can and cafe drinks.",
+   "Zero Proof Pass 2027 participant (secondary). THC section present - flag for editor so NA copy does not conflate them."
+  ],
+  "discovery_notes": "Hours differ across sources (site vs. Nov 2025 article vs. Milwaukee Mag). Use site hours. Alcohol is served - do not label alcohol-free.",
+  "good_for_seed": [
+   "late coffee date",
+   "couch lounge",
+   "board game / crafting nights (per Shepherd Express)"
+  ],
+  "food": "Breakfast sandwich, Cubano, pastrami, roasted veggie sandwiches (with chips); Shepherd Express: soups, bowls, giant cookies, banana bread",
+  "venue_type": "cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "na-beer",
+   "nightlife",
+   "open-late",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "rochambo-coffee-tea-house",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Rochambo Coffee & Tea House",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Brady Street / Lower East Side",
+  "address": "1317 E. Brady St.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Mon- Fri 8 am-8 pm; Sat-Sun 8-12 pm",
+   "Mon-Fri 8 am-8 pm; Sat-Sun '8-12 pm' (as published; ambiguous)",
+   "Mon-Fri 8 am-8 pm; Sat-Sun '8-12 pm' (as written; closing time ambiguous)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "8:00 PM Mon-Fri; weekend close ambiguous ('8-12 pm')",
+  "drinks": [
+   {
+    "name": "Specialty Lattes",
+    "abv": "unknown",
+    "price": "$5.30-$6.15",
+    "statement": null,
+    "label": "Espresso Based Drinks"
+   },
+   {
+    "name": "Chai",
+    "abv": "unknown",
+    "price": "$5.25",
+    "statement": null,
+    "label": "Tea and Tea Drinks"
+   },
+   {
+    "name": "Bhakti Chai Chocolate",
+    "abv": "unknown",
+    "price": "$5.75",
+    "statement": null,
+    "label": "Tea and Tea Drinks"
+   },
+   {
+    "name": "Health Ade Pink Lady Apple kombucha",
+    "abv": "unknown",
+    "price": "$5.25",
+    "statement": null,
+    "label": "Kombucha"
+   },
+   {
+    "name": "Hot Chocolate",
+    "abv": "unknown",
+    "price": "$3.25-$4.75",
+    "statement": null,
+    "label": "Hot and Cold Brewed Coffee and Hot Chocolate"
+   },
+   {
+    "name": "Root Beer",
+    "abv": "unknown",
+    "price": "$3.50",
+    "statement": null,
+    "label": "Beer"
+   },
+   {
+    "name": "Chai (Bhakti)",
+    "abv": "unknown",
+    "price": "$5.25",
+    "statement": null,
+    "label": "Tea and Tea Drinks"
+   },
+   {
+    "name": "Bhakti Chai Chocolate (fresh pressed ginger Bhakti Chai with Indulgence Dark Chocolate Cocoa)",
+    "abv": "unknown",
+    "price": "$5.75",
+    "statement": null,
+    "label": "Tea and Tea Drinks"
+   },
+   {
+    "name": "Hot Chocolate (Organic Whole Milk and Indulgence Hot Chocolate Cocoa)",
+    "abv": "unknown",
+    "price": "$3.25 - $4.75",
+    "statement": null,
+    "label": "Hot and Cold Brewed Coffee and Hot Chocolate"
+   },
+   {
+    "name": "Health Ade Pink Lady Aple [sic] kombucha",
+    "abv": "unknown",
+    "price": "$5.25",
+    "statement": null,
+    "label": "Kombucha"
+   },
+   {
+    "name": "Lemonade",
+    "abv": "unknown",
+    "price": "$4.00 - $5.00",
+    "statement": null,
+    "label": "Soft Drinks"
+   },
+   {
+    "name": "Jarritos",
+    "abv": "unknown",
+    "price": "$3.00",
+    "statement": null,
+    "label": "Soft Drinks"
+   },
+   {
+    "name": "San Pellegrino",
+    "abv": "unknown",
+    "price": "$3.00",
+    "statement": null,
+    "label": "Soft Drinks"
+   },
+   {
+    "name": "Specialty Lattes (double espresso, organic whole milk, artisan infused simple syrup)",
+    "abv": "unknown",
+    "price": "$5.30 - $6.15",
+    "statement": null,
+    "label": "Espresso Based Drinks"
+   },
+   {
+    "name": "Lemonade / juices / Jarritos / sodas",
+    "abv": "unknown",
+    "price": "$2.00-$5.00",
+    "statement": null,
+    "label": "Soft Drinks"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "$2-$6.35",
+   "$2.00-$6.35"
+  ],
+  "min_price": 2,
+  "max_price": 6.35,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://rochambomke.com/",
+  "menu_url": "https://rochambomke.com/drink-menu",
+  "booking_url": "https://rochambo.square.site/",
+  "confirmed_facts": [
+   "Rochambo's own site lists 1317 E Brady St 53202, hours, and a tea/coffee/kombucha menu with prices; beer is also sold.",
+   "Rochambo's own drink menu lists priced chai, hot chocolate, kombucha, sodas and root beer; address and hours posted; beer is also sold.",
+   "Address, hours and a priced drink menu (coffee, tea, kombucha, soft drinks; beer also sold) on the cafe's own site."
+  ],
+  "gaps": [
+   "Weekend hours '8-12 pm' are ambiguous (8am-noon vs 8am-midnight), so open-after-8pm on weekends is unresolved. No dated content.",
+   "Weekend hours string '8-12 pm' is ambiguous (likely 8 am-midnight). Menu undated.",
+   "Weekend hours string '8-12 pm' is ambiguous; no dated content; menu undated."
+  ],
+  "agent_notes": [
+   "Editor should confirm weekend closing time by phone.",
+   "Root Beer appears under the 'Beer' heading - label carefully.",
+   "Irish cream coffee appears in photo alt text; alcohol content of that item not stated."
+  ],
+  "discovery_notes": "rochambo.com redirects to rochambomke.com. Weekend hours string '8-12 pm' unresolved; third-party listings say midnight.",
+  "good_for_seed": [
+   "cozy tea date",
+   "Brady Street evening",
+   "board games (reviews)"
+  ],
+  "food": "Food menu linked (not read)",
+  "venue_type": "cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "na-beer",
+   "open-late",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "anodyne-coffee-bay-view",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Anodyne Coffee - Bay View",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Bay View",
+  "address": "2920 S. Kinnickinnic Ave.",
+  "city": "Milwaukee",
+  "zip": "53207",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Cafe: Mon - Fri: 7:00AM - 7:00PM; Sat - Sun: 7:00AM - 5:00PM",
+   "Mon-Fri 7:00AM-7:00PM; Sat-Sun 7:00AM-5:00PM"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "7:00 PM Mon-Fri",
+  "drinks": [
+   {
+    "name": "HOT COCOA (milk steamed with cocoa powder)",
+    "abv": "unknown",
+    "price": "3.50 8oz / 3.75 12oz / 4.00 16oz / 4.25 20oz",
+    "statement": null,
+    "label": "Classics"
+   },
+   {
+    "name": "CHAI LATTE",
+    "abv": "unknown",
+    "price": "4.25 8oz / 4.75 12oz / 5.25 16oz / 5.75 20oz",
+    "statement": null,
+    "label": "Classics"
+   },
+   {
+    "name": "MATCHA",
+    "abv": "unknown",
+    "price": "4.50 8oz / 5.00 12oz / 5.50 16oz / 6.00 20oz",
+    "statement": null,
+    "label": "Classics"
+   },
+   {
+    "name": "STEAMER (milk steamed with syrup)",
+    "abv": "unknown",
+    "price": "2.75 8oz / 3.00 12oz / 3.25 16oz / 3.50 20oz",
+    "statement": null,
+    "label": "Classics"
+   },
+   {
+    "name": "SPORTEA",
+    "abv": "unknown",
+    "price": "4.25 16oz / 4.75 20oz",
+    "statement": null,
+    "label": "Classics"
+   },
+   {
+    "name": "HONEY BEE (honey & vanilla latte)",
+    "abv": "unknown",
+    "price": "5.75 8oz / 6.00 12oz / 6.25 16oz / 6.50 20oz",
+    "statement": null,
+    "label": "House Specials"
+   },
+   {
+    "name": "ESPRESSO TONIC (blackberry OR lavender, tonic, & espresso)",
+    "abv": "unknown",
+    "price": "5.50 20oz",
+    "statement": null,
+    "label": "House Specials"
+   },
+   {
+    "name": "Brewed coffee mug / to go",
+    "abv": "unknown",
+    "price": "$3.25 mug; $3.00-$4.00 to go",
+    "statement": null,
+    "label": "Brewed (PDF)"
+   },
+   {
+    "name": "Cold Brew",
+    "abv": "unknown",
+    "price": "$5.25 16oz / $5.75 20oz",
+    "statement": null,
+    "label": "Brewed (PDF)"
+   },
+   {
+    "name": "Latte & Cappuccino",
+    "abv": "unknown",
+    "price": "$4.50-$5.50",
+    "statement": null,
+    "label": "Traditional Espresso (PDF)"
+   },
+   {
+    "name": "Honey Bee latte",
+    "abv": "unknown",
+    "price": "$5.75-$6.50",
+    "statement": null,
+    "label": "House Specials (PDF)"
+   },
+   {
+    "name": "Espresso Tonic",
+    "abv": "unknown",
+    "price": "$5.50 20oz",
+    "statement": null,
+    "label": "House Specials (PDF)"
+   },
+   {
+    "name": "Chai Latte / Matcha / Hot Cocoa",
+    "abv": "unknown",
+    "price": "$3.50-$6.00",
+    "statement": null,
+    "label": "Classics (PDF)"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$2.75-$7.00"
+  ],
+  "min_price": 2.75,
+  "max_price": 7,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://anodynecoffee.com/pages/bay-view",
+  "menu_url": "https://cdn.shopify.com/s/files/1/1554/5141/files/CM-KK-2025.pdf",
+  "booking_url": "https://order.incentivio.com/c/anodynecoffee",
+  "confirmed_facts": [
+   "Anodyne's Bay View cafe page gives 2920 S. Kinnickinnic Ave 53207 and hours to 7pm weekdays with a 2026 footer.",
+   "Anodyne's Bay View page posts address/hours and links a priced cafe menu PDF with hot cocoa, chai, matcha, steamers and house lattes.",
+   "Address and hours on Anodyne's own page; cafe menu PDF (headed with this address) lists drinks and prices."
+  ],
+  "gaps": [
+   "Menu PDF (CM-KK-2025) not read, so no drink prices; alcohol service not stated for this location.",
+   "Menu PDF is a 2025 file (prices may have changed); page does not say whether beer/wine is served at Bay View.",
+   "Menu PDF is from 2025 (filename/metadata) so prices may be stale; alcohol not mentioned for this cafe."
+  ],
+  "agent_notes": [
+   "Coffee cafe; offering is coffee/tea, not a specific NA product.",
+   "Closes 7 PM weekdays, 5 PM weekends."
+  ],
+  "discovery_notes": "Page says 'we no longer serve pizza'. Alcohol not mentioned on Bay View page.",
+  "good_for_seed": [
+   "daytime meetup"
+  ],
+  "food": null,
+  "venue_type": "cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "anodyne-coffee-walker-s-point-roastery",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Anodyne Coffee - Walker's Point Roastery",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Walker's Point",
+  "address": "224 W. Bruce St.",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "lat": 43.0255265,
+  "lng": -87.9136305,
+  "hours_variants": [
+   "Cafe: Sun - Fri: 7:00AM - 4:00PM; Sat: 7:00AM - 3:00PM",
+   "Sun-Fri 7:00 AM-4:00 PM; Sat 7:00 AM-3:00 PM",
+   "Sun-Fri 7:00AM-4:00PM; Sat 7:00AM-3:00PM"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "4:00 PM Sun-Fri",
+  "drinks": [
+   {
+    "name": "HOT COCOA",
+    "abv": "unknown",
+    "price": "3.50 8oz / 3.75 12oz / 4.00 16oz / 4.25 20oz",
+    "statement": null,
+    "label": "Classics"
+   },
+   {
+    "name": "CHAI LATTE",
+    "abv": "unknown",
+    "price": "4.25 8oz / 4.75 12oz / 5.25 16oz / 5.75 20oz",
+    "statement": null,
+    "label": "Classics"
+   },
+   {
+    "name": "MATCHA",
+    "abv": "unknown",
+    "price": "4.50 8oz / 5.00 12oz / 5.50 16oz / 6.00 20oz",
+    "statement": null,
+    "label": "Classics"
+   },
+   {
+    "name": "STEAMER",
+    "abv": "unknown",
+    "price": "2.75 8oz / 3.00 12oz / 3.25 16oz / 3.50 20oz",
+    "statement": null,
+    "label": "Classics"
+   },
+   {
+    "name": "SPORTEA",
+    "abv": "unknown",
+    "price": "4.25 16oz / 4.75 20oz",
+    "statement": null,
+    "label": "Classics"
+   },
+   {
+    "name": "HONEY BEE (honey & vanilla latte)",
+    "abv": "unknown",
+    "price": "5.75 8oz / 6.00 12oz / 6.25 16oz / 6.50 20oz",
+    "statement": null,
+    "label": "House Specials"
+   },
+   {
+    "name": "ESPRESSO TONIC",
+    "abv": "unknown",
+    "price": "5.50 20oz",
+    "statement": null,
+    "label": "House Specials"
+   },
+   {
+    "name": "Brewed coffee mug / to go",
+    "abv": "unknown",
+    "price": "$3.25 mug; $3.00-$4.00 to go",
+    "statement": null,
+    "label": "Brewed (PDF)"
+   },
+   {
+    "name": "Cold Brew",
+    "abv": "unknown",
+    "price": "$5.25 16oz / $5.75 20oz",
+    "statement": null,
+    "label": "Brewed (PDF)"
+   },
+   {
+    "name": "Latte & Cappuccino",
+    "abv": "unknown",
+    "price": "$4.50-$5.50",
+    "statement": null,
+    "label": "Traditional Espresso (PDF)"
+   },
+   {
+    "name": "Honey Bee latte",
+    "abv": "unknown",
+    "price": "$5.75-$6.50",
+    "statement": null,
+    "label": "House Specials (PDF)"
+   },
+   {
+    "name": "Chai Latte / Matcha / Hot Cocoa",
+    "abv": "unknown",
+    "price": "$3.50-$6.00",
+    "statement": null,
+    "label": "Classics (PDF)"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "$2.75-$7.00"
+  ],
+  "min_price": 2.75,
+  "max_price": 7,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://anodynecoffee.com/pages/walkers-point-roastery",
+  "menu_url": "https://cdn.shopify.com/s/files/1/1554/5141/files/CM-BRUCE-2025.pdf",
+  "booking_url": "https://order.incentivio.com/c/anodynecoffee",
+  "confirmed_facts": [
+   "Anodyne's Walker's Point roastery page gives 224 W Bruce St 53204, daytime hours (closes 4pm), and states beer, wine and canned cocktails are served.",
+   "Walker's Point Roastery page posts address/hours and states beer, wine and canned cocktails are served; linked PDF menu prices cocoa, chai, matcha and house lattes.",
+   "Address, hours (closes 4pm) and coffee menu PDF with prices; page states beer, wine and canned cocktails are served."
+  ],
+  "gaps": [
+   "Menu PDF not read; no drink prices.",
+   "Menu PDF dated 2025; closes 4 PM (3 PM Sat), so not an evening option.",
+   "Menu PDF from 2025; closes mid-afternoon so not an evening option."
+  ],
+  "agent_notes": [
+   "Daytime only.",
+   "Earliest-closing cafe in the batch."
+  ],
+  "discovery_notes": "Site: 'Our Walker's Point location also serves beer, wine, and canned cocktails.' Hosts live music/events (evening events possible; check events page).",
+  "good_for_seed": [
+   "daytime meetup"
+  ],
+  "food": null,
+  "venue_type": "cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "colectivo-coffee-lakefront",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Colectivo Coffee - Lakefront",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Lakefront / Lower East Side",
+  "address": "1701 N. Lincoln Memorial Dr.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.053545,
+  "lng": -87.8868706,
+  "hours_variants": [
+   "MONDAY - SUNDAY: 6:30 AM - 7:00 PM",
+   "MONDAY-SUNDAY: 6:30 AM-7:00 PM"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "7:00 PM daily",
+  "drinks": [
+   {
+    "name": "Ube Vanilla Matcha (holiday feature)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday Flavors"
+   },
+   {
+    "name": "Honey Ginger Fizz (holiday feature)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday Flavors"
+   },
+   {
+    "name": "Ube Vanilla Matcha (holiday drink; named, unpriced)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday Flavors Have Arrived! (Lakefront page)"
+   },
+   {
+    "name": "Honey Ginger Fizz (holiday drink; named, unpriced)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday Flavors Have Arrived!"
+   },
+   {
+    "name": "Honey Ginger Fizz",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Lakefront cafe page"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://colectivo.com/pages/lakefront",
+  "menu_url": "https://colectivo.com/pages/cafe-menus",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Colectivo's own Lakefront cafe page gives 1701 N Lincoln Memorial Dr 53202 and daily 6:30am-7pm hours with a 2026 footer.",
+   "Colectivo's own site posts the Lakefront cafe address and 6:30 AM-7 PM daily hours and names two seasonal non-coffee drinks.",
+   "Lakefront cafe address and daily 6:30am-7pm hours on Colectivo's own pages; two current drinks named."
+  ],
+  "gaps": [
+   "No prices; holiday feature undated.",
+   "No priced menu is published on the web (app only); alcohol service not stated.",
+   "No menu prices online (app only); no dated content beyond holiday copy."
+  ],
+  "agent_notes": [
+   "Holiday drinks may rotate out in January.",
+   "No seasonal-closure notice for the lakefront location."
+  ],
+  "discovery_notes": "Other Colectivo cafes (Humboldt, Prospect, Third Ward, Foundry, Bay View, Shorewood 6pm, Tosa x2, US Bank) all close 5-6pm.",
+  "good_for_seed": [
+   "lake view coffee",
+   "early-evening walk + coffee"
+  ],
+  "food": null,
+  "venue_type": "cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor"
+  ]
+ },
+ {
+  "id": "fiddleheads-coffee-roasters-wauwatosa",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Fiddleheads Coffee Roasters - Wauwatosa",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Wauwatosa",
+  "address": "8807 W. N. Ave.",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "lat": 43.0603764,
+  "lng": -88.0229394,
+  "hours_variants": [
+   "Mon-Fri 6:30 am-7:00 pm; Sat-Sun 7:00 am-7:00 pm",
+   "Monday - Friday 6:30 am - 7:00 pm; Saturday - Sunday 7:00 am - 7:00 pm",
+   "Monday-Friday 6:30 am-7:00 pm; Saturday-Sunday 7:00 am-7:00 pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "7:00 PM daily",
+  "drinks": [
+   {
+    "name": "LOOSE LEAF TEA",
+    "abv": "unknown",
+    "price": "3.10 12oz / 3.40 16oz / 3.95 20oz",
+    "statement": null,
+    "label": "TEA"
+   },
+   {
+    "name": "CHAI LATTE",
+    "abv": "unknown",
+    "price": "5.10 / 5.55 / 5.95",
+    "statement": null,
+    "label": "TEA"
+   },
+   {
+    "name": "TURMERIC GINGER CHAI",
+    "abv": "unknown",
+    "price": "4.95 / 5.25 / 5.85",
+    "statement": null,
+    "label": "TEA"
+   },
+   {
+    "name": "MATCHA LATTE",
+    "abv": "unknown",
+    "price": "5.60 / 5.95 / 6.55",
+    "statement": null,
+    "label": "TEA"
+   },
+   {
+    "name": "ICED TEA BLACK MANGO / ICED TEA GREEN CITRUS",
+    "abv": "unknown",
+    "price": "3.65 16oz / 3.90 20oz",
+    "statement": null,
+    "label": "TEA"
+   },
+   {
+    "name": "TURMERIC GINGER SPRITZER",
+    "abv": "unknown",
+    "price": "5.25 16oz / 5.85 20oz",
+    "statement": null,
+    "label": "TEA"
+   },
+   {
+    "name": "HOT CHOCOLATE",
+    "abv": "unknown",
+    "price": "4.15 / 4.45 / 5.05",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "STEAMER",
+    "abv": "unknown",
+    "price": "3.65 / 3.95 / 4.60",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "SPICED CIDER",
+    "abv": "unknown",
+    "price": "4.55 / 4.80 / 5.40",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "ITALIAN SODA",
+    "abv": "unknown",
+    "price": "4.50 16oz / 5.10 20oz",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "CREMOSA",
+    "abv": "unknown",
+    "price": "4.20 16oz / 4.80 20oz",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "LEMONADE / LEMONADE SPRITZER",
+    "abv": "unknown",
+    "price": "3.50-4.10 / 4.50-5.10",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "TIRAMISU HOT COCOA (Hot Cocoa with Tiramisu, Whip Cream & Cocoa Dusting)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "SEASONAL"
+   },
+   {
+    "name": "LONDON FOG TEA LATTE (Earl Grey Tea Latte with Lavender & Vanilla); RASPBERRY PEACH ICED TEA",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "HOUSE HITS"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$3.10-$6.55 (tea and non-coffee)"
+  ],
+  "min_price": 3.1,
+  "max_price": 6.55,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.fiddleheadscoffee.com/pages/wauwatosa",
+  "menu_url": "https://fiddleheadscoffee.com/pages/cafe-menu",
+  "booking_url": "https://order.incentivio.com/c/fiddleheadscoffee",
+  "confirmed_facts": [
+   "Fiddleheads' Wauwatosa page gives 8807 W North Avenue 53226 and daily hours to 7pm with a 2026 footer.",
+   "Fiddleheads' chain menu image (holiday 2026 edition) prices a full TEA and NON-COFFEE section; the Wauwatosa page posts address and 7 PM closing.",
+   "Wauwatosa address and hours on Fiddleheads' own site; a Holiday 2026 drink menu image exists."
+  ],
+  "gaps": [
+   "Menu is image-only; no drink names/prices.",
+   "Menu is chain-wide and 'subject to change'; seasonal items unpriced; alcohol service not stated (none on menu).",
+   "Drink names and prices unreadable (image)."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Other Fiddleheads locations (BMO Tower, Shorewood, Mequon, Thiensville, Cedarburg, Grafton, Menomonee Falls) hours not retrieved.",
+  "good_for_seed": [
+   "Tosa evening coffee"
+  ],
+  "food": null,
+  "venue_type": "cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "discourse-coffee-workshop-downtown",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Discourse Coffee Workshop - Downtown",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "East Town / Downtown",
+  "address": "1016 N. broadway",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "7:30 am - 4:30 pm, daily",
+   "Daily 7:30 am-4:30 pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "4:30 PM daily",
+  "drinks": [
+   {
+    "name": "Channel Orange (espresso, milk, smoked & oaked orange vanilla syrup, blackstrap bitters, orange powder, black lava salt)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   },
+   {
+    "name": "Moonwater (espresso, milk, honey, cinnamon, tellicherry black pepper, applewood smoked sea salt)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   },
+   {
+    "name": "Motorhead (espresso, milk, pork fat + apple caramel, root beer bitters, apple powder, smoked salt)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   },
+   {
+    "name": "Pappy (espresso, milk, maple syrup, bourbon essence, black lava salt)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   },
+   {
+    "name": "Flora (espresso, milk, lavender honey syrup, rosewater, candied lemon powder, fleur de sel)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   },
+   {
+    "name": "Parisian (matcha, milk, four tea syrup, lime, blackberry)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   },
+   {
+    "name": "Lana del Fog (Earl Grey, oat milk, 'n|a amaretto', vanilla syrup, orange bitters, flamed orange oil)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   },
+   {
+    "name": "Burnt Lemonade (slow-drip coffee, charred citrus zest, cocktail cherries, lemonade, tarragon, thyme, activated charcoal)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   },
+   {
+    "name": "Moonwater (espresso | milk | honey | cinnamon | telicherry black pepper | applewood smoked sea salt)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   },
+   {
+    "name": "Lana del Fog (Earl Grey tea | oat milk | n|a amaretto | vanilla syrup | orange bitters | flamed orange oil)",
+    "abv": "unknown",
+    "price": null,
+    "statement": "'n|a amaretto' (as printed)",
+    "label": "Craft"
+   },
+   {
+    "name": "BURNT LEMONADE (slow drip coffee infused with charred lemon zest, orange zest, cocktail cherries | lemonade | tarragon | thyme | activated charcoal)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   },
+   {
+    "name": "Motorhead - espresso, milk, pork fat + apple caramel, root beer bitters, smoked salt",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   },
+   {
+    "name": "Moonwater / Flora / Parisian / Burnt Lemonade",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "No prices published"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://discourse.coffee/",
+  "menu_url": "https://discourse.coffee/drinks-2023",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Discourse's own visit page lists the Downtown cafe at 1016 N Broadway, Milwaukee 53202, open 7:30-4:30 daily, and its drinks page lists coffee 'Craft' drinks built like cocktails.",
+   "Discourse's own visit page gives 1016 N Broadway and 7:30-4:30 daily; the craft drink menu names eight signature drinks (unpriced).",
+   "Downtown address (1016 N Broadway) and daily 7:30-4:30 hours on the visit page; craft drinks listed on the site's drinks page."
+  ],
+  "gaps": [
+   "Drinks page slug is 2023 and undated; no prices; several drinks list bitters/'bourbon essence' so they are not strictly alcohol-free. No 2026/2027 dated content on the site.",
+   "No prices; menu page is the '/drinks-2023' URL (may be stale); several drinks use bitters or 'bourbon essence' whose alcohol content is not stated; alcohol service not stated.",
+   "Drinks page is dated 2023 in its URL and has no prices; several drinks use bitters (possible trace alcohol); 'bourbon essence' and 'n|a amaretto' not defined."
+  ],
+  "agent_notes": [
+   "Daytime only; closes 4:30pm.",
+   "For a strict zero-proof reader, note bitters in Channel Orange, Motorhead and Lana del Fog. Closes 4:30 PM.",
+   "Closes 4:30pm. Agency (cocktail lounge) is a separate Zero Proof Pass participant."
+  ],
+  "discovery_notes": "Daytime only - closes 4:30pm. Sister cocktail lounge Agency (not in this slice). Second cafe at Radio Milwaukee, 158 S Barclay St, same 7:30-4:30 daily hours.",
+  "good_for_seed": [
+   "daytime 'cocktail' coffee experience",
+   "impress-a-friend coffee"
+  ],
+  "food": null,
+  "venue_type": "cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Agent 1 CONFIRMED; all three read the house 'craft' drink list at 1016 N Broadway. No prices online (omitted). Several drinks use bitters; per-drink alcohol class is 'unknown' and the listing says so.",
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "na-beer"
+  ]
+ },
+ {
+  "id": "pilcrow-coffee-tasting-room",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Pilcrow Coffee Tasting Room",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Brewers Hill / Halyard Park",
+  "address": "416 W. Walnut St.",
+  "city": "Milwaukee",
+  "zip": "53212",
+  "lat": 43.0531453,
+  "lng": -87.9163057,
+  "hours_variants": [
+   "Monday - Friday: 7am - 3pm; Saturday & Sunday: 8am - 3pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "3:00 PM daily",
+  "drinks": [
+   {
+    "name": "Super Fly! cold brew flight (Salted Caramel, Root Beer Float, Bucks in Twix, Yabba Dabba)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Flights (Limited Time Only!)"
+   },
+   {
+    "name": "Fa-La-La Flight",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Flights"
+   },
+   {
+    "name": "Canned cold brew",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": null
+   },
+   {
+    "name": "Storyteller Drip",
+    "abv": "unknown",
+    "price": "$2.5/2.75/3",
+    "statement": null,
+    "label": "Hot Coffee"
+   },
+   {
+    "name": "Latte",
+    "abv": "unknown",
+    "price": "$4/4.5/5.25",
+    "statement": null,
+    "label": "Espresso Bar"
+   },
+   {
+    "name": "Storyteller Cold Brew",
+    "abv": "unknown",
+    "price": "$4.25/4.75",
+    "statement": null,
+    "label": "Nitro Tap"
+   },
+   {
+    "name": "Cold Fashioned (storyteller cold brew, angostura bitters, house cherry-orange syrup)",
+    "abv": "unknown",
+    "price": "$5.5/6.5",
+    "statement": null,
+    "label": "Nitro Tap"
+   },
+   {
+    "name": "Sweet & Creamy",
+    "abv": "unknown",
+    "price": "$4.75/5.25",
+    "statement": null,
+    "label": "Creamy Cold Brew"
+   },
+   {
+    "name": "Hot Chocolate",
+    "abv": "unknown",
+    "price": "$3.5/4.25/5",
+    "statement": null,
+    "label": "Not Coffee"
+   },
+   {
+    "name": "Chai Latte",
+    "abv": "unknown",
+    "price": "$4/4.5/5.25",
+    "statement": null,
+    "label": "Tea Lattes"
+   },
+   {
+    "name": "Brewed RISHI Tea",
+    "abv": "unknown",
+    "price": "$3-5",
+    "statement": null,
+    "label": "Tea"
+   },
+   {
+    "name": "Storyteller Espresso",
+    "abv": "unknown",
+    "price": "$3.25",
+    "statement": null,
+    "label": "Espresso Bar"
+   },
+   {
+    "name": "Cold Fashioned",
+    "abv": "unknown",
+    "price": "$5.5/6.5",
+    "statement": null,
+    "label": "Nitro Tap"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$2.50 (drip) to $6.50 (Cold Fashioned, large); flavored lattes $5/5.75/6.5",
+   "Drinks $2.50-$6.50"
+  ],
+  "min_price": 2.5,
+  "max_price": 6.5,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.pilcrowcoffee.com/pages/the-tasting-room",
+  "menu_url": "https://pilcrowcoffee.com/cdn/shop/files/24Pilcrow_Menu_1.png",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Pilcrow Tasting Room at 416 W. Walnut Street, open 7am-3pm weekdays and 8am-3pm weekends; coffee flights and single pours offered.",
+   "Tasting room at 416 W. Walnut St is open 7am-3pm weekdays / 8am-3pm weekends; full coffee, tea and hot chocolate menu with prices read from the posted menu image.",
+   "Tasting Room open daily until 3pm at 416 W. Walnut St; full coffee/tea/hot chocolate menu with prices read from the posted menu image; no alcohol on the menu."
+  ],
+  "gaps": [
+   "Prices appear only in menu images; alcohol service not stated.",
+   "No statement about alcohol either way; 'Cold Fashioned' lists angostura bitters (flagged as possible alcohol ingredient, not as alcohol). Menu image is undated.",
+   "alcohol_served=false is based on the menu showing no alcoholic items, not an explicit statement. No January 2027 notice."
+  ],
+  "agent_notes": [
+   "Closes 3pm; daytime only.",
+   "Daytime only (closes 3pm).",
+   "Closes 3pm; daytime only."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "coffee flight brunch"
+  ],
+  "food": null,
+  "venue_type": "cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "na-beer",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "up-down-mke",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Up-Down MKE",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Brady Street",
+  "address": "615 E. Brady St.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.0527541,
+  "lng": -87.9041937,
+  "hours_variants": [
+   "Mon-Thu 3:00pm-2:00am; Fri 3:00pm-2:30am; Sat 11:00am-2:30am; Sun 11:00am-2:00am",
+   "Monday-Thursday 3:00pm-2:00am; Friday 3:00pm-2:30am; Saturday 11:00am-2:30am; Sunday 11:00am-2:00am"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "2:30 AM Fri-Sat",
+  "drinks": [
+   {
+    "name": "Blue Moon Belgian White Non-Alcoholic",
+    "abv": "trace",
+    "price": "$6 (12oz can)",
+    "statement": "0.5%",
+    "label": "Non-alcoholic Can"
+   },
+   {
+    "name": "San Pellegrino Limonata (Lemon)",
+    "abv": "zero",
+    "price": "$6 (12oz can)",
+    "statement": "0.0%",
+    "label": "Non-alcoholic Can"
+   },
+   {
+    "name": "Third Space Hop Water (Citra Lemon)",
+    "abv": "zero",
+    "price": "$6 (12oz can)",
+    "statement": "0.0%",
+    "label": "Non-alcoholic Can"
+   },
+   {
+    "name": "Heineken 0.0",
+    "abv": "zero",
+    "price": null,
+    "statement": "0.0%",
+    "label": "Non-alcoholic Bottle"
+   },
+   {
+    "name": "Lagunitas IPNA",
+    "abv": "trace",
+    "price": "$6 (12oz or 16oz bottle)",
+    "statement": "0.5%",
+    "label": "Non-alcoholic Bottle"
+   },
+   {
+    "name": "Blue Moon Belgian White Non-Alcoholic (12oz Can)",
+    "abv": "trace",
+    "price": "$6",
+    "statement": "0.5%",
+    "label": "Non-alcoholic Can"
+   },
+   {
+    "name": "San Pellegrino Limonata (Lemon) (12oz Can)",
+    "abv": "zero",
+    "price": "$6",
+    "statement": "0.0%",
+    "label": "Non-alcoholic Can"
+   },
+   {
+    "name": "Third Space Hop Water (Citra Lemon) (12oz Can)",
+    "abv": "zero",
+    "price": "$6",
+    "statement": "0.0%",
+    "label": "Non-alcoholic Can"
+   },
+   {
+    "name": "Lagunitas IPNA (12oz / 16oz Bottle)",
+    "abv": "trace",
+    "price": "$6",
+    "statement": "0.5%",
+    "label": "Non-alcoholic Bottle"
+   },
+   {
+    "name": "San Pellegrino Limonata (12oz can)",
+    "abv": "zero",
+    "price": "$6",
+    "statement": "0.0% ABV",
+    "label": "Non-alcoholic Can"
+   },
+   {
+    "name": "Heineken 0.0 (bottle)",
+    "abv": "zero",
+    "price": null,
+    "statement": "0.0% ABV",
+    "label": "Non-alcoholic Bottle"
+   }
+  ],
+  "na_beer_variants": [
+   [
+    "Blue Moon Belgian White Non-Alcoholic",
+    "Heineken 0.0",
+    "Lagunitas IPNA"
+   ],
+   [
+    "Blue Moon Belgian White Non-Alcoholic",
+    "Heineken 0.0",
+    "Lagunitas IPNA",
+    "Third Space Hop Water"
+   ],
+   [
+    "Blue Moon Non-Alcoholic",
+    "Heineken 0.0",
+    "Lagunitas IPNA"
+   ]
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "All games cost just 25 cents; NA cans/bottles $6",
+   "Games 25 cents; NA drinks $6",
+   "NA cans/bottles $6; arcade games 25 cents each"
+  ],
+  "min_price": 0.25,
+  "max_price": 6.0,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [
+   "Must be 21+ to enter",
+   "Must be 21+ to enter (Family Sundays 10am-2pm on listed dates only)",
+   "Must be 21+ to enter; Family Hours one Sunday a month 10am-2pm (only 2026 dates listed)"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://updownarcadebar.com/milwaukee/",
+  "menu_url": "https://www.beermenus.com/places/55324-up-down-milwaukee",
+  "booking_url": "https://updownarcadebar.com/plan-an-event/mke",
+  "confirmed_facts": [
+   "Up-Down Milwaukee at 615 E. Brady St., 21+ arcade bar open to 2:00/2:30am, quarter games, with an NA can/bottle list (hop water, Limonata, Heineken 0.0, Blue Moon NA, Lagunitas IPNA).",
+   "21+ arcade bar at 615 E Brady St, open to 2-2:30am; BeerMenus page (updated 11/28/2026) lists five NA options with ABV: two at 0.0% (Hop Water, Heineken 0.0, San Pellegrino) and two at 0.5% (Blue Moon NA, Lagunitas IPNA).",
+   "Up-Down Milwaukee open daily (to 2-2:30am), 21+, 25-cent games; its own page links an NA drink menu on BeerMenus (updated 11/28/2026) listing NA beers, hop water and Limonata at $6."
+  ],
+  "gaps": [
+   "No 2027 Family Hours dates posted; Heineken 0.0 price not listed; no mocktails listed.",
+   "No mocktail list; day-by-day specials tabs did not load; no January 2027 promo. 2026 Family Sunday list ends Dec 6, 2026; no 2027 dates posted.",
+   "Day-by-day specials could not be mapped to days (tabbed content). No January 2027 events listed; latest news post is Feb 2025."
+  ],
+  "agent_notes": [
+   "ALCOHOL FLAG: Blue Moon Belgian White Non-Alcoholic and Lagunitas IPNA are listed at 0.5% ABV (meets the 0.5% flag threshold). Address is printed in lowercase on the site ('615 e. brady st.').",
+   "offering_contains_alcohol=true because Blue Moon NA and Lagunitas IPNA are listed at 0.5% ABV (threshold per brief). Guide should name the 0.0% items (Heineken 0.0, Third Space Hop Water) if it wants strictly zero.",
+   "offering_contains_alcohol=true per the 0.5%-or-more rule: Blue Moon NA and Lagunitas IPNA are stated 0.5% ABV, and Pacifico Clara (4.5%) is filed under the NA section. Heineken 0.0, Hop Water and Limonata are stated 0.0%."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "cheap arcade night",
+   "skee-ball with friends"
+  ],
+  "food": "18-inch made-to-order pizzas; '$2 Slices Until 8PM' special",
+  "venue_type": "arcade",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "indoor",
+   "na-beer",
+   "nightlife",
+   "open-late",
+   "under15",
+   "under25",
+   "under50",
+   "zero"
+  ]
+ },
+ {
+  "id": "landmark-lanes",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Landmark Lanes",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "East Side",
+  "address": "2220 N. Farwell Ave.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.0596597,
+  "lng": -87.8857012,
+  "hours_variants": [
+   "Bar & Arcade: Mon-Fri 5pm-2am, Sat-Sun 12pm-2am. Bowling: Mon-Fri 5pm-12am, Sat-Sun 12pm-12am (last call 11pm)",
+   "Bar & Arcade: Sat-Sun 12pm-2am, Mon-Fri 5pm-2am. Bowling: Mon-Fri 5pm-12am, Sat-Sun 12pm-12am, last call 11pm (home page lists bowling to 11pm)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "2:00 AM daily (bar/arcade); bowling 11 PM/12 AM",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "$6 per person per game Sun-Thu; $7 per person per game Fri-Sat; shoe rental $3; Happy Hour $4 games Mon-Thu 5-7pm",
+   "Bowling $6 per person per game Sun-Thu, $7 Fri-Sat; shoe rental $3; Happy Hour Bowling Mon-Thu 5-7pm $4 games",
+   "Bowling $6 per person per game Sun-Thu, $7 Fri-Sat; shoe rental $3; Happy Hour Bowling Mon-Thu 5-7pm $4 games (shoes not included); bowling parties min 8 people starting at $15 per person (2 hrs unlimited + shoes)"
+  ],
+  "min_price": 4.0,
+  "max_price": 7.0,
+  "pricing_basis": "per person per game",
+  "free": false,
+  "age_variants": [
+   "All ages before 9pm; 21+ after 9pm, 'No exceptions'",
+   "All ages until 9 pm. After 9 pm, Landmark Lanes is 21+ only. No exceptions",
+   "All ages until 9pm; 21+ only after 9pm, no exceptions"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.landmarklanes.com/",
+  "menu_url": "https://www.landmarklanes.com/drink-specials",
+  "booking_url": "https://www.landmarklanes.com/rent",
+  "confirmed_facts": [
+   "Landmark Lanes, 2220 N Farwell Ave: bowling $6-$7 per person per game plus $3 shoes, first-come lanes, all ages until 9pm then 21+, bar/arcade open to 2am.",
+   "Bowling alley/bar at 2220 N Farwell Ave with posted hours and per-game pricing ($6/$7 + $3 shoes; $4 happy-hour games); all ages until 9pm then 21+; open lanes are walk-in only.",
+   "Landmark Lanes operating at 2220 N Farwell; bowling $6-7/person/game plus $3 shoes, $4 games Mon-Thu 5-7pm; all ages before 9pm, 21+ after."
+  ],
+  "gaps": [
+   "No NA drinks named anywhere on the site; league start dates on the bowling page appear to be stale 2026 text.",
+   "No NA drink menu published anywhere on the site; no per-lane/per-hour rate; no January 2027 promo.",
+   "No non-alcoholic drink menu anywhere on the site. January 2027 league-night conflicts unknown (dates on page appear to be from 2026)."
+  ],
+  "agent_notes": [
+   "Activity (bowling) confirmed on own site; no NA beverage program published.",
+   "Pricing basis is per person per game.",
+   "Activity (bowling) confirmed; NA drinks not published."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "cosmic bowling",
+   "karaoke night (Tue/Thu)",
+   "arcade"
+  ],
+  "food": null,
+  "venue_type": "arcade",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "indoor",
+   "nightlife",
+   "open-late",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "bowlero-wauwatosa",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Bowlero Wauwatosa",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Wauwatosa",
+  "address": "11737 W. Burleigh St.",
+  "city": "Wauwatosa",
+  "zip": "53222",
+  "lat": 43.0722609,
+  "lng": -88.0607357,
+  "hours_variants": [
+   "Mon-Tue 4pm-12am; Wed 11am-12am; Thu-Sat 11am-1am; Sun 11am-11pm. Special: Wed Dec 30 11am-12am; Thu Dec 31 11am-1am; Fri Jan 1 11am-1am",
+   "This Week's Hours: Mon 4pm-12am; Tue 4pm-12am; Wed 11am-12am; Thu 11am-1am; Fri 11am-1am; Sat 11am-1am; Sun 11am-11pm; Fri Jan 1 11am-1am",
+   "Wed 11am-12am; Thu 11am-1am; Fri 11am-1am; Sat 11am-1am; Sun 11am-11pm; Mon 4pm-12am; Tue 4pm-12am (week of Dec 30, 2026)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "1:00 AM Thu-Sat",
+  "drinks": [
+   {
+    "name": "White Peach Paradise (Zero-Proof)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Signature Cocktails"
+   },
+   {
+    "name": "Skinny Watermelon Margarita (Zero-Proof)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Signature Cocktails"
+   },
+   {
+    "name": "Dirty Sodas (Cherry Lime | Vanilla Dr Pepper | Sour Apple)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Drinks"
+   },
+   {
+    "name": "Craft Lemonades (Cotton Candy | Dragon Fruit | Passion Fruit)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Drinks"
+   },
+   {
+    "name": "White Peach Paradise (Zero-Proof) - Red Bull White Peach, dragon fruit nectar, cranberry juice",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Signature Cocktails"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "$9.99 per person per game ('One price per person, per game'); shoe rental $5.99 per pair; Night Strike unlimited bowling + shoes $17.99 (Sun from 6pm, Mon-Tue from 7pm); Late-Night Unlimited Bowling Sat Jan 2 from 8pm $23.99 per person; 'The Special' buy 2 games get 3rd 50% off; lane reservations = 2 hours unlimited with shoes, up to 6 per lane (price shown only at checkout); promo code XMAS20 20% off lane reservations",
+   "$9.99 per person per game (all listed day/time blocks; 'Pricing may vary by date and time of arrival'); shoe rental $5.99; Night Strike unlimited bowling $17.99 shoes included (Sun 6PM, Mon-Tue 7PM); Late-Night Unlimited $23.99 Sat from 8PM (shoes not included)",
+   "Bowling $9.99 per person per game walk-in (all listed times); shoe rental $5.99; Night Strike unlimited bowling with shoes $17.99 (Sun from 6PM, Mon-Tue from 7PM); Late-Night Unlimited Bowling $23.99 Sat Jan 2 from 8PM (shoes not included)"
+  ],
+  "min_price": 9.99,
+  "max_price": 23.99,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "Not stated ('family-friendly', 'guests of all ages')"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Late-Night Unlimited Bowling $23.99 per person, Saturday starting 8PM, listed for 'January 2' (year not printed; Jan 2, 2027 is a Saturday). Walk-in only.",
+  "promo_start": "2027-01-02",
+  "promo_end": "2027-01-02",
+  "official_url": "https://www.bowlero.com/location/bowlero-wauwatosa",
+  "menu_url": "https://www.bowlero.com/location/bowlero-wauwatosa/menu",
+  "booking_url": "https://www.bowlero.com/en/location/bowlero-wauwatosa/booking/lane-reservation",
+  "confirmed_facts": [
+   "Bowlero Wauwatosa, 11737 West Burleigh St., open late (to 1am Thu-Sat), $9.99/game + $5.99 shoes, with two zero-proof cocktails on the menu.",
+   "Bowlero Wauwatosa is open with holiday hours through Jan 1; per-game walk-in rate $9.99/person + $5.99 shoes; zero-proof cocktails and dirty sodas on the menu; Jan 2, 2027 late-night unlimited special $23.99.",
+   "Bowlero Wauwatosa open with posted hours through Jan 1, 2027; per-game $9.99 + $5.99 shoes; Night Strike $17.99; Jan 2 Late-Night Unlimited $23.99."
+  ],
+  "gaps": [
+   "No prices for drinks; no ABV statements; age policy not stated on the pages read; year for 'Jan 2' special inferred from weekday.",
+   "Lane-reservation price is only revealed at checkout (not opened); no ABV statements; age policy not stated; NA menu items unpriced.",
+   "Age/21+ policy not stated for this center; food & drink menu not read, so NA drinks and alcohol service unverified on the page."
+  ],
+  "agent_notes": [
+   "Site operated by Lucky Strike Entertainment.",
+   "Pricing basis is per person per game (walk-in) or per person flat for unlimited specials."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "midnight bowling",
+   "big group"
+  ],
+  "food": null,
+  "venue_type": "arcade",
+  "duration": null,
+  "family_friendly_stated": "'family-friendly ... welcomes guests of all ages'",
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "indoor",
+   "nightlife",
+   "open-late",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "dave-buster-s-wauwatosa",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Dave & Buster's Wauwatosa",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Mayfair",
+  "address": "2201 N. Mayfair Rd.",
+  "city": "Wauwatosa",
+  "zip": "53226",
+  "lat": 43.0579299,
+  "lng": -88.0487382,
+  "hours_variants": [
+   "Not stated on location page (Happy Hour 'Available Mon-Fri from 4-7PM & Sun-Thu from 9-11PM')",
+   "Store hours not readable (page template shows '[store hours]' placeholder); Happy Hour Mon-Fri 4-7PM & Sun-Thu 9-11PM"
+  ],
+  "open_after_8pm": true,
+  "latest_close": null,
+  "drinks": [
+   {
+    "name": "Captain Punch Mocktail",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "DRINK UP. IT'S DOOMSDAY. (Avengers: Doomsday drinks, limited time)"
+   },
+   {
+    "name": "Panther's Potion Mocktail",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "DRINK UP. IT'S DOOMSDAY. (Avengers: Doomsday drinks, limited time)"
+   },
+   {
+    "name": "Captain Punch Mocktail - blue raspberry, coconut, pineapple, lemon-lime soda, premium citrus sour",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "DRINK UP. IT'S DOOMSDAY."
+   },
+   {
+    "name": "Panther's Potion Mocktail - cherry, ginger beer, premium citrus sour",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "DRINK UP. IT'S DOOMSDAY."
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Eat & Play Combo starting at $19.99; Play & Eat Combo requires $25+ Power Card; mocktail prices not listed",
+   "Power Card pricing not stated; 'Choose any Power Card and get an entree for $4.99' (combo requires $25+ Power Card)"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "'Must be at least 21 years old to consume alcohol'; 'Minor policies vary by location. See store for details.'",
+   "'Must be at least 21 years old to consume alcohol'; minor/after-hours policy not stated",
+   "Must be at least 21 years old to consume alcohol; minors policy not stated"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.daveandbusters.com/us/en/about/locations/wauwatosa",
+  "menu_url": "https://www.daveandbusters.com/us/en/eat-and-drink",
+  "booking_url": "https://www.daveandbusters.com/us/en/celebrate/bookings",
+  "confirmed_facts": [
+   "Dave & Buster's Wauwatosa at 2201 N. Mayfair Road is listed on the chain's site with arcade games, a full bar and two named mocktails on the current national drink menu.",
+   "D&B Wauwatosa at 2201 N Mayfair Rd is operating (NYE countdown, happy hour); national menu names two mocktails.",
+   "D&B Wauwatosa page live at 2201 N. Mayfair Road with current (NYE 2026) promotions; two named mocktails on the chain menu page."
+  ],
+  "gaps": [
+   "Daily hours and zip not in page text; open_after_8pm inferred from the Sun-Thu 9-11PM happy hour window; mocktails are limited-time; no prices/ABV.",
+   "Daily hours, zip, minors policy and Power Card pricing are JS-rendered and unreadable; mocktails are a limited-time promo and unpriced; open_after_8pm inferred from a 9-11PM happy hour.",
+   "Store hours by day, zip, minors policy and mocktail prices were not on the pages fetched."
+  ],
+  "agent_notes": [
+   "Hours should be confirmed by hand; location page renders hours via script.",
+   "Editor should confirm Wauwatosa hours and whether the Doomsday mocktails are still on the menu in January.",
+   "Mocktail names come from the chain-wide menu page, not a Wauwatosa-specific menu."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "arcade with food"
+  ],
+  "food": null,
+  "venue_type": "arcade",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. The nightlife offering is the arcade itself, confirmed by all three; limited-time mocktails are mentioned without prices. Daily hours are JS-rendered and omitted.",
+  "tags": [
+   "indoor",
+   "na-beer",
+   "nightlife",
+   "open-late"
+  ]
+ },
+ {
+  "id": "amped-private-suite-karaoke",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Amped Private Suite Karaoke",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Brewery District",
+  "address": "910 W. Juneau Ave.",
+  "city": "Milwaukee",
+  "zip": "53233",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "AMPED: Mon-Wed Closed to the public; Thu 5:30pm-9:30pm; Fri 3:30pm-12:00am; Sat 3:30pm-1:30am; Sun Closed to the public",
+   "Mon-Wed Closed to the public; Thu 5:30pm-9:30pm; Fri 3:30pm-12:00am; Sat 3:30pm-1:30am; Sun Closed to the public ('All open hours are subject to change due to private events, holidays, etc.')",
+   "Mon-Wed closed to the public; Thu 5:30pm-9:30pm; Fri 3:30pm-12:00am; Sat 3:30pm-1:30am; Sun closed to the public ('Our reservations page is the most accurate view of our current hours')"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "1:30 AM Sat",
+  "drinks": [
+   {
+    "name": "Paradise Cran-Apple Mule - Clean Co. Apple Vodka Alternative, ginger beer, cranberry, fresh lime",
+    "abv": "unknown",
+    "price": "8.5",
+    "statement": null,
+    "label": "Zero-Proof Cocktails"
+   },
+   {
+    "name": "Island Breeze Punch - Clean Co. Spiced Rum Alternative, pineapple, orange, grenadine, club soda, fresh lime",
+    "abv": "unknown",
+    "price": "8.5",
+    "statement": null,
+    "label": "Zero-Proof Cocktails"
+   },
+   {
+    "name": "Sun-Kissed Tonic - Damrak VirGin, tonic, fresh orange",
+    "abv": "unknown",
+    "price": "8.5",
+    "statement": null,
+    "label": "Zero-Proof Cocktails"
+   },
+   {
+    "name": "Lakefront Extended Play N/A",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Craft beer"
+   },
+   {
+    "name": "Sprecher Sodas N/A (Cream Soda, Orange Dream, Root Beer)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Specialty"
+   },
+   {
+    "name": "Soda",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "FAQ: 'full bar including beer, wine, craft cocktails, soda, and juice'"
+   },
+   {
+    "name": "Juice",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "FAQ"
+   }
+  ],
+  "na_beer_variants": [
+   [
+    "Lakefront Extended Play N/A"
+   ]
+  ],
+  "na_wine": false,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Karaoke suites: Standard (2-9 guests) 12 per person per hour; Large (10-16) 12 per person per hour; Premier (17+) 10 per person per hour; 2-hour minimum; credit card to hold, pay on arrival; zero-proof cocktails 8.5",
+   "Private Suite Karaoke $12 per person per hour (Standard 2-9 and Large 10-16 guests), $10 per person per hour Premier (17+); 2-hour minimum",
+   "Standard Suite (2-9 guests) 12 per person per hour; Large Suite (10-16) 12 per person per hour; Premier Suite (17+) 10 per person per hour; 2 hour minimum"
+  ],
+  "min_price": 10.0,
+  "max_price": 12.0,
+  "pricing_basis": "per person per hour (2 hour minimum)",
+  "free": false,
+  "age_variants": [
+   "Kids under 16 allowed before 9:00pm only; after 9:00pm everyone must be 16+, ages 16-17 accompanied by an adult",
+   "Kids under 16 allowed before 9:00pm only; after 9:00pm everyone must be 16+; ages 16 & 17 must be accompanied by an adult",
+   "Kids under 16 are allowed before 9:00pm only; after 9:00pm everyone must be at least 16; ages 16 & 17 must be accompanied by an adult"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.ampedmke.com/",
+  "menu_url": "https://barsandrecmke.com/amped-menu.html",
+  "booking_url": "https://www.reservebarsandrec.com/calendar.html?BAR2_Activity_Table_Facility=amp&BAR2_Activity_Table_Activity_Code=ACK",
+  "confirmed_facts": [
+   "Amped private suite karaoke at 910 W Juneau Ave, open Thu-Sat (to 1:30am Sat), $10-$12 per person per hour with a 2-hour minimum; full bar; under-16 before 9pm only.",
+   "AMPED (910 W Juneau Ave) publishes suite pricing of $12/person/hour (2-hour minimum), Thu-Sat public hours, a 16+ after 9pm rule, and a menu with three $8.50 zero-proof cocktails plus Lakefront Extended Play N/A.",
+   "Amped private-suite karaoke at 910 W Juneau is operating, public hours Thu-Sat only, $10-12 per person per hour with 2-hour minimum; full bar with soda and juice as NA options."
+  ],
+  "gaps": [
+   "No NA drink names/prices on any page; pricing shown without currency symbol; reservation calendar is a JS app.",
+   "January 2027 availability could not be viewed (JS calendar, 30-day window); currency symbols absent on the karaoke page (values read as USD); no ABV statements on NA items.",
+   "No named mocktails or NA beer; no prices for drinks."
+  ],
+  "agent_notes": [
+   "Closed to the public Sun-Wed (private events only).",
+   "Zero-proof cocktails use 'vodka alternative'/'rum alternative'/'VirGin' spirits; no ABV published for them.",
+   "Public hours are Thursday-Saturday only; Sunday-Wednesday private events only."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "private karaoke room",
+   "birthday group"
+  ],
+  "food": null,
+  "venue_type": "karaoke",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "indoor",
+   "na-beer",
+   "na-wine",
+   "nightlife",
+   "open-late",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "tabletop-bookshelf",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Tabletop Bookshelf",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Walker's Point",
+  "address": "134 W. Pittsburgh Ave.",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Monday-Friday Noon-8pm; Saturday 10am-8pm; Sunday 10am-6pm",
+   "Monday-Friday: Noon-8pm; Saturday: 10am-8pm; Sunday: 10am-6pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM Mon-Sat",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": true,
+  "price_variants": [
+   "Day Pass $5 per person (full-day access to any open seat); Nook Table $5/hr; Ironside Table $10/hr; Wizard's Table $15/hr; Obsidian Room (private) $25/hr; private parties $35-$70/hr",
+   "Day Pass $5 per person (introductory); tables $5/hr (Nook), $10/hr (Ironside), $15/hr (Wizard's), $25/hr (Obsidian Room); outside food/drink $20 flat fee",
+   "Day Pass $5 per person (no reservation needed); tables by the hour: Nook $5/hr (1-2), Ironside $10/hr (3-6), Wizard's Table $15/hr (3-6), Obsidian Room $25/hr (4-8), both Ironside tables $20/hr (8-12); private parties 9-12 $35/hr, 13-17 $50/hr, 18-24 $70/hr; outside food/drink or kitchen access $20 flat fee"
+  ],
+  "min_price": 5.0,
+  "max_price": 70.0,
+  "pricing_basis": "per hour",
+  "free": false,
+  "age_variants": [
+   "Not stated"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://tabletopbookshelf.com/pages/visit-tabletop-bookshelf",
+  "menu_url": null,
+  "booking_url": "https://tabletopbookshelf.com/pages/reserve-a-table",
+  "confirmed_facts": [
+   "Tabletop Bookshelf, 134 W Pittsburgh Ave: alcohol-free board game lounge and bookstore, $5 day pass, tables $5-$25/hr, open to 8pm Mon-Sat and 6pm Sun.",
+   "Board-game lounge/bookshop at 134 W Pittsburgh Ave; open to 8pm Mon-Sat; $5 day pass or $5-$25/hr tables; alcohol prohibited on premises.",
+   "Alcohol-free tabletop gaming lounge/bookstore at 134 W Pittsburgh Ave, open daily, $5 day pass or $5-25/hr tables."
+  ],
+  "gaps": [
+   "No cafe/NA drink menu published; age policy not stated.",
+   "No cafe/drink menu published; closes at 8pm so not a late-night option.",
+   "No cafe/drink menu published; age policy not stated."
+  ],
+  "agent_notes": [
+   "Closes 8pm, so not an after-8pm venue. Entirely alcohol-free per its own policy page.",
+   "Table bookings are sold as Shopify products on the site (no third-party booking system).",
+   "Closes 8pm (6pm Sunday)."
+  ],
+  "discovery_notes": "Closes at 8pm - fails the after-8 test but is the only dedicated game cafe/lounge found.",
+  "good_for_seed": [
+   "board games early evening",
+   "RPG night"
+  ],
+  "food": null,
+  "venue_type": "game-cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "alcohol-free",
+   "indoor",
+   "nightlife",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "purple-door-ice-cream-walker-s-point",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Purple Door Ice Cream - Walker's Point",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Walker's Point",
+  "address": "205 S. 2nd St.",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "lat": 43.0292316,
+  "lng": -87.9127845,
+  "hours_variants": [
+   "Winter Scoop Shop Hours: Monday-Thursday 12pm-8pm; Friday, Saturday, Sunday 12pm-9pm",
+   "Winter Scoop Shop Hours: Sun 12pm-9pm; Mon-Thu 12pm-8pm; Fri 12pm-9pm; Sat 12pm-9pm",
+   "Winter Scoop Shop Hours: Sunday 12pm-9pm; Monday-Thursday 12pm-8pm; Friday-Saturday 12pm-9pm"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "9:00 PM Fri-Sun",
+  "drinks": [
+   {
+    "name": "Shakes and sundaes ('20 flavors of ice cream for enjoying scoops, shakes, sundaes and more!')",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": null
+   },
+   {
+    "name": "Scoops, shakes, sundaes (ice cream)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "flagship scoop shop"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "No prices published"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "per item",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.purpledooricecream.com/",
+  "menu_url": "https://www.purpledooricecream.com/our_flavors/flagship_store/",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Purple Door Walker's Point scoop shop at 205 S 2nd Street, winter hours to 8pm Mon-Thu and 9pm Fri-Sun, scoops/shakes/sundaes.",
+   "Walker's Point scoop shop at 205 S 2nd St is on winter hours, open to 9pm Fri-Sun.",
+   "Walker's Point scoop shop open on winter hours (to 8-9pm) at 205 S 2nd Street."
+  ],
+  "gaps": [
+   "No prices on the homepage; whether alcohol-named flavors (Whiskey, Brandy Old Fashioned, Beer and Pretzels, Orange Bloody Mary) contain alcohol is not stated; no alcohol service statement.",
+   "No menu prices; flavors named after spirits (Brandy Old Fashioned, Whiskey) have no readable ingredient statement, so alcohol content unknown; no alcohol-service statement.",
+   "No prices shown. Whether spirit-named flavors contain alcohol is not stated."
+  ],
+  "agent_notes": [
+   "Several flavors are named after alcoholic drinks; the site does not state alcohol content. Editor may want to note this for a Dry January audience.",
+   "Pricing basis 'per item' used for scoops (schema has no food option)."
+  ],
+  "discovery_notes": "Mequon Public Market shop (6300 W Mequon Rd) daily 12-8pm.",
+  "good_for_seed": [
+   "late dessert Fri-Sun",
+   "post-dinner walk"
+  ],
+  "food": null,
+  "venue_type": "dessert",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "nightlife",
+   "open-late"
+  ]
+ },
+ {
+  "id": "kopp-s-frozen-custard",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Kopp's Frozen Custard",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Glendale",
+  "address": "5373 N. Port Washington Rd.",
+  "city": "Glendale",
+  "zip": "53217",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "All locations: Sunday-Thursday 10:30am - 10:00pm; Friday & Saturday 10:30am - 11:00pm",
+   "All locations: Sunday-Thursday 10:30am-10:00pm; Friday & Saturday 10:30am-11:00pm",
+   "Sunday-Thursday 10:30am-10:00pm; Friday-Saturday 10:30am-11:00pm (all three locations)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "11:00 PM Fri-Sat",
+  "drinks": [
+   {
+    "name": "Malts & Shakes (Regular $5.50 | Thick $6.25)",
+    "abv": "unknown",
+    "price": "$5.50-$6.25",
+    "statement": null,
+    "label": "Fountain: Malts & Shakes"
+   },
+   {
+    "name": "Custard Sodas",
+    "abv": "unknown",
+    "price": "$5.25",
+    "statement": null,
+    "label": "Fountain: Custard Sodas"
+   },
+   {
+    "name": "Floats (Regular $4.25 | Large $5.00)",
+    "abv": "unknown",
+    "price": "$4.25-$5.00",
+    "statement": null,
+    "label": "Fountain: Floats"
+   },
+   {
+    "name": "Coke, Diet Coke, Sprite, Sprecher Root Beer, Bottled Water, Milk",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Grill: Beverages"
+   },
+   {
+    "name": "Malts & Shakes (Regular / Thick)",
+    "abv": "unknown",
+    "price": "$5.50 / $6.25",
+    "statement": null,
+    "label": "Fountain"
+   },
+   {
+    "name": "Floats (Regular / Large)",
+    "abv": "unknown",
+    "price": "$4.25 / $5.00",
+    "statement": null,
+    "label": "Fountain"
+   },
+   {
+    "name": "Frozen custard (daily flavors)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Today's Flavors - December 30, 2026"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Cones & Dishes 1 Scoop $3.75 to 4 Scoop $7.00; Sundaes $4.50-$6.50; Specialty Sundaes $8.50-$9.00; Shakes $5.50-$6.25; Burgers $6.25-$10.00",
+   "Cones & Dishes 1 scoop $3.75, 2 scoop $5.00, 3 scoop $6.00, 4 scoop $7.00 (waffle cone +$0.75); Sundaes Jr $4.50 / Reg $5.50 / Lg $6.50; Specialty Sundaes $8.50-$9.00; Shakes $5.50/$6.25; Floats $4.25/$5.00; burgers $6.25-$10.00"
+  ],
+  "min_price": 3.75,
+  "max_price": 10.0,
+  "pricing_basis": "per item",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.kopps.com/",
+  "menu_url": "https://kopps.com/menu",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Kopp's three stands (Glendale, Greenfield, Brookfield) open to 10pm Sun-Thu and 11pm Fri-Sat, with a live flavor-of-the-day dated Dec 30, 2026 and a priced menu.",
+   "Three Kopp's stands with identical posted hours (to 10pm Sun-Thu, 11pm Fri-Sat) and a priced menu; flavor-of-the-day page dated Dec 30, 2026.",
+   "All three Kopp's stands open with hours to 10-11pm; flavor page dated today (Dec 30, 2026)."
+  ],
+  "gaps": [
+   "Alcohol not sold per menu, but 'entirely alcohol-free' not stated; Dec 30 flavors are liqueur-named (Chambord Alexander, Kahlua & Cream) with no alcohol-content statement.",
+   "Dec 30 flavors are liqueur-flavored (Chambord Alexander 'flavored with Creme de Cacao', Kahlua & Cream 'made with Kahlua') with no alcohol-content statement; January 2027 flavor calendar not reviewed; no alcohol-service statement.",
+   "No prices. Some custard flavors list liqueurs as ingredients; editor may want to note."
+  ],
+  "agent_notes": [
+   "Packet lists Glendale as primary; all three addresses verified on the official page.",
+   "Packet lists three addresses; recorded Glendale as primary with the others inline.",
+   "Packet address string bundles three locations; all three confirmed on the site."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "11pm custard run",
+   "family"
+  ],
+  "food": "Jumbo burgers, fries",
+  "venue_type": "dessert",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "indoor",
+   "na-beer",
+   "nightlife",
+   "open-late",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "gilles-frozen-custard",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Gilles Frozen Custard",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Bluemound Heights",
+  "address": "7515 W. Bluemound Rd.",
+  "city": "Milwaukee",
+  "zip": "53213",
+  "lat": 43.0349978,
+  "lng": -88.0065479,
+  "hours_variants": [
+   "Winter Store Hours (Effective SEP. 9): Sun 11:00am-10:00pm; Mon 11:00am-10:00pm; Tue CLOSED; Wed 11:00am-10:00pm; Thu 11:00am-10:00pm; Fri 11:00am-11:00pm; Sat 11:00am-11:00pm",
+   "Winter Store Hours (Effective SEP. 9): Sundays 11:00am-10:00pm; Mondays 11:00am-10:00pm; Tuesdays CLOSED; Wednesdays 11:00am-10:00pm; Thursdays 11:00am-10:00pm; Fridays 11:00am-11:00pm; Saturdays 11:00am-11:00pm. Hours subject to change without notice."
+  ],
+  "open_after_8pm": true,
+  "latest_close": "11:00 PM Fri-Sat",
+  "drinks": [
+   {
+    "name": "Shakes, malts, floats (section links only; items/prices not readable)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Shakes/Malts/Floats"
+   },
+   {
+    "name": "Shakes (Jr/Rg/Lg)",
+    "abv": "unknown",
+    "price": "4.00 / 5.00 / 6.00",
+    "statement": null,
+    "label": "Shakes/Malts/Floats"
+   },
+   {
+    "name": "Malts (Jr/Rg/Lg)",
+    "abv": "unknown",
+    "price": "5.00 / 6.00 / 7.00",
+    "statement": null,
+    "label": "Shakes/Malts/Floats"
+   },
+   {
+    "name": "Custard Floats (1/2/3 scoops)",
+    "abv": "unknown",
+    "price": "4.00 / 6.00 / 8.00",
+    "statement": null,
+    "label": "Custard Floats"
+   },
+   {
+    "name": "Dr. Pepper, Coke, Diet Coke, Mountain Dew, Sprecher Root Beer, Sprite, Lemonade, Raspberry Lemonade (Jr/Reg/Lrg)",
+    "abv": "unknown",
+    "price": "2.00 / 2.50 / 3.50",
+    "statement": null,
+    "label": "Beverages"
+   },
+   {
+    "name": "1 Scp cone/dish",
+    "abv": "unknown",
+    "price": "3.25",
+    "statement": null,
+    "label": "Cones & Dishes"
+   },
+   {
+    "name": "2 Scp",
+    "abv": "unknown",
+    "price": "5.25",
+    "statement": null,
+    "label": "Cones & Dishes"
+   },
+   {
+    "name": "Build Your Own Sundae 1 Scp",
+    "abv": "unknown",
+    "price": "4.00",
+    "statement": null,
+    "label": "Build Your Own Sundae"
+   },
+   {
+    "name": "Fancy Sundaes (2 scoop)",
+    "abv": "unknown",
+    "price": "8.25",
+    "statement": null,
+    "label": "Fancy Sundaes Pictured - 2 Scoop Sundaes"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Cones $3.25-$7.25; sundaes $4.00-$12.25",
+   "Cones & Dishes: Kiddie $2.00, 1 Scp $3.25, 2 Scp $5.25, 3 Scp $7.25; Build Your Own Sundae $4.00-$8.25; Fancy Sundaes $5.50-$12.25",
+   "Cones/dishes 1 scoop $3.25, 2 scoop $5.25, 3 scoop $7.25, kiddie $2.00; build-your-own sundae $4.00-$8.25; fancy sundaes $5.50-$12.25; shakes from $4.00; beverages $2.00-$3.50. 'Prices May Change Without Notice.'"
+  ],
+  "min_price": 2.0,
+  "max_price": 12.25,
+  "pricing_basis": "per item",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "January 2027 monthly specials page exists ('Monthly-Specials-JAN27'); items are images only (gyro burger, candy cane shake, broccoli cheese soup, flavor of the month)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.gillesfrozencustard.com/",
+  "menu_url": "https://www.gillesfrozencustard.com/food-menu",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Gilles at 7515 W Bluemound Road is operating (January 2027 flavor calendar posted) with a priced custard menu.",
+   "Gilles (7515 W Bluemound Rd) posts winter hours to 10pm (11pm Fri-Sat), closed Tuesdays, a priced custard/shake/beverage menu and a January 2027 flavor calendar.",
+   "Gilles open on winter hours (closed Tuesdays) at 7515 W Bluemound; menu prices published; a January 2027 specials page is already posted."
+  ],
+  "gaps": [
+   "Hours are published only as an image (winter hours), so open-after-8pm cannot be confirmed; drink items/prices not readable; alcohol not mentioned.",
+   "Shake vs. extra-heavy shake price rows are unlabeled on the page; January calendar image not read; no alcohol statement.",
+   "January special item names/prices are in images and not readable. Shakes/beverage prices not in the text."
+  ],
+  "agent_notes": [
+   "Editor should read the winter hours image by hand.",
+   "Closed Tuesdays.",
+   "Closed Tuesdays - include in listing."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "classic custard"
+  ],
+  "food": null,
+  "venue_type": "dessert",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "indoor",
+   "na-beer",
+   "nightlife",
+   "open-late",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "real-chili",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Real Chili",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "East Town / Marquette",
+  "address": "419 E. Wells St.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Downtown: Mon-Wed 11:00am-10:00pm; Thu 11:00am-2:30am; Fri-Sat 11:00am-3:00am; Sun closed. Marquette: Mon-Wed 11:00am-12:00am; Thu 11:00am-2:30am; Fri-Sat 11:00am-3:00am; Sun 11:00am-10:00pm",
+   "Downtown: Mon-Wed 11am-10pm, Thu 11am-2:30am, Fri-Sat 11am-3am, Sun Closed. Marquette: Mon-Wed 11am-12am, Thu 11am-2:30am, Fri-Sat 11am-3am, Sun 11am-10pm"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "3:00 AM Fri-Sat (both locations)",
+  "drinks": [
+   {
+    "name": "Soft Drinks (Coke, Diet Coke, Cherry Coke, Sprecher Root Beer, Sprite, Orange, Lemonade, Unsweetened Iced Tea)",
+    "abv": "unknown",
+    "price": "$2.00",
+    "statement": null,
+    "label": "Drinks"
+   },
+   {
+    "name": "Bottled Water",
+    "abv": "unknown",
+    "price": "$2.00",
+    "statement": null,
+    "label": "Drinks"
+   },
+   {
+    "name": "24 oz Soft Drink (Coke, Diet Coke, Cherry Coke, Sprecher Root Beer, Sprite, Orange, Lemonade, Unsweetened Iced Tea)",
+    "abv": "unknown",
+    "price": "$2.00",
+    "statement": null,
+    "label": "Drinks"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Bowl of Chili first serving $9.00 Mild/Medium, $11.00 Hot; second helping $4.50/$5.50; hot dogs $4.00-$5.50; soft drinks $2.00",
+   "Bowl of chili $9.00 mild/medium, $11.00 hot (dine-in first serving); second helping $4.50/$5.50; Marquette Special same as bowl; hot dogs $4.00-$5.50; soft drinks $2.00; beer $4.00/$6.00 and hard seltzer $6.00 downtown only",
+   "Bowl of chili $9.00-$11.00 first serving; soft drinks $2.00"
+  ],
+  "min_price": 2.0,
+  "max_price": 15,
+  "pricing_basis": "per item",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.realchilimilwaukee.com/",
+  "menu_url": "https://www.realchilimilwaukee.com/milwaukee-real-chili-food-menu",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Real Chili's two locations are open until 2:30am Thu and 3am Fri-Sat; chili $9-$11; soft drinks $2; alcohol sold only downtown (so the Marquette location is alcohol-free).",
+   "Both Real Chili locations post late-night hours (to 3am Fri-Sat) and a priced menu; soft drinks $2; beer/seltzer sold downtown only.",
+   "Both Real Chili locations operating with late-night hours (to 3am Fri-Sat); menu and soft-drink prices published; beer sold downtown only."
+  ],
+  "gaps": [
+   "Zip codes not stated; Downtown closed Sundays.",
+   "Zip codes not on site; downtown closed Sundays.",
+   "Downtown is closed Sundays. Zip codes not shown."
+  ],
+  "agent_notes": [
+   "Marquette Campus location sells no alcohol per the menu note.",
+   "Marquette location sells no alcohol per the menu statement."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "2am food"
+  ],
+  "food": "Chili (three-way etc.)",
+  "venue_type": "late-restaurant",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "indoor",
+   "na-beer",
+   "nightlife",
+   "open-late",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "oakland-gyros",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Oakland Gyros",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Upper East Side",
+  "address": "2867 N. Oakland Ave.",
+  "city": "Milwaukee",
+  "zip": "53211",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Oakland Ave: Sun-Thu 10:30 AM-1:00 AM; Fri-Sat 10:30 AM-2:30 AM. Layton Ave: daily 11:00 AM-11:00 PM. Oakland: closed all major holidays; NYE open until 9pm",
+   "Oakland Ave: Sunday-Thursday 10:30 AM - 1:00 AM; Friday & Saturday 10:30 AM - 2:30 AM; 'Open til 5pm Christmas Eve & 9pm New Years Eve'. Layton Ave: Open Daily 11:00 AM - 11:00 PM",
+   "Oakland Ave: Sunday-Thursday 10:30 AM-1:00 AM; Friday & Saturday 10:30 AM-2:30 AM; CLOSED ALL MAJOR HOLIDAYS (open til 5pm Christmas Eve & 9pm New Years Eve). Layton Ave: Open Daily 11:00 AM-11:00 PM"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "2:30 AM Fri-Sat (Oakland Ave)",
+  "drinks": [
+   {
+    "name": "Diet Pepsi, Pepsi, Dr Pepper, Sierra Mist, Mount. Dew, Root Beer, Rasp. Iced Tea, Lemonade, Milk 2%, Hot Tea, Hot Chocolate, Gourmet Coffee, Bottled Water, Frappe Coffee (Layton only)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Beverages"
+   },
+   {
+    "name": "Custard Shake / Malt (Strawberry, Chocolate, Vanilla, Pineapple)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Custard Shake / Malt"
+   },
+   {
+    "name": "Diet Pepsi, Pepsi, Dr Pepper, Sierra Mist, Mount. Dew, Root Beer, Rasp. Iced Tea, Lemonade, Milk 2%, Hot Tea, Hot Chocolate, Gourmet Coffee, Bottled Water",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Beverages"
+   },
+   {
+    "name": "Pepsi / Diet Pepsi / Dr Pepper / Mountain Dew / Root Beer / Raspberry Iced Tea / Lemonade / Hot Tea / Hot Chocolate / Gourmet Coffee / Bottled Water",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Beverages"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "No prices on the menu page ('Items and pricing may vary between locations')"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "per item",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.oaklandgyros.com/",
+  "menu_url": "https://oaklandgyros.com/menu/",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Oakland Gyros, 2867 N Oakland Ave, open to 1am Sun-Thu and 2:30am Fri-Sat; menu lists only non-alcoholic beverages.",
+   "Oakland Ave stand posts hours to 1am (2:30am Fri-Sat) and a menu whose beverage section is soft drinks, coffee, tea and custard shakes.",
+   "Oakland Gyros open late (to 1am/2:30am) at 2867 N Oakland Ave; menu lists sodas, coffee, hot chocolate; no alcohol on the menu."
+  ],
+  "gaps": [
+   "No prices published; 'alcohol-free' not stated explicitly (no alcohol on menu).",
+   "No prices anywhere on the site; no explicit alcohol statement.",
+   "No prices published. NYE closes 9pm; 'closed all major holidays' (New Year's Day likely)."
+  ],
+  "agent_notes": [
+   "Site assets date to 2022 but hours/holiday notes are present; no contradicting information found."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "late-night gyro"
+  ],
+  "food": null,
+  "venue_type": "late-restaurant",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "indoor",
+   "na-beer",
+   "nightlife",
+   "open-late"
+  ]
+ },
+ {
+  "id": "the-laughing-tap",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "The Laughing Tap",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "East Town",
+  "address": "761 N. Jefferson St.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Box Office: Sun-Tue Closed; Wed 6:00 PM - 10 PM; Thu See show listing; Fri 6:30 PM - 12 AM; Sat 6:30 PM - 1 AM",
+   "Box Office: Sun-Tue Closed; Wed 6:00 PM-10 PM; Thu 'See Show Listing'; Fri 6:30 PM-12 AM; Sat 6:30 PM-1 AM",
+   "Sun-Tues Closed; Wed 6:00 PM-10 PM (open mic); Thur See Show Listing; Fri 6:30 PM-12 AM; Sat 6:30 PM-1 AM"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "1:00 AM Sat",
+  "drinks": [
+   {
+    "name": "Point Root Beer, Coke, Sprite, Diet Coke, Squirt, Lemonade, Ginger Ale, Red Bull, juices, NA beer and Mocktails available",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "NON-ALCOHOLIC OPTIONS"
+   },
+   {
+    "name": "Point Root Beer, Coke, Sprite, Diet Coke, Squirt, Lemonade, Ginger Ale, Red Bull, juices, NA beer and Mocktails",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "NON-ALCOHOLIC OPTIONS"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Ticket prices not listed; 'no drink minimum'",
+   "Ticket prices not shown (show detail pages are JS-only)",
+   "Ticket prices not stated; 'Live stand up comedy with no drink minimum'; Wednesday open mic 'free to attend, free to perform'"
+  ],
+  "min_price": 0.0,
+  "max_price": null,
+  "pricing_basis": "per person",
+  "free": true,
+  "age_variants": [
+   "Not stated (FAQ question shown without answer)"
+  ],
+  "reservations": true,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "January shows listed: Carmen Morales JAN 2; Nate Craig JAN 7; Lara Beitz JAN 8 & 9; Olivia Carter JAN 15 & 16; Adam Cayton-Holland JAN 22 & 23; Bobcat Goldthwait JAN 29 & 30 (year not printed; Fri/Sat pairings match 2027)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.laughingtap.com/",
+  "menu_url": "https://laughingtap.com/drinks",
+  "booking_url": "https://laughingtap.com/shows",
+  "confirmed_facts": [
+   "The Laughing Tap, 761 N Jefferson St, stand-up club with full bar, no drink minimum, and a published Non-Alcoholic Options section including NA beer and mocktails; January 2027 shows posted.",
+   "Stand-up club at 761 N Jefferson St with a January show calendar (dates follow the Dec 31 NYE show) and a stated no-drink-minimum policy.",
+   "The Laughing Tap operates at its new 761 N Jefferson St location with January headliners posted; drink menu advertises NA beer and mocktails and no drink minimum."
+  ],
+  "gaps": [
+   "Ticket prices, age policy, specific NA beer brands and mocktail names/prices not stated; show year inferred from weekday pattern.",
+   "Year not printed (footer 2026; January dates listed after Dec 31); show times, prices, ticketing platform and age policy are behind JS 'SHOW DETAILS' buttons; no NA menu.",
+   "Ticket prices, showtimes and specific NA brands/prices not published; year not printed on show list."
+  ],
+  "agent_notes": [
+   "Activity (comedy) confirmed; NA program stated generically.",
+   "Packet address matches the NEW location (moved from Walker's Point)."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "comedy without buying drinks",
+   "Wed free-ish open mic"
+  ],
+  "food": null,
+  "venue_type": "comedy",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "free",
+   "indoor",
+   "na-beer",
+   "nightlife",
+   "open-late",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "cactus-club",
+  "section": "nightlife",
+  "kind": "place",
+  "name": "Cactus Club",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Bay View",
+  "address": "2496 S. Wentworth Ave.",
+  "city": "Milwaukee",
+  "zip": "53207",
+  "lat": 42.9990304,
+  "lng": -87.890202,
+  "hours_variants": [
+   "MON & TUES 6:00 PM-12:00 AM; WED & THURS 4:00 PM-12:00 AM; FRI 4:00 PM-2:30 AM; SAT 1:00 PM-2:30 AM; SUN 11:00 AM-10:00 PM",
+   "Mon & Tue 6:00 PM-12:00 AM; Wed & Thu 4:00 PM-12:00 AM; Fri 4:00 PM-2:30 AM; Sat 1:00 PM-2:30 AM; Sun 11:00 AM-10:00 PM",
+   "Mon-Tue 6:00 PM-12:00 AM; Wed-Thu 4:00 PM-12:00 AM; Fri 4:00 PM-2:30 AM; Sat 1:00 PM-2:30 AM; Sun 11:00 AM-10:00 PM"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "2:30 AM Fri-Sat",
+  "drinks": [
+   {
+    "name": "SEEDLIP SERVICE",
+    "abv": "unknown",
+    "price": "$11",
+    "statement": null,
+    "label": "Non-Alcoholic > Mocktails"
+   },
+   {
+    "name": "ST AGRESTIS PHONY ESPRESSO NEGRONI",
+    "abv": "unknown",
+    "price": "$12",
+    "statement": null,
+    "label": "Non-Alcoholic > Mocktails"
+   },
+   {
+    "name": "ST AGRESTIS AMARO FALSO",
+    "abv": "unknown",
+    "price": "$12",
+    "statement": null,
+    "label": "Non-Alcoholic > Mocktails"
+   },
+   {
+    "name": "LINGONBERRY MOCKTAIL",
+    "abv": "unknown",
+    "price": "$11",
+    "statement": null,
+    "label": "Non-Alcoholic > Mocktails"
+   },
+   {
+    "name": "COCONUT CHORUS",
+    "abv": "unknown",
+    "price": "$8",
+    "statement": null,
+    "label": "Seasonal Mocktails"
+   },
+   {
+    "name": "HIBISCUS BEAT",
+    "abv": "unknown",
+    "price": "$6",
+    "statement": null,
+    "label": "Seasonal Mocktails"
+   },
+   {
+    "name": "VEGAN HOT COCOA",
+    "abv": "unknown",
+    "price": "$5",
+    "statement": null,
+    "label": "Seasonal Mocktails"
+   },
+   {
+    "name": "LEITZ EINS ZWEI ZERO non-alcoholic riesling | can",
+    "abv": "unknown",
+    "price": "$8",
+    "statement": null,
+    "label": "Non-Alcoholic Wine"
+   },
+   {
+    "name": "LEITZ EINS ZWEI ZERO non-alcoholic sparkling rose | can",
+    "abv": "unknown",
+    "price": "$8",
+    "statement": null,
+    "label": "Non-Alcoholic Wine"
+   },
+   {
+    "name": "BEST DAY NA KOLSCH",
+    "abv": "unknown",
+    "price": "$4",
+    "statement": null,
+    "label": "CANS + BOTTLES"
+   },
+   {
+    "name": "LAGUNITAS HOP WATER",
+    "abv": "unknown",
+    "price": "$4",
+    "statement": null,
+    "label": "CANS + BOTTLES"
+   },
+   {
+    "name": "NA OLD MILWAUKEE",
+    "abv": "unknown",
+    "price": "$3",
+    "statement": null,
+    "label": "CANS + BOTTLES"
+   },
+   {
+    "name": "YEARS NA PILSNER",
+    "abv": "unknown",
+    "price": "$7",
+    "statement": null,
+    "label": "CANS + BOTTLES"
+   },
+   {
+    "name": "CENTRAL WATERS NA MUDPUPPY PORTER",
+    "abv": "unknown",
+    "price": "$7",
+    "statement": null,
+    "label": "CANS + BOTTLES"
+   },
+   {
+    "name": "ROTATING NA IPA (ASK BARTENDER FOR CURRENT SELECTION)",
+    "abv": "unknown",
+    "price": "$8",
+    "statement": null,
+    "label": "CANS + BOTTLES"
+   },
+   {
+    "name": "SOUL BREW KOMBUCHA (non-alcoholic)",
+    "abv": "unknown",
+    "price": "$6",
+    "statement": null,
+    "label": "Coffee + Tea"
+   },
+   {
+    "name": "ANODYNE COLD BREW (non-alcoholic / coffee)",
+    "abv": "unknown",
+    "price": "$5",
+    "statement": null,
+    "label": "Coffee + Tea"
+   },
+   {
+    "name": "Seedlip Service - Seedlip Garden 108, lemon juice, sage syrup",
+    "abv": "unknown",
+    "price": "$11",
+    "statement": null,
+    "label": "Mocktails"
+   },
+   {
+    "name": "Lingonberry Mocktail - Seedlip Garden 108, lingonberry syrup, lime, ginger beer",
+    "abv": "unknown",
+    "price": "$11",
+    "statement": null,
+    "label": "Mocktails"
+   },
+   {
+    "name": "Coconut Chorus (seasonal) - cold brew, coconut milk, orgeat, NA coffee bitters",
+    "abv": "unknown",
+    "price": "$8",
+    "statement": null,
+    "label": "Mocktails"
+   },
+   {
+    "name": "Hibiscus Beat (seasonal) - hibiscus iced tea, sumac, cinnamon syrup, lemon, mint",
+    "abv": "unknown",
+    "price": "$6",
+    "statement": null,
+    "label": "Mocktails"
+   },
+   {
+    "name": "Vegan Hot Cocoa (seasonal)",
+    "abv": "unknown",
+    "price": "$5",
+    "statement": null,
+    "label": "Mocktails"
+   },
+   {
+    "name": "Leitz Eins Zwei Zero, non-alcoholic sparkling rosé (can)",
+    "abv": "unknown",
+    "price": "$8",
+    "statement": null,
+    "label": "Non-Alcoholic Wine"
+   },
+   {
+    "name": "Lakefront Riverwest Stein (NA)",
+    "abv": "unknown",
+    "price": "$4",
+    "statement": null,
+    "label": "Non-Alcoholic Cans & Bottles"
+   },
+   {
+    "name": "Rotating NA IPA (ask bartender)",
+    "abv": "unknown",
+    "price": "$8",
+    "statement": null,
+    "label": "Non-Alcoholic Cans & Bottles"
+   },
+   {
+    "name": "Anodyne Cold Brew",
+    "abv": "unknown",
+    "price": "$5",
+    "statement": null,
+    "label": "Coffee & Tea"
+   },
+   {
+    "name": "Soul Brew Kombucha (ginger, mango, peach)",
+    "abv": "unknown",
+    "price": "$6",
+    "statement": null,
+    "label": "Coffee & Tea"
+   },
+   {
+    "name": "Hot Rishi Tea / Rishi Iced Tea",
+    "abv": "unknown",
+    "price": "$3",
+    "statement": null,
+    "label": "Coffee & Tea"
+   },
+   {
+    "name": "State Fair Lemonade",
+    "abv": "unknown",
+    "price": "$3",
+    "statement": null,
+    "label": "Soda Gun & Juice"
+   },
+   {
+    "name": "Lavender Lemonade",
+    "abv": "unknown",
+    "price": "$4",
+    "statement": null,
+    "label": "Soda Gun & Juice"
+   },
+   {
+    "name": "Lakefront Riverwest Stein (listed in NA section)",
+    "abv": "unknown",
+    "price": "$4",
+    "statement": null,
+    "label": "Non-Alcoholic Cans & Bottles"
+   },
+   {
+    "name": "Rotating NA IPA",
+    "abv": "unknown",
+    "price": "$8",
+    "statement": null,
+    "label": "Non-Alcoholic Cans & Bottles"
+   },
+   {
+    "name": "Soul Brew Kombucha",
+    "abv": "unknown",
+    "price": "$6",
+    "statement": null,
+    "label": "Coffee & Tea"
+   }
+  ],
+  "na_beer_variants": [
+   [
+    "Best Day NA Kolsch",
+    "NA Old Milwaukee",
+    "Years NA Pilsner",
+    "Central Waters NA Mudpuppy Porter",
+    "Rotating NA IPA",
+    "Lagunitas Hop Water"
+   ],
+   [
+    "Best Day NA Kolsch",
+    "Lakefront Riverwest Stein (NA)",
+    "Lagunitas Hop Water",
+    "NA Old Milwaukee",
+    "Years NA Pilsner",
+    "Central Waters NA Mudpuppy Porter",
+    "Rotating NA IPA"
+   ],
+   [
+    "Best Day",
+    "Lagunitas Hop Water",
+    "Old Milwaukee NA",
+    "Years",
+    "Central Waters NA Mudpuppy Porter",
+    "Lakefront (NA listing)"
+   ]
+  ],
+  "na_wine": true,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Mocktails $5-$12; NA cans $3-$8; NA wine $8; shows free-$25",
+   "Mocktails $5-$12; NA wine cans $8; NA beers $3-$8; coffee/tea $2-$6; soda $2-$4. Specials: Happy hour Mon-Fri 4-6PM $3 off house cocktails and mocktails; Mon + Tue $5 NA Best Day Kolsch; Wed $6 NA Leitz Rosé or NA Sparkling Wine; Thu $4 Lavender Lemonade; Sun $3 Anodyne Nitro Cold Brew. January shows $10-$25 ADV/DOS, several free.",
+   "NA drinks $3-$12; January shows $10-$25 ADV (some free Cactus+ events); specials: $5 NA Best Day Kolsch Mon-Tue, $6 NA Leitz Rose or NA Sparkling Wine Wed, $3 Anodyne Nitro Cold Brew Sun"
+  ],
+  "min_price": 2,
+  "max_price": 25.0,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [
+   "Per show: 'All Ages', '18+' or '21+' labels on each listing; most January shows All Ages",
+   "Shows are mostly All Ages; some 18+",
+   "Varies by show: All Ages, 18+, or 21+ (most January 2027 shows All Ages or 18+)"
+  ],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Winter 26-27 drink menu; weekly NA specials ($5 NA Best Day Kolsch Mon+Tue; $6 NA Leitz Rose/Sparkling Wed; $3 Anodyne Nitro Cold Brew Sun); January 2027 show calendar posted (e.g., Wed 01/06 comedy 18+ $15 ADV; Sat 01/16 GOOD VIBES ONLY 10PM 18+ $15)",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.cactusclubmilwaukee.com/",
+  "menu_url": "https://www.cactusclubmilwaukee.com/menus/",
+  "booking_url": "https://www.cactusclubmilwaukee.com/",
+  "confirmed_facts": [
+   "Cactus Club, 2496 S. Wentworth Ave, live-music club open to 2:30am Fri-Sat with an extensive Winter 26-27 non-alcoholic menu (mocktails $5-$12, NA wine $8, NA beers $3-$8) and a posted January 2027 show calendar.",
+   "Cactus Club (2496 S Wentworth Ave, Bay View) publishes the most complete NA program in the batch: four Seedlip/St Agrestis mocktails ($11-$12), seasonal $5-$8 mocktails, two Leitz NA wines ($8), seven NA beers ($3-$8), weekly NA specials, plus a full January 2027 show calendar.",
+   "Cactus Club open daily with a Winter 26-27 menu containing a full NA program (mocktails, NA wine, NA beers, hop water) with prices and NA weekly specials; January 2027 show calendar posted."
+  ],
+  "gaps": [
+   "No ABV statements for any NA item; mocktail ingredients not listed (bitters unknown).",
+   "No ABV statements on any NA item (not inferred); no January 2027-specific promo beyond standing weekly specials.",
+   "No ABV statements printed for NA items. 'Lakefront Riverwest Stein $4' sits in the NA section - presumably Lakefront's NA version but not labeled."
+  ],
+  "agent_notes": [
+   "Strongest NA program in this batch. Lakefront Riverwest Stein listing under NA cans looks like a menu-placement error, not an NA product.",
+   "Best Dry-January candidate in this batch from a booking/pricing standpoint: prices, specials and ticket links all verifiable.",
+   "Strongest NA program in this batch."
+  ],
+  "discovery_notes": null,
+  "good_for_seed": [
+   "sober show-going",
+   "NA beer selection"
+  ],
+  "food": null,
+  "venue_type": "music-venue",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "indoor",
+   "na-beer",
+   "na-wine",
+   "nightlife",
+   "open-late",
+   "special",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "fiddleheads-coffee-roasters-cedarburg-grafton-menomonee-fall",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Fiddleheads Coffee Roasters (Cedarburg, Grafton, Menomonee Falls)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Cedarburg; Grafton; Downtown Menomonee Falls",
+  "address": "Cedarburg: W62 N605 Washington Ave.",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "All three: Monday - Friday 6:30 am - 7:00 pm; Saturday - Sunday 7:00 am - 7:00 pm",
+   "All three: Monday-Friday 6:30 am-7:00 pm; Saturday-Sunday 7:00 am-7:00 pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "7:00 PM daily",
+  "drinks": [
+   {
+    "name": "Drip Coffee",
+    "abv": "unknown",
+    "price": "3.50 / 3.75 / 4.25 (12/16/20oz)",
+    "statement": null,
+    "label": "COFFEE"
+   },
+   {
+    "name": "Latte",
+    "abv": "unknown",
+    "price": "5.45 / 5.75 / 6.40",
+    "statement": null,
+    "label": "ESPRESSO"
+   },
+   {
+    "name": "Chai Latte",
+    "abv": "unknown",
+    "price": "5.10 / 5.55 / 5.95",
+    "statement": null,
+    "label": "TEA"
+   },
+   {
+    "name": "Candy Cane Mocha",
+    "abv": "unknown",
+    "price": "(seasonal; priced as latte)",
+    "statement": null,
+    "label": "SEASONAL"
+   },
+   {
+    "name": "Tiramisu Hot Cocoa",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "SEASONAL"
+   },
+   {
+    "name": "Hot Chocolate",
+    "abv": "unknown",
+    "price": "4.15 / 4.45 / 5.05",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "Italian Soda",
+    "abv": "unknown",
+    "price": "4.50 / 5.10 (16/20oz)",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "Lemonade Spritzer",
+    "abv": "unknown",
+    "price": "4.50 / 5.10",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "London Fog Tea Latte",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "HOUSE HITS"
+   },
+   {
+    "name": "Matcha Latte",
+    "abv": "unknown",
+    "price": "5.60 / 5.95 / 6.55",
+    "statement": null,
+    "label": "TEA"
+   },
+   {
+    "name": "Spiced Cider",
+    "abv": "unknown",
+    "price": "4.55 / 4.80 / 5.40",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "Seasonal: Candy Cane Mocha, Blackberry Cobbler Latte, Gingerbread Latte, Butter Brew, Tiramisu Hot Cocoa (prices not printed)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "SEASONAL"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": false,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Drinks $3.10-$7.75"
+  ],
+  "min_price": 3.1,
+  "max_price": 7.75,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.fiddleheadscoffee.com/",
+  "menu_url": "https://www.fiddleheadscoffee.com/pages/cafe-menu",
+  "booking_url": null,
+  "confirmed_facts": [
+   "All three addresses and hours on location pages; holiday 2026 drink menu image with prices; no alcohol on menu.",
+   "All three packet addresses and identical 6:30am-7pm hours confirmed on the cafes' own location pages; the drink menu is image-only.",
+   "All three cafe pages publish the packet addresses and 6:30am-7pm hours; the current (holiday) drink menu image lists coffee, tea and non-coffee drinks with prices."
+  ],
+  "gaps": [
+   "Menu image is a holiday menu and 'Subject to change'; alcohol-free status not stated explicitly.",
+   "No drink names or prices readable; alcohol service unknown (none mentioned).",
+   "Menu is labeled holiday; January menu may differ. Site does not state whether alcohol is served (none on menu)."
+  ],
+  "agent_notes": [
+   "Coffee house; the 'offering' (coffee/tea) is implicit but not readable from the menu images."
+  ],
+  "discovery_notes": "Latest-closing coffee option found in these towns (7 pm daily) but not after 8 pm. Cafe drink menu is an image – no prices captured. Thiensville location (120 N Main St) is outside the assigned towns.",
+  "good_for_seed": [
+   "coffee-date",
+   "evening-until-7",
+   "study"
+  ],
+  "food": "Baked goods, breakfast and lunch items",
+  "venue_type": "coffee shop chain",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "blue-collar-coffee-co-delafield",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Blue Collar Coffee Co. - Delafield",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Delafield",
+  "address": "523 Milwaukee St.",
+  "city": "Delafield",
+  "zip": "53018",
+  "lat": 43.061879,
+  "lng": -88.4050862,
+  "hours_variants": [
+   "Mon-Fri 6 a.m.-4 p.m.; Sat & Sun 7 a.m.-4 p.m.",
+   "Mon-Fri 6 a.m.-4 p.m.; Sat & Sun 7 a.m.-4 p.m.; closed Thanksgiving and Christmas Day",
+   "Mon-Fri: 6 a.m.-4 p.m.; Sat & Sun: 7 a.m.-4 p.m."
+  ],
+  "open_after_8pm": false,
+  "latest_close": "4:00 PM daily",
+  "drinks": [
+   {
+    "name": "Merry Cherry Mocha",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday"
+   },
+   {
+    "name": "Cookie Butter Cold Brew",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday"
+   },
+   {
+    "name": "Mistletoe Matcha Latte",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday"
+   },
+   {
+    "name": "Gingerbread Chai Latte",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday"
+   },
+   {
+    "name": "Fireside Cocoa",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday"
+   },
+   {
+    "name": "Merry Cherry Mocha (hot or iced)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday Favorites / Now Brewing"
+   },
+   {
+    "name": "Fireside Cocoa (hot or frozen blended)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday Favorites / Now Brewing"
+   },
+   {
+    "name": "Holiday drinks: Merry Cherry Mocha, Cookie Butter Cold Brew, Mistletoe Matcha Latte, Gingerbread Chai Latte, Fireside Cocoa",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Holiday drinks (home page post)"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": false,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "No prices on site (Incentivio ordering page is JS-only)"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.bluecollarcoffee.net/",
+  "menu_url": "https://order.incentivio.com/c/GeronimoHospitalityGroup/locations/bluecollarcoffeecodelafield",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Address, hours and seasonal drink names on the official site.",
+   "Blue Collar Delafield is open daily (6/7 am to 4 pm) at 523 Milwaukee St. with recent December 2026 content; seasonal drink names are published without prices.",
+   "Delafield address and 6am-4pm hours plus named holiday drinks are on the business's own site; recent dated posts match December 2026."
+  ],
+  "gaps": [
+   "No prices; menu platform unreadable; alcohol-free status not stated.",
+   "No prices; holiday menu may end in January; alcohol service not mentioned.",
+   "No prices or full drink list readable (menu lives in a JS ordering app). Alcohol not mentioned."
+  ],
+  "agent_notes": [
+   "Daytime-only cafe (closes 4 PM)."
+  ],
+  "discovery_notes": "Daytime only (closes 4pm). Prices only via online-ordering link (not read).",
+  "good_for_seed": [
+   "daytime coffee before Lapham Peak",
+   "downtown Delafield walk"
+  ],
+  "food": "Coffee and breakfast (per Delafield Hotel dining page)",
+  "venue_type": "coffee shop",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Coffee house confirmed by all three; menu lives in a JS ordering app so no prices (omitted).",
+  "tags": [
+   "coffee-tea",
+   "indoor"
+  ]
+ },
+ {
+  "id": "qahwah-house-oak-creek",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Qahwah House - Oak Creek",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Drexel Town Square",
+  "address": "7981 S. 6th St.",
+  "city": "Oak Creek",
+  "zip": "53154",
+  "lat": 42.8995774,
+  "lng": -87.9186012,
+  "hours_variants": [
+   "7am - 11pm",
+   "7am - 11pm (locations page; days not specified)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "11:00 PM",
+  "drinks": [
+   {
+    "name": "Sana'ani Coffee",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Jubani Coffee",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Mofawar",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Qishr",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Adeni Chai",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Yemeni Tea",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Ginger Milk",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Specialty"
+   },
+   {
+    "name": "Sana'ani Coffee ('Medium roast coffee with Cardamom')",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Qishr ('Coffee husks(Cascara) with ginger & cinnamon')",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Sana'ani Coffee - medium roast with cardamom",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Jubani Coffee - coffee with husks, cardamom, ginger, cinnamon",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Mofawar - medium roast with cardamom and cream",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Qishr - coffee husks (cascara) with ginger and cinnamon",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Adeni Chai - Yemeni black tea with cardamom, nutmeg, milk",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Yemeni Style Coffee & Tea"
+   },
+   {
+    "name": "Yemeni Tea; Ginger Milk; Espresso; Americano; Latte",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Espresso & Coffee / Organic Tea"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": false,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "No prices on corporate menu page"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://qahwahhouse.com/locations",
+  "menu_url": "https://qahwahhouse.com/menu",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Oak Creek address and 7am-11pm hours on the chain's locations page; corporate menu lists Yemeni coffee/tea drinks without prices.",
+   "Chain locations page lists Qahwah House Oak Creek at 7981 South 6th Street, open 7am-11pm; chain menu shows Yemeni coffees and teas without prices.",
+   "Oak Creek location with address and 7am-11pm hours is listed on the chain's locations page; chain menu names Yemeni coffees and teas."
+  ],
+  "gaps": [
+   "No prices; menu not location-specific; alcohol-free not stated (coffee house).",
+   "No prices; menu not location-specific; hours given as a single range with no days. Alcohol presumably not served but not stated.",
+   "No prices; menu is chain-wide; days of operation not itemized; alcohol not mentioned (coffee house)."
+  ],
+  "agent_notes": [
+   "Late-night (11 PM) alcohol-free option, subject to confirming hours locally."
+  ],
+  "discovery_notes": "Open until 11pm nightly per locations page; a true alcohol-free evening hangout. 'Alcohol not served' inferred from the menu (coffee/tea only; no alcohol listed) rather than an explicit statement.",
+  "good_for_seed": [
+   "late-night-no-alcohol",
+   "date-night",
+   "conversation",
+   "dessert"
+  ],
+  "food": "Pastries (menu section 'Pastries')",
+  "venue_type": "Yemeni coffee house",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Yemeni coffee house confirmed by all three with hours; chain-wide menu, no prices (omitted).",
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "nightlife",
+   "open-late"
+  ]
+ },
+ {
+  "id": "java-dock-cafe",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Java Dock Cafe",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Port Washington",
+  "address": "116 W. Grand Ave.",
+  "city": "Port Washington",
+  "zip": "53074",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Mon-Thu 6 AM-5 PM; Fri 6 AM-4 PM; Sat-Sun 7 AM-3 PM (kitchen to 2 PM)",
+   "Monday to Thursday: 6 AM - 5PM; Friday: 6 AM - 4PM (Kitchen 6 AM - 2PM); Saturday and Sunday: 7 AM - 3 PM (Kitchen 7 AM - 2 PM)",
+   "Monday-Thursday 6 AM-5 PM (kitchen 6 AM-2 PM); Friday 6 AM-4 PM; Saturday-Sunday 7 AM-3 PM (kitchen 7 AM-2 PM)"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "5:00 PM Mon-Thu",
+  "drinks": [
+   {
+    "name": "Brewed Coffee",
+    "abv": "unknown",
+    "price": "$3.00 S / $3.25 M / $3.65 L",
+    "statement": null,
+    "label": "Coffee"
+   },
+   {
+    "name": "Latte",
+    "abv": "unknown",
+    "price": "$4.50 / $5.00 / $5.50",
+    "statement": null,
+    "label": "Coffee"
+   },
+   {
+    "name": "Chai Tea Latte",
+    "abv": "unknown",
+    "price": "$5.25 / $5.75 / $6.25",
+    "statement": null,
+    "label": "Rishi Teas"
+   },
+   {
+    "name": "Matcha Latte",
+    "abv": "unknown",
+    "price": "$5.75 / $6.00 / $6.50",
+    "statement": null,
+    "label": "Rishi Teas"
+   },
+   {
+    "name": "Almond Brothers",
+    "abv": "unknown",
+    "price": "$5.75 / $6.00 / $6.25",
+    "statement": null,
+    "label": "House Specialty Drinks"
+   },
+   {
+    "name": "Hot Chocolate",
+    "abv": "unknown",
+    "price": "$4.25 / $4.75 / $5.50",
+    "statement": null,
+    "label": "Soft Drinks"
+   },
+   {
+    "name": "Italian Soda",
+    "abv": "unknown",
+    "price": "$4.00 M / $4.25 L",
+    "statement": null,
+    "label": "Soft Drinks"
+   },
+   {
+    "name": "Mocha",
+    "abv": "unknown",
+    "price": "$5.25 S / $5.50 M / $6.00 L",
+    "statement": null,
+    "label": "Our Drinks > Coffee"
+   },
+   {
+    "name": "Almond Brothers (mocha with amaretto and almond flavor)",
+    "abv": "unknown",
+    "price": "$5.75 S / $6.00 M / $6.25 L",
+    "statement": null,
+    "label": "House Specialty Drinks"
+   },
+   {
+    "name": "Salty Dog (caramel latte, chocolate, sea salt)",
+    "abv": "unknown",
+    "price": "$5.75 S / $6.00 M / $6.25 L",
+    "statement": null,
+    "label": "House Specialty Drinks"
+   },
+   {
+    "name": "House Specialty Drinks (Almond Brothers, Daffodil, Salty Dog, Liquid Sunshine, Shangri Latte, etc.)",
+    "abv": "unknown",
+    "price": "$4.25-$6.25",
+    "statement": null,
+    "label": "House Specialty Drinks"
+   },
+   {
+    "name": "Smoothies",
+    "abv": "unknown",
+    "price": "$6.50",
+    "statement": null,
+    "label": "Soft Drinks"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": false,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$2.50-$6.50",
+   "Coffee $3.00-$6.50; specialty drinks $4.25-$6.50",
+   "Drinks $2.50-$6.50"
+  ],
+  "min_price": 2.5,
+  "max_price": 6.5,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.javadockcafe.com/",
+  "menu_url": "https://www.javadockcafe.com/port-washington-java-dock-cafe-drink-menu",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Address, hours and a fully priced drink menu on the official site; no alcohol listed.",
+   "Java Dock Cafe publishes address, daily hours (closes 3-5 PM) and a fully priced coffee/tea menu; no alcohol appears on the menu.",
+   "Address, hours and a fully priced coffee/tea menu are on the business's own pages."
+  ],
+  "gaps": [
+   "Alcohol-free status not stated explicitly; December specials are images.",
+   "December specials unreadable (images); no statement about alcohol either way.",
+   "No dated content beyond undated 'December' specials; alcohol not mentioned."
+  ],
+  "agent_notes": [
+   "Daytime cafe only."
+  ],
+  "discovery_notes": "Daytime only. Drink menu/prices not readable (menu link returned 404). The prompt's 'Java House Port Washington' could not be verified – Java Dock is the verified Port Washington cafe.",
+  "good_for_seed": [
+   "morning-coffee",
+   "harbor-walk"
+  ],
+  "food": "Kitchen (breakfast/lunch) until 2 PM Fri–Sun",
+  "venue_type": "coffee shop & cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "fiddleheads-coffee-roasters-thiensville-riverside-cafe",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Fiddleheads Coffee Roasters - Thiensville (Riverside cafe)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Thiensville",
+  "address": "192 S. Main St.",
+  "city": "Thiensville",
+  "zip": "53092",
+  "lat": 43.2280343,
+  "lng": -87.984182,
+  "hours_variants": [
+   "Monday-Friday 6:30 am - 7:00 pm; Saturday-Sunday 7:00 am - 7:00 pm",
+   "Monday-Friday 6:30 am-7:00 pm; Saturday-Sunday 7:00 am-7:00 pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "7:00 PM daily",
+  "drinks": [
+   {
+    "name": "Drip Coffee",
+    "abv": "unknown",
+    "price": "3.50 / 3.75 / 4.25 (12/16/20oz)",
+    "statement": null,
+    "label": "COFFEE"
+   },
+   {
+    "name": "Latte",
+    "abv": "unknown",
+    "price": "5.45 / 5.75 / 6.40",
+    "statement": null,
+    "label": "ESPRESSO"
+   },
+   {
+    "name": "Chai Latte",
+    "abv": "unknown",
+    "price": "5.10 / 5.55 / 5.95",
+    "statement": null,
+    "label": "TEA"
+   },
+   {
+    "name": "Candy Cane Mocha",
+    "abv": "unknown",
+    "price": "(seasonal; priced as latte)",
+    "statement": null,
+    "label": "SEASONAL"
+   },
+   {
+    "name": "Tiramisu Hot Cocoa",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "SEASONAL"
+   },
+   {
+    "name": "Hot Chocolate",
+    "abv": "unknown",
+    "price": "4.15 / 4.45 / 5.05",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "Italian Soda",
+    "abv": "unknown",
+    "price": "4.50 / 5.10 (16/20oz)",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "Lemonade Spritzer",
+    "abv": "unknown",
+    "price": "4.50 / 5.10",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "London Fog Tea Latte",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "HOUSE HITS"
+   },
+   {
+    "name": "Matcha Latte",
+    "abv": "unknown",
+    "price": "5.60 / 5.95 / 6.55",
+    "statement": null,
+    "label": "TEA"
+   },
+   {
+    "name": "Spiced Cider",
+    "abv": "unknown",
+    "price": "4.55 / 4.80 / 5.40",
+    "statement": null,
+    "label": "NON-COFFEE"
+   },
+   {
+    "name": "Seasonal: Candy Cane Mocha, Blackberry Cobbler Latte, Gingerbread Latte, Butter Brew, Tiramisu Hot Cocoa (prices not printed)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "SEASONAL"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": false,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Drinks $3.10-$7.75"
+  ],
+  "min_price": 3.1,
+  "max_price": 7.75,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.fiddleheadscoffee.com/pages/thiensville",
+  "menu_url": "https://www.fiddleheadscoffee.com/pages/cafe-menu",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Thiensville cafe address and hours on its page; priced holiday 2026 drink menu.",
+   "Thiensville cafe at 192 S Main St. is listed with daily hours to 7 PM on the roaster's site; the drink menu is image-only.",
+   "Thiensville cafe address and hours on its own page; shared holiday drink menu image with prices."
+  ],
+  "gaps": [
+   "Menu is holiday edition, 'Subject to change'.",
+   "'Riverside cafe' wording is not used on the page (it says 'on the Milwaukee River'); no drink names or prices readable; alcohol not mentioned.",
+   "Menu is holiday-labeled; alcohol not mentioned."
+  ],
+  "agent_notes": [],
+  "discovery_notes": "Alcohol not mentioned anywhere on site; 'alcohol_served' set false on that basis but not explicitly stated. Three North Shore locations (Thiensville, Mequon, Shorewood) all close at 7pm.",
+  "good_for_seed": [
+   "riverside patio",
+   "early evening coffee",
+   "wildlife watching"
+  ],
+  "food": "Bakery, breakfast and lunch items (per Shorewood page); menu posted as images",
+  "venue_type": "coffee shop",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "cafe-de-arts",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "Cafe De Arts",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Waukesha (west of downtown)",
+  "address": "830 W. St. Paul Ave.",
+  "city": "Waukesha",
+  "zip": "53188",
+  "lat": 43.007705,
+  "lng": -88.24371,
+  "hours_variants": [
+   "Mon. - Fri. 6:00am to 2.30pm; Sat. 7:30am to 2.30pm; Sun. 7:30am to 2:00pm",
+   "Mon.-Fri. 6:00am to 2.30pm; Sat. 7:30am to 2.30pm; Sun. 7:30am to 2:00pm",
+   "Monday-Friday 6:00am-2:30pm; Saturday 7:30am-2:30pm; Sunday 7:30am-2:00pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "2:30 PM Mon-Sat",
+  "drinks": [
+   {
+    "name": "Brewed Gourmet Coffee",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "HOT DRINKS"
+   },
+   {
+    "name": "Turkish Coffee",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "HOT DRINKS"
+   },
+   {
+    "name": "Raspberry Mocha",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "HOT DRINKS"
+   },
+   {
+    "name": "Cold Brew Coffee",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "COLD DRINKS"
+   },
+   {
+    "name": "Smoothies",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "BLENDED DRINKS"
+   },
+   {
+    "name": "Caffe Latte / Flavored Latte",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Hot Drinks"
+   },
+   {
+    "name": "Chai Tea Latte",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Hot Drinks"
+   },
+   {
+    "name": "Smoothies (Tropical Mango, Strawberry Banana, Strawberry, Wild Berry)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Blended Drinks"
+   },
+   {
+    "name": "Mochaccino",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Blended Drinks"
+   },
+   {
+    "name": "Hot drinks: Brewed Gourmet Coffee, Caffe Latte, Flavored Latte, Matcha, Caffe Mocha, Turkish Coffee, Cappuccino, Americano, Hot Chocolate, Chai Tea Latte, Hot Tea",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "HOT DRINKS"
+   },
+   {
+    "name": "Cold drinks: Iced Coffee, Cold Brew, Iced Latte, Iced Mocha, Iced Matcha, Iced Chai, Lemonade or Iced Tea",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "COLD DRINKS"
+   },
+   {
+    "name": "Blended: Smoothies (Tropical Mango, Strawberry Banana, Strawberry, Wild Berry), Mochaccino, Caramel Mochaccino",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "BLENDED DRINKS"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": false,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "No prices on site"
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.cafedearts.com/",
+  "menu_url": "https://cafedearts.com/drinks/",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Address, hours and drink list (unpriced) on official site; no alcohol listed.",
+   "Cafe De Arts publishes address, hours (closes 2-2:30 PM) and a coffee/tea/smoothie menu without prices.",
+   "Address, hours and the drink list are on the business's own pages."
+  ],
+  "gaps": [
+   "No prices; no ZIP; alcohol-free not stated.",
+   "No prices; zip not printed; alcohol not mentioned.",
+   "No prices published; ZIP not printed; alcohol not mentioned."
+  ],
+  "agent_notes": [
+   "Morning/lunch cafe only."
+  ],
+  "discovery_notes": "Daytime-only; low priority for a nightlife-replacement guide.",
+  "good_for_seed": [
+   "morning coffee",
+   "house-roasted beans",
+   "smoothies"
+  ],
+  "food": "Breakfast/lunch food menu",
+  "venue_type": "coffee roaster & cafe",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": "All three agents confirmed operating status, address and the non-alcoholic offering or activity on the business's own pages; PARTIAL results cite only unreadable prices, hours or ZIP. Published listing omits any price or hours no agent could read. Coffee house confirmed by all three with hours and address; no prices (omitted).",
+  "tags": [
+   "coffee-tea",
+   "indoor"
+  ]
+ },
+ {
+  "id": "the-steaming-cup",
+  "section": "coffee-tea",
+  "kind": "place",
+  "name": "The Steaming Cup",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Downtown Waukesha",
+  "address": "340 W. Main St.",
+  "city": "Waukesha",
+  "zip": "53186",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Mon-Sat 6:30 AM - 8:00 PM; Sun 8:00 AM - 2:00 PM",
+   "Mon-Sat: 6:30 AM - 8:00 PM; Sun: 8:00 AM - 2:00 PM"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM Mon-Sat",
+  "drinks": [
+   {
+    "name": "Drip Coffee",
+    "abv": "unknown",
+    "price": "$2.75/12 oz",
+    "statement": null,
+    "label": "Hot Drinks"
+   },
+   {
+    "name": "Latte",
+    "abv": "unknown",
+    "price": "$4.95/12 oz",
+    "statement": null,
+    "label": "Hot Drinks"
+   },
+   {
+    "name": "Chai",
+    "abv": "unknown",
+    "price": "$4.75/12 oz",
+    "statement": null,
+    "label": "Hot Drinks"
+   },
+   {
+    "name": "Hot Chocolate",
+    "abv": "unknown",
+    "price": "$3.50/12 oz",
+    "statement": null,
+    "label": "Hot Drinks"
+   },
+   {
+    "name": "Cinnsational Revolver",
+    "abv": "unknown",
+    "price": "$8.95",
+    "statement": null,
+    "label": "Hot Drinks"
+   },
+   {
+    "name": "Cold Brew",
+    "abv": "unknown",
+    "price": "$4.75/20 oz",
+    "statement": null,
+    "label": "Cold Drinks"
+   },
+   {
+    "name": "Italian Soda",
+    "abv": "unknown",
+    "price": "$3.75",
+    "statement": null,
+    "label": "Cold Drinks"
+   },
+   {
+    "name": "Mocha Frappe",
+    "abv": "unknown",
+    "price": "$6.00/16 oz",
+    "statement": null,
+    "label": "Blended Drinks"
+   },
+   {
+    "name": "Mango Smoothie",
+    "abv": "unknown",
+    "price": "$6.00/16 oz",
+    "statement": null,
+    "label": "Blended Drinks"
+   },
+   {
+    "name": "Mocha",
+    "abv": "unknown",
+    "price": "$4.75 / 12 oz",
+    "statement": null,
+    "label": "Our Drinks > Hot Drinks"
+   },
+   {
+    "name": "Frappes / Smoothies (various)",
+    "abv": "unknown",
+    "price": "$6.00 / 16 oz",
+    "statement": null,
+    "label": "Our Drinks > Blended Drinks"
+   },
+   {
+    "name": "Frappes and Smoothies (14 varieties)",
+    "abv": "unknown",
+    "price": "$6.00 / 16 oz",
+    "statement": null,
+    "label": "Blended Drinks"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": false,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$0.95-$8.95",
+   "$2.75-$8.95 per drink",
+   "Drinks $0.95-$8.95"
+  ],
+  "min_price": 0.95,
+  "max_price": 8.95,
+  "pricing_basis": "per drink",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.thesteamingcup.com/",
+  "menu_url": "https://www.thesteamingcup.com/waukesha-the-steaming-cup-drink-menu",
+  "booking_url": null,
+  "confirmed_facts": [
+   "Address, hours (to 8 PM Mon-Sat) and priced drink menu on official site.",
+   "The Steaming Cup publishes address, hours (Mon-Sat to 8 PM) and a fully priced coffee/tea/blended-drink menu; nothing alcoholic listed.",
+   "Address, hours and a fully priced drink menu are on the business's own pages."
+  ],
+  "gaps": [
+   "Alcohol-free not stated explicitly; Nitro Brew price is a typo on the page.",
+   "Alcohol service not stated either way; Sunday closes 2 PM.",
+   "No dated content on the site; alcohol not mentioned."
+  ],
+  "agent_notes": [
+   "Closes at 8 PM, so evening-but-not-late."
+  ],
+  "discovery_notes": "Alcohol-free by nature; latest-closing coffee shop found in the area (8pm Mon-Sat), but not after 8pm. Site does not state whether alcohol is served; none appears on menu.",
+  "good_for_seed": [
+   "evening coffee date (until 8pm)",
+   "downtown Waukesha stroll",
+   "alcohol-free hangout"
+  ],
+  "food": "Food menu available (pastries, sandwiches per site)",
+  "venue_type": "coffee house",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "coffee-tea",
+   "indoor",
+   "under15",
+   "under25",
+   "under50"
+  ]
+ }
+]

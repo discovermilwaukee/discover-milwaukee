@@ -1,0 +1,909 @@
+[
+ {
+  "id": "zero-proof-pass-milwaukee-2027",
+  "section": "event",
+  "kind": "place",
+  "name": "Zero Proof Pass - Milwaukee 2027",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": null,
+  "address": null,
+  "city": "Milwaukee",
+  "zip": null,
+  "lat": null,
+  "lng": null,
+  "hours_variants": [],
+  "open_after_8pm": null,
+  "latest_close": null,
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Pass price not readable (Square shop is JS-only)",
+   "Pass price not stated on any readable page (shop is a JS-only Square site)"
+  ],
+  "min_price": 20,
+  "max_price": 20,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [],
+  "reservations": false,
+  "date": null,
+  "dates": null,
+  "start": null,
+  "end": null,
+  "special": "Milwaukee 2027 pass: physical booklet redeemed once per participating venue for offers such as a discounted signature mocktail, NA spirit or NA beer; FAQ says passes are 'valid for one full calendar year, January 1-December 31' (example given is Milwaukee 2026, not 2027). 22 Milwaukee venues listed for 2027.",
+  "promo_start": "2027-01-01",
+  "promo_end": "2027-12-31",
+  "official_url": "https://zeroproofpass.com/milwaukee-2027",
+  "menu_url": null,
+  "booking_url": "https://zeroproofpass.square.site/",
+  "confirmed_facts": [
+   "Zero Proof Pass's own site lists 22 participating Milwaukee businesses for 2027 and describes a physical pass redeemed once per venue; the FAQ states passes run January 1-December 31.",
+   "The organizer's own site publishes a 2027 Milwaukee participant list (22 venues) and states passes run January 1-December 31.",
+   "Organizer's own site has a Milwaukee 2027 page listing 22 participating venues and a purchase link."
+  ],
+  "gaps": [
+   "Pass price and the explicit 2027 validity dates were not readable (shop is JS-only; FAQ example is 2026). Organizer address not published; home page copyright still 2025.",
+   "Price, on-sale date and the specific offer at each venue are not readable; the 2027 page footer still says © 2025.",
+   "Pass price, valid dates (start/end) and age policy are not visible; Square shop does not render; footer copyright still 2025."
+  ],
+  "agent_notes": [
+   "Several batch venues (Dead Bird, Haven, HoneyBee Sage, Lion's Tail, MobCraft, Pilot Project) are on the 2027 list.",
+   "Six venues in this batch (Dead Bird, Haven, HoneyBee Sage, Lion's Tail, MobCraft, Pilot Project) are 2027 participants. Editor should read the Square shop in a browser for the price.",
+   "Named as an NA Fest 2027 participant on MobCraft's page (secondary). Editor should get price/dates from the Square shop in a browser."
+  ],
+  "discovery_notes": "Not a store; included because it is the only metro-wide Dry January 2027 NA program found. Also a MobCraft NA Fest vendor.",
+  "good_for_seed": [],
+  "food": null,
+  "venue_type": "retailer",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": "All three agents confirmed the 2027 Milwaukee participant list (22 venues) on zeroproofpass.com but the Square shop would not render for them. Editor opened https://zeroproofpass.square.site in Chrome on Dec 30: '2027 Zero Proof Pass Milwaukee $20.00'. No street address (a pass, not a place); listed without a map pin.",
+  "tags": [
+   "event",
+   "special",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "n-a-day-2027-a-dry-january-beverage-festival-2027-01-03",
+  "section": "event",
+  "kind": "event",
+  "name": "N/A Day 2027: A Dry January Beverage Festival",
+  "venue": "The Cooperage",
+  "organizer": "Milwaukee Record (venue listed as organizer on Eventbrite: The Cooperage)",
+  "neighborhood": "Harbor District / Walker's Point",
+  "address": "822 S. Water St.",
+  "city": "Milwaukee",
+  "zip": "53204",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Event 12:00 PM-4:00 PM",
+   "Event: Sunday, January 3, 2027, 12:00 PM - 4:00 PM (venue 'only open for events')"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "4:00 PM (event end)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$20 in advance, $30 at the door; unlimited samples.",
+   "Tickets $20 in advance, $30 at the door; 'unlimited samples from a variety of products'",
+   "Tickets cost $20 in advance and $30 at the door; includes unlimited samples from a variety of products; free parking; no refunds"
+  ],
+  "min_price": 20,
+  "max_price": 30,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "not stated"
+  ],
+  "reservations": false,
+  "date": "2027-01-03",
+  "dates": null,
+  "start": "12:00",
+  "end": "16:00",
+  "special": "N/A DAY 2027: A Dry January Beverage Festival - sixth annual Milwaukee edition hosted by Milwaukee Record at The Cooperage",
+  "promo_start": "2027-01-03",
+  "promo_end": "2027-01-03",
+  "official_url": "https://www.cooperagemke.com/upcoming-events/na-day-2027-a-dry-january-beverage-festival",
+  "menu_url": null,
+  "booking_url": "https://www.eventbrite.com/e/na-day-2027-a-dry-january-beverage-festival-tickets-2005737351411",
+  "confirmed_facts": [
+   "Both the venue's page and Eventbrite show Sunday, January 3, 2027, noon-4 PM at The Cooperage, 822 S. Water St., $20 advance / $30 door, unlimited NA samples, tickets on sale.",
+   "N/A Day 2027 confirmed on both The Cooperage page and Eventbrite for Sunday Jan 3, 2027, 12-4 PM, $20/$30.",
+   "Both The Cooperage's page and Eventbrite list N/A Day 2027 on Sunday Jan 3, 2027, 12-4 PM at 822 S. Water St., $20 advance / $30 door, tickets on sale."
+  ],
+  "gaps": [
+   "Neither page states an age restriction or whether the venue bar also serves alcohol during the festival; no vendor list published.",
+   "Vendor list, THC/CBD presence, whether alcohol is sold at the bar, fees and age policy not stated on either page.",
+   "No age restriction, vendor list, or statement on whether the venue bar serves alcohol during the event; no ABV statements for sampled products."
+  ],
+  "agent_notes": [
+   "Jan 3, 2027 is a Sunday (weekday matches)."
+  ],
+  "discovery_notes": "Sixth annual Milwaukee edition. Sponsors per search snippet: Beechwood Sales & Service, Healium Yoga + HIIT. Madison edition reportedly Jan 9, 2027 (snippet only). Age/alcohol policy not stated anywhere fetched; 2026 coverage called it a 'booze-free festival' but The Cooperage is a licensed venue. Vendor lineup for 2027 is published on milwaukeerecord.com (URL ends '-2/') but the site blocks fetches.",
+  "good_for_seed": null,
+  "food": null,
+  "venue_type": null,
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": [
+   "unlimited samples from local and national non-alcoholic brands",
+   "NA beer and seltzer, kombucha, mocktails, NA spirits, craft soda, energy drinks (per search snippet of Milwaukee Record article)",
+   "free parking (Eventbrite)",
+   "free Healium Hot Yoga class pass at sponsor table while supplies last"
+  ],
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "indoor",
+   "special",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "4th-annual-mocktail-dinner-at-onesto-2027-01-20",
+  "section": "event",
+  "kind": "event",
+  "name": "4th Annual Mocktail Dinner at Onesto",
+  "venue": "Onesto",
+  "organizer": "Onesto / Bensons Restaurant Group",
+  "neighborhood": "Historic Third Ward",
+  "address": "221 N. Broadway",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Event: Wednesday, January 20, 2027 | 6:30 PM (Onesto regular hours Sun-Thu 11am-9pm, Fri-Sat 11am-10pm)",
+   "Onesto: Sun-Thu 11:00 am-9:00 pm; Fri & Sat 11:00 am-10:00 pm",
+   "Onesto: Sun-Thur 11:00 am-9:00 pm; Fri & Sat 11:00 am-10:00 pm. Dinner event 6:30 PM."
+  ],
+  "open_after_8pm": true,
+  "latest_close": "10:00 PM Fri-Sat",
+  "drinks": [
+   {
+    "name": "Spiced Pear Margarita (Seedlip 42) - first course pairing",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "Four delicious courses, each paired with a creative spirit-free cocktail"
+   },
+   {
+    "name": "Chamomile Bee's Knees (Seedlip) - second course",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "spirit-free cocktail"
+   },
+   {
+    "name": "Dirty Soda (Seedlip) - third course",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "spirit-free cocktail"
+   },
+   {
+    "name": "Chai No-Spresso Martini (Lyre's Espresso, Lyre's White Cane) - fourth course",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "spirit-free cocktail"
+   },
+   {
+    "name": "Chamomile Bee's Knees (Seedlip) - second course pairing",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "paired with a creative spirit-free cocktail"
+   },
+   {
+    "name": "Dirty Soda (Seedlip) - third course pairing",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "paired with a creative spirit-free cocktail"
+   },
+   {
+    "name": "Chai No-Spresso Martini (Lyre's Espresso, Lyre's White Cane) - fourth course pairing",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "paired with a creative spirit-free cocktail"
+   },
+   {
+    "name": "Spiced Pear Margarita (course 1)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "spirit-free cocktail pairing"
+   },
+   {
+    "name": "Chamomile Bee's Knees (course 2)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "spirit-free cocktail pairing"
+   },
+   {
+    "name": "Dirty Soda (course 3)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "spirit-free cocktail pairing"
+   },
+   {
+    "name": "Chai No-Spresso Martini (course 4)",
+    "abv": "unknown",
+    "price": null,
+    "statement": null,
+    "label": "spirit-free cocktail pairing"
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "Not stated on either organizer page (OpenTable experience page timed out)",
+   "Not stated on either organizer page; OpenTable experience page blocked (403).",
+   "Price per person not stated on organizer pages (OpenTable experience page could not be loaded)."
+  ],
+  "min_price": null,
+  "max_price": null,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "not stated"
+  ],
+  "reservations": true,
+  "date": "2027-01-20",
+  "dates": null,
+  "start": "18:30",
+  "end": null,
+  "special": "Onesto's 4th Annual Mocktail Dinner: four courses each paired with a spirit-free cocktail, Wednesday January 20, 2027, 6:30 PM",
+  "promo_start": "2027-01-20",
+  "promo_end": "2027-01-20",
+  "official_url": "https://onestomke.com/",
+  "menu_url": "https://www.bensonsrestaurantgroup.com/blog/annual-mocktail-dinner",
+  "booking_url": "https://www.opentable.com/booking/experiences-availability?rid=149209&restref=149209&experienceId=880742",
+  "confirmed_facts": [
+   "Both Benson's blog and onestomke.com show the 4th Annual Mocktail Dinner on Wednesday, January 20, 2027 at 6:30 PM with four spirit-free pairings (Seedlip, Lyre's).",
+   "Onesto's 4th Annual Mocktail Dinner is on both the restaurant and group sites for Wed Jan 20, 2027, 6:30 PM, with four Seedlip/Lyre's pairings.",
+   "Onesto's own site and Benson's Restaurant Group blog both date the 4th Annual Mocktail Dinner Wednesday Jan 20, 2027, 6:30 PM, four courses with spirit-free pairings, at 221 N Broadway."
+  ],
+  "gaps": [
+   "Price per person and seat availability not visible (OpenTable timed out). No ABV statements for the NA spirits. Onesto serves alcohol normally.",
+   "Price per person and sold-out status unknown (OpenTable blocked). ABV of pairings not stated.",
+   "Price per person and seat availability not visible (OpenTable blocked); no ABV statements for pairings."
+  ],
+  "agent_notes": [
+   "Editor: pull the price from the OpenTable experience page by hand. Jan 20, 2027 is a Wednesday (matches).",
+   "Editor should pull price from OpenTable experience 880742 by hand.",
+   "Weekday check: Jan 20, 2027 is a Wednesday, matching the page."
+  ],
+  "discovery_notes": "Onesto is a full bar restaurant; the dinner pairings are spirit-free but alcohol is available on premises. Search snippet mentions Seedlip 42 / Lyre's as pairing bases. Price must be confirmed via OpenTable or 414-308-1600.",
+  "good_for_seed": null,
+  "food": null,
+  "venue_type": null,
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": [
+   "Four courses each paired with a spirit-free cocktail",
+   "1st: Shaved Brussels Sprout Salad + Spiced Pear Margarita",
+   "2nd: Potato Pancetta Soup + Chamomile Bee's Knees",
+   "3rd: Short Rib + Dirty Soda",
+   "4th: Chocolate Spiced Biscotti + Chai No-Spresso Martini"
+  ],
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "indoor",
+   "open-late",
+   "special"
+  ]
+ },
+ {
+  "id": "na-wines-for-dry-january-wine-101-na-study-of-styles-2027-01-11",
+  "section": "event",
+  "kind": "event",
+  "name": "NA Wines for Dry January (Wine 101: NA Study of Styles)",
+  "venue": "Villa Terrace Museum & Gardens",
+  "organizer": "Milwaukee Wine Academy (MKE Wine Academy)",
+  "neighborhood": "East Side / North Point",
+  "address": "2200 N. Terrace Ave.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Class 6:00 PM-8:00 PM",
+   "Class: Monday, January 11, 2027, 6:00 PM - 8:00 PM"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM (class end)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": true,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$45",
+   "$45 (six different selections)",
+   "$45 per person; 'six different selections' of non-alcoholic wine"
+  ],
+  "min_price": 45,
+  "max_price": 45,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "not stated"
+  ],
+  "reservations": true,
+  "date": "2027-01-11",
+  "dates": null,
+  "start": "18:00",
+  "end": "20:00",
+  "special": "NA Wines for Dry January - tasting of six NA wines covering 'techniques used to remove or limit alcohol'",
+  "promo_start": "2027-01-11",
+  "promo_end": "2027-01-11",
+  "official_url": "https://www.mkewineacademy.com/classes/wine-101-na-study-of-styles-59wns",
+  "menu_url": null,
+  "booking_url": "https://mkewineacademy.as.me/dry-january",
+  "confirmed_facts": [
+   "MKE Wine Academy's own page lists the class on Monday, January 11, 2027, 6-8 PM at Villa Terrace, $45, six NA wine selections.",
+   "Organizer page confirms the NA wine class for Mon Jan 11, 2027, 6-8 PM, $45, at Villa Terrace.",
+   "MKE Wine Academy's class page dates the NA Wines for Dry January class Monday Jan 11, 2027, 6-8 PM, $45, at Villa Terrace."
+  ],
+  "gaps": [
+   "No ABV statements; the page itself says the class covers wines where alcohol is 'removed or limited', so some pours may be low- rather than zero-alcohol. Seat availability unknown.",
+   "Seats remaining unknown; no ABV statements for the wines; Villa Terrace venue not separately verified.",
+   "Wines not named, no ABV statements, no sold-out status (Acuity JS-only). Villa Terrace's own calendar does not list the class."
+  ],
+  "agent_notes": [
+   "Jan 11, 2027 is a Monday (matches).",
+   "Editor: use Villa Terrace's published address 2220 N. Terrace Ave. Weekday check: Jan 11, 2027 is a Monday."
+  ],
+  "discovery_notes": "Tagline: 'Who says Dry January means giving up the wine experience?' Whether any alcoholic wine is poured for comparison is not stated.",
+  "good_for_seed": null,
+  "food": null,
+  "venue_type": null,
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": [
+   "Guided tasting of six non-alcoholic wine selections",
+   "Discussion of dealcoholization techniques and their effect on flavor, aroma, texture, balance"
+  ],
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "indoor",
+   "na-wine",
+   "special",
+   "under50"
+  ]
+ },
+ {
+  "id": "the-annual-spirit-free-dinner-at-lupi-iris-2027-01-23",
+  "section": "event",
+  "kind": "event",
+  "name": "The Annual Spirit-Free Dinner at Lupi & Iris",
+  "venue": "Lupi & Iris",
+  "organizer": "Lupi & Iris, presented in partnership with Meta House",
+  "neighborhood": "East Town / Downtown",
+  "address": "777 N. Van Buren St.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.0405876,
+  "lng": -87.9036011,
+  "hours_variants": [
+   "Event: Saturday, January 23, 2027; 6:30 PM Arrival | 7:00 PM Dinner; listed 7:00 PM - 10:00 PM",
+   "Event: arrival 6:30 PM, dinner 7:00 PM-10:00 PM",
+   "Restaurant: Lunch Mon-Fri 11:30am-2pm; Happy Hour Mon-Fri 2-6pm; Dinner Mon-Thu 5:30-8:30pm, Fri-Sat 5:00-9:30pm, Sun 5:00-8:00pm; Brunch Sun 10am-2pm"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "10:00 PM (event end)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "$110 per person, plus tax & service charge; five courses each paired with a zero-proof libation.",
+   "$110 per person, plus tax & service charge; five courses each paired with a zero-proof libation; portion of sales to Meta House; tickets final and non-refundable",
+   "$110 per person, plus tax and service charge; five courses each paired with a zero-proof libation"
+  ],
+  "min_price": 110,
+  "max_price": 110,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "not stated"
+  ],
+  "reservations": true,
+  "date": "2027-01-23",
+  "dates": null,
+  "start": "19:00",
+  "end": "22:00",
+  "special": "The Annual Spirit-Free Dinner, presented in partnership with Meta House",
+  "promo_start": "2027-01-23",
+  "promo_end": "2027-01-23",
+  "official_url": "https://www.lupiandiris.com/special-events/the-anuual-spirit-free-dinner",
+  "menu_url": null,
+  "booking_url": "https://www.exploretock.com/lupiiris/event/632656/the-lupi-iris-annual-spirit-free-dinner",
+  "confirmed_facts": [
+   "Lupi & Iris's own page shows the Spirit-Free Dinner on Saturday, January 23, 2027 (arrival 6:30, dinner 7:00), $110 pp plus tax and service charge, five zero-proof pairings.",
+   "Lupi & Iris lists the Annual Spirit-Free Dinner for Sat Jan 23, 2027 at $110 plus tax/service, five courses with zero-proof pairings.",
+   "Lupi & Iris's own page dates the Annual Spirit-Free Dinner Saturday Jan 23, 2027, 6:30 arrival / 7 PM dinner, $110 pp plus tax and service, five courses with zero-proof pairings."
+  ],
+  "gaps": [
+   "Tock blocked (403) so availability unknown except Meta House's 'Tickets Available!' line. No ABV statements for pairings; restaurant normally serves alcohol.",
+   "Tock blocked, so sold-out status and exact fees unknown; no drink names or ABV statements published.",
+   "Seat availability not visible (Tock 403); pairings not named; no ABV statements."
+  ],
+  "agent_notes": [
+   "Jan 23, 2027 is a Saturday (matches). URL slug misspells 'anuual' on the restaurant's own site.",
+   "Weekday check: Jan 23, 2027 is a Saturday."
+  ],
+  "discovery_notes": "Second consecutive year. 2026 edition was $100 with $10 donated; 2027 is $110 with donation amount unstated. Full bar restaurant.",
+  "good_for_seed": null,
+  "food": null,
+  "venue_type": null,
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": [
+   "Five-course dinner",
+   "Each course paired with a 'thoughtfully crafted zero-proof libation'",
+   "A portion of ticket sales donated to Meta House"
+  ],
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "indoor",
+   "open-late",
+   "special"
+  ]
+ },
+ {
+  "id": "zero-proof-maximum-flavor-the-art-of-non-alcoholic-cocktails-2027-01-20",
+  "section": "event",
+  "kind": "event",
+  "name": "Zero Proof, Maximum Flavor: The Art of Non-Alcoholic Cocktails (Demo) with Pour Inc.",
+  "venue": "Milwaukee Public Market (demonstration kitchen)",
+  "organizer": "Milwaukee Public Market; presented by Pour Inc. (Milwaukee mobile bartending company)",
+  "neighborhood": "Historic Third Ward",
+  "address": "400 N. Water St.",
+  "city": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.0352717,
+  "lng": -87.9076704,
+  "hours_variants": [
+   "Class: January 20, 2027 (Wednesday per registration slug and class list), 5:30 pm; Market hours Mon-Sat 10am-8pm, Sun 10am-6pm",
+   "Market: Mon-Sat 10am-8pm; Sun 10am-6pm",
+   "Market: Mon-Sat 10am-8pm; Sun 10am-6pm. Class 5:30 pm."
+  ],
+  "open_after_8pm": false,
+  "latest_close": "8:00 PM (market)",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "$59 (class page and class list); includes a welcome mocktail and samples of four zero-proof creations; non-refundable; limited to 35",
+   "$59 (class page and registration link); class list page shows the same class at both $45 and $59.",
+   "Class page: $59 ('a welcome mocktail and samples of four zero-proof creations', limited to 35). Class list page shows $45 for the same class and marks it Sold Out."
+  ],
+  "min_price": 59,
+  "max_price": 59,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "not stated"
+  ],
+  "reservations": true,
+  "date": "2027-01-20",
+  "dates": null,
+  "start": "17:30",
+  "end": null,
+  "special": "Zero Proof, Maximum Flavor: The Art of Non-Alcoholic Cocktails (Demo) with Pour Inc.",
+  "promo_start": "2027-01-20",
+  "promo_end": "2027-01-20",
+  "official_url": "https://milwaukeepublicmarket.org/classes/zero-proof-maximum-flavor-the-art-of-non-alcoholic-cocktails-demo",
+  "menu_url": null,
+  "booking_url": "https://milwaukeepublicmarket.org/storefront#!/Zero-Proof-Maximum-Flavor-The-Art-of-Modern-Mocktails-Wednesday-January-20th-2027-$59-5-30PM-Demo/p/879591683/category=0",
+  "confirmed_facts": [
+   "The Market's own class page lists the demo on January 20, 2027 at 5:30 pm for $59 with Pour Inc.; the class list shows the class as 'Sold Out!'.",
+   "Market's own pages confirm the Pour Inc. zero-proof demo on Wed Jan 20, 2027 at 5:30 pm; the class list marks it Sold Out.",
+   "Milwaukee Public Market's own pages date the Pour Inc. zero-proof demo Wednesday Jan 20, 2027 at 5:30 pm ($59), and the class list marks it Sold Out."
+  ],
+  "gaps": [
+   "Sold-out status should be checked by hand: all eight January classes show the same label, which may be a page template. Storefront could not be read.",
+   "Storefront (JS) not opened, so current seat count unverified; end time and age policy not stated.",
+   "Storefront (JS) not read, so sold-out status rests on the class list page; end time not stated."
+  ],
+  "agent_notes": [
+   "Alcohol is sold during the class (beer, wine, cocktails). Jan 20, 2027 is a Wednesday, matching the registration slug.",
+   "Likely not publishable as bookable: list page says Sold Out. Editor should check storefront by hand.",
+   "Editor: sold out at time of check; list only as sold out/waitlist or drop."
+  ],
+  "discovery_notes": "Class page says beer, wine, cocktails and soda are available for purchase during class and 'Outside alcohol is not permitted', so the room is not alcohol-free even though the demo is. Capacity 35. Same presenter ran the Jan 14, 2026 edition; a 'Growing NA' demo ran Jan 13, 2025.",
+  "good_for_seed": null,
+  "food": null,
+  "venue_type": null,
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": [
+   "Welcome mocktail",
+   "Samples of four zero-proof creations",
+   "Topics: zero-proof movement, warm citrus & winter fruit, botanical spritz styles, spiced/herbaceous syrups, fruit-forward profiles",
+   "Free parking in Market lot with validation"
+  ],
+  "editor_resolution": "All three agents CONFIRMED the Jan 20, 2027 5:30 PM class on the Market's own page; the YELLOW came from a $45 vs $59 price conflict and a 'Sold Out' label on the class-list page. Editor opened the class page in Chrome on Dec 30: price $59, 'limited to 35 people', register online or call, no sold-out notice. Listed at $59 with 'limited seats; confirm availability'. Alcohol is sold during the class (stated on page).",
+  "tags": [
+   "event",
+   "indoor",
+   "special"
+  ]
+ },
+ {
+  "id": "cedarburg-performing-arts-center-the-boulevards-rock-roll-is-2027-01-09",
+  "section": "event",
+  "kind": "event",
+  "name": "Cedarburg Performing Arts Center – The Boulevards 'Rock & Roll Is Here to Stay'",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Cedarburg",
+  "address": "W68 N611 Evergreen Blvd.",
+  "city": "Cedarburg",
+  "zip": "53012",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [],
+  "open_after_8pm": true,
+  "latest_close": "7:30 PM curtain",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$60",
+   "$60 (single price; 'includes processing & delivery fees' per ThunderTix listing); cedarburgpac.com lists $60"
+  ],
+  "min_price": 60,
+  "max_price": 60,
+  "pricing_basis": "per ticket",
+  "free": false,
+  "age_variants": [],
+  "reservations": true,
+  "date": "2027-01-09",
+  "dates": null,
+  "start": "19:30",
+  "end": null,
+  "special": "The Boulevards 'Rock & Roll Is Here to Stay', Saturday, January 9, 2027, 7:30 pm, $60, underwritten by Landmark Feed Seed & Supply",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.cedarburgpac.com/",
+  "menu_url": null,
+  "booking_url": "https://cedarburgperformingartscenterinc.thundertix.com",
+  "confirmed_facts": [
+   "Cedarburg PAC's own site lists The Boulevards 'Rock & Roll Is Here to Stay' on Saturday, January 9, 2027 at 7:30 pm, tickets $60, sold via ThunderTix.",
+   "The Boulevards 'Rock & Roll Is Here to Stay' at Cedarburg Performing Arts Center, W68 N611 Evergreen Blvd., Cedarburg 53012, Saturday January 9, 2027, 7:30 PM, $60, on sale via ThunderTix.",
+   "Organizer page lists The Boulevards on Saturday, January 9, 2027 at $60 as part of the 2026-27 Visiting Artists Series."
+  ],
+  "gaps": [
+   "The venue/performance-hall street address is not printed on any page read; only the organization's office/mailing address appears. ThunderTix blocked (403), so availability unknown. Bar/concessions not mentioned.",
+   "ThunderTix listing names no venue; venue address comes from cedarburgpac.com footer and cpactickets.com. Seat-level availability not visible. No concessions statement.",
+   "Show time, performance venue name/street address, availability and bar policy not shown; ThunderTix blocked. The Evergreen Blvd address appears only as the administration/mailing address, as the packet notes."
+  ],
+  "agent_notes": [
+   "Editor should confirm the performance venue address independently before publishing the packet address.",
+   "Packet address note (CPAC admin/mailing address at Cedarburg High School) matches the physical address CPAC publishes; the performance venue is the PAC at that address per cpactickets.com.",
+   "Editor should confirm curtain time and that the venue is the Cedarburg High School PAC."
+  ],
+  "discovery_notes": "Official site lists the show and price but not the start time or concessions/bar policy. ThunderTix page blocked (403). Confirm performance venue (CPAC at Cedarburg High School) and alcohol policy before publishing.",
+  "good_for_seed": [
+   "concert",
+   "tribute-band",
+   "date-night"
+  ],
+  "food": null,
+  "venue_type": "performing arts center (school-district venue)",
+  "duration": null,
+  "family_friendly_stated": null,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "open-late",
+   "special"
+  ]
+ },
+ {
+  "id": "lapham-peak-candlelight-hike-ski-2027",
+  "section": "event",
+  "kind": "place",
+  "name": "Lapham Peak Candlelight Hike & Ski 2027",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Lapham Peak",
+  "address": "W329 N846 County Hwy. C",
+  "city": "Delafield",
+  "zip": "53018",
+  "lat": null,
+  "lng": null,
+  "hours_variants": [
+   "Event 5:00-8:30 pm; arrive any time in that window",
+   "Event 5:00-8:30 pm; park open daily 6am-9pm",
+   "Saturday January 30, 2027, 5pm-8:30pm; rentals at Nordic Specialist building close 8 p.m."
+  ],
+  "open_after_8pm": true,
+  "latest_close": "8:30 PM (event), 9:00 PM park",
+  "drinks": [
+   {
+    "name": "Hot beverages and other refreshments at Trecker Lodge (donations requested)",
+    "abv": "unknown",
+    "price": "donation",
+    "statement": null,
+    "label": null
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": false,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "Event is free; valid WI State Park daily or annual vehicle admission sticker required (DNR: WI resident daily $13 / 12-month $28; senior 65+ $3 / $13; non-resident $16 / $50); donations requested for treats at Trecker Lodge",
+   "Free event, no registration; 'A valid WI State Park daily or annual vehicle admission sticker is required' (DNR: $13 daily / $28 annual for WI plates; $16/$50 out-of-state); hot beverages and treats at Trecker Lodge by donation",
+   "Free; valid Wisconsin State Park daily or annual vehicle sticker required (DNR: resident daily $13, non-resident daily $16, resident annual $28, non-resident annual $50, rates effective Aug. 19, 2025); hot beverages at Trecker Lodge, donations appreciated"
+  ],
+  "min_price": 0,
+  "max_price": 16,
+  "pricing_basis": "free (vehicle admission sticker required)",
+  "free": true,
+  "age_variants": [
+   "No minimum age; kid-friendly; dogs on leash no longer than 8 feet",
+   "None; kid-friendly; dogs on 8-ft leash"
+  ],
+  "reservations": false,
+  "date": "2027-01-30",
+  "dates": null,
+  "start": "17:00",
+  "end": "20:30",
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.laphampeakfriends.org/events/2027-candle-light-hike/",
+  "menu_url": null,
+  "booking_url": "https://shop.wi.gov/dnrparkspasses",
+  "confirmed_facts": [
+   "Friends of Lapham Peak list the 2027 Candlelight Hike & Ski for Saturday, January 30, 2027, 5:00-8:30 pm at Homestead Hollow, Lapham Peak (W329 N846 County Hwy C, Delafield); free with a state park vehicle sticker; lit 1.8-mile trail runs even without snow.",
+   "Friends of Lapham Peak's 2027 Candlelight Hike/Ski is Saturday January 30, 2027, 5-8:30 pm at Homestead Hollow, W329 N846 County Hwy C, Delafield 53018; free with park vehicle sticker; no registration; hot beverages by donation.",
+   "Friends of Lapham Peak list the 2027 Candle Light Hike/Ski for Saturday Jan 30, 2027, 5-8:30 pm at Homestead Hollow, W329 N846 County Highway C, Delafield; free with park sticker; bonfire, grill area, hot beverages by donation."
+  ],
+  "gaps": [
+   "Event page's flier image and PDF link are the 2026 versions; details may carry over unchanged. Alcohol not mentioned either way.",
+   "Whether the state trail pass is also required for skiing that night is not stated on the event page. No alcohol mentioned either way.",
+   "Alcohol not mentioned (assumed not served); hot cocoa not named specifically; 2027 park sticker prices may change."
+  ],
+  "agent_notes": [
+   "Weekday matches 2027 and the title says 2027.",
+   "Jan 30, 2027 is a Saturday, matching the organizer's weekday.",
+   "Weather-dependent for skiing and sledding; hike happens regardless."
+  ],
+  "discovery_notes": "PRIORITY ITEM. Ski & snowshoe rentals available on-site that night until 8pm via Nordic Specialist building by Evergreen lot (rental prices not published on Friends site - rentals page 404s). Sledding for kids if snow. Parking outside park = tickets/towing.",
+  "good_for_seed": [
+   "date night outdoors",
+   "families",
+   "sober Saturday night",
+   "skiing/snowshoeing/hiking"
+  ],
+  "food": "Bring your own food to grill outside; treats by donation at Trecker Lodge",
+  "venue_type": "outdoor event (state forest)",
+  "duration": "3.5 hours window; ~1.8-mile lit loop with two cut-throughs",
+  "family_friendly_stated": true,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "event",
+   "family",
+   "free",
+   "free-budget",
+   "open-late",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ },
+ {
+  "id": "sunset-playhouse-lobby-hero-studio-theatre",
+  "section": "event",
+  "kind": "place",
+  "name": "Sunset Playhouse – Lobby Hero (Studio Theatre)",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Elm Grove",
+  "address": "700 Wall St.",
+  "city": "Elm Grove",
+  "zip": "53122",
+  "lat": 43.039928,
+  "lng": -88.077805,
+  "hours_variants": [
+   "Performances Jan 8 & 9, 2027 7:30 PM; Jan 10 2 PM; Jan 15 & 16 7:30 PM",
+   "Performances: Jan 8 & 9 at 7:30PM; Jan 10 at 2PM; Jan 15 & 16 at 7:30PM (2027)"
+  ],
+  "open_after_8pm": true,
+  "latest_close": "7:30 PM curtain",
+  "drinks": [],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": null,
+  "entirely_alcohol_free": null,
+  "price_variants": [
+   "$16 adults, general admission; +$1.50/ticket phone orders, +$3.50/ticket online",
+   "$16 general admission; fees $1.50/ticket phone, $3.50/ticket online",
+   "Adults $16 General Admission Seating; $1.50 per ticket fee for phone orders and $3.50 per ticket fee for online orders; final sale, no refunds"
+  ],
+  "min_price": 16,
+  "max_price": 19.5,
+  "pricing_basis": "per ticket",
+  "free": false,
+  "age_variants": [
+   "'Suggested for mature audiences only due to language and themes'",
+   "'Suggested for mature audiences only due to language and themes.'",
+   "Suggested for mature audiences only due to language and themes"
+  ],
+  "reservations": false,
+  "date": "2027-01-08",
+  "dates": null,
+  "start": "19:30",
+  "end": null,
+  "special": "Lobby Hero, After Sunset Studio Series, Marla Eichmann Studio Theater, January 8-16, 2027",
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://sunsetplayhouse.com/shows/lobby-hero/",
+  "menu_url": null,
+  "booking_url": "https://sunsetplayhouse.my.salesforce-sites.com/ticket/#/events/a0SRk00000A5VS1MAN",
+  "confirmed_facts": [
+   "Sunset Playhouse's Lobby Hero runs Jan 8, 9, 15, 16 (7:30 PM) and Jan 10 (2 PM) 2027 in the Marla Eichmann Studio Theater, 700 Wall Street, Elm Grove 53122; $16 general admission plus fees.",
+   "Sunset Playhouse's Lobby Hero runs Jan 8-16, 2027 in the Marla Eichmann Studio Theater, 700 Wall Street, Elm Grove 53122; $16 GA plus $3.50 online fee; mature audiences.",
+   "Lobby Hero runs Jan 8-16, 2027 in Sunset Playhouse's Marla Eichmann Studio Theater, 700 Wall Street, Elm Grove, WI 53122; $16 GA."
+  ],
+  "gaps": [
+   "Seat availability not readable (Salesforce ticketing is JS-only). Bar/concessions not mentioned on the show page.",
+   "Seat availability not visible. No bar/concessions statement on the show page.",
+   "Availability not readable; bar/concessions not mentioned on either page."
+  ],
+  "agent_notes": [
+   "Packet kind=place; opening date used."
+  ],
+  "discovery_notes": "Kenneth Lonergan drama; general admission.",
+  "good_for_seed": [
+   "date night",
+   "drama fans",
+   "budget ticket"
+  ],
+  "food": null,
+  "venue_type": "community theater production",
+  "duration": null,
+  "family_friendly_stated": false,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "open-late",
+   "special",
+   "under25",
+   "under50"
+  ]
+ },
+ {
+  "id": "brews-and-snowshoes-at-wehr-nature-center",
+  "section": "event",
+  "kind": "place",
+  "name": "Brews and Snowshoes at Wehr Nature Center",
+  "venue": null,
+  "organizer": null,
+  "neighborhood": "Whitnall Park",
+  "address": "9701 W. College Ave.",
+  "city": "Franklin",
+  "zip": "53132",
+  "lat": 42.9250998,
+  "lng": -88.0361037,
+  "hours_variants": [
+   "Fri Jan 22, 2027, 5:30 pm-7:30 pm",
+   "January 22, 2027, 5:30 pm-7:30 pm"
+  ],
+  "open_after_8pm": false,
+  "latest_close": "7:30 PM (event end)",
+  "drinks": [
+   {
+    "name": "'Free samples of local alcoholic and non-alcoholic brews from the Beer Barons of Milwaukee'",
+    "abv": "unknown",
+    "price": "included in fee",
+    "statement": null,
+    "label": null
+   }
+  ],
+  "na_beer_variants": [],
+  "na_wine": null,
+  "alcohol_served": true,
+  "entirely_alcohol_free": false,
+  "price_variants": [
+   "$15 per person; $13 Milwaukee County residents; $10 Friends of Wehr members; optional snowshoe rental $5 at event",
+   "'Fees: $15 per person; $13 for Milwaukee County residents; $10 for Friends of Wehr members.' Optional snowshoe rental $5 per person at the event.",
+   "'Fees: $15 per person; $13 for Milwaukee County residents; $10 for Friends of Wehr members.' Snowshoe rental $5 per person at the event (provided 4\" snow)"
+  ],
+  "min_price": 10,
+  "max_price": 15,
+  "pricing_basis": "per person",
+  "free": false,
+  "age_variants": [
+   "'geared toward adults, but teens are welcome'; 'must be 21 or older to consume alcohol'",
+   "Aimed at adults, teens welcome; must be 21 or older to consume alcohol",
+   "Aimed at adults; teens welcome; must be 21+ to drink alcohol"
+  ],
+  "reservations": false,
+  "date": "2027-01-22",
+  "dates": null,
+  "start": "17:30",
+  "end": "19:30",
+  "special": null,
+  "promo_start": null,
+  "promo_end": null,
+  "official_url": "https://www.wehrnaturecenter.com/event/brews-and-snowshoes/",
+  "menu_url": null,
+  "booking_url": "https://wimilwaukeectyweb.myvscloud.com/webtrac/web/search.html?type=NatureProgram",
+  "confirmed_facts": [
+   "Wehr Nature Center's Brews and Snowshoes is Friday, January 22, 2027, 5:30-7:30 pm at 9701 W. College Ave., Franklin 53132; $10-$15 per person plus optional $5 snowshoe rental; includes alcoholic and non-alcoholic homebrew samples and a naturalist-guided night walk.",
+   "Brews and Snowshoes at Wehr Nature Center, 9701 W. College Ave., Franklin 53132, Friday Jan 22, 2027, 5:30-7:30 pm, $10-$15 per person; samples include non-alcoholic brews alongside beer; registration via WebTrac.",
+   "Brews and Snowshoes is Jan 22, 2027, 5:30-7:30 pm at Wehr Nature Center, 9701 W. College Ave., Franklin, WI 53132; $10-$15; beer samples with a non-alcoholic option; naturalist-guided walk and fire."
+  ],
+  "gaps": [
+   "The non-alcoholic brews are not named and no ABV is stated. Spots remaining unknown (registration system blocked).",
+   "Availability/spots not readable (WebTrac 403). No ABV or brand for the NA brews.",
+   "Non-alcoholic brews are unnamed with no ABV; registration/availability on WebTrac blocked."
+  ],
+  "agent_notes": [
+   "This is a beer-sampling event with NA options, not an alcohol-free event; editor should decide whether it fits a Dry January guide.",
+   "Event is a beer-tasting walk with NA samples available; flag for editorial fit in a Dry January guide.",
+   "This is a beer-sampling event with an NA option - editor should decide whether it fits a Dry January guide."
+  ],
+  "discovery_notes": "Alcohol is part of the event, but the page explicitly states non-alcoholic brews are provided, making it workable for a Dry January participant with a drinking partner. Walk-ins welcome as space allows; reservations guarantee a spot.",
+  "good_for_seed": [
+   "date-night",
+   "winter",
+   "snowshoeing",
+   "groups"
+  ],
+  "food": null,
+  "venue_type": "guided winter walk + tasting",
+  "duration": "2 hours",
+  "family_friendly_stated": false,
+  "included_seed": null,
+  "editor_resolution": null,
+  "tags": [
+   "date-night",
+   "event",
+   "na-beer",
+   "under15",
+   "under25",
+   "under50",
+   "wellness"
+  ]
+ }
+]
